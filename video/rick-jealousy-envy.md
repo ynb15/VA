@@ -1,8 +1,13 @@
 # Rick Strassman — fünf Shorts, Schnitte fertig (28.11.)
 
-**Keiner ist gebaut.** Alle fünf Schnitte stehen bis auf die Sekunde; es
-fehlt einzig das Bild. Drive lehnt heute jeden Videoabruf ab — zuletzt
-geprüft: 0 von 4 Stücken bei **beiden** Mastern. Siehe ganz unten.
+**Short 1 ist gebaut** (28.11., 53,03 s) — Liste in
+`video/shorts/YNB Podcast Rick Strassman Jealousy Envy-liste.txt`,
+Plan in `video/plaene/rick-jealousy-envy-plan.json`.
+Die anderen vier sind geschnitten, aber nicht gebaut.
+
+Der Drive-Abruf ist gelöst: die Drosselung war zeitabhängig, nicht
+größenabhängig, und `drive_fenster.py` regelt die Stückgröße jetzt selbst
+(609 MB in 56 s, 16-MB-Stücke). Siehe `lernen/content-shorts-2.md`.
 
 Alle Zeiten sind **Rohzeit des 15,5-GB-Masters** vom 29.09. (7252 s), aus
 `strassman-roh.transkript.json` (Zweig `claude/content-cinematic`).
@@ -42,9 +47,18 @@ ein Antrieb. Das ist die Pointe und steht am Ende.
 Versprecher „jealousy, I'm an envy" · unverständlich „And the rather
 focuses on" · Anlauf „Like dichotomy is like…" · Ausklang.
 
-**Vorbehalt:** der Anfang von Stück 1 (5373,8) ist **geschätzt**. Whisper
-gibt für „I mean, between jealousy and envy" 12,1 s aus — ein
-Zwei-Sekunden-Satz. Die Pause darin wird an der Hüllkurve gemessen.
+**Vorbehalt erledigt (28.11.).** Am Bild nachgemessen, Wortzeiten aus
+Whisper mit `word_timestamps`: der Fehlstart ist „I mean between, you know,
+between, you know" von 5365,00 bis 5373,90. Das erste saubere Wort ist
+**„jealousy" bei 5373,90** — die Schätzung lag 0,10 s daneben. Alle sechs
+Grenzen sind jetzt gemessen, der größte Versatz zur Schätzung war 0,62 s
+(Ende Stück 4). Die endgültigen Grenzen stehen in der Liste.
+
+**Beim Bauen kam dazu:** der Master ist mehrkamerig. Im Fenster liegen
+sechs Einstellungen (Schnitte bei 5387,20 / 5405,07 / 5421,70 / 5424,53 /
+5460,10). Drei Kameras: Rick-Nah, YNB-Nah, Totale. Der Beschnitt auf den
+Kasten muss deshalb **pro Einstellung** sitzen, nicht pro Sprecher — aus
+sechs Textstücken wurden sieben Bildstücke.
 
 ---
 

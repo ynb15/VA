@@ -33,12 +33,24 @@ import requests
 SITZUNG = requests.Session()
 KOPF_MB = 24
 PUFFER_S = 90          # Sicherheitsabstand in Sekunden je Seite
-# 1 MB, nicht 16. Am Strassman-Master gemessen (28.11.): Drive bedient
-# 64 KB und 1 MB zuverlaessig (3/3), 4 MB nur noch 1/3 und 16 MB gar
-# nicht (0/3) — die Drosselung haengt an der Stueckgroesse, nicht an
-# der Zahl der Anfragen. Mit 16 MB bricht ein Lauf ab, der mit 1 MB
-# durchlaeuft.
-STUECK = 64 * 1024
+# Die Stueckgroesse wird NICHT festgenagelt, sondern geregelt.
+#
+# Am 28.11. erst falsch diagnostiziert: aus "64 KB 9/10, 128 KB 0/6,
+# 512 KB 0/6" eine Groessengrenze gemacht. Zwanzig Minuten spaeter
+# lieferte derselbe Request mit 64 KB 0 Bytes, und eine kleine Datei
+# (58,7 MB) 0/6 bei 1 MB — die Drosselung liegt kontoweit auf dem
+# Download-Pfad und ist zeitabhaengig, nicht groessenabhaengig. Eine
+# Stunde spaeter: beide Dateien 10/10 bei 64 KB.
+#
+# Eine feste Stueckgroesse ist deshalb in jedem Fall falsch: zu klein
+# verschenkt sie das offene Fenster (64 KB ergaben 0,07 MB/s, das sind
+# ueber zwei Stunden fuer ein 105-s-Fenster), zu gross bricht sie ab,
+# wenn das Fenster zugeht. Also gross anfangen, bei Ablehnung halbieren,
+# nach anhaltendem Erfolg wieder verdoppeln.
+STUECK_START = 8 * 1024 * 1024
+STUECK_MIN = 64 * 1024
+STUECK_MAX = 16 * 1024 * 1024
+GUT_BIS_HOCH = 24          # so viele gute Stuecke in Folge -> verdoppeln
 
 
 def bestaetigte_url(file_id):
@@ -59,48 +71,65 @@ T0 = time.time()
 
 
 def hole(url, von, bis, ziel, offset):
-    """Byte-Bereich [von, bis] an `offset` in `ziel` schreiben."""
+    """Byte-Bereich [von, bis] an `offset` in `ziel` schreiben.
+
+    Regelt die Stueckgroesse nach dem, was Drive gerade bedient.
+    """
     geholt = 0
+    stueck = STUECK_START
+    gut_in_folge = 0
+    naechste_meldung = 16 * 1024 * 1024
     with open(ziel, "r+b") as f:
         pos = von
         while pos <= bis:
-            ende = min(pos + STUECK - 1, bis)
+            ende = min(pos + stueck - 1, bis)
             erwartet = ende - pos + 1
             # Bei Drive ist die Laenge die Wahrheit, nicht der Statuscode:
-            # "Quota exceeded" kommt als HTTP 200 mit ~2 kB HTML.
-            #
-            # UND SIE KOMMT STOSSWEISE, nicht endgueltig. Am Strassman-Master
-            # gemessen (28.11.): von sieben Stichproben ueber die Datei
-            # wurden drei abgelehnt und vier sofort bedient, in wechselnder
-            # Verteilung — dasselbe Byte beim naechsten Versuch sauber.
-            # Ein harter Abbruch beim ersten schlechten Stueck wirft also
-            # einen Lauf weg, der nach ein paar Sekunden weiterlaufen wuerde.
+            # "Quota exceeded" und die Virenwarnung kommen beide als
+            # HTTP 200 mit ~2 kB HTML.
             r = None
-            for versuch in range(8):
+            for versuch in range(10):
                 r = SITZUNG.get(url, headers={"Range": f"bytes={pos}-{ende}"},
                                 timeout=300)
                 if len(r.content) == erwartet:
                     break
+                gut_in_folge = 0
+                if stueck > STUECK_MIN:
+                    # Erst kleiner werden, nicht warten: oft bedient Drive
+                    # dasselbe Byte in kleineren Stuecken sofort.
+                    stueck = max(STUECK_MIN, stueck // 2)
+                    ende = min(pos + stueck - 1, bis)
+                    erwartet = ende - pos + 1
+                    print(f"  abgelehnt bei Byte {pos} -> Stueck {stueck//1024} KB",
+                          flush=True)
+                    continue
                 warte = min(60, 2 ** versuch)
                 print(f"  Drosselung bei Byte {pos} "
                       f"({len(r.content)} statt {erwartet}), "
-                      f"Versuch {versuch + 1}/8, warte {warte}s", flush=True)
+                      f"Versuch {versuch + 1}/10, warte {warte}s", flush=True)
                 time.sleep(warte)
             if r is None or len(r.content) != erwartet:
                 raise IOError(
                     f"{len(r.content)} statt {erwartet} Bytes bei {pos} "
-                    f"(HTTP {r.status_code}) — auch nach acht Versuchen. "
-                    f"Tageslimit erschoepft oder keine Freigabe")
+                    f"(HTTP {r.status_code}) — auch mit {STUECK_MIN//1024} KB "
+                    f"und zehn Versuchen. Der Download-Pfad dieses Kontos ist "
+                    f"gedrosselt; in einer Stunde nochmal")
             f.seek(offset + (pos - von))
             f.write(r.content)
             geholt += len(r.content)
             pos = ende + 1
-            if geholt % (4 * 1024 * 1024) < STUECK:
+            gut_in_folge += 1
+            if gut_in_folge >= GUT_BIS_HOCH and stueck < STUECK_MAX:
+                stueck = min(STUECK_MAX, stueck * 2)
+                gut_in_folge = 0
+            if geholt >= naechste_meldung:
+                naechste_meldung = geholt + 16 * 1024 * 1024
                 verstrichen = time.time() - T0
                 rate = geholt / verstrichen / 1e6 if verstrichen else 0
                 rest = (bis - pos) / 1e6 / rate / 60 if rate else 0
                 print(f"  {geholt/1e6:7.1f} MB von {(bis-von)/1e6:.0f} MB, "
-                      f"{rate:.2f} MB/s, noch ~{rest:.0f} min", flush=True)
+                      f"{rate:.2f} MB/s, Stueck {stueck//1024} KB, "
+                      f"noch ~{rest:.0f} min", flush=True)
     return geholt
 
 

@@ -1,0 +1,60 @@
+{
+ "einstellungen": [
+  {
+   "nr": 1,
+   "von": 5373.9,
+   "bis": 5383.6,
+   "einstellung": "A",
+   "wer": "YNB spricht / Rick im Bild",
+   "beschnitt": "1080 bei x=540"
+  },
+  {
+   "nr": 2,
+   "von": 5392.38,
+   "bis": 5405.07,
+   "einstellung": "B",
+   "wer": "Rick",
+   "beschnitt": "560 bei x=1360 (Totale, auf Rick gezogen)"
+  },
+  {
+   "nr": 3,
+   "von": 5405.07,
+   "bis": 5413.1,
+   "einstellung": "C",
+   "wer": "Rick",
+   "beschnitt": "1080 bei x=539"
+  },
+  {
+   "nr": 4,
+   "von": 5425.96,
+   "bis": 5435.7,
+   "einstellung": "E",
+   "wer": "YNB",
+   "beschnitt": "1080 bei x=546"
+  },
+  {
+   "nr": 5,
+   "von": 5437.44,
+   "bis": 5446.9,
+   "einstellung": "E",
+   "wer": "YNB",
+   "beschnitt": "1080 bei x=546"
+  },
+  {
+   "nr": 6,
+   "von": 5449.28,
+   "bis": 5460.1,
+   "einstellung": "E",
+   "wer": "YNB spricht, dann Rick (aus der Luft)",
+   "beschnitt": "1080 bei x=546"
+  },
+  {
+   "nr": 7,
+   "von": 5460.1,
+   "bis": 5463.3,
+   "einstellung": "F",
+   "wer": "Rick",
+   "beschnitt": "1080 bei x=533"
+  }
+ ]
+}
