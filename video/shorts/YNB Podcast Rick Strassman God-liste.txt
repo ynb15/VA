@@ -1,0 +1,69 @@
+YNB Podcast Rick Strassman God.mp4
+Fassung 1 — 28.11.2026
+What do you believe in — „1:41h -> Short"
+
+1080x1920, 50.42 s, 15.1 MB, Tempo 1.2, OHNE Musik, OHNE Outro
+
+Quelle: 15,5-GB-Master vom 29.09. (2:00:51 h, 1920x1080, 30 fps).
+Alle Zeiten sind Rohzeit dieses Masters.
+
+Der Dreh: Stueck 3 ist die Kette der Fragen. Ungekuerzt: die Wiederholung IST der Effekt.
+
+
+WAS DRIN IST
+
+  6 Textstuecke wurden zu 8 Bildstuecken — ein Textstueck, das ueber
+  einen Kameraschnitt laeuft, wird zu zwei Bildstuecken.
+
+   1    6082.73 -   6085.93   3.20s  Kamera E2  Beschnitt 618px bei x=34,y=0
+        What do you believe in, after all?
+   2    6085.93 -   6092.80   6.87s  Kamera E2  Beschnitt 618px bei x=34,y=0
+        I think there is a God who created and sustained cause and effect.
+   3    6111.77 -   6135.09  23.32s  Kamera E3  Beschnitt 1074px bei x=541,y=0
+        What is God? Is God male? Is God jealous? Is God petty? Does God want people to suffer?
+   4    6135.09 -   6148.00  12.91s  Kamera E3  Beschnitt 1074px bei x=541,y=0
+        So I used my understanding of karma, cause and effect, to get a foothold in an understan
+        ding of God.
+   5    6150.81 -   6152.80   1.99s  Kamera E3  Beschnitt 1074px bei x=541,y=0
+        Karma implies good and evil, right?
+   6    6152.80 -   6155.01   2.21s  Kamera E4  Beschnitt 575px bei x=1345,y=0
+        Karma implies good and evil, right?
+   7    6155.01 -   6157.20   2.19s  Kamera E4  Beschnitt 575px bei x=1345,y=0
+        It implies cause and effect. Things are the way now because of how things were before.
+   8    6157.20 -   6165.01   7.81s  Kamera E5  Beschnitt 1080px bei x=478,y=0
+        It implies cause and effect. Things are the way now because of how things were before.
+
+  Rohzeit 60.50 s -> bei Tempo 1.2: 50.42 s
+
+
+WAS RAUS IST
+
+    6092.80 -   6111.77    18.97 s
+    6148.00 -   6150.81     2.81 s
+  Zusammen 21.8 s zwischen den Stuecken herausgeschnitten.
+
+
+BESCHNITT — pro Kamera auf das Gesicht gemessen (YuNet)
+
+  Jede Kamera bekommt ein eigenes Quadrat, so gewaehlt, dass das Gesicht
+  im 980er Kasten ueberall 195 px misst. Sonst springt die Gesichtsgroesse
+  beim Schnitt.
+
+  E2   618px bei x=34,y=0
+  E3   1074px bei x=541,y=0
+  E4   575px bei x=1345,y=0
+  E5   1080px bei x=478,y=0
+
+
+FOTOBLITZE  bei 8.39 / 38.58 / 40.24 / 43.91 s
+
+  4 Blitze, alle auf echten Schnitten, keiner mitten in einer
+  Einstellung. Am fertigen File nachgemessen: die Szenenwechsel-Erkennung
+  findet genau diese Stellen und keine weitere.
+
+
+WAS FEHLT
+
+  - MUSIK. Kein freigegebener Song vorhanden. Dafuer greift ohne Musik
+    die 60-Sekunden-Grenze gar nicht und Content-ID kann nichts beanstanden.
+  - OUTRO. marke/ynb-outro-9-16.mp4 liegt nicht im Repo (+3,8 s).

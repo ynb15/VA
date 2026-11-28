@@ -1,0 +1,71 @@
+YNB Podcast Rick Strassman Buddhism.mp4
+Fassung 1 — 28.11.2026
+Warum ich den Buddhismus aufgab — „1:20h Clip"
+
+1080x1920, 48.77 s, 15.6 MB, Tempo 1.2, OHNE Musik, OHNE Outro
+
+Quelle: 15,5-GB-Master vom 29.09. (2:00:51 h, 1920x1080, 30 fps).
+Alle Zeiten sind Rohzeit dieses Masters.
+
+Der Dreh: Kalter Einstieg auf „board of inquisition", kein Vorlauf.
+  Endet auf dem Gestaendnis — zugleich die Bruecke zu Short 1 (Jealousy/Envy).
+
+
+WAS DRIN IST
+
+  7 Textstuecke wurden zu 7 Bildstuecken — ein Textstueck, das ueber
+  einen Kameraschnitt laeuft, wird zu zwei Bildstuecken.
+
+   1    5106.95 -   5114.51   7.56s  Kamera E0  Beschnitt 560px bei x=99,y=0
+        Once I began writing about these things I was subject to an inquiry, like a board of inq
+        uisition.
+   2    5119.11 -   5128.87   9.76s  Kamera E1  Beschnitt 1080px bei x=538,y=0
+        Personal letters I'd written to monks surfaced, which were kind of embarrassing.
+   3    5128.87 -   5135.83   6.96s  Kamera E1  Beschnitt 1080px bei x=538,y=0
+        And it was determined that I was selling the wine of delusion, which is against the prec
+        epts.
+   4    5135.83 -   5141.31   5.48s  Kamera E1  Beschnitt 1080px bei x=538,y=0
+        So I said, well, maybe I should look elsewhere.
+   5    5141.31 -   5148.63   7.32s  Kamera E1  Beschnitt 1080px bei x=538,y=0
+        But it was quite painful, because they had saved my life and anchored me for a long time
+        .
+   6    5213.75 -   5226.67  12.92s  Kamera E3  Beschnitt 1078px bei x=510,y=0
+        I've had it with Eastern religion, so I gravitated towards the small Jewish section of t
+        he bookstore.
+   7    5238.51 -   5247.03   8.52s  Kamera E3  Beschnitt 1078px bei x=510,y=0
+        And I thought, if anybody is feeling envy and anger and rage and jealousy, it's me.
+
+  Rohzeit 58.52 s -> bei Tempo 1.2: 48.77 s
+
+
+WAS RAUS IST
+
+    5114.51 -   5119.11     4.60 s
+    5148.63 -   5213.75    65.12 s
+    5226.67 -   5238.51    11.84 s
+  Zusammen 81.6 s zwischen den Stuecken herausgeschnitten.
+
+
+BESCHNITT — pro Kamera auf das Gesicht gemessen (YuNet)
+
+  Jede Kamera bekommt ein eigenes Quadrat, so gewaehlt, dass das Gesicht
+  im 980er Kasten ueberall 195 px misst. Sonst springt die Gesichtsgroesse
+  beim Schnitt.
+
+  E0   560px bei x=99,y=0
+  E1   1080px bei x=538,y=0
+  E3   1078px bei x=510,y=0
+
+
+FOTOBLITZE  bei 6.30 / 30.90 / 41.67 s
+
+  3 Blitze, alle auf echten Schnitten, keiner mitten in einer
+  Einstellung. Am fertigen File nachgemessen: die Szenenwechsel-Erkennung
+  findet genau diese Stellen und keine weitere.
+
+
+WAS FEHLT
+
+  - MUSIK. Kein freigegebener Song vorhanden. Dafuer greift ohne Musik
+    die 60-Sekunden-Grenze gar nicht und Content-ID kann nichts beanstanden.
+  - OUTRO. marke/ynb-outro-9-16.mp4 liegt nicht im Repo (+3,8 s).

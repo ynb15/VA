@@ -1,0 +1,82 @@
+YNB Podcast Rick Strassman Enlightenment.mp4
+Fassung 1 — 28.11.2026
+Enlightenment — „31:31 Enlightenment Short"
+
+1080x1920, 45.20 s, 13.6 MB, Tempo 1.2, OHNE Musik, OHNE Outro
+
+Quelle: 15,5-GB-Master vom 29.09. (2:00:51 h, 1920x1080, 30 fps).
+Alle Zeiten sind Rohzeit dieses Masters.
+
+Der Dreh: Der Schluss traegt ihn: „the little moments that make us dance" ist das letzte Bild.
+
+
+WAS DRIN IST
+
+  8 Textstuecke wurden zu 10 Bildstuecken — ein Textstueck, das ueber
+  einen Kameraschnitt laeuft, wird zu zwei Bildstuecken.
+
+   1    1885.31 -   1897.07  11.76s  Kamera E0  Beschnitt 954px bei x=557,y=0
+        The most important stage in Buddhist training is bodhicitta — the flash that you could b
+        e enlightened
+   2    1897.07 -   1902.20   5.13s  Kamera E0  Beschnitt 954px bei x=557,y=0
+        And I think a lot of people get that on psychedelics.
+   3    1908.15 -   1917.55   9.40s  Kamera E0  Beschnitt 954px bei x=557,y=0
+        It shows you that there's another level of reality right in front of you, if you just ch
+        ange your perspective.
+   4    1930.91 -   1936.51   5.60s  Kamera E0  Beschnitt 954px bei x=557,y=0
+        The Dalai Lama wrote a book called A Flash of Lightning, and it's all about bodhicitta.
+   5    1949.55 -   1950.17   0.62s  Kamera E0  Beschnitt 954px bei x=557,y=0
+        Enlightenment isn't a final state after decades in Lotus position, it's accessible in ev
+        eryday life.
+   6    1950.17 -   1958.83   8.66s  Kamera E1  Beschnitt 564px bei x=1356,y=0
+        Enlightenment isn't a final state after decades in Lotus position, it's accessible in ev
+        eryday life.
+   7    1958.83 -   1961.00   2.17s  Kamera E2  Beschnitt 1012px bei x=539,y=0
+        Enlightenment isn't a final state after decades in Lotus position, it's accessible in ev
+        eryday life.
+   8    1971.38 -   1976.42   5.04s  Kamera E3  Beschnitt 560px bei x=1360,y=0
+        And we can tap into moments of enlightenment.
+   9    1977.70 -   1979.58   1.88s  Kamera E3  Beschnitt 560px bei x=1360,y=0
+        Yeah, I think that's true.
+  10    1979.80 -   1983.78   3.98s  Kamera E4  Beschnitt 971px bei x=540,y=0
+        DT Suzuki used to talk about the little moments that make us dance.
+
+  Rohzeit 54.24 s -> bei Tempo 1.2: 45.20 s
+
+
+WAS RAUS IST
+
+    1902.20 -   1908.15     5.95 s
+    1917.55 -   1930.91    13.36 s
+    1936.51 -   1949.55    13.04 s
+    1961.00 -   1971.38    10.38 s
+    1976.42 -   1977.70     1.28 s
+    1979.58 -   1979.78     0.20 s
+  Zusammen 44.2 s zwischen den Stuecken herausgeschnitten.
+
+
+BESCHNITT — pro Kamera auf das Gesicht gemessen (YuNet)
+
+  Jede Kamera bekommt ein eigenes Quadrat, so gewaehlt, dass das Gesicht
+  im 980er Kasten ueberall 195 px misst. Sonst springt die Gesichtsgroesse
+  beim Schnitt.
+
+  E0   954px bei x=557,y=0
+  E1   564px bei x=1356,y=0
+  E2   1012px bei x=539,y=0
+  E3   560px bei x=1360,y=0
+  E4   971px bei x=540,y=0
+
+
+FOTOBLITZE  bei 14.08 / 16.67 / 21.91 / 26.57 / 34.31 / 36.12 / 40.32 / 41.88 s
+
+  8 Blitze, alle auf echten Schnitten, keiner mitten in einer
+  Einstellung. Am fertigen File nachgemessen: die Szenenwechsel-Erkennung
+  findet genau diese Stellen und keine weitere.
+
+
+WAS FEHLT
+
+  - MUSIK. Kein freigegebener Song vorhanden. Dafuer greift ohne Musik
+    die 60-Sekunden-Grenze gar nicht und Content-ID kann nichts beanstanden.
+  - OUTRO. marke/ynb-outro-9-16.mp4 liegt nicht im Repo (+3,8 s).

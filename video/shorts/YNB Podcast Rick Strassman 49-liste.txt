@@ -1,0 +1,71 @@
+YNB Podcast Rick Strassman 49.mp4
+Fassung 1 — 28.11.2026
+Die Zahl 49 — „1:01:15 The Crazy Meaning Behind Number 49"
+
+1080x1920, 48.75 s, 15.0 MB, Tempo 1.2, OHNE Musik, OHNE Outro
+
+Quelle: 15,5-GB-Master vom 29.09. (2:00:51 h, 1920x1080, 30 fps).
+Alle Zeiten sind Rohzeit dieses Masters.
+
+Der Dreh: Tod -> Zeugung -> Exodus, die drei aus deinem Dokument. Zwischen Stueck 2 und 3
+  liegen im Master zweieinhalb Minuten (Sirenen, Fentanyl in Albuquerque).
+
+  GEPRUEFT, und anders als im Schnittdokument vermutet: Stueck 2 und 3 liegen
+  NICHT in derselben Einstellung. Stueck 1+2 sind Kamera E1, Stueck 3-5 sind
+  Kamera E8. Der Sprung faellt also mit einem echten Kamerawechsel zusammen —
+  er traegt den Blitz bei 12,90 s und ist dadurch sauber motiviert.
+  Der zweite grosse Sprung (3860,64 -> 3907,36, 46,7 s raus) liegt dagegen
+  INNERHALB von E8: gleiche Kamera, sichtbarer Sprung, Blitz bei 35,30 s.
+
+
+WAS DRIN IST
+
+  5 Textstuecke wurden zu 5 Bildstuecken — ein Textstueck, das ueber
+  einen Kameraschnitt laeuft, wird zu zwei Bildstuecken.
+
+   1    3670.96 -   3673.56   2.60s  Kamera E1  Beschnitt 1009px bei x=511,y=0
+        That's a big number in quite a few traditions. Talk to me about that.
+   2    3674.56 -   3687.44  12.88s  Kamera E1  Beschnitt 1009px bei x=511,y=0
+        49 days is when the Tibetans think the soul of the departed enters a new body.
+   3    3833.76 -   3854.24  20.48s  Kamera E8  Beschnitt 980px bei x=468,y=0
+        In my embryology class I learned that 49 days of fetal life is when pineal tissue first 
+        appears
+   4    3854.24 -   3860.64   6.40s  Kamera E8  Beschnitt 980px bei x=468,y=0
+        as also when the differentiation of the gonads into female and male occurs.
+   5    3907.36 -   3923.50  16.14s  Kamera E8  Beschnitt 980px bei x=468,y=0
+        Later I learned that 49 days elapsed between the Exodus from Egypt and the Revelation on
+         Mount Sinai.
+
+  Rohzeit 58.50 s -> bei Tempo 1.2: 48.75 s
+
+
+WAS RAUS IST
+
+    3673.56 -   3674.56     1.00 s
+    3687.44 -   3833.76   146.32 s
+    3860.64 -   3907.36    46.72 s
+  Zusammen 194.0 s zwischen den Stuecken herausgeschnitten.
+
+
+BESCHNITT — pro Kamera auf das Gesicht gemessen (YuNet)
+
+  Jede Kamera bekommt ein eigenes Quadrat, so gewaehlt, dass das Gesicht
+  im 980er Kasten ueberall 195 px misst. Sonst springt die Gesichtsgroesse
+  beim Schnitt.
+
+  E1   1009px bei x=511,y=0
+  E8   980px bei x=468,y=0
+
+
+FOTOBLITZE  bei 2.17 / 12.90 / 35.30 s
+
+  3 Blitze, alle auf echten Schnitten, keiner mitten in einer
+  Einstellung. Am fertigen File nachgemessen: die Szenenwechsel-Erkennung
+  findet genau diese Stellen und keine weitere.
+
+
+WAS FEHLT
+
+  - MUSIK. Kein freigegebener Song vorhanden. Dafuer greift ohne Musik
+    die 60-Sekunden-Grenze gar nicht und Content-ID kann nichts beanstanden.
+  - OUTRO. marke/ynb-outro-9-16.mp4 liegt nicht im Repo (+3,8 s).
