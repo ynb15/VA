@@ -6,6 +6,50 @@ Alfred sammelt 06:40 und 15:54 Kapstadt ein und verteilt über `LERNEN.md`.
 
 <!-- Neue Einträge ab hier. -->
 
+## Szenenerkennung ist kein Schnitterkenner — zwei getrennte Fragen (28.11.)
+
+Beim Bauen der fünf Rick-Shorts aus einem **mehrkamerigen** Master. Zwei
+Zahlen, die ich vorher nicht hatte:
+
+**1. `select='gt(scene,0.18)'` findet Bewegung, nicht nur Schnitte.** Im
+105-s-Fenster von Short 2 meldete sie **elf** Einstellungen. Davon waren
+drei kürzer als 1,7 s (0,63 s / 1,37 s / 1,61 s) und sechs gehörten
+paarweise zur selben Kamera. Echte Einstellungen: **fünf.** Hätte ich die
+elf genommen, wären es **neun Fotoblitze auf 45 Sekunden** geworden, zwei
+davon 0,52 s auseinander — genau das, was er beim Ken-Short „random so
+zwischendrin, du Clown" genannt hat.
+
+**2. Und dann habe ich beim Aufräumen den gegenteiligen Fehler gemacht.**
+Ich habe Einstellungen mit praktisch gleichem Beschnitt zusammengelegt und
+daraus *auch* die Blitze gerechnet. Ergebnis: im fertigen File fand die
+Szenenerkennung einen Schnitt bei **16,77 s, für den kein Blitz gesetzt
+war** — zwei Kameras, gemessen auf **956 px und 959 px**, Mittelpunkte 543
+und 530. Gleiche Bildgröße, trotzdem ein sichtbarer Schnitt.
+
+**Die Regel, die daraus folgt:** das sind zwei verschiedene Fragen.
+
+| Frage | Antwort kommt von |
+|---|---|
+| Welcher Beschnitt? | den **zusammengelegten** Einstellungen |
+| Wo blitzt es? | den **rohen** Kanten |
+
+Nur die Mindestlänge (1,7 s) und der Mindestabstand (1,0 s) gelten für
+beide. Steht so in `video/werkzeug-shorts2/rick-strecke.py`.
+
+**Und die Gegenprobe gehört dazu:** Szenenerkennung auf das *fertige* File
+und abgleichen, welcher gefundene Schnitt keinen Blitz hat. Genau die hat
+den Fehler gefunden, nicht mein Nachdenken. Bei allen fünf Shorts jetzt:
+kein Schnitt ohne Blitz.
+
+**Nebenbei, für jeden, der YuNet auf dieses Studio loslässt:** die
+Akustikschaum-Platte links wird zuverlässig als **350-px-Gesicht bei exakt
+(147, 192)** erkannt. Güte 0,82–0,84, echte Gesichter 0,91–0,95. Schwelle
+0,88 sortiert sie sauber aus.
+
+→ betrifft: content-shorts-2, content-assistant, content-cinematic
+   (jeder, der aus mehrkamerigen Podcast-Masters schneidet)
+
+
 ## Drive drosselt den Download kontoweit — und meine erste Diagnose war falsch (28.11.)
 
 **Korrektur.** Ich hatte gestern „kontoweites Tageslimit" in die Doku

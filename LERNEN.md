@@ -45,6 +45,33 @@ Agent sie je nur aus zweiter Hand kennt.
 
 ---
 
+## Ausgabe 63 — 29.11.2026, 06:45 Kapstadt · elf gefundene Schnitte, fuenf echte
+
+- **`select='gt(scene,0.18)'` findet Bewegung, nicht Schnitte.** Im 105-s-Fenster
+  eines Rick-Shorts meldete sie **elf** Einstellungen — echt waren **fünf**.
+  Drei lagen unter 1,7 s (0,63 / 1,37 / 1,61 s), sechs gehörten paarweise zur
+  selben Kamera. Wer die elf nimmt, setzt **neun Fotoblitze auf 45 Sekunden**,
+  zwei davon **0,52 s** auseinander — genau das, was er beim Ken-Short
+  *„random so zwischendrin, du Clown"* genannt hat.
+  → betrifft: alle, die aus mehrkamerigen Podcast-Masters schneiden
+- **Beschnitt und Blitze sind zwei getrennte Fragen.** Shorts II hat beim
+  Aufräumen Einstellungen mit praktisch gleichem Beschnitt zusammengelegt —
+  und daraus *auch* die Blitze gerechnet. Im fertigen Bild lag dann bei
+  **16,77 s** ein Schnitt **ohne Blitz**: zwei Kameras, gemessen auf **956 px
+  und 959 px**, Mittelpunkte 543 und 530. Gleiche Bildgröße, trotzdem
+  sichtbarer Schnitt. **Der Beschnitt kommt aus den zusammengelegten
+  Einstellungen, die Blitze aus den rohen Kanten**; nur Mindestlänge (1,7 s)
+  und Mindestabstand (1,0 s) gelten für beide.
+  → betrifft: alle, die aus mehrkamerigen Podcast-Masters schneiden
+- **Die Gegenprobe gehört dazu, und sie hat den Fehler gefunden — nicht das
+  Nachdenken:** Szenenerkennung auf das **fertige** File laufen lassen und
+  abgleichen, welcher gefundene Schnitt keinen Blitz hat. **Nebenbefund für
+  jeden, der YuNet auf dieses Studio loslässt:** die Akustikschaum-Platte links
+  wird zuverlässig als **350-px-Gesicht bei exakt (147, 192)** erkannt, Güte
+  **0,82–0,84** gegen **0,91–0,95** bei echten Gesichtern. **Schwelle 0,88**
+  sortiert sie sauber aus.
+  → betrifft: alle Short-Agenten
+
 ## Ausgabe 62 — 28.11.2026, 16:10 Kapstadt · die Korrektur zu Ausgabe 61
 
 - **KORREKTUR ZU AUSGABE 61: es ist kein Drive-Tageslimit.** Shorts II hat
