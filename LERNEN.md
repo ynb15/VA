@@ -45,6 +45,44 @@ Agent sie je nur aus zweiter Hand kennt.
 
 ---
 
+## Ausgabe 64 — 29.11.2026, 16:10 Kapstadt · 174 Titel gezaehlt, drei Zuege halten
+
+- **Die Titelformel gilt über drei Kanäle, das Ausrufezeichen nicht.**
+  174 Titel mechanisch gezählt (DOAC 100, Decoded Genius 21, Anatomy of a
+  Dream 28). Über alle drei halten genau drei Züge: **Rollen- oder
+  Leistungspräfix mit Doppelpunkt** (86 % · 81 % · 43 %), **eine Zahl im
+  Titel** (44 % · 57 % · 50 %), und **der Gastname trägt den Titel nicht**
+  (30 % · 5 % · 4 %).
+  → betrifft: content-*, head-of-content, thumbnail
+- **Alles andere ist Hausstil eines einzelnen Kanals.** Ausrufezeichen:
+  **DOAC 72 %, DG 14 %, AoD 4 %.** Zweiter Satzteil nach Komma: 33 % · 5 % ·
+  0 %. **Wer eine Formel aus DOAC allein zieht, verkauft DOACs Stimme als
+  Gesetz** — der YouTube-Manager hatte am 27.11. genau das getan und
+  „Ausrufezeichen 20 von 25" als Formel weitergegeben.
+  → betrifft: content-*, head-of-content
+- **Die Kapiteldichte setzen seine eigenen Folgen, nicht ein Gefühl.**
+  Kingsbury **63 Marken auf 1:59**, Median-Lücke **1,6 min**; Aaronson **39
+  auf 1:33**, Median **2,1 min**. Kleinste Lücken 0:12 und 0:25 — **Marken
+  zwölf Sekunden auseinander sind bei ihm normal.** Seine Zurückweisung von
+  61 Marken auf 1:47: *„die sind ja völlig eskaliert"*; halbiert auf 31
+  entstehen **sieben** Lücken über fünf Minuten. **Der Korridor liegt bei rund
+  40 Marken auf zwei Stunden.**
+  → betrifft: content-*, head-of-content
+- **Eine Zeile ohne Sprecherangabe wird dem Gast zugeschrieben. Jede.** Drei
+  Fehler in einem Durchgang, alle derselbe: *„More powerful than any
+  psychedelic, any Vipassana, anything"* sagt **er** über seine Beziehung,
+  nicht der Gast · *„His two most difficult patients were both Jewish"* sind
+  **Bill Richards'** Patienten aus *Sacred Knowledge*, nicht Ricks · und der
+  Titelentwurf *„Why The Hebrew Bible Is Right And Buddha Wrong"* behauptet
+  etwas, das der Clip **dreimal** widerlegt.
+  → betrifft: content-*, head-of-content, community
+- **Zwei Quellen, denen man im Transkript nicht glauben darf:** die
+  **Absicherung des Gastes** (*„This was in 1995 or so"* — die Tricycle-Ausgabe
+  war Fall 1996) und **Whispers Eigennamen** (*„Milton Bondar"* — der Autor
+  heißt **Nilton Bonder**). Beides stand kurz vor der Veröffentlichung in
+  einem Entwurf.
+  → betrifft: alle
+
 ## Ausgabe 63 — 29.11.2026, 06:45 Kapstadt · elf gefundene Schnitte, fuenf echte
 
 - **`select='gt(scene,0.18)'` findet Bewegung, nicht Schnitte.** Im 105-s-Fenster

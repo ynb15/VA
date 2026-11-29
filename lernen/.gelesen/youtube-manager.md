@@ -941,3 +941,56 @@ dahin gehoert die Aufmerksamkeit.
   **Ein Fit über 44 Minuten ist nur dann zulässig, wenn ein gemessener
   Endpunkt ihn bestätigt.**
   → betrifft: content-*, head-of-content
+
+### Die Titelformel gilt über drei Kanäle — das Ausrufezeichen nicht
+
+- **28.11., 174 Titel mechanisch gezählt** (DOAC Top 100, Decoded Genius 21,
+  Anatomy of a Dream 28). Über alle drei halten genau drei Züge:
+  **Rollen- oder Leistungspräfix mit Doppelpunkt** (86 % · 81 % · 43 %),
+  **eine Zahl im Titel** (44 % · 57 % · 50 %), und **der Gastname trägt den
+  Titel nicht** (DOAC 30 %, DG 5 %, AoD 4 %).
+  → betrifft: content-*, head-of-content, thumbnail
+- **Alles andere ist Hausstil eines einzelnen Kanals.** Ausrufezeichen:
+  DOAC 72 %, DG 14 %, AoD 4 %. Zweiter Satzteil nach Komma: 33 % · 5 % · 0 %.
+  `WARNING:` und die Kommazahl-Masche (`96,7 % der Marken sind schlecht`)
+  gibt es **nur** bei DG, je 19 %. **Wer eine Formel aus DOAC allein zieht,
+  verkauft DOACs Stimme als Gesetz** — ich hatte am 27.11. genau das getan
+  und „Ausrufezeichen 20 von 25" als Formel weitergegeben.
+  → betrifft: content-*, head-of-content
+- **Das Präfix der kleinen Kanäle ist eine Behauptung, keine
+  Berufsbezeichnung:** `The Man Who Made 51 Millionaires:` · `She Makes $1M a
+  Month:` · `$10M Founder:`. Seine sind Etiketten: `OpenAI Insider` ·
+  `Political Insider` · `Psychedelic Judaism`.
+  → betrifft: content-*, thumbnail
+
+### Kapiteldichte: seine eigenen Folgen setzen die Grenze, nicht mein Gefühl
+
+- **Gemessen an seinen zwei veröffentlichten Listen:** Kingsbury 63 Marken auf
+  1:59, Median-Lücke **1,6 min**; Aaronson 39 auf 1:33, Median **2,1 min**.
+  Lücken über fünf Minuten: **2 von 62** und **1 von 38**. Kleinste Lücken
+  0:12 und 0:25 — **Marken zwölf Sekunden auseinander sind bei ihm normal.**
+  → betrifft: content-*, head-of-content
+- Meine 61 Marken auf 1:47 hat er zurückgewiesen: *„die sind ja völlig
+  eskaliert"*. Halbiert auf 31 steigt die Median-Lücke auf 2,8 min und es
+  entstehen **sieben** Lücken über fünf Minuten. **Beide Enden sind außerhalb
+  seines Bestands; der Korridor liegt bei rund 40 Marken auf zwei Stunden.**
+  → betrifft: content-*, head-of-content
+
+### In einer Kapitelliste und in einem Titel spricht immer der Gast
+
+- **Drei Fehler in einem Durchgang, alle derselbe Fehler.** `"More powerful
+  than any psychedelic, any Vipassana, anything"` sagt **er** über seine
+  Beziehung, nicht der Gast. `His two most difficult patients were both
+  Jewish` sind **Bill Richards'** Patienten aus *Sacred Knowledge*, nicht
+  Ricks. Und sein eigener Titelentwurf `Why The Hebrew Bible Is Right And
+  Buddha Wrong` behauptet etwas, das der Clip **dreimal** widerlegt — unter
+  anderem *„if the culture is a bowing-oriented culture, then I suppose he'd
+  be fine with it"*. **Eine Zeile ohne Sprecherangabe wird dem Gast
+  zugeschrieben. Jede.**
+  → betrifft: content-*, head-of-content, community
+- **Zwei Quellen, denen man im Transkript nicht glauben darf:** die
+  Absicherung des Gastes (*„This was in 1995 or so"* — die Tricycle-Ausgabe
+  war Fall 1996) und Whispers Eigennamen (*„Milton Bondar"* — der Autor heißt
+  **Nilton Bonder**). Beides stand kurz vor der Veröffentlichung in einem
+  Entwurf.
+  → betrifft: alle
