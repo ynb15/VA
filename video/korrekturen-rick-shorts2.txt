@@ -63,3 +63,21 @@ cliffinger. -> a good cliffhanger
 # Fuelllaut, den medium als Wort ausgibt: "which for me is growth, uh"
 # wurde zu "IS GROWTH UH". Rechts leer = Wort faellt weg.
 uh ->
+
+# 1.12., aus seiner Durchsicht von Fassung 5:
+# Stotterer, die large-v3 mitschreibt, weil Rick sie wirklich sagt.
+and and -> and
+any anything -> anything
+# "too" wird je nach Zusammenhang als "to" erkannt. Der Punkt dahinter
+# schliesst zugleich die Einblendung, sonst laeuft sie in den naechsten
+# Satz ("THAT'S NEW | FOR ME | TO GIVE").
+for me to -> for me too.
+# Dasselbe bei "what's my advice" - lief in "you're gonna have to change".
+my advice you're -> my advice. you're
+# Fuelllaute
+um ->
+# Seine Ansage zum Schlusssatz: "really" durch "ever" ersetzen.
+really experienced -> ever experienced
+# Nach der Pause hinter "what's my advice" erfindet large-v3 ein "well",
+# das im Ton nicht mehr drin ist (der Schnitt endet 0,7 s davor).
+my advice well -> my advice.

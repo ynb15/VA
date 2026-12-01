@@ -1,95 +1,88 @@
 YNB Podcast Rick Strassman Meaningful.mp4
-Fassung 5 — 1.12.2026
+Fassung 6 — 1.12.2026
 
-1080x1920, 79,80 s (75,2 s Schnitt + Outro)
-MIT MUSIK: The Irrepressibles — In This Shirt
--14,90 LUFS integriert, Spitze -1,24 dBTP
-Vollbild, randlos, VERSALIEN, gelbes Aktivwort, Look warm, Tempo 1,2.
-
-
-DER UEBERGANG IST JETZT DA — und er bestand aus Deinen Wortmeldungen
-
-  Was in Fassung 3 und 4 fehlte, waren 29 Sekunden, in denen fast nur DU
-  sprichst. Ohne sie springt Rick von "that's new for me too" direkt auf
-  Dein "she changed my life", und nichts erklaert, warum Du ploetzlich von
-  Deiner Frau redest. Jetzt steht der ganze Wechsel drin:
-
-    Du    "Give me one last advice within one sentence for a guy who's
-           about to get married."
-    Rick  "Is it your first marriage?"
-    Du    "Yeah. Hopefully the one and only."
-    Rick  "What's my advice? Well, you're gonna have to change."
-    Du    "Yeah, you'll have to grow. I think we're on a good path."
-    Du    "No, she changed my life in ways I could have never imagined..."
-
-  Erst damit ist klar, dass Du selbst vor der Hochzeit stehst — und genau
-  das traegt Deine Antwort.
-
-  Geprueft, nicht angenommen: die 3,1 s zwischen "married" (6996,34) und
-  "Is" (6999,80) sind echte Stille. Pegel unter -55 dB ueber die ganze
-  Strecke. Da fehlt kein Wort.
+1080x1920, 78,10 s (73,6 s Schnitt + Outro), Tempo 1,2
+MIT MUSIK: The Irrepressibles — In This Shirt, auf -14 LUFS
+Vollbild, randlos, VERSALIEN, gelbes Aktivwort, Look warm.
 
 
-DER GLITCH — drei Ursachen, alle gefunden
+SEINE ACHT PUNKTE
 
-  1. bildausschnitt.py setzt die Einstellungsgrenzen NICHT auf meine
-     Schnitte. Gemessen: Werkzeug 57,5 / 62,5 / 74,7 gegen meine Schnitte
-     55,03 / 61,19 / 69,09. **Bis zu 5,6 Sekunden lang lag der alte
-     Beschnitt auf dem neuen Material.** Deshalb baue ich den Plan jetzt
-     selbst aus meinen eigenen Schnittgrenzen.
-
-  2. Der Master hat Kamerawechsel INNERHALB meiner Stuecke. Gemessen im
-     ganzen Bereich: 6992,87 / 7000,80 / 7017,63 / 7026,97 / 7035,33.
-     Drei davon fielen mitten in ein Stueck. Aus 10 Textstuecken wurden
-     deshalb 14 Bildstuecke, jedes innerhalb EINER Kamera.
-
-  3. Die Stuecke werden laenger kodiert als bestellt — 9,37 s statt 9,34,
-     6,40 statt 6,38. Ueber vierzehn Stuecke summiert sich das auf
-     +0,160 s, und am letzten Schnitt lag der neue Beschnitt dadurch
-     0,14 s zu frueh: ein Bild des leeren Tisches bei 70 s. Der Plan
-     rechnet jetzt mit den GEMESSENEN Laengen, nicht mit den bestellten.
-
-  Gegenprobe am fertigen File: Szenenerkennung findet die Bildwechsel
-  47,87 / 51,07 / 51,97 / 62,27 / 69,93 / 75,43 — **keiner davon ohne
-  eigenen Schnitt.**
+  1. Die Frage am Anfang ist raus. Der Short faengt auf "couple" an.
+  2. Einstieg 6843,05 — das "a" davor bleibt draussen.
+  3. "I love love": war kein Schriftfehler, sondern im TON. Mein Schnitt
+     begann bei 6866,42, large-v3 misst "I"[6866,12] "love"[6866,26] —
+     ich fing MITTEN IM WORT "love" an, man hoerte es angeschnitten und
+     dann ganz. Einstieg jetzt 6866,05.
+  4. "and and I've only been married": Stotterer, den large-v3 mitschreibt
+     weil Rick ihn sagt. Korrekturliste.
+  5. "new for me to" -> "too". Der Punkt dahinter schliesst zugleich die
+     Einblendung, sonst lief sie in "TO GIVE" hinein.
+  6. "um" ist raus, beide Male: einmal durch den Schnitt (Einstieg 7000,02
+     statt 6999,70), einmal ueber die Korrekturliste.
+  7. "what's my advice" war abgeschnitten — siehe unten.
+  8. "really" -> "ever" im Schlusssatz.
 
 
-UND EIN FEHLER IN MEINEM EIGENEN MESSCODE
+ZU 7: WARUM "ADVICE" FEHLTE
 
-  Bei 64-70 s stand erst der leere Tisch im Kasten. Ursache: ich habe das
-  Gesicht ueber drei Proben GEMITTELT. In der Totale sitzt Du bei x=209
-  und Rick bei x=1676 — findet die eine Probe Dich und die naechste ihn,
-  liegt der Mittelwert bei x=942, also genau auf dem Tisch. Jetzt wird
-  nach Sprecherseite gewaehlt: liegen die Funde weiter als 400 px
-  auseinander, nimmt er den linken (Du) oder rechten (Rick) Fund, je
-  nachdem, wer spricht. Betrifft die Stuecke 8, 9 und 13.
+  Nicht der Schnitt: das Stueck selbst enthaelt das Wort, mit beiden
+  Schnittverfahren geprueft. Nicht das Zusammenfuegen: Bild und Ton gehen
+  je Stueck hoechstens 0,03 s auseinander.
+
+  Es ist derselbe Befund wie heute frueh bei "meaningfulness":
+  **Whisper verschluckt das letzte Wort direkt vor einem harten Schnitt.**
+  "advice" endete 0,04 s vor dem Schnittende. Stueck auf 7005,95
+  verlaengert, also 0,7 s Luft dahinter — seitdem steht es da.
+
+  Dieselbe Pause laesst large-v3 dafuer ein "well" halluzinieren, das im
+  Ton gar nicht mehr vorkommt. Steht in der Korrekturliste.
+
+  REGEL: nie auf dem letzten Wort schneiden. Mindestens 0,3 s Luft lassen.
 
 
-DER SCHNITT — 10 Textstuecke, 14 Bildstuecke, 90,40 s roh -> 75,20 s
+ZUR SCHRIFT — sie steht jetzt still
 
-   #  von        bis        wer   Beschnitt
-   1  6839,24    6841,40    YNB   x=778  Zeile 805   Frage
-   2  6843,20    6856,95    Rick  x=765  Zeile 792   Genesis, tausend Seiten, Verlag
-   3  6866,42    6876,10    Rick  x=765  Zeile 786   unconscious -> conscious
-   4  6914,92    6921,80    Rick  x=756  Zeile 834   feeling of MEANINGFULNESS
-   5  6923,18    6936,15    Rick  x=774  Zeile 782   zweite Ehe, growing as a person
-   6  6980,56    6990,15    Rick  x=777  Zeile 798   accepting her for who she is
-   7  6990,64    6992,87    YNB   x=778  Zeile 768   give me one last advice [1]
-   8  6992,87    6996,80    YNB   x=0    Zeile 631   ... about to get married [2]
-   9  6999,70    7000,80    Rick  x=1312 Zeile 571   is it your first marriage [1]
-  10  7000,80    7005,40    Rick  x=832  Zeile 847   hopefully the one and only [2]
-  11  7008,40    7010,60    Rick  x=778  Zeile 789   you're gonna have to change
-  12  7012,20    7017,63    YNB   x=775  Zeile 791   you'll have to grow [1]
-  13  7017,63    7026,97    YNB   x=0    Zeile 621   good path / she changed my life [2]
-  14  7026,97    7033,35    YNB   x=853  Zeile 824   any psychedelic, any Vipassana [3]
+  Sein Einwand: "die soll ungefaehr beim Kinn sein, aber das heisst nicht,
+  dass die Schrift sich bewegen soll, wenn der Sprecher sich bewegt."
+  Stimmt, und so war es: ich hatte das Kinn pro STUECK gemessen und
+  bekam vierzehn verschiedene Zeilen — 571 bis 853, also 282 px Sprung,
+  und innerhalb derselben Kamera noch 52 px Zittern (792/786/834/782/798).
+
+  Jetzt wird nach KAMERA gruppiert: Funde, deren Gesicht hoechstens 120 px
+  auseinanderliegt, sind dieselbe Kamera und bekommen EINEN Beschnitt und
+  EINE Zeile — das tiefste Kinn dieser Kamera plus 12 px.
+
+    Kamera          Beschnitt           Zeile
+    Nahaufnahmen    608x1080 bei x=785   848
+    Totale (YNB)    608x1080 bei x=0     629
+    Totale (Rick)   608x1080 bei x=1312  567
+
+  Aus 13 Bildstuecken werden damit 6 Einstellungen. Die Zeile wechselt im
+  ganzen Short dreimal, und jedes Mal genau auf einem Kameraschnitt.
+
+
+DER SCHNITT — 9 Textstuecke, 13 Bildstuecke, 88,34 s roh -> 73,62 s
+
+   von        bis        wer   Inhalt
+   6843,05    6856,95    Rick  couple of things / Genesis / tausend Seiten / Verlag
+   6866,05    6876,10    Rick  I love how it feels / unconscious -> conscious
+   6914,75    6921,80    Rick  It's that feeling of MEANINGFULNESS
+   6922,85    6935,55    Rick  zweite Ehe / growing as a person in that marriage
+   6980,50    6989,76    Rick  instead of wanting to change her / accepting her
+   6990,36    6996,85    YNB   give me one last advice ... about to get married
+   7000,02    7005,95    Rick  is it your first marriage / hopefully the one and
+                               only / what's my advice
+   7008,30    7010,00    Rick  you're gonna have to change
+   7012,28    7033,35    YNB   you'll have to grow / good path / she changed my
+                               life / more powerful than any psychedelic,
+                               any Vipassana, anything I EVER experienced
+
+  Alle Grenzen aus large-v3 gemessen. Fassung 5 lag noch auf medium —
+  dort war mindestens eine Grenze 0,3 s daneben und landete im Wort.
 
 
 ACHTUNG: LAENGE UND MUSIK
 
-  79,80 s mit lizenzierter Musik. YouTube hat Dir bei Ken zweimal einen
-  Short gesperrt, sobald er ueber 60 s lag und Musik drunter war — einmal
-  bei 63,2 s und einmal bei 59,47 s.
-  Entweder: diese Fassung OHNE Musik (dann greift die Grenze nicht), oder
-  auf unter 60 s kuerzen (dann muessen rund 20 s aus Ricks Teil 1 raus),
-  oder so hochladen und ausprobieren. Sag, was Du willst — die Fassung
-  ohne Musik liegt schon da.
+  78,10 s mit lizenzierter Musik. YouTube hat Dir bei Ken zweimal gesperrt
+  (bei 63,2 s und bei 59,47 s). Die Fassung ohne Musik liegt daneben.
