@@ -177,7 +177,7 @@ for pd in sorted(PODCASTS):
 
 for folge, (frei, grund) in sorted(WARTET.items()):
     if heute < frei:
-        print(f"\n  ANGEHALTEN: {folge} ruht bis {frei.strftime('%a %d.%m.')} "
+        print(f"\n  ANGEHALTEN: {folge} ruht bis {frei.strftime('%a %d.%m.%Y')} "
               f"— wartet auf {grund}.")
         rest_bis = (frei - heute).days
         print(f"              Das sind noch {rest_bis} Tg. Alles, was am Schnitt "
