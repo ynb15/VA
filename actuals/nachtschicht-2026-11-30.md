@@ -3,3 +3,4 @@
 - **21:40** · guest-booking · **BLOCKIERT** · Kontext 719k/1000k · neue Commits: **keine** · Maßnahme: **gemeldet, nicht angestupst**. Die Session hängt seit **15:22 Kapstadt** an einer Berechtigungsabfrage: *„Waiting on permission: Notion — Notion-Update-Page"*. Anstupsen hilft nicht — nur er kann sie freigeben. Nebenbefund aus ihrer Zusammenfassung: **„Monique Schiess confirmed"**.
 - **21:40** · Acht andere Zweige seit dem Sweep unverändert, kein weiterer offener Auftrag.
 - **00:40** · guest-booking weiterhin **blockiert** an derselben Notion-Berechtigung, seit 21:40 kein neuer Commit auf keinem Zweig. Maßnahme: **keine** — um 21:40 bereits gemeldet, nicht zweimal in derselben Nacht aus demselben Grund.
+- **03:40** · Seit 00:40 **kein neuer Commit**, guest-booking weiter an der Notion-Berechtigung blockiert. Maßnahme: **keine**.
