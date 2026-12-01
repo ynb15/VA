@@ -1,44 +1,43 @@
 {
- "quelle": "/tmp/claude-0/-home-user-VA/9e405965-ffbf-5438-bea7-26df9fc27614/scratchpad/mean/roh3.mp4",
+ "quelle": "/tmp/claude-0/-home-user-VA/9e405965-ffbf-5438-bea7-26df9fc27614/scratchpad/mean/roh4.mp4",
  "groesse": [
   1920,
   1080
  ],
- "bezugsbewegung": 1.98,
+ "bezugsbewegung": 2.003,
  "einstellungen": [
   {
    "layout": "einzel",
    "kasten": "740:0:608:1080",
-   "lippe": 1075,
+   "lippe": 875,
    "start": 0.02,
-   "ende": 59.69,
+   "ende": 55.19,
    "tot": false,
    "bewegung_x": 0.544,
-   "mitte": 0.56,
-   "masse": 2.44
+   "mitte": 0.57,
+   "masse": 2.48
   },
   {
-   "layout": "stapel",
-   "oben": "0:50:850:756",
-   "unten": "1070:0:850:756",
-   "lippe": 672,
-   "start": 59.69,
-   "ende": 67.42,
+   "layout": "einzel",
+   "kasten": "0:0:608:1080",
+   "lippe": 602,
+   "start": 55.19,
+   "ende": 63.12,
    "tot": false,
    "bewegung_x": 0.119,
    "mitte": 0.21,
-   "masse": 1.86
+   "masse": 1.83
   },
   {
    "layout": "einzel",
    "kasten": "884:0:608:1080",
-   "lippe": 1122,
-   "start": 67.42,
-   "ende": 73.82,
+   "lippe": 815,
+   "start": 63.12,
+   "ende": 69.52,
    "tot": false,
    "bewegung_x": 0.619,
    "mitte": 0.47,
-   "masse": 1.98
+   "masse": 2.0
   }
  ]
 }

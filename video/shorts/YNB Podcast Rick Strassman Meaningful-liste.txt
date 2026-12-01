@@ -1,96 +1,99 @@
 YNB Podcast Rick Strassman Meaningful.mp4
-Fassung 3 — 1.12.2026
+Fassung 4 — 1.12.2026
 "What makes life meaningful?" — Nummer 6 der Serie
 
-1080x1920, 65,75 s (61,4 s Schnitt + 3,8 s Outro + Blende), 31,0 MB,
-Tempo 1,2. ALTER STAND: Vollbild, randlos, VERSALIEN, gelbes Aktivwort,
-Look warm. Kein Kasten, keine B-Roll, keine Blitze, keine Musik.
+1080x1920, 62,20 s (57,8 s Schnitt + Outro), 3853 kb/s
+MIT MUSIK: The Irrepressibles — In This Shirt (0:00-1:02)
+-14,98 LUFS integriert, Spitze -1,41 dBTP
+Vollbild, randlos, VERSALIEN, gelbes Aktivwort, Look warm, Tempo 1,2.
+KEIN Stapel, kein Kasten, keine B-Roll, keine Blitze.
 
 
-DEINE VIER PUNKTE
+DEINE SECHS PUNKTE
 
-  1. "I like that feeling" ist raus. Stueck 4 faengt jetzt auf
-     "It's a feeling of meaningfulness" an (6914,92 statt 6912,56).
-  2. "instead of getting mad, I'll walk out of the room" ist raus,
-     ganz (war 6972,40-6978,95).
-  3. Das Ende ist verlaengert. Rick redet nach "accepting her" weiter:
-     "...for who she is. And so that's new for me too." Stueck 6 laeuft
-     jetzt bis 6990,15 statt 6985,70.
-  4. DEINE ANTWORT ist dran, als Stueck 7.
-
-
-DEINE ANTWORT — und warum sie dort sitzt, wo sie sitzt
-
-  7019,25-7033,35: "She changed my life in ways I could have never
-  imagined. And yeah, it's been much more powerful than any psychedelic,
-  any Vipassana, any anything I really experienced."
-
-  In einem Podcast ueber Psychedelika ist das der Schluss, der sitzt.
-
-  Dazwischen liegt der Teil, den ich NICHT genommen habe: du fragst ihn
-  nach "one last advice within one sentence for a guy who's about to get
-  married", er fragt zurueck "is it your first marriage", du sagst
-  "hopefully the one and only", und er antwortet "you're gonna have to
-  change". Gute Stelle, aber eine eigene Frage — die wuerde den Short
-  aufmachen statt ihn zu schliessen. 29 s raus.
-
-  Das Bild dazu: bei 7019-7026 laeuft die Totale, ab 7026,97 schneidet
-  der Editor auf deine Nahaufnahme. Der Kameraschnitt landet damit genau
-  auf "it's been much more powerful than any psychedelic". Das habe ich
-  so gelassen, statt frueher einzusteigen — besser trifft man es nicht.
+  1. "Well, you know" raus. Stueck 2 faengt jetzt auf "a couple of
+     things" an (6843,20 statt 6841,98).
+  2. "meaningfulness" steht jetzt im Bild. Siehe unten — das war ein
+     echter Fehler im Modell, nicht in der Korrekturliste.
+  3. "which is surprising to me as much as anybody" raus. Stueck 5
+     endet jetzt auf "in that marriage" (6936,15 statt 6939,45).
+  4. Aus deiner Antwort war nichts herausgeschnitten. Sie lief
+     7019,25-7033,35 und war darin vollstaendig: "she changed my life in
+     ways I could have never imagined, and yeah, it's been much more
+     powerful than any psychedelic, any Vipassana, any anything I really
+     experienced." Was fehlte, war das "No" davor — jetzt ab 7019,08
+     drin, damit der Satz ganz dasteht.
+     Was ich WEGGELASSEN habe und was du vielleicht meinst: die
+     29 Sekunden davor, in denen du ihn nach "one last advice for a guy
+     who's about to get married" fragst und er "you're gonna have to
+     change" antwortet. Das ist eine eigene Frage. Wenn sie rein soll,
+     sag es, dann wird der Short rund 85 s lang.
+  5. KEIN SPLIT SCREEN mehr. bildausschnitt.py laeuft jetzt mit
+     --kein-stapel.
+  6. MUSIK ist drauf.
 
 
-DER SCHNITT — 7 Stuecke, 73,65 s roh -> 61,37 s bei Tempo 1,2
+ZU PUNKT 2 — warum "meaningfulness" fehlte
+
+  Nicht die Korrekturliste: mit und ohne liefert whisper_cues dieselben
+  79 Einblendungen und dieselbe Luecke.
+
+  Nicht die VAD: mit vad_filter=True und False dasselbe Ergebnis.
+
+  Das Modell. faster-whisper MEDIUM verschluckt ueber den GANZEN Clip
+  zwei Sekunden Sprache - "meaningfulness, like, you know" - und zwar
+  genau 1,1 s nach einem harten Schnitt (Stueck 3 endet 6876,10,
+  Stueck 4 beginnt 6914,92). Derselbe Ton als 10-Sekunden-Ausschnitt:
+  "It's a feeling of meaningfulness" sauber erkannt. Gemessen:
+
+    Ausschnitt, medium    : ... feeling of meaningfulness, like, you know,
+                            I've extracted ...
+    ganzer Clip, medium   : ... feeling of [2,02 s Luecke] I've extracted ...
+    ganzer Clip, large-v3 : ... feeling of meaningfulness. like you know
+                            i've extracted ...
+
+  Deshalb jetzt --model large-v3 statt medium. Laeuft langsamer, verliert
+  aber nichts. Und: die Luecke meldet sich nicht - der Renderer sagt
+  "82 Einblendungen" und sieht zufrieden aus.
+
+
+DER SCHNITT — 7 Stuecke, 69,30 s roh -> 57,75 s bei Tempo 1,2
 
    #  von        bis        s     wer
    1  6839,24    6841,40    2,16  YNB   "what makes life meaningful to you?"
-   2  6841,98    6856,95   14,97  Rick  Genesis, fast tausend Seiten, Verlag
+   2  6843,20    6856,95   13,75  Rick  "a couple of things, my study" —
+                                        Genesis, fast tausend Seiten, Verlag
    3  6866,42    6876,10    9,68  Rick  "I love how it feels to understand
                                         the text... unconscious -> conscious"
-   4  6914,92    6921,80    6,88  Rick  "It's a feeling of meaningfulness...
+   4  6914,92    6921,80    6,88  Rick  "It's a feeling of MEANINGFULNESS...
                                         extracted meaning"
-   5  6923,18    6939,45   16,27  Rick  zweite Ehe, "growing as a person"
-   6  6980,56    6990,15    9,59  Rick  "instead of wanting to change her,
-                                        it's accepting her for who she is.
+   5  6923,18    6936,15   12,97  Rick  zweite Ehe, "that's meaningful",
+                                        "growing as a person in that marriage"
+   6  6980,56    6990,15    9,59  Rick  "accepting her for who she is.
                                         And so that's new for me too."
-   7  7019,25    7033,35   14,10  YNB   "she changed my life... more powerful
-                                        than any psychedelic, any Vipassana"
+   7  7019,08    7033,35   14,27  YNB   "No, she changed my life... more
+                                        powerful than any psychedelic,
+                                        any Vipassana"
 
 
-BILDAUSSCHNITT — jetzt drei Einstellungen
+BILDAUSSCHNITT — drei Einzelbeschnitte, kein Stapel
 
-  bildausschnitt.py auf dem Rohschnitt:
-     0,0-59,7   einzel  608x1080 bei x=740   Lippe 1075   Rick-Nah
-    59,7-67,4   STAPEL  850x756 bei (0,50) + 850x756 bei (1070,0)
-                        Lippe 672            Totale, beide uebereinander
-    67,4-73,8   einzel  608x1080 bei x=884   Lippe 1122   YNB-Nah
+     0,0-55,2   einzel  608x1080 bei x=740   Rick-Nah
+    55,2-63,1   einzel  608x1080 bei x=0     Totale, auf YNB gezogen
+    63,1-69,5   einzel  608x1080 bei x=884   YNB-Nah
 
-  Deshalb steht die Schrift jetzt mit --tiefer -200 RELATIV zur Lippe
-  jeder Einstellung, nicht mehr mit --lippe fest auf 875. Fest waere in
-  Fassung 2 richtig gewesen (eine Einstellung), hier faellt es auseinander:
-  der Stapel haette die Zeile quer durchs Bild gelegt.
-  Ergebnis: 875 / 472 / 922 — in allen drei unter dem Kinn.
+  Die Lippenwerte des Werkzeugs (1075 / 1165 / 1122) sitzen nicht am Kinn,
+  sondern tiefer. Aus der Beschnittgeometrie gerechnet und direkt in den
+  Plan geschrieben: 875 / 602 / 815. Massstab 1080/608 = 1,776, Gesichter
+  gemessen bei (1065,333) 210px, (216,275) 114px, (1164,361) 182px.
 
-  Logo 267 px, Mitte y 1669. Nachgemessen.
+  Logo 267 px, Mitte y 1669.
 
 
-WAS SONST RAUS IST
+TON
 
-  6841,40-6841,98    0,6 s   Atempause
-  6856,95-6866,42    9,5 s   Verlagssorge doppelt, Satz verhaspelt
-  6876,10-6914,92   38,8 s   Analytiker-Anekdote + Wiederholung
-                             "a case of the unconscious becoming conscious"
-                             + "so I like that feeling"
-  6921,80-6923,18    1,4 s   Atempause
-  6939,45-6980,56   41,1 s   "divorced for 25 years / match.com purgatory",
-                             Dopplung "living together / been married",
-                             und "instead of getting mad"
-  6990,15-7019,25   29,1 s   die Nachfrage nach dem Rat fuer Heiratswillige
-
-  Zusammen 120,5 s von 194,1 s herausgeschnitten.
-
-
-WAS FEHLT
-
-  LAUTHEIT. -30,4 LUFS, alter Stand mit --laut aus, 16 dB unter dem
-  YouTube-Ziel. Unveraendert gelassen.
+  Bett 14 dB unter der Sprache: Mittenband 300-2000 Hz, 75-Prozent-Wert,
+  Sprache -7,6 dB, Song +12,8 dB -> -34,4 dB Daempfung. Einblendung 1,5 s,
+  Ausblendung 2,5 s. Danach auf -14 LUFS normalisiert.
+  Damit ist auch die Lautheit erledigt, die seit Fassung 1 offen war
+  (-30,4 LUFS).
