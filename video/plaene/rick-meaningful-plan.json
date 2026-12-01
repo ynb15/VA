@@ -1,5 +1,5 @@
 {
- "quelle": "roh8.mp4",
+ "quelle": "roh11.mp4",
  "groesse": [
   1920,
   1080
@@ -8,10 +8,10 @@
  "einstellungen": [
   {
    "layout": "einzel",
-   "kasten": "785:0:608:1080",
-   "lippe": 848,
+   "kasten": "768:0:608:1080",
+   "lippe": 841,
    "start": 0.0,
-   "ende": 55.54,
+   "ende": 56.0333,
    "tot": false,
    "bewegung_x": 0.5,
    "mitte": 0.5,
@@ -20,9 +20,9 @@
   {
    "layout": "einzel",
    "kasten": "0:0:608:1080",
-   "lippe": 629,
-   "start": 55.54,
-   "ende": 59.54,
+   "lippe": 841,
+   "start": 56.0333,
+   "ende": 60.6667,
    "tot": false,
    "bewegung_x": 0.5,
    "mitte": 0.5,
@@ -30,21 +30,10 @@
   },
   {
    "layout": "einzel",
-   "kasten": "1312:0:608:1080",
-   "lippe": 567,
-   "start": 59.54,
-   "ende": 60.34,
-   "tot": false,
-   "bewegung_x": 0.5,
-   "mitte": 0.5,
-   "masse": 2.2
-  },
-  {
-   "layout": "einzel",
-   "kasten": "785:0:608:1080",
-   "lippe": 848,
-   "start": 60.34,
-   "ende": 72.58,
+   "kasten": "768:0:608:1080",
+   "lippe": 841,
+   "start": 60.6667,
+   "ende": 75.0333,
    "tot": false,
    "bewegung_x": 0.5,
    "mitte": 0.5,
@@ -53,9 +42,9 @@
   {
    "layout": "einzel",
    "kasten": "0:0:608:1080",
-   "lippe": 629,
-   "start": 72.58,
-   "ende": 81.91,
+   "lippe": 841,
+   "start": 75.0333,
+   "ende": 84.2333,
    "tot": false,
    "bewegung_x": 0.5,
    "mitte": 0.5,
@@ -63,10 +52,10 @@
   },
   {
    "layout": "einzel",
-   "kasten": "785:0:608:1080",
-   "lippe": 848,
-   "start": 81.91,
-   "ende": 88.34,
+   "kasten": "854:0:608:1080",
+   "lippe": 841,
+   "start": 84.2333,
+   "ende": 90.5667,
    "tot": false,
    "bewegung_x": 0.5,
    "mitte": 0.5,
