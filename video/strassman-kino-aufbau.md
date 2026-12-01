@@ -1,7 +1,7 @@
 # Strassman „Enlightenment" — die Kino-Fassung
 
-`YNB Podcast Strassman Enlightenment.mp4` · **59,2 s** · 1080×1920 · 15,7 MB ·
-Tempo 1,36 · `--laut aus` · He's Alive ab Songsekunde 8 · kein Outro.
+`YNB Podcast Strassman Enlightenment.mp4` · **71,3 s** · 1080×1920 · 21,2 MB ·
+Tempo 1,2 · `--laut aus` · **In This Shirt** ab Songsekunde 8 · **mit Outro**.
 
 ## Was anders ist als in der Fassung davor
 
@@ -34,16 +34,18 @@ Zeiten im 80,49-s-Fenster (Dein Textschnitt), Quellzeit dahinter.
 | Fenster | Satz | Einspielung |
 |---|---|---|
 | 0–9,0 | „the most important stage in Buddhist training" | Sprecher, Nahaufnahme |
-| 9,0–14,0 | „bodhicitta — the flash that you could be enlightened" | Arrival 4,0 · Wolkenwand über dem Tal |
-| 14,0–19,5 | „there is the possibility of enlightenment" | Into The Wild 117,0 · Arme ausgebreitet im Schnee |
+| 9,0–13,4 | „bodhicitta — the flash that you could be enlightened" | Arrival 4,0 · Wolkenwand über dem Tal |
+| 13,4–19,5 | „there is the possibility of enlightenment" | Into The Wild 117,0 · Arme ausgebreitet im Schnee |
 | 19,5–26,0 | „people get that on psychedelics / Ram Dass" | Into The Wild 40,0 · Vogelschwarm in der Sonne |
 | 26,0–31,0 | „another level of reality right in front of you" | Arrival 18,0 · das Logogramm entsteht |
 | 31,0–34,0 | „if you just change your perspective" | Arrival 11,0 · die Hand an der Scheibe |
 | 34,0–41,0 | „more than just taking psychedelics" | Into The Wild 60,0 · Karibus, dann sein Gesicht |
-| 41,0–51,0 | „sets people on a path / A Flash of Lightning" | Into The Wild 104,0 · Natur, Bus, Bergkette |
+| 41,0–51,0 | „sets people on a path / A Flash of Lightning" | Into The Wild 46,0 · Pferde im Gegenlicht, Schnee, Bergkette |
 | 51,0–62,0 | „the first, most important step in Buddhist training" | Alan Watts 63,0 |
 | 62,0–70,0 | „no final state after decades in Lotus position" | Into The Wild 156,0 · die Hand schreibt |
-| 70,0–80,49 | „accessible in everyday life / we can tap into moments" | Yannick, Totale |
+| 70,0–72,45 | „but it's accessible…" | Yannick, Totale, 840er-Quadrat links |
+| 72,45–75,60 | „…in everyday life / And we" | **Yannicks Nahaufnahme**, 1080er-Quadrat bei x=523 |
+| 75,60–80,49 | „can tap into moments of enlightenment. That's my take." | Yannick, Totale |
 
 Die Blöcke sind am Kontaktabzug gewählt, ein Bild je Sekunde, nicht per
 Szenenerkennung — Trailer blenden über. Jeder Block ist auf dunkle
@@ -58,27 +60,44 @@ Zehn, nur an **meinen eigenen** Schnitten, im Kasten, Höhe 0,95, Abfall
 0,055: 6,62 · 10,29 · 14,34 · 19,12 · 22,79 · 25,00 · 30,15 · 37,50 ·
 45,59 · 51,47.
 
-## Die Länge — hier musste ich wählen
+## Die Länge
 
-Dein Textschnitt ist 80,49 s. Mit Musik gilt die 60-Sekunden-Grenze, an der
-Kens Fassung 11 mit 63,2 s gesperrt wurde. Das ging nur über das Tempo:
+**Keine 60-Sekunden-Grenze.** Die hattest Du nicht aufgetragen — ich hatte
+sie mir aus der Ken-Sperre selbst gesetzt und dafür das Tempo auf 1,36
+gezogen und das Outro weggelassen. Beides zurückgenommen: Tempo 1,2,
+Outro dran, 71,3 s.
 
-* Tempo 1,36 **ohne** Outro → 59,2 s
-* Tempo 1,45 **mit** Outro (4,21 s) → 59,4 s, aber hörbar gehetzt
+## Was aus Deiner Durchsicht korrigiert ist
 
-Ich habe das ruhigere Tempo genommen. Die Marke steht ohnehin im Bild —
-das Logo liegt unter dem Kasten. Wenn Du das Outro drin haben willst, geht
-es nur mit Tempo 1,45 oder damit, dass der Short über 60 s geht.
+* **Die Frau bei 0:09** war das Ende des Arrival-Blocks — ab Quellzeit 8,5
+  steht Louise im Feld. Der Block endet jetzt bei 8,4, es läuft nur die
+  Wolkenwand.
+* **Der Bus bei 0:33** lag im Block Into The Wild 104–114. Ganz ersetzt
+  durch 46–56: Pferde im Gegenlicht, Schnee, Bergkette. In manchen
+  Into-The-Wild-Momenten läuft eine Player-Fortschrittsleiste im Bild mit —
+  mein erster Ersatz (88–98) hatte sie bei 0:38 drin. Das Fenster 46–56
+  ist Sekunde für Sekunde auf die untere Bildkante geprüft.
+* **„Ich bin gar nicht im Bild" bei 0:53**: die Pointe hat drei
+  Kameraeinstellungen, nicht eine. Nach 72,45 wechselt sie auf Deine
+  Nahaufnahme, und mein fester Beschnitt zeigte dort nur die
+  Schallschutzwand. Jetzt ein eigener Beschnitt je Einstellung.
+* **In This Shirt** statt He's Alive.
+* **Outro** ist dran.
+
+Louise aus Arrival kommt noch in zwei Blöcken vor: 0:26 (sie greift an der
+dunklen Wand nach oben, zu „another level of reality") und 0:31 (die Hand
+an der Scheibe, zu „change your perspective"). Beide sind auf den Satz
+gesetzt, nicht beliebig wie die Feldszene. Sag Bescheid, wenn sie auch raus
+soll.
 
 ## Ton
 
-Eine Änderung in dieser Runde, nicht zwei: das Bett hörbar machen.
-Im Mittelband 300–2000 Hz gemessen — Stimme −36,8 dB, Bett nach
-`dynaudnorm=f=200:g=11:m=6:p=0.72` −31,7 dB, also `volume=-5,1 dB`, das
-ist genau `--musik-unter 0`. Mischung mit Bett −34,5 dB gegen −36,8 dB
-ohne: 2,3 dB, hörbar. In der Fassung davor waren es 0,5 dB, da war nichts
-zu hören. Die Stimme drückt das Bett per `sidechaincompress` weg.
-`--laut aus` bleibt, nichts ist normalisiert. Spitze −10,7 dB.
+Im Mittelband 300–2000 Hz gemessen — Stimme −36,7 dB, In This Shirt nach
+`dynaudnorm=f=200:g=11:m=6:p=0.72` −17,1 dB, also `volume=-19,6 dB`, das
+ist genau `--musik-unter 0`. Mischung mit Bett −34,3 dB gegen −36,7 dB
+ohne: 2,4 dB, hörbar. In der Fassung vom 01.12. waren es 0,5 dB, da war
+nichts zu hören. Die Stimme drückt das Bett per `sidechaincompress` weg.
+`--laut aus` bleibt, nichts ist normalisiert. Spitze −9,1 dB.
 
 ## Offen
 
