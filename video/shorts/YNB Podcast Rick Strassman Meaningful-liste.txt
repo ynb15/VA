@@ -5,71 +5,56 @@ Fassung 8 — 1.12.2026
 MIT MUSIK: The Irrepressibles — In This Shirt
 
 
-DIE SCHRIFT SPRANG WAAGERECHT, NICHT SENKRECHT
+ZUR SCHRIFT — gemessen statt vermutet
 
-  Darum habe ich es sieben Fassungen lang nicht gefunden: ich habe die
-  HOEHE geprueft, und die stand seit Fassung 7 still. Nachgemessen in der
-  Totale, rote Linie bei y=841, sechs Bilder: ueberall gleich.
+  Fassung 8 war mein Fehler: ich habe linksbuendig gesetzt, damit stand
+  der linke Rand fest, aber die Schrift sass nicht mehr mittig. Das ist
+  nicht der abgenommene Stand. Zurueckgenommen — sie ist wieder zentriert.
 
-  Es war die BREITE. Die Zeile ist zentriert, also verschiebt sich ihr
-  linker Rand mit jeder Einblendung:
+  Danach habe ich endlich SAUBER gemessen: dieselbe ASS auf schwarzen
+  Grund gebrannt, damit kein heller Tisch die Messung verfaelscht.
 
-    "ABOUT THAT NO"   begann bei x = 225
-    "MY LIFE IN"      begann bei x = 405
-    "NEVER IMAGINED"  begann bei x = 232
+    Mitte der Zeile ueber den ganzen Short: 538-540 px (Soll 540)
+    Oberkante: 854-855 px
+    -> Spanne 2 px. Die zentrierte Zeile steht praktisch still.
 
-  Bis zu 180 px Versatz, mehrmals pro Sekunde. Vor Ricks dunklem Hemd
-  faellt das kaum auf. Vor dem hellen, unruhigen Hintergrund der Totale —
-  weisses T-Shirt, beschriebener Tisch, Mikrofonarm — hat das Auge
-  Bezugspunkte, und dann liest es als Springen. Genau deshalb ist es ihm
-  "in der Totale" aufgefallen und mir nicht.
+  Was wandert, sind die RAENDER, und zwar weil die Einblendungen
+  verschieden breit sind:
 
-  JETZT: fester linker Rand bei x=154 fuer jede Einblendung im ganzen
-  Short. Gewaehlt so, dass die breiteste Einblendung (772 px) zentriert
-  steht und alle anderen linksbuendig daran ausgerichtet sind; rechtes
-  Ende hoechstens 926 px.
+    104 Einblendungen, Breite 122 bis 772 px, Mittel 542
+    linker Rand damit zwischen 154 und 479 px -> 325 px Weg
 
-  Nachgeprueft an zwoelf Stellen quer durch alle drei Kameras: der linke
-  Rand liegt ueberall exakt auf 154.
+  Die Ausreisser sind die Einblendungen aus einem Wort: "OF" misst
+  122 px, die naechste Zeile 700. 18 von 104.
 
+  Was ich dagegen getan habe: ein Durchgang legt zu schmale Einblendungen
+  mit dem Nachbarn zusammen, solange die Zeile passt und keine
+  Sprechpause dazwischen liegt (video/werkzeug-shorts2/zeile-beruhigen.py,
+  importiert die Untertitel-Logik aus shorts-render.py, aendert sie nicht).
 
-WIE, OHNE SHORTS I'S RENDERER ANZUFASSEN
+    nachher: 97 Einblendungen, Breite 174-772 px, Rand 154-453
+    -> 299 statt 325 px
 
-  shorts-render.py setzt `\an8\pos(W/2, y)` fest — zentriert. Der Renderer
-  gehoert Shorts I und bleibt unangetastet.
-
-  Neu: video/werkzeug-shorts2/zeile-festnageln.py. Es IMPORTIERT dessen
-  Untertitel-Logik (wie kino-shorts2.py es tut), laesst sie die ASS bauen
-  — mit Whisper, Korrekturliste, Packen, wortweiser Hervorhebung, alles
-  unveraendert — und tauscht darin nur `\an8\pos(540,y)` gegen
-  `\an7\pos(154,y)`. Dann brennt es sie auf ein Bild, das ohne Untertitel
-  gerendert wurde. 462 Dialogzeilen umgestellt.
-
-  `\an7` und nicht `\an4`: beide sind linksbuendig, aber `\an4` haengt die
-  Zeile senkrecht mittig auf und haette sie um die halbe Schrifthoehe
-  angehoben.
+  Das ist ehrlich gesagt wenig. Mehr geht so nicht: eine zentrierte Zeile
+  mit wechselnder Breite hat zwangslaeufig wandernde Raender.
 
 
-UNVERAENDERT AUS FASSUNG 7
+DREI WEGE, DIE WIRKLICH ETWAS AENDERN — seine Entscheidung
 
-  - EINE Zeilenhoehe (841) im ganzen Short.
-  - 11 Bildstuecke, 5 Einstellungen, 2717 Bilder, alles in Einzelbildern
-    gerechnet statt in gerundeten Sekunden.
-  - Die vier Quellschnitte bildgenau gemessen (6992,8533 / 7000,7833 /
-    7017,6133 / 7026,9467); jedes Stueck endet zwei Bilder davor, das
-    naechste beginnt zwei Bilder dahinter.
-  - Alle vier Kamerawechsel Bild fuer Bild geprueft: kein falscher
-    Beschnitt.
-  - Die Totale immer auf dieselbe Person beschnitten (x=0).
+  a) ZWEI WOERTER je Einblendung statt drei. Kuerzere, gleichmaessigere
+     Zeilen. Weicht vom abgenommenen Stand der Serie ab.
 
+  b) EINE FESTE PLATTE hinter der Schrift (halbdurchsichtiges Band ueber
+     die volle Breite). Dann sieht das Auge die Platte, nicht die
+     Textraender. Aendert den Look deutlich.
 
-WAS DAMIT AUCH ERLEDIGT IST
-
-  Die 18 Einzelwort-Einblendungen aus Fassung 7 fallen als Problem weg:
-  sie waren nur deshalb auffaellig, weil eine schmale zentrierte Zeile am
-  weitesten aus der Mitte rutscht. Linksbuendig beginnt "OF" an derselben
-  Stelle wie "NEVER IMAGINED".
-
+  c) In der Totale faellt noch etwas anderes auf, das ich fuer das
+     eigentliche Problem halte: die Schrift steht dort WEISS AUF WEISS —
+     mitten auf seinem weissen T-Shirt und dem hellen beschriebenen
+     Tisch. Die schwarze Kontur ist gegen diesen Hintergrund zu duenn.
+     Eine staerkere Kontur oder ein Schatten nur dort wuerde mehr
+     bringen als jede Positionsarbeit. Das waere eine Aenderung an
+     shorts-render.py und damit eine Bitte an Shorts I.
 
 LAENGE UND MUSIK
 
