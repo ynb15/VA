@@ -1,99 +1,95 @@
 YNB Podcast Rick Strassman Meaningful.mp4
-Fassung 4 — 1.12.2026
-"What makes life meaningful?" — Nummer 6 der Serie
+Fassung 5 — 1.12.2026
 
-1080x1920, 62,20 s (57,8 s Schnitt + Outro), 3853 kb/s
-MIT MUSIK: The Irrepressibles — In This Shirt (0:00-1:02)
--14,98 LUFS integriert, Spitze -1,41 dBTP
+1080x1920, 79,80 s (75,2 s Schnitt + Outro)
+MIT MUSIK: The Irrepressibles — In This Shirt
+-14,90 LUFS integriert, Spitze -1,24 dBTP
 Vollbild, randlos, VERSALIEN, gelbes Aktivwort, Look warm, Tempo 1,2.
-KEIN Stapel, kein Kasten, keine B-Roll, keine Blitze.
 
 
-DEINE SECHS PUNKTE
+DER UEBERGANG IST JETZT DA — und er bestand aus Deinen Wortmeldungen
 
-  1. "Well, you know" raus. Stueck 2 faengt jetzt auf "a couple of
-     things" an (6843,20 statt 6841,98).
-  2. "meaningfulness" steht jetzt im Bild. Siehe unten — das war ein
-     echter Fehler im Modell, nicht in der Korrekturliste.
-  3. "which is surprising to me as much as anybody" raus. Stueck 5
-     endet jetzt auf "in that marriage" (6936,15 statt 6939,45).
-  4. Aus deiner Antwort war nichts herausgeschnitten. Sie lief
-     7019,25-7033,35 und war darin vollstaendig: "she changed my life in
-     ways I could have never imagined, and yeah, it's been much more
-     powerful than any psychedelic, any Vipassana, any anything I really
-     experienced." Was fehlte, war das "No" davor — jetzt ab 7019,08
-     drin, damit der Satz ganz dasteht.
-     Was ich WEGGELASSEN habe und was du vielleicht meinst: die
-     29 Sekunden davor, in denen du ihn nach "one last advice for a guy
-     who's about to get married" fragst und er "you're gonna have to
-     change" antwortet. Das ist eine eigene Frage. Wenn sie rein soll,
-     sag es, dann wird der Short rund 85 s lang.
-  5. KEIN SPLIT SCREEN mehr. bildausschnitt.py laeuft jetzt mit
-     --kein-stapel.
-  6. MUSIK ist drauf.
+  Was in Fassung 3 und 4 fehlte, waren 29 Sekunden, in denen fast nur DU
+  sprichst. Ohne sie springt Rick von "that's new for me too" direkt auf
+  Dein "she changed my life", und nichts erklaert, warum Du ploetzlich von
+  Deiner Frau redest. Jetzt steht der ganze Wechsel drin:
 
+    Du    "Give me one last advice within one sentence for a guy who's
+           about to get married."
+    Rick  "Is it your first marriage?"
+    Du    "Yeah. Hopefully the one and only."
+    Rick  "What's my advice? Well, you're gonna have to change."
+    Du    "Yeah, you'll have to grow. I think we're on a good path."
+    Du    "No, she changed my life in ways I could have never imagined..."
 
-ZU PUNKT 2 — warum "meaningfulness" fehlte
+  Erst damit ist klar, dass Du selbst vor der Hochzeit stehst — und genau
+  das traegt Deine Antwort.
 
-  Nicht die Korrekturliste: mit und ohne liefert whisper_cues dieselben
-  79 Einblendungen und dieselbe Luecke.
-
-  Nicht die VAD: mit vad_filter=True und False dasselbe Ergebnis.
-
-  Das Modell. faster-whisper MEDIUM verschluckt ueber den GANZEN Clip
-  zwei Sekunden Sprache - "meaningfulness, like, you know" - und zwar
-  genau 1,1 s nach einem harten Schnitt (Stueck 3 endet 6876,10,
-  Stueck 4 beginnt 6914,92). Derselbe Ton als 10-Sekunden-Ausschnitt:
-  "It's a feeling of meaningfulness" sauber erkannt. Gemessen:
-
-    Ausschnitt, medium    : ... feeling of meaningfulness, like, you know,
-                            I've extracted ...
-    ganzer Clip, medium   : ... feeling of [2,02 s Luecke] I've extracted ...
-    ganzer Clip, large-v3 : ... feeling of meaningfulness. like you know
-                            i've extracted ...
-
-  Deshalb jetzt --model large-v3 statt medium. Laeuft langsamer, verliert
-  aber nichts. Und: die Luecke meldet sich nicht - der Renderer sagt
-  "82 Einblendungen" und sieht zufrieden aus.
+  Geprueft, nicht angenommen: die 3,1 s zwischen "married" (6996,34) und
+  "Is" (6999,80) sind echte Stille. Pegel unter -55 dB ueber die ganze
+  Strecke. Da fehlt kein Wort.
 
 
-DER SCHNITT — 7 Stuecke, 69,30 s roh -> 57,75 s bei Tempo 1,2
+DER GLITCH — drei Ursachen, alle gefunden
 
-   #  von        bis        s     wer
-   1  6839,24    6841,40    2,16  YNB   "what makes life meaningful to you?"
-   2  6843,20    6856,95   13,75  Rick  "a couple of things, my study" —
-                                        Genesis, fast tausend Seiten, Verlag
-   3  6866,42    6876,10    9,68  Rick  "I love how it feels to understand
-                                        the text... unconscious -> conscious"
-   4  6914,92    6921,80    6,88  Rick  "It's a feeling of MEANINGFULNESS...
-                                        extracted meaning"
-   5  6923,18    6936,15   12,97  Rick  zweite Ehe, "that's meaningful",
-                                        "growing as a person in that marriage"
-   6  6980,56    6990,15    9,59  Rick  "accepting her for who she is.
-                                        And so that's new for me too."
-   7  7019,08    7033,35   14,27  YNB   "No, she changed my life... more
-                                        powerful than any psychedelic,
-                                        any Vipassana"
+  1. bildausschnitt.py setzt die Einstellungsgrenzen NICHT auf meine
+     Schnitte. Gemessen: Werkzeug 57,5 / 62,5 / 74,7 gegen meine Schnitte
+     55,03 / 61,19 / 69,09. **Bis zu 5,6 Sekunden lang lag der alte
+     Beschnitt auf dem neuen Material.** Deshalb baue ich den Plan jetzt
+     selbst aus meinen eigenen Schnittgrenzen.
 
+  2. Der Master hat Kamerawechsel INNERHALB meiner Stuecke. Gemessen im
+     ganzen Bereich: 6992,87 / 7000,80 / 7017,63 / 7026,97 / 7035,33.
+     Drei davon fielen mitten in ein Stueck. Aus 10 Textstuecken wurden
+     deshalb 14 Bildstuecke, jedes innerhalb EINER Kamera.
 
-BILDAUSSCHNITT — drei Einzelbeschnitte, kein Stapel
+  3. Die Stuecke werden laenger kodiert als bestellt — 9,37 s statt 9,34,
+     6,40 statt 6,38. Ueber vierzehn Stuecke summiert sich das auf
+     +0,160 s, und am letzten Schnitt lag der neue Beschnitt dadurch
+     0,14 s zu frueh: ein Bild des leeren Tisches bei 70 s. Der Plan
+     rechnet jetzt mit den GEMESSENEN Laengen, nicht mit den bestellten.
 
-     0,0-55,2   einzel  608x1080 bei x=740   Rick-Nah
-    55,2-63,1   einzel  608x1080 bei x=0     Totale, auf YNB gezogen
-    63,1-69,5   einzel  608x1080 bei x=884   YNB-Nah
-
-  Die Lippenwerte des Werkzeugs (1075 / 1165 / 1122) sitzen nicht am Kinn,
-  sondern tiefer. Aus der Beschnittgeometrie gerechnet und direkt in den
-  Plan geschrieben: 875 / 602 / 815. Massstab 1080/608 = 1,776, Gesichter
-  gemessen bei (1065,333) 210px, (216,275) 114px, (1164,361) 182px.
-
-  Logo 267 px, Mitte y 1669.
+  Gegenprobe am fertigen File: Szenenerkennung findet die Bildwechsel
+  47,87 / 51,07 / 51,97 / 62,27 / 69,93 / 75,43 — **keiner davon ohne
+  eigenen Schnitt.**
 
 
-TON
+UND EIN FEHLER IN MEINEM EIGENEN MESSCODE
 
-  Bett 14 dB unter der Sprache: Mittenband 300-2000 Hz, 75-Prozent-Wert,
-  Sprache -7,6 dB, Song +12,8 dB -> -34,4 dB Daempfung. Einblendung 1,5 s,
-  Ausblendung 2,5 s. Danach auf -14 LUFS normalisiert.
-  Damit ist auch die Lautheit erledigt, die seit Fassung 1 offen war
-  (-30,4 LUFS).
+  Bei 64-70 s stand erst der leere Tisch im Kasten. Ursache: ich habe das
+  Gesicht ueber drei Proben GEMITTELT. In der Totale sitzt Du bei x=209
+  und Rick bei x=1676 — findet die eine Probe Dich und die naechste ihn,
+  liegt der Mittelwert bei x=942, also genau auf dem Tisch. Jetzt wird
+  nach Sprecherseite gewaehlt: liegen die Funde weiter als 400 px
+  auseinander, nimmt er den linken (Du) oder rechten (Rick) Fund, je
+  nachdem, wer spricht. Betrifft die Stuecke 8, 9 und 13.
+
+
+DER SCHNITT — 10 Textstuecke, 14 Bildstuecke, 90,40 s roh -> 75,20 s
+
+   #  von        bis        wer   Beschnitt
+   1  6839,24    6841,40    YNB   x=778  Zeile 805   Frage
+   2  6843,20    6856,95    Rick  x=765  Zeile 792   Genesis, tausend Seiten, Verlag
+   3  6866,42    6876,10    Rick  x=765  Zeile 786   unconscious -> conscious
+   4  6914,92    6921,80    Rick  x=756  Zeile 834   feeling of MEANINGFULNESS
+   5  6923,18    6936,15    Rick  x=774  Zeile 782   zweite Ehe, growing as a person
+   6  6980,56    6990,15    Rick  x=777  Zeile 798   accepting her for who she is
+   7  6990,64    6992,87    YNB   x=778  Zeile 768   give me one last advice [1]
+   8  6992,87    6996,80    YNB   x=0    Zeile 631   ... about to get married [2]
+   9  6999,70    7000,80    Rick  x=1312 Zeile 571   is it your first marriage [1]
+  10  7000,80    7005,40    Rick  x=832  Zeile 847   hopefully the one and only [2]
+  11  7008,40    7010,60    Rick  x=778  Zeile 789   you're gonna have to change
+  12  7012,20    7017,63    YNB   x=775  Zeile 791   you'll have to grow [1]
+  13  7017,63    7026,97    YNB   x=0    Zeile 621   good path / she changed my life [2]
+  14  7026,97    7033,35    YNB   x=853  Zeile 824   any psychedelic, any Vipassana [3]
+
+
+ACHTUNG: LAENGE UND MUSIK
+
+  79,80 s mit lizenzierter Musik. YouTube hat Dir bei Ken zweimal einen
+  Short gesperrt, sobald er ueber 60 s lag und Musik drunter war — einmal
+  bei 63,2 s und einmal bei 59,47 s.
+  Entweder: diese Fassung OHNE Musik (dann greift die Grenze nicht), oder
+  auf unter 60 s kuerzen (dann muessen rund 20 s aus Ricks Teil 1 raus),
+  oder so hochladen und ausprobieren. Sag, was Du willst — die Fassung
+  ohne Musik liegt schon da.

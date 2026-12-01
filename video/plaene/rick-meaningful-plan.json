@@ -1,43 +1,164 @@
 {
- "quelle": "/tmp/claude-0/-home-user-VA/9e405965-ffbf-5438-bea7-26df9fc27614/scratchpad/mean/roh4.mp4",
+ "quelle": "roh7.mp4",
  "groesse": [
   1920,
   1080
  ],
- "bezugsbewegung": 2.003,
+ "bezugsbewegung": 2.195,
  "einstellungen": [
   {
    "layout": "einzel",
-   "kasten": "740:0:608:1080",
-   "lippe": 875,
-   "start": 0.02,
-   "ende": 55.19,
+   "kasten": "778:0:608:1080",
+   "lippe": 805,
+   "start": 0.0,
+   "ende": 2.17,
    "tot": false,
-   "bewegung_x": 0.544,
-   "mitte": 0.57,
-   "masse": 2.48
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  },
+  {
+   "layout": "einzel",
+   "kasten": "765:0:608:1080",
+   "lippe": 792,
+   "start": 2.17,
+   "ende": 15.94,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  },
+  {
+   "layout": "einzel",
+   "kasten": "765:0:608:1080",
+   "lippe": 786,
+   "start": 15.94,
+   "ende": 25.64,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  },
+  {
+   "layout": "einzel",
+   "kasten": "756:0:608:1080",
+   "lippe": 834,
+   "start": 25.64,
+   "ende": 32.54,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  },
+  {
+   "layout": "einzel",
+   "kasten": "774:0:608:1080",
+   "lippe": 782,
+   "start": 32.54,
+   "ende": 45.54,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  },
+  {
+   "layout": "einzel",
+   "kasten": "777:0:608:1080",
+   "lippe": 798,
+   "start": 45.54,
+   "ende": 55.14,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  },
+  {
+   "layout": "einzel",
+   "kasten": "778:0:608:1080",
+   "lippe": 768,
+   "start": 55.14,
+   "ende": 57.37,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
   },
   {
    "layout": "einzel",
    "kasten": "0:0:608:1080",
-   "lippe": 602,
-   "start": 55.19,
-   "ende": 63.12,
+   "lippe": 631,
+   "start": 57.37,
+   "ende": 61.3,
    "tot": false,
-   "bewegung_x": 0.119,
-   "mitte": 0.21,
-   "masse": 1.83
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
   },
   {
    "layout": "einzel",
-   "kasten": "884:0:608:1080",
-   "lippe": 815,
-   "start": 63.12,
-   "ende": 69.52,
+   "kasten": "1312:0:608:1080",
+   "lippe": 571,
+   "start": 61.3,
+   "ende": 62.4,
    "tot": false,
-   "bewegung_x": 0.619,
-   "mitte": 0.47,
-   "masse": 2.0
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  },
+  {
+   "layout": "einzel",
+   "kasten": "832:0:608:1080",
+   "lippe": 847,
+   "start": 62.4,
+   "ende": 67.0,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  },
+  {
+   "layout": "einzel",
+   "kasten": "778:0:608:1080",
+   "lippe": 789,
+   "start": 67.0,
+   "ende": 69.2,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  },
+  {
+   "layout": "einzel",
+   "kasten": "775:0:608:1080",
+   "lippe": 791,
+   "start": 69.2,
+   "ende": 74.63,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  },
+  {
+   "layout": "einzel",
+   "kasten": "0:0:608:1080",
+   "lippe": 621,
+   "start": 74.63,
+   "ende": 84.0,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  },
+  {
+   "layout": "einzel",
+   "kasten": "853:0:608:1080",
+   "lippe": 824,
+   "start": 84.0,
+   "ende": 90.4,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
   }
  ]
 }
