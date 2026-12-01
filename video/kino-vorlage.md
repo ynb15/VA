@@ -123,3 +123,87 @@ verwendet** — beides trägt den Gedanken „Erleuchtung im Alltag" nicht. Das 
 seine Kritik „kontextuell völlig falsch", und sie stimmt.
 
 **Nichts geht raus.**
+
+---
+
+# Nachtrag 01.12. — Antworten von Shorts I und Shorts II
+
+## Was die Kritik wirklich ist
+
+**Shorts II hat von ihm genau einen Satz bekommen:** *„Okay, das ist absolut
+katastrophal. Wir geben das jetzt an den anderen Agenten, den Cinema-Cutter."*
+Keine Begründung, keine Zahl. **Die spezifische Kritik — zu viel Arrival, zu
+wenig Watts, zu wenig Into The Wild, ITW kontextuell falsch — hat er nur mir
+gesagt.** Sie ist damit die einzige, die existiert, und sie ist maßgeblich.
+
+**Und Shorts II bestätigt die Ursache selbst:** *„ich habe die ITW-Fenster
+nicht nach Inhalt gewählt, sondern nach Gesichtern."* Gesichtsdurchgängigkeit
+war messbar, inhaltliche Passung nicht geprüft.
+
+## Der Aufruf (Shorts I, steht in `video/AUFRUF.md` auf `claude/content-assistant`)
+
+B-Roll geht über `--broll "12.0:15.5=film1.mp4,30.2:33.0=film2.mp4"` in
+**Clipzeit**, `--broll-modus vollbild|unschaerfe|karte`. Musik ist ein
+**eigener Schritt danach**: `video/musik_drunter.py <out>.mp4 <musik>.mp3
+<stamm> 5 0 --outro <outro-laenge-s>`.
+
+**`--look preset` ist seit 21.10. der Stand, nicht `--look warm`.** Meine zehn
+Strassman-Shorts tragen den alten Look und sehen damit anders aus als der
+Rest des Kanals. Die echte LUT fehlt weiterhin; auch `preset` ist eine
+Annäherung und gehört so in jede Abnahme geschrieben.
+
+Prüfwerkzeuge vor der Auslieferung: `nahtprobe.py`, `schriftlage.py`,
+`kinnhoehe.py`. Billige Kontrollen: `--standbild 5,20,40` (2 s) und
+`--vorschau` (46 s) — eine Vorschau geht nie zur Abnahme.
+
+## Die Längenregel ist bindend
+
+**Unter 60 s gilt genau dann, wenn lizenzierte Musik drunterliegt** — ohne
+Bett greift sie nicht. Mit Bett also Pflicht. Sein Textschnitt ergibt 80,40 s
+roh; auf Tempo 1,2 sind das 67,0 s plus Outro. Das muss herunter.
+
+## Into The Wild — die Fenster, gemessen von Shorts II
+
+Bildfeld y **152–1114**, eingebrannte Untertitel ab **y=1071**, in den ersten
+rund 10 s die Bedienleiste.
+
+| Fenster | Gesichter | Bemerkung |
+|---|---|---|
+| 28,5–30,5 | 186 px, durchgehend | |
+| 74,0–78,5 | 174–229 px | **bewegungsverwischt — schwächste Stelle, von Shorts II verwendet** |
+| 100,0–104,0 | 188–284 px | x springt stark |
+| **126,5–129,5** | 128–329 px, x 1071–1276 | **ruhigstes Fenster**, von Shorts II als 0,7 s zu kurz verworfen |
+| 132,5–140,5 | 309–370 px | größte Gesichter, von Shorts II verwendet |
+| ab 142 | keine | |
+
+**Ohne Gesicht, inhaltlich womöglich besser:** 59,25 (Rentiere im Schnee,
+*„God has placed it all around us."*) und 111,10 (Mann vor der Bergkette,
+*„No longer to be poisoned by civilization he flees"*). Shorts II: *„diese
+Abwägung habe ich nicht getroffen."*
+
+**Alan Watts ist eine einzige statische Einstellung über 2:06** — jede Länge
+ist daraus zu nehmen. „Zu wenig Watts" ist damit trivial zu beheben.
+
+**Arrival:** ich hatte die falsche Datei geholt. Shorts II benutzt
+`1zAQ77Eewgc7t4eg9K-Kld64xXYvv_hx3` („Arrival Trailer cut.mp4", 50,9 MB,
+4692×1970, randlos). Meine war `Shorts: Arrival Trailer` (160 MB, 1206×2622
+Bildschirmaufnahme). Vor der Gesichtserkennung auf 1280 px herunterskalieren,
+Schwelle 0,50, Koordinaten zurückrechnen.
+
+## Kino-Schicht — was in meiner Liste fehlte
+
+* **Zeile sitzt bei `\an4` auf x 0,24 / y 0,70**, nicht in der Kastenmitte:
+  sein Gesicht liegt im Kasten bei x 0,35–0,85 / y 0,05–0,60, die Zeile stand
+  sonst auf seiner Brille. (Alfreds Korrektur auf „Kastenmitte" gilt für die
+  Vorgabewerte der Funktion, nicht für den gebauten Stand.)
+* **Leserichtung:** das zuerst gesprochene Wort steht **oben**.
+* **Der Blitz gehört IN den Kasten**, vor dem Zusammensetzen — sonst hellt er
+  den schwarzen Rand mit auf und es blitzt das Telefon statt der Szene.
+* **Filmeigene Schnitte bekommen keinen Blitz**, nur die eigenen.
+* **`--model large-v3`, nicht `medium`**: medium verschluckt über einen ganzen
+  Clip zwei Sekunden Sprache und meldet nichts.
+* **Breitenprüfung** mit 5 % Aufschlag auf das große Wort — „enlightenment"
+  brannte 852 px, geschätzt waren 831, die 21 px waren das abgeschnittene „t".
+* **libass:** `\pos` und `\move` zusammen werden stillschweigend ignoriert.
+* **Gegenprobe:** Szenenerkennung auf die FERTIGE Datei und abgleichen,
+  welcher gefundene Schnitt keinen Blitz hat.
