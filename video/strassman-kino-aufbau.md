@@ -103,3 +103,56 @@ nichts zu hören. Die Stimme drückt das Bett per `sidechaincompress` weg.
 
 Deine echte LUT fehlt weiterhin — gerendert ist mit der Annäherung
 `--look preset`.
+
+## Die verschluckten Wörter — und warum
+
+Vor *„I'm convinced"* fehlten in den Einblendungen **2,12 Sekunden**:
+*„step in Buddhist training on psychedelics"*. Im **Ton** war alles da —
+Master und Short tragen an der Stelle denselben Wortlaut, nachgeprüft mit
+getrennten Transkripten beider Dateien. Es fehlte nur im Bild.
+
+Ursache: `whisper_cues` ruft das Modell mit **`vad_filter=True`** auf. Der
+Master liegt bei rund **−30 LUFS**, und die Voice-Activity-Detection hält
+einen so leisen Abschnitt für Stille und wirft ihn weg. Das Ergebnis waren
+101 Einblendungen mit 174 Wörtern statt 111 mit 186.
+
+Behoben, ohne am Skript zu drehen: die **Vorlage für die Wortzeiten** wird
+auf **−16 LUFS** angehoben (`loudnorm=I=-16:TP=-1.5:LRA=11`) und als
+`--vorlage` übergeben. Die Zeiten sind dieselben, nur die VAD hört jetzt,
+was da ist. **Der Ton des Shorts bleibt unverändert** — `--laut aus` gilt
+weiter, angehoben wird nur die Hilfsdatei.
+
+Das trifft jeden Short aus diesem Master. Wo Einblendungen fehlen, ist die
+Vorlage zu leise, nicht das Material lückenhaft.
+
+## Das „uhm" am Anfang
+
+Lag von 0,00 bis 0,38 s im Fenster, danach Stille bis 1,60. Geschnitten bei
+**1,45 s**, 0,15 s Vorlauf vor dem ersten Wort. Weil das die Zeitbasis
+verschiebt, sind Blockgrenzen, Blitze und die drei Pointe-Beschnitte alle
+um 1,45 s mitgezogen und die Vorlage trägt denselben Schnitt — sonst laufen
+die Einblendungen um 1,45 s vor.
+
+## Musik: zwei Fassungen
+
+In This Shirt wurde gesperrt. Beide Betten liegen jetzt bei
+**`volume=-20,9 dB`**, gemessen im Mittelband gegen die Stimme (−36,7 dB),
+und ergeben **1,1–1,2 dB** messbaren Unterschied zur Mischung ohne Bett.
+
+| Fassung | Titel | Einsatz |
+|---|---|---|
+| `(Daylight)` | Max Richter — On The Nature Of Daylight | **Songsekunde 24** |
+| `(BeautifulBoy)` | The Irrepressibles — The Most Beautiful Boy (Felsmann + Tiley) | Songsekunde 8 |
+
+**Daylight trägt erst ab Sekunde 24.** Von 0 bis 22 liegt er bei −38 bis
+−45 dB, ab 24 bei −25. Mein erster Einsatz bei Songsekunde 8 landete im
+leisesten Teil, und das Bett setzte hörbar erst in Short-Sekunde 16 ein.
+Beautiful Boy ist von Sekunde 0 an gleichmäßig laut, da bleibt der Einsatz
+bei 8.
+
+**Die Spanne beim Pegel ist eng.** `volume=-16,9 dB` war ihm zu dominant,
+`-23,9 dB` war messbar nur noch 0,3 dB und damit wieder weg. `-20,9 dB`
+liegt dazwischen.
+
+`On The Nature Of Daylight` stand auf meiner Nie-Liste; seine Ansage vom
+01.12. sticht sie.
