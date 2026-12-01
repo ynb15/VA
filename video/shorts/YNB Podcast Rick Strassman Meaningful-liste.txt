@@ -1,72 +1,108 @@
 YNB Podcast Rick Strassman Meaningful.mp4
-Fassung 1 — 1.12.2026
+Fassung 2 — 1.12.2026
 "What makes life meaningful?" — Nummer 6 der Serie
 
-1080x1920, 49,23 s, 24,3 MB, Tempo 1,2
-ALTER STAND: Vollbild, randlos, VERSALIEN, gelbes Aktivwort, Look warm,
-Untertitel an der Lippe. Kein Kasten, keine geschwungene Schrift,
-keine B-Roll, keine Fotoblitze, keine Musik.
+1080x1920, 57,73 s (53,9 s Schnitt + 3,8 s Outro), 27,9 MB, Tempo 1,2
+ALTER STAND: Vollbild, randlos, VERSALIEN, gelbes Aktivwort, Look warm.
+Kein Kasten, keine geschwungene Schrift, keine B-Roll, keine Blitze,
+keine Musik.
 
 
-DER SCHNITT
+WAS GEGENUEBER FASSUNG 1 ANDERS IST — deine vier Punkte
 
-  Master 6835,62 - 6894,60 s  = 58,98 s roh -> 49,15 s bei Tempo 1,2
-  Eine einzige Einstellung, ungeschnitten durchlaufend.
-
-  Von "a good cliffhanger" bis "a case of the unconscious becoming
-  conscious". Du fragst im Master ZWEIMAL: einmal bei 6776,96
-  ("Buddhist, Christian and Psychonaut - what makes life meaningful to
-  you, Rick") und nach Ricks "that's a good cliffhanger" noch einmal bei
-  6837,78. Die Serie nimmt die zweite Frage, und das ist richtig: die
-  erste ist mit dem Titel-Dreiklang zugestellt.
-
-
-WICHTIG FUER DIE SERIE: DIE ZEITMARKE IM SERIENDOKUMENT IST FALSCH
-
-  video/meaningful-serie.md auf claude/content-assistant nennt fuer Rick
-  "~7100-7160". Dort steht der Abschied ("I'm devastated that we have to
-  wrap this up"), nicht die Frage. Ich habe 7090-7175 und 7160-7251 geholt
-  und in beiden nichts gefunden, bevor ich im Transkript gesucht habe.
-  Richtig ist 6835-6895. Das kostet jeden, der den Schnitt nachbaut,
-  zwei Fensterabrufe und rund 900 MB.
+  1. Faengt jetzt mit der FRAGE an, nicht mit "a good cliffhanger".
+     Einstieg 6839,24 auf dem Wort "what". Das "What is" davor ist ein
+     Fehlstart und bleibt draussen.
+  2. OUTRO dran. Lag nicht im Repo, liegt in Drive als
+     "YNB Podcast: Outro 9:16" (ProRes 4444, 1080x1920, 24 fps, 4,21 s).
+     Kennung steht jetzt in video/marke/QUELLEN.txt.
+  3. SCHRIFT AM KINN. Gemessen im fertigen 1080x1920-Bild: Kinn liegt
+     bei y 837-863 (fuenf Proben, YuNet). Die Zeile stand bei 1075,
+     also 226 px darunter, mitten auf der Brust. Jetzt --lippe 875:
+     12 px unter dem tiefsten gemessenen Kinn, damit sie es auch dann
+     nicht verdeckt, wenn er sich vorbeugt.
+  4. ZWEITER TEIL DER ANTWORT drin. Siehe unten.
 
 
-BILDAUSSCHNITT — gemessen, nicht gesetzt
+DIE ANTWORT HAT ZWEI TEILE — Fassung 1 hatte nur den halben ersten
 
-  bildausschnitt.py: 1 Einstellung, Beschnitt 608x1080 bei x=740,
-  Lippe 1075, Mitte 0,55, Bewegung 2,32.
+  Teil 1, DIE ARBEIT: die Genesis-Uebersetzung, fast tausend Seiten,
+  die Suche nach einem Verlag, und warum ihn das traegt — "I love how it
+  feels to understand the text. It's like discovering something that was
+  unconscious previously and then becomes conscious."
 
-  Gegengeprueft, weil der Master sonst mehrkamerig ist:
-  Szenenerkennung findet auf 59 s KEINEN Wechsel, und YuNet misst das
-  Gesicht alle 6 s bei x 1053-1085, y 325-354, 204-215 px. Also wirklich
-  eine durchgehende Nahaufnahme - der eine Beschnitt stimmt ueber die
-  ganze Laenge.
+  Teil 2, DIE EHE: "I've only been married to my second wife for a couple
+  of years. And that's meaningful. I am growing as a person in that
+  marriage, which is surprising to me as much as anybody." Und der Schluss,
+  der den Short traegt: "Instead of getting mad, I'll walk out of the
+  room, which for me is growth. And instead of wanting to change her,
+  it's accepting her."
+
+  Fassung 1 endete auf "a case of the unconscious becoming conscious" —
+  mitten im ersten Teil. Das Seriendokument nennt genau diese Stelle als
+  Ricks Kern, aber das stimmt nur fuer die halbe Antwort.
 
 
-LOGO — auf den abgenommenen Wert nachgezogen
+DER SCHNITT — 7 Stuecke, 64,01 s roh -> 53,34 s bei Tempo 1,2
 
-  Mit --logo-breite 300 kam das Logo 291 px breit heraus, abgenommen
-  sind 267 (ken-trump-short.md). Mit 275 gemessen: 267 px, Mitte y 1669.
-  Genau der Wert, ueber den du dich beim Ken-Short beschwert hattest.
+   #  von        bis        s
+   1  6839,24    6841,40    2,16   "what makes life meaningful to you?"
+   2  6841,98    6856,95   14,97   Genesis, fast tausend Seiten, Suche nach
+                                   einem Verlag
+   3  6866,42    6876,10    9,68   "I love how it feels to understand the
+                                   text... unconscious -> conscious"
+   4  6912,56    6921,80    9,24   "a feeling of meaningfulness... extracted
+                                   meaning from something I didn't understand"
+   5  6923,18    6939,45   16,27   zweite Ehe, "that's meaningful",
+                                   "growing as a person in that marriage"
+   6  6972,40    6978,95    6,55   "instead of getting mad, I'll walk out
+                                   of the room, which for me is growth"
+   7  6980,56    6985,70    5,14   "instead of wanting to change her,
+                                   it's accepting her"
+
+RAUS
+
+  6841,40-6841,98    0,6 s   Atempause
+  6856,95-6866,42    9,5 s   "I don't know if I'll find a publisher. But
+                             anyway, yeah, you know, I enjoy that. That
+                             gives my life a lot of understanding of the
+                             text." — Verlagssorge doppelt, Satz verhaspelt
+  6876,10-6912,56   36,5 s   die Analytiker-Anekdote ("my analyst made some
+                             relatively benign comment... I never thought of
+                             that") plus die Wiederholung "a case of the
+                             unconscious becoming conscious". Gute Stelle,
+                             aber sie sagt dasselbe wie Stueck 3 noch einmal
+                             und kostet 36 Sekunden.
+  6921,80-6923,18    1,4 s   Atempause
+  6939,45-6972,40   33,0 s   "divorced for 25 years... match.com purgatory...
+                             finally met somebody, not on match.com" plus
+                             die Dopplung "living together for a couple of
+                             years, been married for a couple of years"
+  6978,95-6980,56    1,6 s   "Yeah."
+
+  Zusammen 82,6 s von 146,5 s herausgeschnitten.
 
 
-EIN VERHOERER, FESTGENAGELT
+BILDAUSSCHNITT
 
-  faster-whisper (medium) macht aus "a good cliffhanger" ein "cliffinger"
-  und verschluckt dabei zwei Woerter - also ausgerechnet das erste Wort
-  des Shorts. Der Lauf vom 20.10. hatte es richtig, bei demselben Ton und
-  demselben Modell: Glueckssache. Steht jetzt in
+  bildausschnitt.py: 1 Einstellung, 608x1080 bei x=740, Bewegung 2,42.
+  Gegengeprueft: Szenenerkennung findet auf dem Rohschnitt keinen Wechsel,
+  YuNet misst das Gesicht alle 6 s bei x 1053-1085, 204-215 px.
+  Die Spruenge zwischen den sieben Stuecken sind also harte Schnitte in
+  derselben Einstellung — so wie bei den anderen fuenf der Serie.
+
+  Logo 267 px, Mitte y 1669 (--logo-breite 275). Nachgemessen.
+
+
+ZWEI VERHOERER, FESTGENAGELT
+
+  "cliffinger" statt "a good cliffhanger" (betrifft Fassung 1 nicht mehr,
+  weil die Stelle jetzt draussen ist, bleibt aber in der Liste) und
+  "which for me is growth, uh" -> "IS GROWTH UH". Beide stehen in
   video/korrekturen-rick-shorts2.txt.
-
-  Sonst weicht der neue Lauf nur zu seinen Gunsten vom Archiv ab: vier
-  "YOU KNOW" und ein verhoertes "TREND AND" fallen weg.
 
 
 WAS FEHLT
 
-  - OUTRO. marke/ynb-outro-9-16.mp4 liegt nicht im Repo (+3,8 s).
-  - LAUTHEIT. Der Short liegt bei -30,38 LUFS, Spitze -7,82 dBTP.
-    Das ist der alte Stand mit --laut aus, also wie bisher immer -
-    aber 16 dB unter dem YouTube-Ziel. Im Feed laeuft er damit gegen
-    alles andere an und verliert. Auf -14 LUFS zu ziehen ist ein
-    Durchlauf; das ist deine Entscheidung, weil es den Stand aendert.
+  LAUTHEIT. -30,4 LUFS, also der alte Stand mit --laut aus und 16 dB unter
+  dem YouTube-Ziel. Unveraendert gelassen, weil du den alten Stand wolltest.

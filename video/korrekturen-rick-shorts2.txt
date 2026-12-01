@@ -59,3 +59,7 @@ Dalai Lama -> Dalai Lama
 # derselbe Ton, dasselbe Modell — also Glueckssache. Deshalb festgenagelt.
 cliffinger -> a good cliffhanger
 cliffinger. -> a good cliffhanger
+
+# Fuelllaut, den medium als Wort ausgibt: "which for me is growth, uh"
+# wurde zu "IS GROWTH UH". Rechts leer = Wort faellt weg.
+uh ->

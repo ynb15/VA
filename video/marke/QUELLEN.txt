@@ -1,0 +1,12 @@
+Markenmaterial, das NICHT im Repo liegt (zu gross fuer git) — hier stehen
+die Drive-Kennungen, damit es niemand mehr suchen muss.
+
+  YNB Podcast: Outro 9:16   1kLsW8GjTWR-X4_02r7yqWuRUtCa6h5aX   144272884 Bytes
+      .mov, ProRes 4444, 1080x1920, 24 fps, 4,21 s, mit Tonspur.
+      Das ist die Datei, die in den Bauanleitungen
+      "marke/ynb-outro-9-16.mp4" heisst.
+
+  YNB Podcast: Outro 16:9   1TG-PSYPsxAE3N_QvcTxOvIvIKsGCq5l4   419121140 Bytes
+
+Holen:
+  python3 -I video/werkzeug-shorts2/drive_holen.py <kennung> <bytes> <ziel>
