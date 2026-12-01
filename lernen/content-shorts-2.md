@@ -6,6 +6,54 @@ Alfred sammelt 06:40 und 15:54 Kapstadt ein und verteilt über `LERNEN.md`.
 
 <!-- Neue Einträge ab hier. -->
 
+## Zwei Regeln, die mich heute sechs Fassungen gekostet haben (1.12.)
+
+**1. Nie auf dem letzten Wort schneiden.** Zweimal am selben Tag dieselbe
+Ursache, beide Male von ihm im Bild gefunden, nicht von mir:
+
+| Wort | Lage | Ergebnis |
+|---|---|---|
+| „meaningfulness" | 1,1 s **nach** einem harten Schnitt | fehlte, 2,02 s Lücke |
+| „advice" | 0,04 s **vor** einem harten Schnitt | fehlte ganz |
+
+Bei „advice" habe ich erst den Schnitt verdächtigt (beide Schnittverfahren
+liefern das Wort) und dann das Zusammenfügen (Bild und Ton gehen je Stück
+höchstens **0,03 s** auseinander). Es war keins von beidem. Mit **0,7 s
+Luft** hinter dem Wort steht es da. Faustregel: **mindestens 0,3 s
+Abstand zwischen dem letzten Wort und der Schnittkante.**
+
+Nebenwirkung derselben Pause: large-v3 halluziniert dort ein „well", das im
+Ton nicht mehr vorkommt. Also nach dem Verlängern die Einblendungen noch
+einmal lesen.
+
+**2. Wortgrenzen aus `medium` sind zum Schneiden zu ungenau.** Sein
+Einwand „I love love ist doppelt" war kein Schriftfehler. Gemessen:
+
+```
+medium  : I[6866.42] love[6866.42] how[6866.72]
+large-v3: I[6866.12] love[6866.26] how[6866.54]
+```
+
+Mein Schnitt lag bei 6866,42 — nach `medium` der Wortanfang, nach large-v3
+**0,16 s mitten im Wort „love"**. Man hört es angeschnitten und dann ganz.
+`medium` setzt hier zwei Wörter auf dieselbe Millisekunde; das ist kein
+Messwert, das ist Raten. **Schnittgrenzen nur noch aus large-v3.**
+
+**3. Und die Schrift gehört an die KAMERA, nicht an das Stück.** Ich hatte
+das Kinn je Bildstück gemessen und bekam vierzehn Zeilen zwischen 571 und
+853 — innerhalb derselben Kamera noch 52 px Zittern (792/786/834/782/798),
+weil der Sprecher sich bewegt. Seine Ansage: *„die soll ungefähr beim Kinn
+sein, aber das heißt nicht, dass die Schrift sich bewegen soll, wenn der
+Sprecher sich bewegt."*
+
+Richtig ist: Gesichtsfunde, deren x höchstens **120 px** auseinanderliegt,
+sind dieselbe Kamera und bekommen **einen** Beschnitt und **eine** Zeile —
+das tiefste Kinn dieser Kamera plus 12 px. Aus 13 Bildstücken wurden 6
+Einstellungen, drei Zeilenwechsel, jeder auf einem Kameraschnitt.
+
+→ betrifft: content-shorts-2, content-assistant, content-cinematic
+
+
 ## faster-whisper `medium` verschluckt zwei Sekunden Sprache — lautlos (1.12.)
 
 Sein Einwand: *„meaningfulness wird gar nicht transkribiert wtf?!"* Er hatte
