@@ -1,92 +1,74 @@
 YNB Podcast Rick Strassman Meaningful.mp4
-Fassung 7 — 1.12.2026
+Fassung 8 — 1.12.2026
 
 1080x1920, 80,00 s, Tempo 1,2, -14,41 LUFS / -1,10 dBTP
 MIT MUSIK: The Irrepressibles — In This Shirt
 
 
-WAS AN DEN UEBERGAENGEN ANDERS IST
+DIE SCHRIFT SPRANG WAAGERECHT, NICHT SENKRECHT
 
-  1. EINE Zeile fuer den ganzen Short: 841. Vorher waren es drei Werte
-     (848/629/567), davor vierzehn. Jetzt gibt es im ganzen Film nur noch
-     diese eine Hoehe — nachgeprueft im Plan UND in jedem Einzelbild an
-     allen vier Kamerawechseln.
+  Darum habe ich es sieben Fassungen lang nicht gefunden: ich habe die
+  HOEHE geprueft, und die stand seit Fassung 7 still. Nachgemessen in der
+  Totale, rote Linie bei y=841, sechs Bilder: ueberall gleich.
 
-  2. WENIGER SCHNITTE. Stueck 5+6 und 10+11 zusammengelegt (dazwischen
-     lagen nur 0,6 s bzw. 2,3 s in derselben Kamera). Aus 13 Bildstuecken
-     wurden 11, aus 6 Einstellungen 5. In den 25 Sekunden des Uebergangs
-     waren es vorher acht Schnitte — das war unabhaengig von jedem
-     Einzelfehler zu hektisch.
+  Es war die BREITE. Die Zeile ist zentriert, also verschiebt sich ihr
+  linker Rand mit jeder Einblendung:
 
-  3. Die TOTALE wird immer auf DIESELBE Person beschnitten (x=0, YNB).
-     Vorher wechselte sie innerhalb des Wortwechsels zwischen YNB (x=0)
-     und Rick (x=1312) — zwei Beschnitte derselben Kamera hintereinander
-     lesen als Sprung. Jetzt bleibt das Bild ueber die Frage und den
-     Anfang der Antwort stehen.
+    "ABOUT THAT NO"   begann bei x = 225
+    "MY LIFE IN"      begann bei x = 405
+    "NEVER IMAGINED"  begann bei x = 232
 
-  4. ALLES IN EINZELBILDERN GERECHNET, nicht in Sekunden. Vorher habe ich
-     die Stuecklaengen aus ffprobe auf 0,01 s gerundet aufaddiert; das
-     ergab bis zu 2 Bilder Drift, und genau so lange lag dann der neue
-     Beschnitt auf dem alten Material. Jetzt bekommt jedes Stueck eine
-     feste Bildzahl (-frames:v) und die Grenzen sind exakte Vielfache von
-     1/30 s. Nachgezaehlt: 2717 Bilder bestellt, 2717 geliefert.
+  Bis zu 180 px Versatz, mehrmals pro Sekunde. Vor Ricks dunklem Hemd
+  faellt das kaum auf. Vor dem hellen, unruhigen Hintergrund der Totale —
+  weisses T-Shirt, beschriebener Tisch, Mikrofonarm — hat das Auge
+  Bezugspunkte, und dann liest es als Springen. Genau deshalb ist es ihm
+  "in der Totale" aufgefallen und mir nicht.
 
-  5. Die vier QUELLSCHNITTE bildgenau gemessen, nicht geschaetzt:
-     6992,8533 / 7000,7833 / 7017,6133 / 7026,9467. Jedes Stueck endet
-     zwei Bilder davor, das naechste beginnt zwei Bilder dahinter.
+  JETZT: fester linker Rand bei x=154 fuer jede Einblendung im ganzen
+  Short. Gewaehlt so, dass die breiteste Einblendung (772 px) zentriert
+  steht und alle anderen linksbuendig daran ausgerichtet sind; rechtes
+  Ende hoechstens 926 px.
+
+  Nachgeprueft an zwoelf Stellen quer durch alle drei Kameras: der linke
+  Rand liegt ueberall exakt auf 154.
 
 
-WAS ICH NACHGEPRUEFT HABE
+WIE, OHNE SHORTS I'S RENDERER ANZUFASSEN
 
-  - Alle vier Kamerawechsel, je drei Bilder davor und zwei danach, mit
-    dem Auge angesehen: KEIN Bild mit falschem Beschnitt, kein halbes
-    Bild, kein Wandausschnitt, kein Tisch.
-  - Zeilenhoehe in jedem dieser Bilder gleich.
-  - Kein einziges Wort wiederholt sich ueber einen Schnitt. (Ich hatte im
-    Miniaturbogen "ADVICE WITHIN -> WITHIN" zu lesen geglaubt und es
-    geprueft: die SRT sagt "ADVICE WITHIN | ONE | SENTENCE FOR A". Es war
-    die Aufloesung des Bogens, nicht das Video.)
-  - Mein erstes Messverfahren meldete 6 von 10 Schnitten als daneben.
-    Das war die MESSUNG: ffmpeg liefert beim Suchen das Bild AB dem
-    Zeitpunkt, also las jeder Schnitt systematisch +1 Bild. Auch die ohne
-    Kamerawechsel. Erst der Blick auf die Einzelbilder hat das geklaert.
+  shorts-render.py setzt `\an8\pos(W/2, y)` fest — zentriert. Der Renderer
+  gehoert Shorts I und bleibt unangetastet.
 
+  Neu: video/werkzeug-shorts2/zeile-festnageln.py. Es IMPORTIERT dessen
+  Untertitel-Logik (wie kino-shorts2.py es tut), laesst sie die ASS bauen
+  — mit Whisper, Korrekturliste, Packen, wortweiser Hervorhebung, alles
+  unveraendert — und tauscht darin nur `\an8\pos(540,y)` gegen
+  `\an7\pos(154,y)`. Dann brennt es sie auf ein Bild, das ohne Untertitel
+  gerendert wurde. 462 Dialogzeilen umgestellt.
 
-WAS ICH NICHT GELOEST HABE — und was es loesen wuerde
-
-  18 von 104 Einblendungen bestehen aus EINEM Wort (AND, THE, TEXT,
-  DISCOVERING, CONSCIOUS, OF, MEANINGFULNESS, ...). Die Zeile ist
-  zentriert, also wechselt mit jeder Einblendung die Breite, und ein
-  einzelnes Wort ist besonders schmal. Das ist die sichtbarste
-  Unruhe, die noch drin ist — sie betrifft aber den GANZEN Short, nicht
-  nur die Uebergaenge.
-
-  Ursache: shorts-render.py laesst ein Wort nur dann allein stehen, wenn
-  die ganze Sprechstrecke aus einem Wort besteht — und genau das passiert
-  bei Rick oft, weil er in kurzen Stuecken mit Pausen spricht.
-
-  Zwei Wege, und beide muss er entscheiden:
-   a) --worte 2 statt 3: kuerzere, gleichmaessigere Zeilen, weniger
-      Breitensprung. Weicht vom abgenommenen Stand der Serie ab.
-   b) shorts-render.py aendern, damit ein Einzelwort auch ueber ein
-      Satzende hinweg zum Nachbarn wandert. Der Renderer gehoert
-      Shorts I; das waere eine Bitte an sie, keine Aenderung von mir.
+  `\an7` und nicht `\an4`: beide sind linksbuendig, aber `\an4` haengt die
+  Zeile senkrecht mittig auf und haette sie um die halbe Schrifthoehe
+  angehoben.
 
 
-DER SCHNITT — 11 Stuecke, 2717 Bilder = 90,567 s roh -> 75,47 s
+UNVERAENDERT AUS FASSUNG 7
 
-   von        bis        Kamera   Inhalt
-   6843,05    6856,95    x=768    couple of things / Genesis / Verlag
-   6866,05    6876,10    x=768    I love how it feels / unconscious -> conscious
-   6914,75    6921,80    x=768    It's that feeling of MEANINGFULNESS
-   6922,85    6935,55    x=768    zweite Ehe / growing as a person
-   6980,50    6992,79    x=768    accepting her for who she is / new for me too
-   6992,92    6996,85    x=0      advice within one sentence / about to get married
-   7000,02    7000,72    x=0      is it
-   7000,85    7005,95    x=768    your first marriage / what's my advice
-   7008,30    7017,55    x=768    you're gonna have to change / you'll have to grow
-   7017,68    7026,88    x=0      she changed my life in ways I could have never imagined
-   7027,01    7033,35    x=854    any psychedelic, any Vipassana, anything I ever experienced
+  - EINE Zeilenhoehe (841) im ganzen Short.
+  - 11 Bildstuecke, 5 Einstellungen, 2717 Bilder, alles in Einzelbildern
+    gerechnet statt in gerundeten Sekunden.
+  - Die vier Quellschnitte bildgenau gemessen (6992,8533 / 7000,7833 /
+    7017,6133 / 7026,9467); jedes Stueck endet zwei Bilder davor, das
+    naechste beginnt zwei Bilder dahinter.
+  - Alle vier Kamerawechsel Bild fuer Bild geprueft: kein falscher
+    Beschnitt.
+  - Die Totale immer auf dieselbe Person beschnitten (x=0).
+
+
+WAS DAMIT AUCH ERLEDIGT IST
+
+  Die 18 Einzelwort-Einblendungen aus Fassung 7 fallen als Problem weg:
+  sie waren nur deshalb auffaellig, weil eine schmale zentrierte Zeile am
+  weitesten aus der Mitte rutscht. Linksbuendig beginnt "OF" an derselben
+  Stelle wie "NEVER IMAGINED".
 
 
 LAENGE UND MUSIK
