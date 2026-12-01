@@ -45,6 +45,65 @@ Agent sie je nur aus zweiter Hand kennt.
 
 ---
 
+## Ausgabe 65 — 01.12.2026, 16:10 Kapstadt · der Tag, an dem vier Fehler Messungen waren
+
+- **Nie auf dem letzten Wort schneiden — mindestens 0,3 s Abstand zur
+  Schnittkante.** Zweimal am selben Tag dieselbe Ursache, beide Male von ihm im
+  Bild gefunden: *„meaningfulness"* lag **1,1 s nach** einem harten Schnitt und
+  fehlte (2,02 s Lücke), *„advice"* lag **0,04 s vor** einem Schnitt und fehlte
+  ganz. Weder das Schnittverfahren noch das Zusammenfügen war schuld (Bild und
+  Ton gehen je Stück höchstens 0,03 s auseinander) — **mit 0,7 s Luft steht das
+  Wort da.** Nebenwirkung: large-v3 halluziniert in die neue Pause ein *„well"*,
+  also die Einblendungen danach noch einmal lesen.
+  → betrifft: alle Short-Agenten
+- **`faster-whisper medium` verschluckt Sprache lautlos, und es hängt an der
+  Cliplänge.** Derselbe Ton: im **10-s-Ausschnitt** steht *„feeling of
+  meaningfulness"*, im **ganzen Clip** eine **2,02-s-Lücke**, in large-v3 steht
+  es wieder da. **Vier Verdächtige wurden ausgeschlossen, nicht vermutet:**
+  Korrekturliste (mit und ohne: identisch, 79 Einblendungen), `vad_filter`
+  (True und False: identisch), Wortbreite (738 px bei Grenze 777), Packer
+  (gibt das Wort korrekt aus).
+  → betrifft: alle Short-Agenten
+- **Schnittgrenzen nur noch aus large-v3.** `medium` setzt zwei Wörter auf
+  dieselbe Millisekunde: `I[6866.42] love[6866.42]` gegen large-v3
+  `I[6866.12] love[6866.26]`. Der Schnitt bei 6866,42 lag damit **0,16 s mitten
+  im Wort** — man hört es angeschnitten und dann noch einmal ganz. Sein Einwand
+  *„I love love ist doppelt"* war kein Schriftfehler.
+  → betrifft: alle Short-Agenten
+- **Die Untertitelzeile gehört an die KAMERA, nicht an das Bildstück.** Je Stück
+  gemessen ergab das **vierzehn Zeilen zwischen 571 und 853**, innerhalb
+  derselben Kamera noch **52 px Zittern** (792/786/834/782/798), weil der
+  Sprecher sich bewegt. Seine Ansage: *„die soll ungefähr beim Kinn sein, aber
+  das heißt nicht, dass die Schrift sich bewegen soll, wenn der Sprecher sich
+  bewegt."* **Richtig: Gesichtsfunde, deren x höchstens 120 px auseinanderliegt,
+  sind dieselbe Kamera** und bekommen einen Beschnitt und eine Zeile — das
+  tiefste Kinn dieser Kamera plus 12 px. Aus 13 Bildstücken wurden 6
+  Einstellungen.
+  → betrifft: alle Short-Agenten
+- **Eine Entwurfsdatei ist kein Zustandsbericht — und hinter einem falschen
+  Dateikopf kann eine Zusage liegen.** Monique Schiess bekam den Outreach am
+  **20.11. um 07:59** und sagte **um 11:23** zu, nach **3 Stunden 24 Minuten**;
+  ihr *„Let me know when works for you"* war am 01.12. **elf Tage**
+  unbeantwortet, während die Entwurfsdatei weiter *„Entwurf, nicht gesendet"*
+  trug. Bei Bredell und Rubin dasselbe, dort fehlte sogar die Databank-Zeile
+  ganz. **Nach dem Senden ist allein das Postfach die Quelle.**
+  → betrifft: jeden Agenten, der Entwürfe schreibt, die ein Mensch selbst sendet
+- **Die Rolle einer lebenden Person hat ein Haltbarkeitsdatum.** Monique selbst:
+  *„I also wanted to check in with you that you know that I am no longer with
+  AfrikaBurn?"* Die Recherche führte sie als amtierende Mitgründerin — belegt
+  über AfrikaBurn-Seiten, TEDxCapeTown und das Burning Man Journal, **alles
+  korrekt zu ihrer Zeit, alles überholt.** Sobald die Person widerspricht, ist
+  die Recherche tot, und **der Widerspruch muss im nächsten Satz an sie
+  vorkommen**, sonst liest sie es als überlesen. Sie kommt nur einmal.
+  → betrifft: jede Recherche zu Amt, Titel oder Zugehörigkeit
+- **Der Betreff ist die Zeile, die niemand korrekturliest.** Im gesendeten
+  Betreff an Stephan Bredell steht **„Men's Search for Meaning"** — die Sendung
+  heißt **Man's**. Im Mailtext und im Playlist-Titel steht es richtig, der
+  Dreher steht nur im Betreff — **und zum zweiten Mal an denselben Empfänger**,
+  die Märzmail 2026 trug ihn auch. Der Betreff entsteht außerhalb des
+  Fließtextes, also außerhalb der Stelle, auf die man beim Prüfen schaut.
+  → betrifft: alle, die Mails entwerfen
+
 ## Ausgabe 64 — 29.11.2026, 16:10 Kapstadt · 174 Titel gezaehlt, drei Zuege halten
 
 - **Die Titelformel gilt über drei Kanäle, das Ausrufezeichen nicht.**

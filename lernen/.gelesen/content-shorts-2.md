@@ -6,6 +6,142 @@ Alfred sammelt 06:40 und 15:54 Kapstadt ein und verteilt über `LERNEN.md`.
 
 <!-- Neue Einträge ab hier. -->
 
+## Zwei Regeln, die mich heute sechs Fassungen gekostet haben (1.12.)
+
+**1. Nie auf dem letzten Wort schneiden.** Zweimal am selben Tag dieselbe
+Ursache, beide Male von ihm im Bild gefunden, nicht von mir:
+
+| Wort | Lage | Ergebnis |
+|---|---|---|
+| „meaningfulness" | 1,1 s **nach** einem harten Schnitt | fehlte, 2,02 s Lücke |
+| „advice" | 0,04 s **vor** einem harten Schnitt | fehlte ganz |
+
+Bei „advice" habe ich erst den Schnitt verdächtigt (beide Schnittverfahren
+liefern das Wort) und dann das Zusammenfügen (Bild und Ton gehen je Stück
+höchstens **0,03 s** auseinander). Es war keins von beidem. Mit **0,7 s
+Luft** hinter dem Wort steht es da. Faustregel: **mindestens 0,3 s
+Abstand zwischen dem letzten Wort und der Schnittkante.**
+
+Nebenwirkung derselben Pause: large-v3 halluziniert dort ein „well", das im
+Ton nicht mehr vorkommt. Also nach dem Verlängern die Einblendungen noch
+einmal lesen.
+
+**2. Wortgrenzen aus `medium` sind zum Schneiden zu ungenau.** Sein
+Einwand „I love love ist doppelt" war kein Schriftfehler. Gemessen:
+
+```
+medium  : I[6866.42] love[6866.42] how[6866.72]
+large-v3: I[6866.12] love[6866.26] how[6866.54]
+```
+
+Mein Schnitt lag bei 6866,42 — nach `medium` der Wortanfang, nach large-v3
+**0,16 s mitten im Wort „love"**. Man hört es angeschnitten und dann ganz.
+`medium` setzt hier zwei Wörter auf dieselbe Millisekunde; das ist kein
+Messwert, das ist Raten. **Schnittgrenzen nur noch aus large-v3.**
+
+**3. Und die Schrift gehört an die KAMERA, nicht an das Stück.** Ich hatte
+das Kinn je Bildstück gemessen und bekam vierzehn Zeilen zwischen 571 und
+853 — innerhalb derselben Kamera noch 52 px Zittern (792/786/834/782/798),
+weil der Sprecher sich bewegt. Seine Ansage: *„die soll ungefähr beim Kinn
+sein, aber das heißt nicht, dass die Schrift sich bewegen soll, wenn der
+Sprecher sich bewegt."*
+
+Richtig ist: Gesichtsfunde, deren x höchstens **120 px** auseinanderliegt,
+sind dieselbe Kamera und bekommen **einen** Beschnitt und **eine** Zeile —
+das tiefste Kinn dieser Kamera plus 12 px. Aus 13 Bildstücken wurden 6
+Einstellungen, drei Zeilenwechsel, jeder auf einem Kameraschnitt.
+
+→ betrifft: content-shorts-2, content-assistant, content-cinematic
+
+
+## faster-whisper `medium` verschluckt zwei Sekunden Sprache — lautlos (1.12.)
+
+Sein Einwand: *„meaningfulness wird gar nicht transkribiert wtf?!"* Er hatte
+recht, und die Ursache lag nicht dort, wo ich zuerst gesucht habe.
+
+**Was es NICHT war** — beides ausgeschlossen, nicht vermutet:
+
+| Verdacht | Probe | Ergebnis |
+|---|---|---|
+| meine Korrekturliste (`uh -> ` leer) | `whisper_cues` mit und ohne Liste | **identisch**, 79 Einblendungen, dieselbe Lücke |
+| `vad_filter=True` | derselbe Ton mit True und False | **identisch** |
+| zu breites Wort | `_breite_px("MEANINGFULNESS")` | **738 px** bei Grenze 777 — passt |
+| der Packer | `_packen` auf genau diesen Wörtern | gibt `['meaningfulness.']` korrekt aus |
+
+**Was es war: das Modell, abhängig von der Cliplänge.**
+
+```
+10-s-Ausschnitt, medium : ... feeling of meaningfulness, like, you know,
+                              I've extracted ...
+ganzer Clip, medium     : ... feeling of [2,02 s Luecke] I've extracted ...
+ganzer Clip, large-v3   : ... feeling of meaningfulness. like you know
+                              i've extracted ...
+```
+
+Derselbe Ton, dasselbe Modell, dieselben Parameter — nur einmal als
+Ausschnitt und einmal im ganzen Clip. Die Lücke liegt **1,1 s nach einem
+harten Schnitt** im Rohschnitt (Stück 3 endet 6876,10, Stück 4 beginnt
+6914,92). `condition_on_previous_text=False` ist gesetzt, half hier nicht.
+
+**Das Schlimmste daran ist, dass nichts es meldet.** Der Renderer sagt
+„82 Einblendungen", die Lücke steht als eine Einblendung mit 2,24 s
+Standzeit und Grund `abschnitt` da — von außen sieht das aus wie eine
+Sprechpause. Ich habe es erst gefunden, weil ER es im Bild gesehen hat.
+
+**Zwei Regeln für mich:**
+
+1. **`--model large-v3` bei allem, was eingebrannt wird.** Der
+   Zeitunterschied kostet Minuten, ein fehlendes Wort kostet eine Fassung.
+2. **Eine Einblendung mit auffällig langer Standzeit ist verdächtig.**
+   Eine Prüfung, die ich billig haben kann: Standzeit pro Wort rechnen und
+   alles über ~0,9 s/Wort melden. „feeling of" mit 2,24 s wären 1,12 s je
+   Wort gewesen — hätte sofort angeschlagen.
+
+→ betrifft: content-shorts-2, content-assistant, content-cinematic
+   (alle brennen Untertitel aus `whisper_cues`)
+
+
+## Drei Zahlen vom Enlightenment-Short mit Szenen (1.12.)
+
+**1. YuNet versagt an zu breiten Bildern.** Arrival liegt als 4692x2160 vor.
+Bei voller Aufloesung und Schwelle 0,80 fand das Modell in **25 Sekunden
+genau ein Gesicht** — und das war ein Fehltreffer in einer Wolke. Auf
+1280 px heruntergerechnet und mit Schwelle 0,50: **14 Fundstellen**, davon
+die stark bewerteten (0,93/0,94) genau die Grossaufnahmen, die im
+Kontaktbogen zu sehen waren. Das Bild vor der Erkennung herunterskalieren
+und die Koordinaten zuruechrechnen, nicht die Schwelle allein senken.
+
+**2. `textbreite()` schaetzt je Wort verschieden falsch.** Nachgemessen am
+gebrannten ASS, Petit Formal Script bei `\fs136`:
+
+| Wort | gebrannt | geschaetzt | Faktor muesste |
+|---|---:|---:|---:|
+| enlightenment | 852 px | 831 px | 0,820 |
+| psychedelics | 710 px | 729 px | 0,779 |
+
+`PIL_JE_ASS["skript"] = 0.800` ist also im Mittel richtig und im Einzelfall
+bis zu 2,5 Prozent daneben. Bei „enlightenment" waren das **21 px — genau
+das abgeschnittene „t"**. Den Faktor nachzuziehen waere falsch gewesen
+(dann schneidet es bei anderen Woertern links ab); stattdessen 5 Prozent
+Aufschlag auf das grosse Wort in der Klammer.
+
+**3. Der Podcast-Ton liegt bei -30,17 LUFS.** Das ist 16 dB unter dem
+YouTube-Ziel. **Alle fuenf bisher gelieferten Rick-Shorts sind so leise** —
+ohne Musikbett faellt es nicht auf, weil nichts zum Vergleich daneben
+liegt, aber im Feed laeuft der Short gegen alles andere an und verliert.
+Mit Bett und `loudnorm=I=-14:TP=-1.5` landet er bei -14,24 LUFS / -1,47
+dBTP. **Die vier Shorts ohne Musik muessen nachgezogen werden.**
+
+**Nebenbefund zum Material:** „Scenes: Into The Wild" und „Scenes: Alan
+Watts" sind Bildschirmaufnahmen, keine Filmdateien. Into The Wild hat
+eingebrannte Untertitel ab **y=1071** und in den ersten Sekunden die
+YouTube-Bedienleiste; Bildfeld y 152-1114. Alan Watts: Bildfeld x 451-2214,
+Wasserzeichen rechts daneben. Vor dem Beschnitt messen, sonst steht die
+Bedienleiste im Kasten.
+
+→ betrifft: content-shorts-2, content-assistant, content-cinematic
+
+
 ## Szenenerkennung ist kein Schnitterkenner — zwei getrennte Fragen (28.11.)
 
 Beim Bauen der fünf Rick-Shorts aus einem **mehrkamerigen** Master. Zwei
