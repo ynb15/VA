@@ -1,108 +1,96 @@
 YNB Podcast Rick Strassman Meaningful.mp4
-Fassung 2 — 1.12.2026
+Fassung 3 — 1.12.2026
 "What makes life meaningful?" — Nummer 6 der Serie
 
-1080x1920, 57,73 s (53,9 s Schnitt + 3,8 s Outro), 27,9 MB, Tempo 1,2
-ALTER STAND: Vollbild, randlos, VERSALIEN, gelbes Aktivwort, Look warm.
-Kein Kasten, keine geschwungene Schrift, keine B-Roll, keine Blitze,
-keine Musik.
+1080x1920, 65,75 s (61,4 s Schnitt + 3,8 s Outro + Blende), 31,0 MB,
+Tempo 1,2. ALTER STAND: Vollbild, randlos, VERSALIEN, gelbes Aktivwort,
+Look warm. Kein Kasten, keine B-Roll, keine Blitze, keine Musik.
 
 
-WAS GEGENUEBER FASSUNG 1 ANDERS IST — deine vier Punkte
+DEINE VIER PUNKTE
 
-  1. Faengt jetzt mit der FRAGE an, nicht mit "a good cliffhanger".
-     Einstieg 6839,24 auf dem Wort "what". Das "What is" davor ist ein
-     Fehlstart und bleibt draussen.
-  2. OUTRO dran. Lag nicht im Repo, liegt in Drive als
-     "YNB Podcast: Outro 9:16" (ProRes 4444, 1080x1920, 24 fps, 4,21 s).
-     Kennung steht jetzt in video/marke/QUELLEN.txt.
-  3. SCHRIFT AM KINN. Gemessen im fertigen 1080x1920-Bild: Kinn liegt
-     bei y 837-863 (fuenf Proben, YuNet). Die Zeile stand bei 1075,
-     also 226 px darunter, mitten auf der Brust. Jetzt --lippe 875:
-     12 px unter dem tiefsten gemessenen Kinn, damit sie es auch dann
-     nicht verdeckt, wenn er sich vorbeugt.
-  4. ZWEITER TEIL DER ANTWORT drin. Siehe unten.
+  1. "I like that feeling" ist raus. Stueck 4 faengt jetzt auf
+     "It's a feeling of meaningfulness" an (6914,92 statt 6912,56).
+  2. "instead of getting mad, I'll walk out of the room" ist raus,
+     ganz (war 6972,40-6978,95).
+  3. Das Ende ist verlaengert. Rick redet nach "accepting her" weiter:
+     "...for who she is. And so that's new for me too." Stueck 6 laeuft
+     jetzt bis 6990,15 statt 6985,70.
+  4. DEINE ANTWORT ist dran, als Stueck 7.
 
 
-DIE ANTWORT HAT ZWEI TEILE — Fassung 1 hatte nur den halben ersten
+DEINE ANTWORT — und warum sie dort sitzt, wo sie sitzt
 
-  Teil 1, DIE ARBEIT: die Genesis-Uebersetzung, fast tausend Seiten,
-  die Suche nach einem Verlag, und warum ihn das traegt — "I love how it
-  feels to understand the text. It's like discovering something that was
-  unconscious previously and then becomes conscious."
+  7019,25-7033,35: "She changed my life in ways I could have never
+  imagined. And yeah, it's been much more powerful than any psychedelic,
+  any Vipassana, any anything I really experienced."
 
-  Teil 2, DIE EHE: "I've only been married to my second wife for a couple
-  of years. And that's meaningful. I am growing as a person in that
-  marriage, which is surprising to me as much as anybody." Und der Schluss,
-  der den Short traegt: "Instead of getting mad, I'll walk out of the
-  room, which for me is growth. And instead of wanting to change her,
-  it's accepting her."
+  In einem Podcast ueber Psychedelika ist das der Schluss, der sitzt.
 
-  Fassung 1 endete auf "a case of the unconscious becoming conscious" —
-  mitten im ersten Teil. Das Seriendokument nennt genau diese Stelle als
-  Ricks Kern, aber das stimmt nur fuer die halbe Antwort.
+  Dazwischen liegt der Teil, den ich NICHT genommen habe: du fragst ihn
+  nach "one last advice within one sentence for a guy who's about to get
+  married", er fragt zurueck "is it your first marriage", du sagst
+  "hopefully the one and only", und er antwortet "you're gonna have to
+  change". Gute Stelle, aber eine eigene Frage — die wuerde den Short
+  aufmachen statt ihn zu schliessen. 29 s raus.
+
+  Das Bild dazu: bei 7019-7026 laeuft die Totale, ab 7026,97 schneidet
+  der Editor auf deine Nahaufnahme. Der Kameraschnitt landet damit genau
+  auf "it's been much more powerful than any psychedelic". Das habe ich
+  so gelassen, statt frueher einzusteigen — besser trifft man es nicht.
 
 
-DER SCHNITT — 7 Stuecke, 64,01 s roh -> 53,34 s bei Tempo 1,2
+DER SCHNITT — 7 Stuecke, 73,65 s roh -> 61,37 s bei Tempo 1,2
 
-   #  von        bis        s
-   1  6839,24    6841,40    2,16   "what makes life meaningful to you?"
-   2  6841,98    6856,95   14,97   Genesis, fast tausend Seiten, Suche nach
-                                   einem Verlag
-   3  6866,42    6876,10    9,68   "I love how it feels to understand the
-                                   text... unconscious -> conscious"
-   4  6912,56    6921,80    9,24   "a feeling of meaningfulness... extracted
-                                   meaning from something I didn't understand"
-   5  6923,18    6939,45   16,27   zweite Ehe, "that's meaningful",
-                                   "growing as a person in that marriage"
-   6  6972,40    6978,95    6,55   "instead of getting mad, I'll walk out
-                                   of the room, which for me is growth"
-   7  6980,56    6985,70    5,14   "instead of wanting to change her,
-                                   it's accepting her"
+   #  von        bis        s     wer
+   1  6839,24    6841,40    2,16  YNB   "what makes life meaningful to you?"
+   2  6841,98    6856,95   14,97  Rick  Genesis, fast tausend Seiten, Verlag
+   3  6866,42    6876,10    9,68  Rick  "I love how it feels to understand
+                                        the text... unconscious -> conscious"
+   4  6914,92    6921,80    6,88  Rick  "It's a feeling of meaningfulness...
+                                        extracted meaning"
+   5  6923,18    6939,45   16,27  Rick  zweite Ehe, "growing as a person"
+   6  6980,56    6990,15    9,59  Rick  "instead of wanting to change her,
+                                        it's accepting her for who she is.
+                                        And so that's new for me too."
+   7  7019,25    7033,35   14,10  YNB   "she changed my life... more powerful
+                                        than any psychedelic, any Vipassana"
 
-RAUS
+
+BILDAUSSCHNITT — jetzt drei Einstellungen
+
+  bildausschnitt.py auf dem Rohschnitt:
+     0,0-59,7   einzel  608x1080 bei x=740   Lippe 1075   Rick-Nah
+    59,7-67,4   STAPEL  850x756 bei (0,50) + 850x756 bei (1070,0)
+                        Lippe 672            Totale, beide uebereinander
+    67,4-73,8   einzel  608x1080 bei x=884   Lippe 1122   YNB-Nah
+
+  Deshalb steht die Schrift jetzt mit --tiefer -200 RELATIV zur Lippe
+  jeder Einstellung, nicht mehr mit --lippe fest auf 875. Fest waere in
+  Fassung 2 richtig gewesen (eine Einstellung), hier faellt es auseinander:
+  der Stapel haette die Zeile quer durchs Bild gelegt.
+  Ergebnis: 875 / 472 / 922 — in allen drei unter dem Kinn.
+
+  Logo 267 px, Mitte y 1669. Nachgemessen.
+
+
+WAS SONST RAUS IST
 
   6841,40-6841,98    0,6 s   Atempause
-  6856,95-6866,42    9,5 s   "I don't know if I'll find a publisher. But
-                             anyway, yeah, you know, I enjoy that. That
-                             gives my life a lot of understanding of the
-                             text." — Verlagssorge doppelt, Satz verhaspelt
-  6876,10-6912,56   36,5 s   die Analytiker-Anekdote ("my analyst made some
-                             relatively benign comment... I never thought of
-                             that") plus die Wiederholung "a case of the
-                             unconscious becoming conscious". Gute Stelle,
-                             aber sie sagt dasselbe wie Stueck 3 noch einmal
-                             und kostet 36 Sekunden.
+  6856,95-6866,42    9,5 s   Verlagssorge doppelt, Satz verhaspelt
+  6876,10-6914,92   38,8 s   Analytiker-Anekdote + Wiederholung
+                             "a case of the unconscious becoming conscious"
+                             + "so I like that feeling"
   6921,80-6923,18    1,4 s   Atempause
-  6939,45-6972,40   33,0 s   "divorced for 25 years... match.com purgatory...
-                             finally met somebody, not on match.com" plus
-                             die Dopplung "living together for a couple of
-                             years, been married for a couple of years"
-  6978,95-6980,56    1,6 s   "Yeah."
+  6939,45-6980,56   41,1 s   "divorced for 25 years / match.com purgatory",
+                             Dopplung "living together / been married",
+                             und "instead of getting mad"
+  6990,15-7019,25   29,1 s   die Nachfrage nach dem Rat fuer Heiratswillige
 
-  Zusammen 82,6 s von 146,5 s herausgeschnitten.
-
-
-BILDAUSSCHNITT
-
-  bildausschnitt.py: 1 Einstellung, 608x1080 bei x=740, Bewegung 2,42.
-  Gegengeprueft: Szenenerkennung findet auf dem Rohschnitt keinen Wechsel,
-  YuNet misst das Gesicht alle 6 s bei x 1053-1085, 204-215 px.
-  Die Spruenge zwischen den sieben Stuecken sind also harte Schnitte in
-  derselben Einstellung — so wie bei den anderen fuenf der Serie.
-
-  Logo 267 px, Mitte y 1669 (--logo-breite 275). Nachgemessen.
-
-
-ZWEI VERHOERER, FESTGENAGELT
-
-  "cliffinger" statt "a good cliffhanger" (betrifft Fassung 1 nicht mehr,
-  weil die Stelle jetzt draussen ist, bleibt aber in der Liste) und
-  "which for me is growth, uh" -> "IS GROWTH UH". Beide stehen in
-  video/korrekturen-rick-shorts2.txt.
+  Zusammen 120,5 s von 194,1 s herausgeschnitten.
 
 
 WAS FEHLT
 
-  LAUTHEIT. -30,4 LUFS, also der alte Stand mit --laut aus und 16 dB unter
-  dem YouTube-Ziel. Unveraendert gelassen, weil du den alten Stand wolltest.
+  LAUTHEIT. -30,4 LUFS, alter Stand mit --laut aus, 16 dB unter dem
+  YouTube-Ziel. Unveraendert gelassen.

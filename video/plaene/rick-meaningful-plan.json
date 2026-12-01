@@ -1,21 +1,44 @@
 {
- "quelle": "/tmp/claude-0/-home-user-VA/9e405965-ffbf-5438-bea7-26df9fc27614/scratchpad/mean/roh2.mp4",
+ "quelle": "/tmp/claude-0/-home-user-VA/9e405965-ffbf-5438-bea7-26df9fc27614/scratchpad/mean/roh3.mp4",
  "groesse": [
   1920,
   1080
  ],
- "bezugsbewegung": 2.424,
+ "bezugsbewegung": 1.98,
  "einstellungen": [
   {
    "layout": "einzel",
    "kasten": "740:0:608:1080",
    "lippe": 1075,
    "start": 0.02,
-   "ende": 64.19,
+   "ende": 59.69,
    "tot": false,
    "bewegung_x": 0.544,
    "mitte": 0.56,
-   "masse": 2.42
+   "masse": 2.44
+  },
+  {
+   "layout": "stapel",
+   "oben": "0:50:850:756",
+   "unten": "1070:0:850:756",
+   "lippe": 672,
+   "start": 59.69,
+   "ende": 67.42,
+   "tot": false,
+   "bewegung_x": 0.119,
+   "mitte": 0.21,
+   "masse": 1.86
+  },
+  {
+   "layout": "einzel",
+   "kasten": "884:0:608:1080",
+   "lippe": 1122,
+   "start": 67.42,
+   "ende": 73.82,
+   "tot": false,
+   "bewegung_x": 0.619,
+   "mitte": 0.47,
+   "masse": 1.98
   }
  ]
 }
