@@ -1,0 +1,21 @@
+{
+ "quelle": "/tmp/claude-0/-home-user-VA/9e405965-ffbf-5438-bea7-26df9fc27614/scratchpad/mean/roh.mp4",
+ "groesse": [
+  1920,
+  1080
+ ],
+ "bezugsbewegung": 2.317,
+ "einstellungen": [
+  {
+   "layout": "einzel",
+   "kasten": "740:0:608:1080",
+   "lippe": 1075,
+   "start": 0.0,
+   "ende": 59.0,
+   "tot": false,
+   "bewegung_x": 0.544,
+   "mitte": 0.55,
+   "masse": 2.32
+  }
+ ]
+}

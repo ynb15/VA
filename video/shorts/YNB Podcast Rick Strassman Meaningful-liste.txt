@@ -1,0 +1,72 @@
+YNB Podcast Rick Strassman Meaningful.mp4
+Fassung 1 — 1.12.2026
+"What makes life meaningful?" — Nummer 6 der Serie
+
+1080x1920, 49,23 s, 24,3 MB, Tempo 1,2
+ALTER STAND: Vollbild, randlos, VERSALIEN, gelbes Aktivwort, Look warm,
+Untertitel an der Lippe. Kein Kasten, keine geschwungene Schrift,
+keine B-Roll, keine Fotoblitze, keine Musik.
+
+
+DER SCHNITT
+
+  Master 6835,62 - 6894,60 s  = 58,98 s roh -> 49,15 s bei Tempo 1,2
+  Eine einzige Einstellung, ungeschnitten durchlaufend.
+
+  Von "a good cliffhanger" bis "a case of the unconscious becoming
+  conscious". Du fragst im Master ZWEIMAL: einmal bei 6776,96
+  ("Buddhist, Christian and Psychonaut - what makes life meaningful to
+  you, Rick") und nach Ricks "that's a good cliffhanger" noch einmal bei
+  6837,78. Die Serie nimmt die zweite Frage, und das ist richtig: die
+  erste ist mit dem Titel-Dreiklang zugestellt.
+
+
+WICHTIG FUER DIE SERIE: DIE ZEITMARKE IM SERIENDOKUMENT IST FALSCH
+
+  video/meaningful-serie.md auf claude/content-assistant nennt fuer Rick
+  "~7100-7160". Dort steht der Abschied ("I'm devastated that we have to
+  wrap this up"), nicht die Frage. Ich habe 7090-7175 und 7160-7251 geholt
+  und in beiden nichts gefunden, bevor ich im Transkript gesucht habe.
+  Richtig ist 6835-6895. Das kostet jeden, der den Schnitt nachbaut,
+  zwei Fensterabrufe und rund 900 MB.
+
+
+BILDAUSSCHNITT — gemessen, nicht gesetzt
+
+  bildausschnitt.py: 1 Einstellung, Beschnitt 608x1080 bei x=740,
+  Lippe 1075, Mitte 0,55, Bewegung 2,32.
+
+  Gegengeprueft, weil der Master sonst mehrkamerig ist:
+  Szenenerkennung findet auf 59 s KEINEN Wechsel, und YuNet misst das
+  Gesicht alle 6 s bei x 1053-1085, y 325-354, 204-215 px. Also wirklich
+  eine durchgehende Nahaufnahme - der eine Beschnitt stimmt ueber die
+  ganze Laenge.
+
+
+LOGO — auf den abgenommenen Wert nachgezogen
+
+  Mit --logo-breite 300 kam das Logo 291 px breit heraus, abgenommen
+  sind 267 (ken-trump-short.md). Mit 275 gemessen: 267 px, Mitte y 1669.
+  Genau der Wert, ueber den du dich beim Ken-Short beschwert hattest.
+
+
+EIN VERHOERER, FESTGENAGELT
+
+  faster-whisper (medium) macht aus "a good cliffhanger" ein "cliffinger"
+  und verschluckt dabei zwei Woerter - also ausgerechnet das erste Wort
+  des Shorts. Der Lauf vom 20.10. hatte es richtig, bei demselben Ton und
+  demselben Modell: Glueckssache. Steht jetzt in
+  video/korrekturen-rick-shorts2.txt.
+
+  Sonst weicht der neue Lauf nur zu seinen Gunsten vom Archiv ab: vier
+  "YOU KNOW" und ein verhoertes "TREND AND" fallen weg.
+
+
+WAS FEHLT
+
+  - OUTRO. marke/ynb-outro-9-16.mp4 liegt nicht im Repo (+3,8 s).
+  - LAUTHEIT. Der Short liegt bei -30,38 LUFS, Spitze -7,82 dBTP.
+    Das ist der alte Stand mit --laut aus, also wie bisher immer -
+    aber 16 dB unter dem YouTube-Ziel. Im Feed laeuft er damit gegen
+    alles andere an und verliert. Auf -14 LUFS zu ziehen ist ein
+    Durchlauf; das ist deine Entscheidung, weil es den Stand aendert.

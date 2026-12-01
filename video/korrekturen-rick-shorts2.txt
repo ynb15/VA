@@ -52,3 +52,10 @@ BRDT -> DT
 bodhichitta -> bodhicitta
 bodhi chitta -> bodhicitta
 Dalai Lama -> Dalai Lama
+
+# Am Meaningful-Short gefunden (1.12.): das erste Wort des Shorts.
+# faster-whisper (medium) macht aus "a good cliffhanger" ein "cliffinger"
+# und verschluckt dabei zwei Woerter. Der Lauf vom 20.10. hatte es richtig,
+# derselbe Ton, dasselbe Modell — also Glueckssache. Deshalb festgenagelt.
+cliffinger -> a good cliffhanger
+cliffinger. -> a good cliffhanger
