@@ -6,6 +6,53 @@ Alfred sammelt 06:40 und 15:54 Kapstadt ein und verteilt über `LERNEN.md`.
 
 <!-- Neue Einträge ab hier. -->
 
+## faster-whisper `medium` verschluckt zwei Sekunden Sprache — lautlos (1.12.)
+
+Sein Einwand: *„meaningfulness wird gar nicht transkribiert wtf?!"* Er hatte
+recht, und die Ursache lag nicht dort, wo ich zuerst gesucht habe.
+
+**Was es NICHT war** — beides ausgeschlossen, nicht vermutet:
+
+| Verdacht | Probe | Ergebnis |
+|---|---|---|
+| meine Korrekturliste (`uh -> ` leer) | `whisper_cues` mit und ohne Liste | **identisch**, 79 Einblendungen, dieselbe Lücke |
+| `vad_filter=True` | derselbe Ton mit True und False | **identisch** |
+| zu breites Wort | `_breite_px("MEANINGFULNESS")` | **738 px** bei Grenze 777 — passt |
+| der Packer | `_packen` auf genau diesen Wörtern | gibt `['meaningfulness.']` korrekt aus |
+
+**Was es war: das Modell, abhängig von der Cliplänge.**
+
+```
+10-s-Ausschnitt, medium : ... feeling of meaningfulness, like, you know,
+                              I've extracted ...
+ganzer Clip, medium     : ... feeling of [2,02 s Luecke] I've extracted ...
+ganzer Clip, large-v3   : ... feeling of meaningfulness. like you know
+                              i've extracted ...
+```
+
+Derselbe Ton, dasselbe Modell, dieselben Parameter — nur einmal als
+Ausschnitt und einmal im ganzen Clip. Die Lücke liegt **1,1 s nach einem
+harten Schnitt** im Rohschnitt (Stück 3 endet 6876,10, Stück 4 beginnt
+6914,92). `condition_on_previous_text=False` ist gesetzt, half hier nicht.
+
+**Das Schlimmste daran ist, dass nichts es meldet.** Der Renderer sagt
+„82 Einblendungen", die Lücke steht als eine Einblendung mit 2,24 s
+Standzeit und Grund `abschnitt` da — von außen sieht das aus wie eine
+Sprechpause. Ich habe es erst gefunden, weil ER es im Bild gesehen hat.
+
+**Zwei Regeln für mich:**
+
+1. **`--model large-v3` bei allem, was eingebrannt wird.** Der
+   Zeitunterschied kostet Minuten, ein fehlendes Wort kostet eine Fassung.
+2. **Eine Einblendung mit auffällig langer Standzeit ist verdächtig.**
+   Eine Prüfung, die ich billig haben kann: Standzeit pro Wort rechnen und
+   alles über ~0,9 s/Wort melden. „feeling of" mit 2,24 s wären 1,12 s je
+   Wort gewesen — hätte sofort angeschlagen.
+
+→ betrifft: content-shorts-2, content-assistant, content-cinematic
+   (alle brennen Untertitel aus `whisper_cues`)
+
+
 ## Drei Zahlen vom Enlightenment-Short mit Szenen (1.12.)
 
 **1. YuNet versagt an zu breiten Bildern.** Arrival liegt als 4692x2160 vor.
