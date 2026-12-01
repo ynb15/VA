@@ -663,3 +663,60 @@ Josh-Fassung stand an derselben Stelle *"I've written more than 300 personalized
 emails since then and MSFM began to take off"*.
 
 → betrifft: jeden zweiten Anlauf nach einem unbeantworteten Erstanschreiben
+
+---
+
+## 01.12.2026 - Eine Zusage kann verderben, und meine Entwurfsdatei merkt es nicht
+
+Monique Schiess hat den Outreach am **20.11. um 07:59** bekommen und **um 11:23**
+zugesagt - nach **3 Stunden 24 Minuten**. Ihr Satz: *"Let me know when works for
+you."* Stand **01.12.** ist diese Terminfrage **elf Tage** unbeantwortet.
+
+**Gleichzeitig stand in meiner Entwurfsdatei weiterhin „Entwurf, nicht gesendet".**
+Dasselbe bei Bredell und Rubin, deren Mails am 20.11. um 08:25 und 08:22 rausgingen -
+und zu denen es **gar keine Databank-Zeile gab**, während die Mails schon draußen
+waren.
+
+**Regel:** Eine Entwurfsdatei ist kein Zustandsbericht. Nach dem Senden ist allein das
+Postfach die Quelle. **Jeder Abgleich beginnt mit der Frage, welche meiner „Entwürfe"
+inzwischen gesendet wurden** - und das Gefährliche daran ist nicht der falsche
+Dateikopf, sondern dass eine Zusage dahinter liegen kann, die niemand sieht.
+
+→ betrifft: jeden Agenten, der Entwürfe schreibt, die ein Mensch später selbst sendet
+
+## 01.12.2026 - Die Korrektur des Gastes schlägt jede Recherche
+
+Monique zu ihrer eigenen Rolle: *"I also wanted to check in with you that you know
+that **I am no longer with AfrikaBurn**?"*
+
+**Meine Recherche hatte sie als amtierende Mitgründerin und Creative Lead geführt** -
+mit Belegen von AfrikaBurn-Seiten, TEDxCapeTown und dem Burning Man Journal. Alle
+korrekt zu ihrer Zeit, alle überholt. Der gesendete Pitch stellt ihr Fragen, die eine
+amtierende Vorständin voraussetzen.
+
+**Regel:** Eine Rolle aus Presse oder Organisationsseiten ist eine Annahme mit
+Haltbarkeitsdatum, kein Fakt. Sobald die Person selbst widerspricht, ist die Recherche
+tot - und **der Widerspruch muss im nächsten Satz an sie vorkommen**, sonst liest sie
+es als überlesen. Sie hat höflich nachgefragt, nicht korrigiert; das ist die
+freundlichste Form, in der so etwas kommt, und sie kommt nur einmal.
+
+**Nebenbei die bessere Nachricht:** Wer draußen ist, kann Fragen beantworten, die ein
+amtierendes Mitglied nicht beantworten kann.
+
+→ betrifft: jede Recherche zu Amt, Titel oder Zugehörigkeit einer lebenden Person
+
+## 01.12.2026 - Die Betreffzeile ist die Zeile, die niemand korrekturliest
+
+Im gesendeten Betreff an Stephan Bredell steht **„Jobs, Frankl, Plato: Men's Search
+for Meaning"**. Die Sendung heißt **Man's**. Im Mailtext und im verlinkten
+Playlist-Titel steht es richtig - der Dreher steht nur im Betreff.
+
+**Und er steht dort zum zweiten Mal:** Schon die März-Mail 2026 an denselben Empfänger
+sagte *"a brilliant guest for Men's Search for Meaning"*.
+
+**Regel:** Der Betreff ist das Einzige, was der Empfänger garantiert liest, und das
+Einzige, was beim Schreiben außerhalb des Fließtextes entsteht - also außerhalb der
+Stelle, auf die man beim Prüfen schaut. **Den Sendungsnamen im Betreff gegen den
+Fließtext prüfen**, jedes Mal.
+
+→ betrifft: jede Mail mit einem Produkt-, Marken- oder Sendungsnamen im Betreff

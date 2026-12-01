@@ -1,6 +1,36 @@
 # Monique Schiess (AfrikaBurn) - Erstanschreiben
 
-**Stand:** Fr 20.11.2026, Kapstadt. **Zweite Fassung. Entwurf, nicht gesendet.**
+**Stand:** Mo 30.11.2026. **GESENDET am 20.11.2026 um 07:59 Kapstadt**, an
+`moniqueschiess@gmail.com`. Betreff, von ihm geaendert:
+**`From BlackRockCity to TankwaTown: Man's Search for Meaning`** (meiner hiess
+*Tankwa, Cape Town, Black Rock City*).
+
+> ## SIE HAT ZUGESAGT - nach 3 Stunden 24 Minuten
+>
+> Antwort am **20.11. um 11:23**, woertlich:
+>
+> > *"What a lovely mail to get. I'm so glad that your life is rerouted, I hope it's
+> > going swimmingly. **I'm very happy to do a podcast with you. I like going into
+> > depth, thats catnip for me.** And I also wanted to check in with you that you know
+> > that **I am no longer with AfrikaBurn**? But al the history and philosophy is still
+> > there! **Let me know when works for you.** Monique, +27 83 571 0959"*
+>
+> **Drei Dinge daraus:**
+>
+> **1. Der Ball liegt seit zehn Tagen bei Dir.** *"Let me know when works for you"* ist
+> eine offene Terminfrage, und sie steht seit dem 20.11. unbeantwortet. Von allem in
+> diesem Abgleich ist das das Dringendste.
+>
+> **2. Sie ist nicht mehr bei AfrikaBurn**, und sie fragt ausdruecklich nach, ob Du das
+> weisst. Mein Entwurf und Deine gesendete Fassung behandeln sie durchgehend als
+> amtierende Mitgruenderin. **Das ist jetzt falsch** - und sie hat es hoeflich, aber
+> deutlich korrigiert. Im naechsten Satz an sie muss das vorkommen, sonst liest sie es
+> als ueberlesen.
+>
+> **3. Es ist die beste Nachricht fuer das Gespraech selbst.** Jemand, der zwanzig Jahre
+> etwas gebaut hat und **nicht mehr drin ist**, kann Fragen beantworten, die ein
+> amtierendes Vorstandsmitglied nicht beantworten kann. Die Frage aus dem Entwurf -
+> ob eine Kultur ihren eigenen Erfolg ueberlebt - wird damit erst scharf.
 
 > **Geändert gegenüber dem 11.11., drei Dinge:** der Showtitel ist jetzt verlinkt
 > (`https://youtube.com/playlist?list=PLVod_EadS51L-3NIOqw8dtrxodqy6ro2m`, aus Deiner

@@ -1,6 +1,17 @@
 # Stephan Bredell (Platō Coffee) - Neuanlauf
 
-**Stand:** Fr 20.11.2026, Kapstadt. **Zwölfte Fassung, final. Entwurf, nicht gesendet.**
+**Stand:** Mo 30.11.2026. **GESENDET am 20.11.2026 um 08:25 Kapstadt**, an
+`stephan@plato.coffee`. Betreff, von ihm geaendert:
+**`Jobs, Frankl, Plato: Men's Search for Meaning`** (meiner hiess
+*George, Cape Town, London*).
+
+> **Zwei Dinge daran.** Erstens: **keine Antwort nach zehn Tagen.** Zweitens, und das
+> gehoert in die Akte: **im Betreff steht `Men's Search for Meaning`.** Die Sendung
+> heisst *Man's*. Im Mailtext und im verlinkten Playlist-Titel steht es richtig - der
+> Fehler steht nur in der Betreffzeile, also an der einen Stelle, die Stephan zuerst
+> sieht. Dieselbe Verwechslung stand schon in der Maerz-Mail von 2026 an ihn
+> (*"a brilliant guest for Men's Search for Meaning"*). **Nicht nachtraeglich
+> reparierbar, aber beim naechsten Betreff pruefen.**
 
 > **Keine Varianten mehr.** Jede offene Entscheidung ist getroffen und begründet: Black
 > Gold steht im Marktplatz-Absatz, der Schlusssatz bleibt sauber, Rob Bennett bleibt in

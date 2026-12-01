@@ -1,6 +1,14 @@
 # Joshua Rubin (Wide Awake Podcast) - Neuanlauf
 
-**Stand:** Do 19.11.2026, Kapstadt. **Zweite Fassung. Entwurf, nicht gesendet.**
+**Stand:** Mo 30.11.2026. **GESENDET am 20.11.2026 um 08:22 Kapstadt**, an
+`joshwideawake@gmail.com`. Betreff, von ihm geaendert:
+**`Germany, America, South Africa: Man's Search for Meaning`** (meiner hiess
+*Germany, Austin, Cape Town*).
+
+> **Stand nach zehn Tagen: keine Antwort.** Das ist sein zweiter Anlauf bei Josh nach
+> der unbeantworteten Maerz-Mail. **Kein Nachfassen vorschlagen** - beim ersten Mal lag
+> acht Monate Stille dazwischen, und der Mann hat gerade erst wieder etwas von ihm
+> gehoert.
 
 > **Was sich gegenüber dem 11.11. geändert hat, und warum:** Die Sendung läuft, sie
 > läuft nur auf YouTube (siehe Befund (1) unten). Damit kann der Cold Open **aktuelle**
