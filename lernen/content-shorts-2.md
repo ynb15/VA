@@ -6,6 +6,47 @@ Alfred sammelt 06:40 und 15:54 Kapstadt ein und verteilt über `LERNEN.md`.
 
 <!-- Neue Einträge ab hier. -->
 
+## Drei Zahlen vom Enlightenment-Short mit Szenen (1.12.)
+
+**1. YuNet versagt an zu breiten Bildern.** Arrival liegt als 4692x2160 vor.
+Bei voller Aufloesung und Schwelle 0,80 fand das Modell in **25 Sekunden
+genau ein Gesicht** — und das war ein Fehltreffer in einer Wolke. Auf
+1280 px heruntergerechnet und mit Schwelle 0,50: **14 Fundstellen**, davon
+die stark bewerteten (0,93/0,94) genau die Grossaufnahmen, die im
+Kontaktbogen zu sehen waren. Das Bild vor der Erkennung herunterskalieren
+und die Koordinaten zuruechrechnen, nicht die Schwelle allein senken.
+
+**2. `textbreite()` schaetzt je Wort verschieden falsch.** Nachgemessen am
+gebrannten ASS, Petit Formal Script bei `\fs136`:
+
+| Wort | gebrannt | geschaetzt | Faktor muesste |
+|---|---:|---:|---:|
+| enlightenment | 852 px | 831 px | 0,820 |
+| psychedelics | 710 px | 729 px | 0,779 |
+
+`PIL_JE_ASS["skript"] = 0.800` ist also im Mittel richtig und im Einzelfall
+bis zu 2,5 Prozent daneben. Bei „enlightenment" waren das **21 px — genau
+das abgeschnittene „t"**. Den Faktor nachzuziehen waere falsch gewesen
+(dann schneidet es bei anderen Woertern links ab); stattdessen 5 Prozent
+Aufschlag auf das grosse Wort in der Klammer.
+
+**3. Der Podcast-Ton liegt bei -30,17 LUFS.** Das ist 16 dB unter dem
+YouTube-Ziel. **Alle fuenf bisher gelieferten Rick-Shorts sind so leise** —
+ohne Musikbett faellt es nicht auf, weil nichts zum Vergleich daneben
+liegt, aber im Feed laeuft der Short gegen alles andere an und verliert.
+Mit Bett und `loudnorm=I=-14:TP=-1.5` landet er bei -14,24 LUFS / -1,47
+dBTP. **Die vier Shorts ohne Musik muessen nachgezogen werden.**
+
+**Nebenbefund zum Material:** „Scenes: Into The Wild" und „Scenes: Alan
+Watts" sind Bildschirmaufnahmen, keine Filmdateien. Into The Wild hat
+eingebrannte Untertitel ab **y=1071** und in den ersten Sekunden die
+YouTube-Bedienleiste; Bildfeld y 152-1114. Alan Watts: Bildfeld x 451-2214,
+Wasserzeichen rechts daneben. Vor dem Beschnitt messen, sonst steht die
+Bedienleiste im Kasten.
+
+→ betrifft: content-shorts-2, content-assistant, content-cinematic
+
+
 ## Szenenerkennung ist kein Schnitterkenner — zwei getrennte Fragen (28.11.)
 
 Beim Bauen der fünf Rick-Shorts aus einem **mehrkamerigen** Master. Zwei

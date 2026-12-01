@@ -1,0 +1,54 @@
+# Korrekturen für eingebrannte Untertitel.
+# Eine Zeile je Paar: falsch -> richtig. Links darf eine Wortfolge stehen.
+# Vergleich ohne Rücksicht auf Groß- und Kleinschreibung, nur ganze Wörter.
+# Zeilen mit # sind Notizen.
+#
+# Warum es die Liste gibt: ein falsch verstandenes Wort ist nach dem
+# Einbrennen nicht mehr zu retten. Gesammelt aus dem, was faster-whisper am
+# Studiomaterial verhört hat — von ihm selbst gemeldet, wo es mir entging.
+for short -> fall short
+tenancy -> tendency
+endate -> Andrew Tates
+endotades -> Andrew Tates
+andretates -> Andrew Tates
+andretate -> Andrew Tate
+substack -> Substack
+afrikaburn -> AfrikaBurn
+burningman -> Burning Man
+gilmore -> Gilmore
+yannick -> Yannick
+sutcliffe -> Sutcliffe
+hyper masculinity -> hypermasculinity
+~^endo.?t[ae]d?t?e?s?$ -> Andrew Tates
+# Aaronson-Folge (20.10.): Whisper schreibt den Namen durchgaengig einfach.
+aronson -> Aaronson
+aaronson -> Aaronson
+scott aronson -> Scott Aaronson
+shtetl optimized -> Shtetl-Optimized
+# 20.10.: Whisper setzt das Fragezeichen hinter "how safe is AI" mal, mal
+# nicht — von Lauf zu Lauf verschieden. Seine Frage soll eines haben.
+how safe is ai -> how safe is AI?
+# Und Whisper zerlegt "AI" mal in "A I" — auch das abfangen.
+how safe is a i -> how safe is AI?
+# Craig-Makhosi-Folge (20.10.): Into the Wild und Ubuntu.
+mccandless -> McCandless
+krakauer -> Krakauer
+supertramp -> Supertramp
+super tramp -> Supertramp
+ubuntu -> Ubuntu
+makhosi -> Makhosi
+
+# ---------------------------------------------------------------
+# Rick Strassman, ab 1.12.2026 — nur fuer diesen Gast.
+# Die geteilte video/korrekturen.txt gehoert Shorts I und bleibt
+# unangetastet; hier steht, was am Strassman-Master dazukommt.
+
+# Am Enlightenment-Short gefunden: faster-whisper (medium) macht aus
+# "D.T. Suzuki" ein "BRDT Suzuki" — ausgerechnet auf der Pointe
+# "the little moments that make us dance".
+BRDT Suzuki -> DT Suzuki
+BRDT -> DT
+# Weitere Eigennamen aus diesem Gespraech, vorsorglich:
+bodhichitta -> bodhicitta
+bodhi chitta -> bodhicitta
+Dalai Lama -> Dalai Lama

@@ -1,0 +1,116 @@
+YNB Podcast Rick Strassman Enlightenment (Szenen).mp4
+Fassung 1 — 1.12.2026
+Enlightenment mit Szenen aus Into The Wild, Arrival und Alan Watts
+
+1080x1920, 45,40 s, 11,0 MB, Tempo 1,2
+MIT MUSIK: The Irrepressibles — In This Shirt (0:00-0:45)
+-14,24 LUFS integriert, Spitze -1,47 dBTP
+OHNE Outro (marke/ynb-outro-9-16.mp4 liegt nicht im Repo, waere +3,8 s)
+
+
+WAS IM KASTEN LAEUFT  — 9 Bildstuecke auf 8 Textstuecke
+
+   #  von     bis      s     Quelle                 Beschnitt
+   1   0,00    9,80   9,80   Podcast (Rick)         1012px bei x=539
+         "The most important stage in Buddhist training is bodhicitta —
+          the flash that you could be enlightened"
+   2   9,80   14,08   4,28   Arrival ab   1,00 s    1970px bei x=1181
+         "And I think a lot of people get that on psychedelics"
+   3  14,08   19,18   5,10   Arrival ab   5,30 s    1970px bei x=1361
+   4  19,18   21,91   2,73   Arrival ab  10,40 s    1970px bei x=2701
+         "It shows you that there's another level of reality right in
+          front of you, if you just change your perspective"
+         -> das Schiff ueber dem Tal, dann Louise an der Wand
+   5  21,91   26,58   4,67   Arrival ab  14,00 s    1970px bei x=1096
+         "The Dalai Lama wrote a book called A Flash of Lightning"
+   6  26,58   36,12   9,54   Into The Wild ab 132,50 s   900px bei x=1042
+         "Enlightenment isn't a final state after decades in Lotus
+          position, it's accessible in everyday life"  (YNB)
+   7  36,12   40,32   4,20   Into The Wild ab  74,00 s   900px bei x=925
+         "And we can tap into moments of enlightenment"  (YNB)
+   8  40,32   41,89   1,57   Podcast (Rick)         1012px bei x=539
+         "Yeah, I think that's true"
+   9  41,89   45,22   3,33   Alan Watts ab 70,00 s      900px bei x=470
+         "DT Suzuki used to talk about the little moments that make us dance"
+
+  Podcast 11,4 s · Arrival 16,8 s · Into The Wild 13,7 s · Alan Watts 3,3 s
+
+
+WARUM DIESE ZUORDNUNG
+
+  Arrival traegt die Mitte, weil der Satz "another level of reality right
+  in front of you" genau der Film ist. Into The Wild traegt dein Essay
+  ueber den Alltag. Alan Watts steht am Schluss und laeuft durch, in einer
+  Einstellung, ohne Schnitt — wie du es beim Ken-Short verlangt hast.
+
+
+GESICHTER — wie verlangt, in jeder Szene gemessen (YuNet)
+
+  Arrival musste ich mit Schwelle 0,50 und auf 1280 px herunterskaliert
+  absuchen: bei 4692 px Breite und voller Schwelle fand das Modell in
+  25 Sekunden ein einziges Gesicht, und das war ein Fehltreffer in einer
+  Wolke. Herunterskaliert dann 14 Fundstellen.
+
+  Quelle           Fenster              Gesicht            im Kasten
+  Arrival           1,0- 5,3 s          252-901 px         ja
+  Arrival           5,3-10,4 s          —                  Schiff/Tal, kein Gesicht
+  Arrival          10,4-13,1 s          166-170 px         ja
+  Arrival          14,0-18,7 s          711-729 px         ja
+  Into The Wild   132,5-142,0 s         309-370 px         ja, durchgehend
+  Into The Wild    74,0- 78,2 s         170-193 px         ja, durchgehend
+  Alan Watts       70,0- 73,3 s         181 px             ja, eine Einstellung
+
+
+WAS BEIM MATERIAL ZU BEACHTEN WAR
+
+  Into The Wild und Alan Watts sind BILDSCHIRMAUFNAHMEN, keine Filmdateien.
+  Into The Wild hat eingebrannte Untertitel ab y=1071 und in den ersten
+  Sekunden die YouTube-Bedienleiste. Deshalb ist der Beschnitt dort auf
+  900 px begrenzt und sitzt bei y=152: Bildoberkante, aber oberhalb der
+  Untertitel. Bei Alan Watts sitzt das Bildfeld bei x 451-2214; das
+  "A&V"-Wasserzeichen liegt rechts daneben und ist nicht im Kasten.
+  Arrival ist sauber: kein Rand, keine Untertitel, 4692x1970 echtes Bild.
+
+
+FOTOBLITZE  bei 9,80 / 21,91 / 26,58 / 36,12 / 40,32 / 41,89 s
+
+  Sechs Blitze, und zwar nur auf MEINEN Schnitten — dort, wo die Quelle
+  wechselt oder ich im Material springe. Bei 14,08 und 19,18 blitzt es
+  NICHT: dort laeuft Arrival durch, das ist kein Schnitt von mir.
+  Die filmeigenen Schnitte innerhalb der Trailer bekommen bewusst keinen
+  Blitz — sonst blitzt es im Arrival-Teil im Sekundentakt.
+
+
+TON
+
+  Der Podcast lag bei -30,17 LUFS, also sehr leise. Das Bett sitzt 14 dB
+  unter der Sprache (gemessen am 75-Prozent-Wert des Mittenbandes
+  300-2000 Hz: Sprache -5,7 dB, Song +11,7 dB -> -31,4 dB Daempfung),
+  Einblendung 1,5 s, Ausblendung 2,0 s. Danach das Ganze auf -14 LUFS
+  normalisiert.
+
+  Warum der Anfang des Songs: "In This Shirt" steigt in den ersten
+  45 Sekunden von 18,4 auf 26,8 dB im Mittenband. Dieser Aufbau liegt
+  genau auf der Form des Shorts — Rick setzt leise an, Alan Watts steht
+  am Ende.
+
+
+ZWEI FEHLER, DIE IN FASSUNG 0 DRIN WAREN
+
+  1. "BRDT Suzuki" statt "DT Suzuki" — auf der Pointe. faster-whisper
+     (medium) verhoert das zuverlaessig. Steht jetzt in
+     video/korrekturen-rick-shorts2.txt.
+  2. "enlightenment" war rechts abgeschnitten ("enlightenmen").
+     Nachgemessen: das Wort brennt bei \fs136 in Petit Formal Script
+     852 px, textbreite() schaetzte 831 — die 21 px waren genau das "t".
+     Der Faktor PIL_JE_ASS stimmt im Mittel (0,820 bei "enlightenment",
+     0,779 bei "psychedelics"), er schwankt je Wort. Deshalb jetzt
+     5 Prozent Aufschlag auf das grosse Wort statt eines neuen Faktors.
+
+
+SCHWACHE STELLE
+
+  Stueck 7 (36,1-40,3 s, Into The Wild ab 74 s) ist bewegungsverwischt —
+  er laeuft, die Kamera zieht mit. Gesicht ist durchgehend drin, aber weich.
+  Wenn es dich stoert: 126,5-130,0 s steht ruhiger, ist aber nur 3,5 s lang,
+  also 0,7 s zu kurz; dann muesste ich 0,7 s aus Stueck 6 dazunehmen.

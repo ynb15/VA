@@ -265,7 +265,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             b_gross = textbreite(roh[k_index], groesse_stark, "skript")
             b_rest = textbreite(" ".join(t for i, t in enumerate(roh)
                                          if i != k_index), groesse, "inter", schrift)
-            breit = max(b_gross, b_rest + 34)
+            # 5 % Aufschlag auf das grosse Wort. Am 1.12. nachgemessen:
+            # "enlightenment" brennt bei \fs136 in Petit Formal Script
+            # 852 px, textbreite() schaetzt 831 — die 21 px Differenz waren
+            # genau das abgeschnittene "t". Der Faktor PIL_JE_ASS stimmt im
+            # Mittel (0,820 bei "enlightenment", 0,779 bei "psychedelics"),
+            # er schwankt nur je Wort; deshalb ein Aufschlag statt eines
+            # neuen Faktors.
+            breit = max(int(b_gross * 1.05), b_rest + 34)
             links = px
         rechts_max = KASTEN_X + KASTEN_SEITE - RAND_IM_KASTEN
         if links + breit > rechts_max:
