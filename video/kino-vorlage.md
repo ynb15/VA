@@ -23,9 +23,15 @@ Einwürfe randlos gebaut und damit genau das Gegenteil getan.
 
 Zweiwortig, klein geschrieben, **silber (231,238,246)** mit 26 % Szenenfarbe
 untergemischt — nicht gelb. Das gerade gesprochene Wort ist **heller und
-fetter**, das vorige steht abgedunkelt daneben (Faktor 0,81). **Linksbündig**
-an fester Kante, Anker (150, 1150) im Kasten, Wanderung ±48/62 im goldenen
-Schnitt. Zwei Schriften: Inter Black für die laufende Zeile, Petit Formal
+fetter**, das vorige steht abgedunkelt daneben (Faktor 0,81).
+
+**Berichtigt (Alfred, 01.12.):** die Zeile steht in der **Mitte des Kastens**,
+nicht im goldenen Schnitt wandernd. Gemessen 0,493 / 0,499 / 0,494 an drei
+Fassungen; im Code `KASTEN_X + KASTEN_SEITE // 2` bzw.
+`KASTEN_OBEN + KASTEN_SEITE // 2` als Vorgabe, Ausrichtung 5 (mittig). Die
+linksbündige Variante mit Anker (150, 1150) und Wanderung ±48/62 steht im
+selben Werkzeug, ist aber nicht die Vorgabe. Dazu **`RAND_IM_KASTEN = 30`** —
+die Schrift geht nicht bis an die Kastenkante. Zwei Schriften: Inter Black für die laufende Zeile, Petit Formal
 Script für das starke Wort. Grundgrößen 76 und 136.
 
 Seine Ansage vom 17.11., die dahintersteht: *„die Schrift möchte ich halt auch
@@ -55,6 +61,38 @@ Nicht meine. `video/makhosi-ubuntu-short.md` auf `claude/content-shorts-2`:
 54,2 s, aus **seinem eigenen Export** (nicht aus dem Master), **Tempo 1,0**,
 weil der Export schon Endgeschwindigkeit hat. Vier Einstellungen, je eigener
 Ausschnitt, Untertitelhöhen 1100/1080/1020.
+
+## Der Anteil: Fremdmaterial soll NICHT sparsam sein
+
+**Mein eigener Craig-Into-the-Wild-Short vom 22.10.** (`video/craig-intothewild-aufbau.md`
+auf diesem Zweig) ist der Beleg, und er widerlegt meine Korrektur von heute
+früh vollständig:
+
+> Craig ist 4,83 von 52,58 Sekunden zu sehen: **91 Prozent B-Roll.**
+
+**Dreizehn Einspieler**, je 2,3 bis 7,2 s, der Sprecher nur im ersten und im
+letzten Satz im Bild. Damit ist klar: seine Beschwerde galt nie dem Anteil,
+sondern der **Verteilung** (ein Film am Stück statt mehrerer) und der
+**Zuordnung**. Ich habe heute früh auf 7,8 % heruntergeschnitten und damit die
+Hausform zerstört statt sie zu treffen.
+
+**Zwei Regeln aus demselben Dokument, die die Zuordnung tragen:**
+
+1. **Die Kamera muss auf der Person sein** — *„nicht Landschaft, nicht nur
+   Haende"*. Bei Into The Wild heißt das: McCandless im Bild.
+2. **Eine Einstellung, die einen Satz trägt, gehört an diesen Satz.** Dort
+   belegt: *„m3 sitzt auf ‚that made his death worth it', m7 auf ‚this giant
+   parental system', m9 auf ‚going into the wilderness'"*.
+
+Dazu zwei technische Dinge aus demselben Lauf: **`--lippe` fest setzen**, weil
+unter einem Einspieler keine Lippe liegt und die Zeile sonst bei jedem Schnitt
+springt (dort 1248). Und die **Naht zwischen zwei Einspielern** ließ je ein
+Bild durchfallen, sodass das Studiobild aufblitzte — im Renderer behoben.
+
+Und das Filmfeld habe ich damals genauer vermessen als Shorts II:
+**2138×917 bei x=242, y=153** — die 917 statt 961, weil in den unteren
+43 Pixeln die eingebrannten Trailer-Untertitel stehen. Damit ist der **ganze**
+Trailer brauchbar statt 36 von 185 Sekunden.
 
 ## Into The Wild — Inhalt mit Zeitmarken
 
