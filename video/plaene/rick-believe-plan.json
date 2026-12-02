@@ -1,0 +1,65 @@
+{
+ "quelle": "/tmp/claude-0/-home-user-VA/9e405965-ffbf-5438-bea7-26df9fc27614/scratchpad/vb/believe-roh.mp4",
+ "groesse": [
+  1920,
+  1080
+ ],
+ "bezugsbewegung": 2.2,
+ "einstellungen": [
+  {
+   "layout": "einzel",
+   "kasten": "60:0:608:1080",
+   "lippe": 808,
+   "start": 0.0,
+   "ende": 9.8,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  },
+  {
+   "layout": "einzel",
+   "kasten": "769:0:608:1080",
+   "lippe": 808,
+   "start": 9.8,
+   "ende": 42.7,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  },
+  {
+   "layout": "einzel",
+   "kasten": "60:0:608:1080",
+   "lippe": 808,
+   "start": 42.7,
+   "ende": 43.8333,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  },
+  {
+   "layout": "einzel",
+   "kasten": "1312:0:608:1080",
+   "lippe": 808,
+   "start": 43.8333,
+   "ende": 46.1667,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  },
+  {
+   "layout": "einzel",
+   "kasten": "769:0:608:1080",
+   "lippe": 808,
+   "start": 46.1667,
+   "ende": 53.2667,
+   "tot": false,
+   "bewegung_x": 0.5,
+   "mitte": 0.5,
+   "masse": 2.2
+  }
+ ]
+}
