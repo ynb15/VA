@@ -14,3 +14,7 @@ Nachmittag geworden ist.
 - **21:40** · die übrigen sieben · kein offener Auftrag · Maßnahme: keine.
 
 Nichts im Chat — er schläft, und nichts ist blockiert, was nur er lösen kann.
+
+- **00:40** · Content — Shorts II · idle · neue Commits: keine seit 15:00 (764ea91) · Maßnahme: keine — kein offener Auftrag.
+- **00:40** · Content — Cinematic · idle · neue Commits: keine seit 01.12. 18:34 · Kanaleintrag zur VAD **weiterhin nicht geschrieben**, letzter Eintrag 01.12. · Maßnahme: keine — heute schon erinnert, nicht zweimal aus demselben Grund. Beim Einsammeln um 06:40 nachsehen.
+- **00:40** · die übrigen sieben · kein offener Auftrag · Maßnahme: keine.
