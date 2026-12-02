@@ -1,0 +1,70 @@
+{
+ "name": "Sutcliffe-Folge - die Zahlen zur Global Masculinity Crisis",
+ "datei": "YNB Podcast David Sutcliffe Numbers.mp4",
+ "stand": "2026-12-02 - erste Fassung, ohne Musik (nicht bestellt)",
+ "wer_spricht": "Er liest die Zahlen vor, Sutcliffe wirft zweimal ein und stellt am Ende die Frage.",
+ "quelle": {
+  "master_drive_id": "1oJjeQXjfIYtYph0gxfe8V1dhv17BBlPT",
+  "master_titel": "YNB Podcast: David Sutcliffe",
+  "hinweis_papierkorb": "Die Datei liegt im Drive-Papierkorb, beantwortet aber weiter Bereichsanfragen.",
+  "fenster_master_s": [1799.99, 1935.0],
+  "hinweis": "448 MB Probe (Master 1660-1830) plus das eigentliche Fenster. 1920x1080, 30 fps."
+ },
+ "fundstelle": {
+  "veroeffentlicht": "00:27:03-00:28:47 (Video frNOUgxE0IM)",
+  "wie_gefunden": "Im veroeffentlichten Transkript gesucht, dann den Versatz LOKAL gemessen. Die bekannten Ankerpaare der Folge geben hier keine brauchbare Schaetzung: aus (252,290) und (4321,4569) ergibt sich Master 1732, aus der Scheidungs-Formel 1798 - 66 s Unterschied. Nachgemessen ueber eine Probe bei Master 1660-1830: 'global masculinity crisis' liegt bei Master 1806. Der Versatz der Folge wandert, eine Formel ueber die ganze Folge gibt es weiterhin nicht."
+ },
+ "schnitt": {
+  "stuecke_fenster_s": [[3.8, 11.0], [20.9, 125.4]],
+  "bilder": [216, 3135],
+  "dauer_roh_s": 111.7,
+  "werkzeug": "video/schnitt_bauen.py (zwei Stuecke, Bild und Ton gleich)",
+  "warum_anfang": "Einstieg auf 'I keep saying that we are in a global masculinity crisis'. Das davor ('you mentioned the darkness and the shadows ... zoom out onto the meta level') traegt in einem Short nicht fuer sich. Geschnitten bei 3,8 in der gemessenen Stille 3,64-3,98; Whisper hatte das 'I' auf 3,74 gesetzt, gesprochen wird es ab 3,98.",
+  "heraus": "11,0-20,9: der Versprecher 'The suicide rate in man is now 10 per 100k and to compare it, sorry,'. Beide Enden in gemessener Stille (10,52-11,96 und 20,56-21,04). Die veroeffentlichte Folge hat diesen Ansatz ebenfalls nicht drin.",
+  "warum_ende": "Nach Sutcliffes 'How the fuck did we get here?' - die Frage ist die Pointe. Geschnitten bei 125,4 in der Luecke 124,60-126,80, also 0,8 s Nachlauf.",
+  "naht": "Die Naht bei Clipzeit 7,2 liegt innerhalb derselben Einstellung (der Planer sieht dort keine Grenze) - also ein Sprungschnitt. Rahmen und Hintergrund bleiben, nur die Kopfhaltung springt.",
+  "kamerawechsel_clipzeit_s": [21.4, 28.4, 40.4, 41.9, 66.4, 71.9, 73.4, 75.4, 85.9, 91.4, 107.9, 109.4, 110.9],
+  "wie_gemessen": "video/schnittgrenzen.py: ALLE 13 sind echte Kamerawechsel (Unterschied 38,6 bis 43,1 gegen Ruhepegel 0,97 bis 2,38), und 12 von 13 lagen um 2 bis 5 Bilder daneben. Die Produktion schneidet in dieser Passage dicht."
+ },
+ "bild": {
+  "ausgabe": "2160x3840",
+  "tempo": 1.2,
+  "look": "preset",
+  "worte_je_einblendung": 3,
+  "tiefer_px": 120,
+  "lippe": 1229,
+  "logo_breite_px": 1400,
+  "logo_hoehe": 0.877,
+  "kaesten": {
+   "beide_nahaufnahmen": "608:0:608:1080",
+   "totale_21_4_bis_28_4": "100:0:495:880"
+  },
+  "warum_ein_kasten": "Der Planer schlug fuer die 13 Nahaufnahmen Werte von 464 bis 668 vor - das sind dieselben zwei festen Kameras, unterschiedliche Kaesten heissen also Nachrahmen bei jedem Schnitt. An den Extremwerten geprueft (464 und 668 durch 608 ersetzt): das Gesicht sitzt bei allen 13 mittig im Bild, nichts angeschnitten. Darum ein Kasten, und eine Lippenhoehe.",
+  "warum_die_totale_anders": "Der Planer schlug 1256:0:608:1080 vor - das ist die rechte Bildhaelfte, dort STEHT Sutcliffe hinten und trinkt, waehrend ER die Zahlen vorliest. Der Kasten gehoert auf ihn, also nach links. Ein 608er Kasten ab x 100 wuerde aber das im Master eingebrannte YNB-Logo (x 16-192, y 944-1072) mitnehmen: zwei Logos. Darum 495x880 - der Kasten endet bei y 880 und damit oberhalb des Logos.",
+  "pruefung": "Kontaktabzug ueber zehn Zeitpunkte am fertigen Short: ein Logo je Bild, Sprecher jeweils im Kasten, eine Zeilenhoehe."
+ },
+ "text": {
+  "einblendungen": 86,
+  "quelle": "whisper medium ueber den fertigen Schnitt, mit video/korrekturen.txt",
+  "automatisch": "'suicide' wurde von der Korrekturliste zu 'suic*de' entschaerft - zweimal im Bild, ohne dass jemand daran denken musste (seine Regel vom 06.11.).",
+  "handkorrekturen": [
+   "'Man died by suicide ... than woman.' -> 'Men die by suic*de ... than women.' - whisper hoert bei ihm durchweg 'man' statt 'men'; sechsmal korrigiert.",
+   "Prozentangaben an die Zahl gehaengt statt als eigenes Wort: 55%, 3%, 43%, 93%, 71%. Seine Beanstandung vom 17.11. ('100 %' statt '100%') gilt sinngemaess.",
+   "'100k' -> '100K', zweimal.",
+   "'it's they only they only had 43' -> 'it's they're only they're only at 43%' - in einem zweiten, engen Durchlauf ueber 5 Sekunden nachgehoert; deckt sich mit dem veroeffentlichten Transkript."
+  ],
+  "ueberlappung": "Eine Einblendung lag nach der Prozent-Korrektur 0,80 s ueber der naechsten und wurde gekuerzt - derselbe Fall, fuer den shorts-render.py seit dem 26.11. ohne_ueberlappung() hat."
+ },
+ "ton": {
+  "musik": "keine - nicht bestellt",
+  "outro": "video/outro_anhaengen.py --kopie, 4,21 s"
+ },
+ "laenge": {"ohne_outro_s": 93.13, "mit_outro_s": 97.36,
+  "hinweis": "Ueber 90 s. Falls Musik gewuenscht wird: He's Alive faellt damit aus (seine Sperrmeldung vom 05.11.), und In This Shirt hat zwei weltweite Sperren in der Vorgeschichte."},
+ "ortscheck": "video/ortscheck.py sauber.",
+ "offen": [
+  "Dateiname: Stichwort 'Numbers' oder 'Crisis'?",
+  "Musik gewuenscht? Bisher keine drunter.",
+  "Soll der Einstieg noch frueher beginnen ('you mentioned the darkness and the shadows')?"
+ ]
+}

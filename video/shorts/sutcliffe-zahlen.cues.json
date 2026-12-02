@@ -1,0 +1,1848 @@
+[
+ {
+  "start": 0.0,
+  "end": 0.9,
+  "text": "I keep saying",
+  "woerter": [
+   {
+    "t": "I",
+    "start": 0.0,
+    "end": 0.38,
+    "seg": 0
+   },
+   {
+    "t": "keep",
+    "start": 0.38,
+    "end": 0.6,
+    "seg": 0
+   },
+   {
+    "t": "saying",
+    "start": 0.6,
+    "end": 0.9,
+    "seg": 0
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 0.9,
+  "end": 1.48,
+  "text": "that we are",
+  "woerter": [
+   {
+    "t": "that",
+    "start": 0.9,
+    "end": 1.1,
+    "seg": 0
+   },
+   {
+    "t": "we",
+    "start": 1.1,
+    "end": 1.24,
+    "seg": 0
+   },
+   {
+    "t": "are",
+    "start": 1.24,
+    "end": 1.48,
+    "seg": 0
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 1.48,
+  "end": 2.38,
+  "text": "in a global",
+  "woerter": [
+   {
+    "t": "in",
+    "start": 1.48,
+    "end": 1.66,
+    "seg": 0
+   },
+   {
+    "t": "a",
+    "start": 1.66,
+    "end": 1.9,
+    "seg": 0
+   },
+   {
+    "t": "global",
+    "start": 1.9,
+    "end": 2.38,
+    "seg": 0
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 2.38,
+  "end": 2.98,
+  "text": "masculinity",
+  "woerter": [
+   {
+    "t": "masculinity",
+    "start": 2.38,
+    "end": 2.98,
+    "seg": 0
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 2.98,
+  "end": 3.58,
+  "text": "crisis",
+  "woerter": [
+   {
+    "t": "crisis",
+    "start": 2.98,
+    "end": 3.58,
+    "seg": 0
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 3.58,
+  "end": 4.98,
+  "text": "and just to",
+  "woerter": [
+   {
+    "t": "and",
+    "start": 3.58,
+    "end": 4.32,
+    "seg": 0
+   },
+   {
+    "t": "just",
+    "start": 4.32,
+    "end": 4.62,
+    "seg": 0
+   },
+   {
+    "t": "to",
+    "start": 4.62,
+    "end": 4.98,
+    "seg": 0
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 4.98,
+  "end": 5.6,
+  "text": "back this up",
+  "woerter": [
+   {
+    "t": "back",
+    "start": 4.98,
+    "end": 5.12,
+    "seg": 0
+   },
+   {
+    "t": "this",
+    "start": 5.12,
+    "end": 5.32,
+    "seg": 0
+   },
+   {
+    "t": "up",
+    "start": 5.32,
+    "end": 5.6,
+    "seg": 0
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 5.6,
+  "end": 6.28,
+  "text": "with some",
+  "woerter": [
+   {
+    "t": "with",
+    "start": 5.6,
+    "end": 6.02,
+    "seg": 0
+   },
+   {
+    "t": "some",
+    "start": 6.02,
+    "end": 6.28,
+    "seg": 0
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 6.28,
+  "end": 6.76,
+  "text": "numbers",
+  "woerter": [
+   {
+    "t": "numbers",
+    "start": 6.28,
+    "end": 6.76,
+    "seg": 0
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 6.76,
+  "end": 8.52,
+  "text": "the suic*de rate",
+  "woerter": [
+   {
+    "t": "the",
+    "start": 6.76,
+    "end": 7.54,
+    "seg": 1
+   },
+   {
+    "t": "suic*de",
+    "start": 7.54,
+    "end": 8.12,
+    "seg": 1
+   },
+   {
+    "t": "rate",
+    "start": 8.12,
+    "end": 8.52,
+    "seg": 1
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 8.52,
+  "end": 11.66,
+  "text": "nowadays is 14",
+  "woerter": [
+   {
+    "t": "nowadays",
+    "start": 8.52,
+    "end": 9.28,
+    "seg": 1
+   },
+   {
+    "t": "is",
+    "start": 9.28,
+    "end": 10.96,
+    "seg": 1
+   },
+   {
+    "t": "14",
+    "start": 10.96,
+    "end": 11.66,
+    "seg": 1
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 11.66,
+  "end": 14.36,
+  "text": "in 100K",
+  "woerter": [
+   {
+    "t": "in",
+    "start": 11.66,
+    "end": 12.52,
+    "seg": 1
+   },
+   {
+    "t": "100K",
+    "start": 12.52,
+    "end": 14.36,
+    "seg": 1
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 14.36,
+  "end": 16.0,
+  "text": "compared to",
+  "woerter": [
+   {
+    "t": "compared",
+    "start": 14.36,
+    "end": 14.9,
+    "seg": 1
+   },
+   {
+    "t": "to",
+    "start": 14.9,
+    "end": 16.0,
+    "seg": 1
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 16.0,
+  "end": 17.2,
+  "text": "2000 it was",
+  "woerter": [
+   {
+    "t": "2000",
+    "start": 16.0,
+    "end": 16.72,
+    "seg": 1
+   },
+   {
+    "t": "it",
+    "start": 16.72,
+    "end": 16.96,
+    "seg": 1
+   },
+   {
+    "t": "was",
+    "start": 16.96,
+    "end": 17.2,
+    "seg": 1
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 17.2,
+  "end": 18.78,
+  "text": "10 per 100K",
+  "woerter": [
+   {
+    "t": "10",
+    "start": 17.2,
+    "end": 17.64,
+    "seg": 1
+   },
+   {
+    "t": "per",
+    "start": 17.64,
+    "end": 17.88,
+    "seg": 1
+   },
+   {
+    "t": "100K",
+    "start": 17.88,
+    "end": 18.78,
+    "seg": 1
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 18.78,
+  "end": 19.88,
+  "text": "so it increased",
+  "woerter": [
+   {
+    "t": "so",
+    "start": 18.78,
+    "end": 19.26,
+    "seg": 1
+   },
+   {
+    "t": "it",
+    "start": 19.26,
+    "end": 19.54,
+    "seg": 1
+   },
+   {
+    "t": "increased",
+    "start": 19.54,
+    "end": 19.88,
+    "seg": 1
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 19.88,
+  "end": 21.9,
+  "text": "by 40%.",
+  "woerter": [
+   {
+    "t": "by",
+    "start": 19.88,
+    "end": 20.46,
+    "seg": 1
+   },
+   {
+    "t": "40%.",
+    "start": 21.02,
+    "end": 21.9,
+    "seg": 2
+   }
+  ],
+  "grund": "satz"
+ },
+ {
+  "start": 21.9,
+  "end": 23.14,
+  "text": "Men die by",
+  "woerter": [
+   {
+    "t": "Men",
+    "start": 21.9,
+    "end": 22.66,
+    "seg": 2
+   },
+   {
+    "t": "die",
+    "start": 22.66,
+    "end": 22.92,
+    "seg": 2
+   },
+   {
+    "t": "by",
+    "start": 22.92,
+    "end": 23.14,
+    "seg": 2
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 23.14,
+  "end": 24.14,
+  "text": "suic*de four",
+  "woerter": [
+   {
+    "t": "suic*de",
+    "start": 23.14,
+    "end": 23.74,
+    "seg": 2
+   },
+   {
+    "t": "four",
+    "start": 23.74,
+    "end": 24.14,
+    "seg": 2
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 24.14,
+  "end": 25.6,
+  "text": "times more often",
+  "woerter": [
+   {
+    "t": "times",
+    "start": 24.14,
+    "end": 24.66,
+    "seg": 2
+   },
+   {
+    "t": "more",
+    "start": 24.66,
+    "end": 25.22,
+    "seg": 2
+   },
+   {
+    "t": "often",
+    "start": 25.22,
+    "end": 25.6,
+    "seg": 2
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 25.6,
+  "end": 26.94,
+  "text": "than women.",
+  "woerter": [
+   {
+    "t": "than",
+    "start": 25.6,
+    "end": 26.42,
+    "seg": 2
+   },
+   {
+    "t": "women.",
+    "start": 26.42,
+    "end": 26.94,
+    "seg": 2
+   }
+  ],
+  "grund": "satz"
+ },
+ {
+  "start": 28.8,
+  "end": 29.6,
+  "text": "Men with",
+  "woerter": [
+   {
+    "t": "Men",
+    "start": 28.8,
+    "end": 29.04,
+    "seg": 3
+   },
+   {
+    "t": "with",
+    "start": 29.04,
+    "end": 29.6,
+    "seg": 3
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 29.6,
+  "end": 30.88,
+  "text": "six plus",
+  "woerter": [
+   {
+    "t": "six",
+    "start": 29.6,
+    "end": 30.0,
+    "seg": 3
+   },
+   {
+    "t": "plus",
+    "start": 30.0,
+    "end": 30.88,
+    "seg": 3
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 30.88,
+  "end": 34.18,
+  "text": "in 1990 it",
+  "woerter": [
+   {
+    "t": "in",
+    "start": 30.88,
+    "end": 31.98,
+    "seg": 3
+   },
+   {
+    "t": "1990",
+    "start": 31.98,
+    "end": 32.64,
+    "seg": 3
+   },
+   {
+    "t": "it",
+    "start": 32.64,
+    "end": 34.18,
+    "seg": 3
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 34.18,
+  "end": 35.62,
+  "text": "was 55%",
+  "woerter": [
+   {
+    "t": "was",
+    "start": 34.18,
+    "end": 34.42,
+    "seg": 3
+   },
+   {
+    "t": "55%",
+    "start": 34.42,
+    "end": 35.62,
+    "seg": 3
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 35.62,
+  "end": 36.46,
+  "text": "of men with",
+  "woerter": [
+   {
+    "t": "of",
+    "start": 35.62,
+    "end": 35.88,
+    "seg": 3
+   },
+   {
+    "t": "men",
+    "start": 35.88,
+    "end": 36.14,
+    "seg": 3
+   },
+   {
+    "t": "with",
+    "start": 36.14,
+    "end": 36.46,
+    "seg": 3
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 36.46,
+  "end": 37.3,
+  "text": "six plus",
+  "woerter": [
+   {
+    "t": "six",
+    "start": 36.46,
+    "end": 36.76,
+    "seg": 3
+   },
+   {
+    "t": "plus",
+    "start": 36.76,
+    "end": 37.3,
+    "seg": 3
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 37.3,
+  "end": 38.0,
+  "text": "close friends",
+  "woerter": [
+   {
+    "t": "close",
+    "start": 37.3,
+    "end": 37.52,
+    "seg": 3
+   },
+   {
+    "t": "friends",
+    "start": 37.52,
+    "end": 38.0,
+    "seg": 3
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 38.0,
+  "end": 39.74,
+  "text": "nowadays it's",
+  "woerter": [
+   {
+    "t": "nowadays",
+    "start": 38.0,
+    "end": 39.04,
+    "seg": 4
+   },
+   {
+    "t": "it's",
+    "start": 39.04,
+    "end": 39.74,
+    "seg": 4
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 39.74,
+  "end": 40.34,
+  "text": "half of it.",
+  "woerter": [
+   {
+    "t": "half",
+    "start": 39.74,
+    "end": 39.8,
+    "seg": 4
+   },
+   {
+    "t": "of",
+    "start": 39.8,
+    "end": 39.94,
+    "seg": 4
+   },
+   {
+    "t": "it.",
+    "start": 39.94,
+    "end": 40.34,
+    "seg": 4
+   }
+  ],
+  "grund": "satz"
+ },
+ {
+  "start": 41.16,
+  "end": 42.76,
+  "text": "Men in",
+  "woerter": [
+   {
+    "t": "Men",
+    "start": 41.16,
+    "end": 41.58,
+    "seg": 4
+   },
+   {
+    "t": "in",
+    "start": 41.58,
+    "end": 42.76,
+    "seg": 4
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 42.76,
+  "end": 43.96,
+  "text": "1990 men with",
+  "woerter": [
+   {
+    "t": "1990",
+    "start": 42.76,
+    "end": 43.3,
+    "seg": 4
+   },
+   {
+    "t": "men",
+    "start": 43.3,
+    "end": 43.7,
+    "seg": 4
+   },
+   {
+    "t": "with",
+    "start": 43.7,
+    "end": 43.96,
+    "seg": 4
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 43.96,
+  "end": 44.82,
+  "text": "zero close",
+  "woerter": [
+   {
+    "t": "zero",
+    "start": 43.96,
+    "end": 44.54,
+    "seg": 4
+   },
+   {
+    "t": "close",
+    "start": 44.54,
+    "end": 44.82,
+    "seg": 4
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 44.82,
+  "end": 45.36,
+  "text": "friends",
+  "woerter": [
+   {
+    "t": "friends",
+    "start": 44.82,
+    "end": 45.36,
+    "seg": 4
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 45.36,
+  "end": 46.16,
+  "text": "was at",
+  "woerter": [
+   {
+    "t": "was",
+    "start": 45.36,
+    "end": 45.76,
+    "seg": 4
+   },
+   {
+    "t": "at",
+    "start": 45.76,
+    "end": 46.16,
+    "seg": 4
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 46.16,
+  "end": 46.94,
+  "text": "3%",
+  "woerter": [
+   {
+    "t": "3%",
+    "start": 46.16,
+    "end": 46.94,
+    "seg": 4
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 47.5,
+  "end": 48.6,
+  "text": "nowadays it's",
+  "woerter": [
+   {
+    "t": "nowadays",
+    "start": 47.5,
+    "end": 48.1,
+    "seg": 5
+   },
+   {
+    "t": "it's",
+    "start": 48.1,
+    "end": 48.6,
+    "seg": 5
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 48.6,
+  "end": 49.62,
+  "text": "five times more.",
+  "woerter": [
+   {
+    "t": "five",
+    "start": 48.6,
+    "end": 48.82,
+    "seg": 5
+   },
+   {
+    "t": "times",
+    "start": 48.82,
+    "end": 49.06,
+    "seg": 5
+   },
+   {
+    "t": "more.",
+    "start": 49.06,
+    "end": 49.62,
+    "seg": 5
+   }
+  ],
+  "grund": "satz"
+ },
+ {
+  "start": 50.34,
+  "end": 53.02,
+  "text": "We got the",
+  "woerter": [
+   {
+    "t": "We",
+    "start": 50.34,
+    "end": 51.22,
+    "seg": 5
+   },
+   {
+    "t": "got",
+    "start": 51.22,
+    "end": 51.88,
+    "seg": 5
+   },
+   {
+    "t": "the",
+    "start": 51.88,
+    "end": 53.02,
+    "seg": 5
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 53.02,
+  "end": 53.64,
+  "text": "fatherless",
+  "woerter": [
+   {
+    "t": "fatherless",
+    "start": 53.02,
+    "end": 53.64,
+    "seg": 5
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 53.64,
+  "end": 56.08,
+  "text": "epidemic single",
+  "woerter": [
+   {
+    "t": "epidemic",
+    "start": 53.64,
+    "end": 54.5,
+    "seg": 5
+   },
+   {
+    "t": "single",
+    "start": 54.5,
+    "end": 56.08,
+    "seg": 5
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 56.08,
+  "end": 56.92,
+  "text": "parent",
+  "woerter": [
+   {
+    "t": "parent",
+    "start": 56.08,
+    "end": 56.92,
+    "seg": 5
+   }
+  ],
+  "grund": "abschnitt"
+ },
+ {
+  "start": 56.92,
+  "end": 57.74,
+  "text": "slash father",
+  "woerter": [
+   {
+    "t": "slash",
+    "start": 56.92,
+    "end": 57.4,
+    "seg": 6
+   },
+   {
+    "t": "father",
+    "start": 57.4,
+    "end": 57.74,
+    "seg": 6
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 57.74,
+  "end": 58.6,
+  "text": "absent homes",
+  "woerter": [
+   {
+    "t": "absent",
+    "start": 57.74,
+    "end": 58.14,
+    "seg": 6
+   },
+   {
+    "t": "homes",
+    "start": 58.14,
+    "end": 58.6,
+    "seg": 6
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 58.6,
+  "end": 59.52,
+  "text": "have doubled",
+  "woerter": [
+   {
+    "t": "have",
+    "start": 58.6,
+    "end": 59.2,
+    "seg": 6
+   },
+   {
+    "t": "doubled",
+    "start": 59.2,
+    "end": 59.52,
+    "seg": 6
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 59.52,
+  "end": 62.22,
+  "text": "since 1970 and",
+  "woerter": [
+   {
+    "t": "since",
+    "start": 59.52,
+    "end": 59.9,
+    "seg": 6
+   },
+   {
+    "t": "1970",
+    "start": 59.9,
+    "end": 60.82,
+    "seg": 6
+   },
+   {
+    "t": "and",
+    "start": 60.82,
+    "end": 62.22,
+    "seg": 6
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 62.22,
+  "end": 63.26,
+  "text": "today it's one",
+  "woerter": [
+   {
+    "t": "today",
+    "start": 62.22,
+    "end": 62.76,
+    "seg": 6
+   },
+   {
+    "t": "it's",
+    "start": 62.76,
+    "end": 63.14,
+    "seg": 6
+   },
+   {
+    "t": "one",
+    "start": 63.14,
+    "end": 63.26,
+    "seg": 6
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 63.26,
+  "end": 63.66,
+  "text": "in four",
+  "woerter": [
+   {
+    "t": "in",
+    "start": 63.26,
+    "end": 63.48,
+    "seg": 6
+   },
+   {
+    "t": "four",
+    "start": 63.48,
+    "end": 63.66,
+    "seg": 6
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 63.66,
+  "end": 64.22,
+  "text": "kids growing",
+  "woerter": [
+   {
+    "t": "kids",
+    "start": 63.66,
+    "end": 63.96,
+    "seg": 6
+   },
+   {
+    "t": "growing",
+    "start": 63.96,
+    "end": 64.22,
+    "seg": 6
+   }
+  ],
+  "grund": "abschnitt"
+ },
+ {
+  "start": 64.22,
+  "end": 64.86,
+  "text": "up without",
+  "woerter": [
+   {
+    "t": "up",
+    "start": 64.22,
+    "end": 64.48,
+    "seg": 7
+   },
+   {
+    "t": "without",
+    "start": 64.48,
+    "end": 64.86,
+    "seg": 7
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 64.86,
+  "end": 65.68,
+  "text": "no father",
+  "woerter": [
+   {
+    "t": "no",
+    "start": 64.86,
+    "end": 65.18,
+    "seg": 7
+   },
+   {
+    "t": "father",
+    "start": 65.18,
+    "end": 65.68,
+    "seg": 7
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 65.68,
+  "end": 66.58,
+  "text": "at home.",
+  "woerter": [
+   {
+    "t": "at",
+    "start": 65.68,
+    "end": 66.26,
+    "seg": 7
+   },
+   {
+    "t": "home.",
+    "start": 66.26,
+    "end": 66.58,
+    "seg": 7
+   }
+  ],
+  "grund": "satz"
+ },
+ {
+  "start": 68.72,
+  "end": 69.28,
+  "text": "Hey you're",
+  "woerter": [
+   {
+    "t": "Hey",
+    "start": 68.72,
+    "end": 69.04,
+    "seg": 7
+   },
+   {
+    "t": "you're",
+    "start": 69.04,
+    "end": 69.28,
+    "seg": 7
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 69.28,
+  "end": 70.28,
+  "text": "making the case",
+  "woerter": [
+   {
+    "t": "making",
+    "start": 69.28,
+    "end": 69.72,
+    "seg": 7
+   },
+   {
+    "t": "the",
+    "start": 69.72,
+    "end": 69.98,
+    "seg": 7
+   },
+   {
+    "t": "case",
+    "start": 69.98,
+    "end": 70.28,
+    "seg": 7
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 70.28,
+  "end": 71.12,
+  "text": "for monogamy.",
+  "woerter": [
+   {
+    "t": "for",
+    "start": 70.28,
+    "end": 70.48,
+    "seg": 7
+   },
+   {
+    "t": "monogamy.",
+    "start": 70.48,
+    "end": 71.12,
+    "seg": 7
+   }
+  ],
+  "grund": "satz"
+ },
+ {
+  "start": 72.2,
+  "end": 73.0,
+  "text": "If we look",
+  "woerter": [
+   {
+    "t": "If",
+    "start": 72.2,
+    "end": 72.36,
+    "seg": 7
+   },
+   {
+    "t": "we",
+    "start": 72.36,
+    "end": 72.56,
+    "seg": 7
+   },
+   {
+    "t": "look",
+    "start": 72.56,
+    "end": 73.0,
+    "seg": 7
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 73.0,
+  "end": 76.02,
+  "text": "at the numbers",
+  "woerter": [
+   {
+    "t": "at",
+    "start": 73.0,
+    "end": 73.6,
+    "seg": 8
+   },
+   {
+    "t": "the",
+    "start": 73.6,
+    "end": 74.76,
+    "seg": 8
+   },
+   {
+    "t": "numbers",
+    "start": 74.76,
+    "end": 76.02,
+    "seg": 8
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 76.02,
+  "end": 77.96,
+  "text": "in schools 1970",
+  "woerter": [
+   {
+    "t": "in",
+    "start": 76.02,
+    "end": 76.34,
+    "seg": 8
+   },
+   {
+    "t": "schools",
+    "start": 76.34,
+    "end": 76.76,
+    "seg": 8
+   },
+   {
+    "t": "1970",
+    "start": 76.76,
+    "end": 77.96,
+    "seg": 8
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 77.96,
+  "end": 78.78,
+  "text": "men were the",
+  "woerter": [
+   {
+    "t": "men",
+    "start": 77.96,
+    "end": 78.48,
+    "seg": 8
+   },
+   {
+    "t": "were",
+    "start": 78.48,
+    "end": 78.68,
+    "seg": 8
+   },
+   {
+    "t": "the",
+    "start": 78.68,
+    "end": 78.78,
+    "seg": 8
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 78.78,
+  "end": 79.72,
+  "text": "majority on",
+  "woerter": [
+   {
+    "t": "majority",
+    "start": 78.78,
+    "end": 79.34,
+    "seg": 8
+   },
+   {
+    "t": "on",
+    "start": 79.34,
+    "end": 79.72,
+    "seg": 8
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 79.72,
+  "end": 80.78,
+  "text": "campus today",
+  "woerter": [
+   {
+    "t": "campus",
+    "start": 79.72,
+    "end": 80.22,
+    "seg": 8
+   },
+   {
+    "t": "today",
+    "start": 80.22,
+    "end": 80.78,
+    "seg": 8
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 80.78,
+  "end": 81.8,
+  "text": "it's they're",
+  "woerter": [
+   {
+    "t": "it's",
+    "start": 80.78,
+    "end": 81.64,
+    "seg": 8
+   },
+   {
+    "t": "they're",
+    "start": 81.64,
+    "end": 81.8,
+    "seg": 8
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 81.8,
+  "end": 82.38,
+  "text": "only they're",
+  "woerter": [
+   {
+    "t": "only",
+    "start": 81.8,
+    "end": 82.04,
+    "seg": 8
+   },
+   {
+    "t": "they're",
+    "start": 82.04,
+    "end": 82.38,
+    "seg": 8
+   }
+  ],
+  "grund": "abschnitt"
+ },
+ {
+  "start": 82.38,
+  "end": 83.76,
+  "text": "only at 43%",
+  "woerter": [
+   {
+    "t": "only",
+    "start": 82.38,
+    "end": 82.58,
+    "seg": 9
+   },
+   {
+    "t": "at",
+    "start": 82.58,
+    "end": 82.86,
+    "seg": 9
+   },
+   {
+    "t": "43%",
+    "start": 82.86,
+    "end": 84.56,
+    "seg": 9
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 83.76,
+  "end": 86.3,
+  "text": "and",
+  "woerter": [
+   {
+    "t": "and",
+    "start": 84.56,
+    "end": 86.3,
+    "seg": 9
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 86.3,
+  "end": 87.4,
+  "text": "that's a positive",
+  "woerter": [
+   {
+    "t": "that's",
+    "start": 86.3,
+    "end": 86.86,
+    "seg": 9
+   },
+   {
+    "t": "a",
+    "start": 86.86,
+    "end": 87.04,
+    "seg": 9
+   },
+   {
+    "t": "positive",
+    "start": 87.04,
+    "end": 87.4,
+    "seg": 9
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 87.4,
+  "end": 88.02,
+  "text": "development",
+  "woerter": [
+   {
+    "t": "development",
+    "start": 87.4,
+    "end": 88.02,
+    "seg": 9
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 88.02,
+  "end": 88.66,
+  "text": "schools are",
+  "woerter": [
+   {
+    "t": "schools",
+    "start": 88.02,
+    "end": 88.36,
+    "seg": 9
+   },
+   {
+    "t": "are",
+    "start": 88.36,
+    "end": 88.66,
+    "seg": 9
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 88.66,
+  "end": 89.46,
+  "text": "bullshit and",
+  "woerter": [
+   {
+    "t": "bullshit",
+    "start": 88.66,
+    "end": 89.14,
+    "seg": 9
+   },
+   {
+    "t": "and",
+    "start": 89.14,
+    "end": 89.46,
+    "seg": 9
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 89.46,
+  "end": 89.76,
+  "text": "men are",
+  "woerter": [
+   {
+    "t": "men",
+    "start": 89.46,
+    "end": 89.56,
+    "seg": 9
+   },
+   {
+    "t": "are",
+    "start": 89.56,
+    "end": 89.76,
+    "seg": 9
+   }
+  ],
+  "grund": "abschnitt"
+ },
+ {
+  "start": 89.76,
+  "end": 90.32,
+  "text": "smart enough to",
+  "woerter": [
+   {
+    "t": "smart",
+    "start": 89.76,
+    "end": 89.94,
+    "seg": 10
+   },
+   {
+    "t": "enough",
+    "start": 89.94,
+    "end": 90.08,
+    "seg": 10
+   },
+   {
+    "t": "to",
+    "start": 90.08,
+    "end": 90.32,
+    "seg": 10
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 90.32,
+  "end": 91.12,
+  "text": "stay away.",
+  "woerter": [
+   {
+    "t": "stay",
+    "start": 90.32,
+    "end": 90.5,
+    "seg": 10
+   },
+   {
+    "t": "away.",
+    "start": 90.5,
+    "end": 91.12,
+    "seg": 10
+   }
+  ],
+  "grund": "satz"
+ },
+ {
+  "start": 91.12,
+  "end": 92.54,
+  "text": "Okay let's pull",
+  "woerter": [
+   {
+    "t": "Okay",
+    "start": 91.12,
+    "end": 91.66,
+    "seg": 10
+   },
+   {
+    "t": "let's",
+    "start": 91.66,
+    "end": 92.36,
+    "seg": 10
+   },
+   {
+    "t": "pull",
+    "start": 92.36,
+    "end": 92.54,
+    "seg": 10
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 92.54,
+  "end": 93.2,
+  "text": "up the prison",
+  "woerter": [
+   {
+    "t": "up",
+    "start": 92.54,
+    "end": 92.72,
+    "seg": 10
+   },
+   {
+    "t": "the",
+    "start": 92.72,
+    "end": 92.98,
+    "seg": 10
+   },
+   {
+    "t": "prison",
+    "start": 92.98,
+    "end": 93.2,
+    "seg": 10
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 93.2,
+  "end": 95.94,
+  "text": "numbers it's",
+  "woerter": [
+   {
+    "t": "numbers",
+    "start": 93.2,
+    "end": 93.72,
+    "seg": 10
+   },
+   {
+    "t": "it's",
+    "start": 93.72,
+    "end": 95.94,
+    "seg": 10
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 95.94,
+  "end": 97.88,
+  "text": "93%",
+  "woerter": [
+   {
+    "t": "93%",
+    "start": 95.94,
+    "end": 97.88,
+    "seg": 10
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 97.88,
+  "end": 98.96,
+  "text": "of male inmates",
+  "woerter": [
+   {
+    "t": "of",
+    "start": 97.88,
+    "end": 98.2,
+    "seg": 10
+   },
+   {
+    "t": "male",
+    "start": 98.2,
+    "end": 98.46,
+    "seg": 10
+   },
+   {
+    "t": "inmates",
+    "start": 98.46,
+    "end": 98.96,
+    "seg": 10
+   }
+  ],
+  "grund": "abschnitt"
+ },
+ {
+  "start": 98.96,
+  "end": 103.14,
+  "text": "and 71%",
+  "woerter": [
+   {
+    "t": "and",
+    "start": 98.96,
+    "end": 100.42,
+    "seg": 11
+   },
+   {
+    "t": "71%",
+    "start": 100.42,
+    "end": 103.14,
+    "seg": 11
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 103.14,
+  "end": 104.58,
+  "text": "of men",
+  "woerter": [
+   {
+    "t": "of",
+    "start": 103.14,
+    "end": 103.54,
+    "seg": 11
+   },
+   {
+    "t": "men",
+    "start": 103.54,
+    "end": 104.58,
+    "seg": 11
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 104.58,
+  "end": 105.44,
+  "text": "in there",
+  "woerter": [
+   {
+    "t": "in",
+    "start": 104.58,
+    "end": 105.0,
+    "seg": 11
+   },
+   {
+    "t": "there",
+    "start": 105.0,
+    "end": 105.44,
+    "seg": 11
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 105.44,
+  "end": 106.96,
+  "text": "die of",
+  "woerter": [
+   {
+    "t": "die",
+    "start": 105.44,
+    "end": 106.0,
+    "seg": 11
+   },
+   {
+    "t": "of",
+    "start": 106.0,
+    "end": 106.96,
+    "seg": 11
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 106.96,
+  "end": 107.48,
+  "text": "an opioid",
+  "woerter": [
+   {
+    "t": "an",
+    "start": 106.96,
+    "end": 107.12,
+    "seg": 11
+   },
+   {
+    "t": "opioid",
+    "start": 107.12,
+    "end": 107.48,
+    "seg": 11
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 107.48,
+  "end": 108.08,
+  "text": "overdose.",
+  "woerter": [
+   {
+    "t": "overdose.",
+    "start": 107.48,
+    "end": 107.88,
+    "seg": 11
+   }
+  ],
+  "grund": "satz"
+ },
+ {
+  "start": 108.76,
+  "end": 110.24,
+  "text": "How the fuck",
+  "woerter": [
+   {
+    "t": "How",
+    "start": 108.76,
+    "end": 109.3,
+    "seg": 11
+   },
+   {
+    "t": "the",
+    "start": 109.3,
+    "end": 109.84,
+    "seg": 11
+   },
+   {
+    "t": "fuck",
+    "start": 109.84,
+    "end": 110.24,
+    "seg": 11
+   }
+  ],
+  "grund": "stille"
+ },
+ {
+  "start": 110.24,
+  "end": 110.64,
+  "text": "did we",
+  "woerter": [
+   {
+    "t": "did",
+    "start": 110.24,
+    "end": 110.48,
+    "seg": 11
+   },
+   {
+    "t": "we",
+    "start": 110.48,
+    "end": 110.64,
+    "seg": 11
+   }
+  ],
+  "grund": "voll"
+ },
+ {
+  "start": 110.64,
+  "end": 111.24,
+  "text": "get here?",
+  "woerter": [
+   {
+    "t": "get",
+    "start": 110.64,
+    "end": 110.78,
+    "seg": 11
+   },
+   {
+    "t": "here?",
+    "start": 110.78,
+    "end": 110.96,
+    "seg": 11
+   }
+  ],
+  "grund": "satz"
+ }
+]

@@ -1,0 +1,166 @@
+{
+ "quelle": "/tmp/claude-0/-home-user-VA/65c8907a-4673-5364-9c95-524390774a4e/scratchpad/zahlen/clip.mp4",
+ "groesse": [
+  1920,
+  1080
+ ],
+ "bezugsbewegung": 3.324,
+ "einstellungen": [
+  {
+   "layout": "einzel",
+   "kasten": "608:0:608:1080",
+   "lippe": 1229,
+   "start": 0.0,
+   "ende": 21.4,
+   "tot": false,
+   "bewegung_x": 0.481,
+   "mitte": 0.64,
+   "masse": 2.68
+  },
+  {
+   "layout": "einzel",
+   "kasten": "100:0:495:880",
+   "lippe": 1229,
+   "start": 21.4,
+   "ende": 28.4,
+   "tot": false,
+   "bewegung_x": 0.812,
+   "mitte": 0.18,
+   "masse": 4.02,
+   "hinweis": "Totale - Kasten auf IHN (er liest ab, Sutcliffe steht hinten und trinkt) und nur 880 hoch, damit das eingebrannte YNB-Logo bei y 944-1072 draussen bleibt"
+  },
+  {
+   "layout": "einzel",
+   "kasten": "608:0:608:1080",
+   "lippe": 1229,
+   "start": 28.4,
+   "ende": 40.4,
+   "tot": false,
+   "bewegung_x": 0.469,
+   "mitte": 0.64,
+   "masse": 2.63
+  },
+  {
+   "layout": "einzel",
+   "kasten": "608:0:608:1080",
+   "lippe": 1229,
+   "start": 40.4,
+   "ende": 41.9,
+   "tot": false,
+   "bewegung_x": 0.4,
+   "mitte": 0.75,
+   "masse": 6.27
+  },
+  {
+   "layout": "einzel",
+   "kasten": "608:0:608:1080",
+   "lippe": 1229,
+   "start": 41.9,
+   "ende": 66.4,
+   "tot": false,
+   "bewegung_x": 0.475,
+   "mitte": 0.66,
+   "masse": 2.92
+  },
+  {
+   "layout": "einzel",
+   "kasten": "608:0:608:1080",
+   "lippe": 1229,
+   "start": 66.4,
+   "ende": 71.9,
+   "tot": false,
+   "bewegung_x": 0.463,
+   "mitte": 0.76,
+   "masse": 3.32
+  },
+  {
+   "layout": "einzel",
+   "kasten": "608:0:608:1080",
+   "lippe": 1229,
+   "start": 71.9,
+   "ende": 73.4,
+   "tot": false,
+   "bewegung_x": 0.456,
+   "mitte": 0.68,
+   "masse": 3.46
+  },
+  {
+   "layout": "einzel",
+   "kasten": "608:0:608:1080",
+   "lippe": 1229,
+   "start": 73.4,
+   "ende": 75.4,
+   "tot": false,
+   "bewegung_x": 0.475,
+   "mitte": 0.68,
+   "masse": 8.24
+  },
+  {
+   "layout": "einzel",
+   "kasten": "608:0:608:1080",
+   "lippe": 1229,
+   "start": 75.4,
+   "ende": 85.9,
+   "tot": false,
+   "bewegung_x": 0.475,
+   "mitte": 0.64,
+   "masse": 2.82
+  },
+  {
+   "layout": "einzel",
+   "kasten": "608:0:608:1080",
+   "lippe": 1229,
+   "start": 85.9,
+   "ende": 91.4,
+   "tot": false,
+   "bewegung_x": 0.487,
+   "mitte": 0.81,
+   "masse": 4.15
+  },
+  {
+   "layout": "einzel",
+   "kasten": "608:0:608:1080",
+   "lippe": 1229,
+   "start": 91.4,
+   "ende": 107.9,
+   "tot": false,
+   "bewegung_x": 0.475,
+   "mitte": 0.7,
+   "masse": 3.07
+  },
+  {
+   "layout": "einzel",
+   "kasten": "608:0:608:1080",
+   "lippe": 1229,
+   "start": 107.9,
+   "ende": 109.4,
+   "tot": false,
+   "bewegung_x": 0.506,
+   "mitte": 0.83,
+   "masse": 5.88
+  },
+  {
+   "layout": "einzel",
+   "kasten": "608:0:608:1080",
+   "lippe": 1229,
+   "start": 109.4,
+   "ende": 110.9,
+   "tot": false,
+   "bewegung_x": 0.475,
+   "mitte": 0.63,
+   "masse": 2.43
+  },
+  {
+   "layout": "einzel",
+   "kasten": "608:0:608:1080",
+   "lippe": 1229,
+   "start": 110.9,
+   "ende": 111.87,
+   "tot": false,
+   "bewegung_x": 0.481,
+   "mitte": 0.71,
+   "masse": 2.5
+  }
+ ],
+ "hinweis": "Ein Kasten je Kamera: beide Nahaufnahmen auf 608, nachgeprueft an den Extremwerten des Planers (464 und 668) - Gesicht sitzt bei allen 13 mittig. Eine Lippenhoehe 1229 fuer den ganzen Short."
+}
