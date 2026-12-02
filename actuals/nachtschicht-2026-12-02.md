@@ -1,0 +1,16 @@
+# Nachtschicht — Nacht zum 03.12.2026
+
+**Kein Agent hat einen offenen Nachtlauf.** `list_triggers`: jede aktive
+geplante Aufgabe feuert in Alfreds eigene Session (Sweep 15:54, Aufsicht,
+Job-Alert dienstags, Wochenabgleich montags) oder ist eine seiner eigenen
+gerätegebundenen Routinen (Substack-Notes montags, E-Mail-Digest freitags).
+Stillstand ohne offenen Auftrag ist kein Befund — kein Anstupsen.
+
+Protokolliert wird trotzdem, was aus den beiden Kanal-Erinnerungen von heute
+Nachmittag geworden ist.
+
+- **21:40** · Content — Shorts II · idle, Auftrag erledigt · neue Commits: **2** (03c2de9 Kanaleintrag, 764ea91 „49" und „God" im alten Vollbild-Format, `vollbild-strecke.py` neu) · Maßnahme: **keine** — Erinnerung um 16:03 zugestellt und umgesetzt, der Eintrag steht im Kanal.
+- **21:40** · Content — Cinematic · idle/completed, letzte Wende 16:46 · Kontext 323k/1000k · neue Commits: **keine** seit 01.12. 18:34 · Maßnahme: **keine** — Erinnerung um 16:04 zugestellt (`trig_01QiEaK3LLskhAEfSQc2NKo3`, Lauf erfolgreich), danach hat er gearbeitet (drei Fassungen mit Musikbett: Mom's Got Work ab 20 s / −16,5 dB, He's Alive ab 44 s / −15,4 dB, Gajumaru ab 20 s / −17,6 dB), **aber den Kanaleintrag nicht geschrieben.** Nicht zweimal in derselben Nacht aus demselben Grund. Beim Einsammeln um 06:40 nachsehen; fehlt er dann noch, gehört er in den Morgenbericht.
+- **21:40** · die übrigen sieben · kein offener Auftrag · Maßnahme: keine.
+
+Nichts im Chat — er schläft, und nichts ist blockiert, was nur er lösen kann.
