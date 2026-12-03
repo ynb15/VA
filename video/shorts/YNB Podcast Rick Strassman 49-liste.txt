@@ -1,75 +1,67 @@
 YNB Podcast Rick Strassman 49.mp4
-Fassung 3 — 3.12.2026
+Fassung 4 — 3.12.2026
 
-1080x1920, 42,70 s (38,33 s Schnitt + Outro), -14,9 LUFS
+1080x1920, 58,80 s (54,50 s Schnitt + Outro), -14,9 LUFS
 Vollbild, randlos, VERSALIEN, gelbes Aktivwort, Schrift am Kinn (792),
-Look warm, Tempo 1,2. Eine einzige Einstellung, Beschnitt 608x1080 bei x=704.
+Look warm, Tempo 1,2.
+EINE einzige Einstellung ueber den ganzen Short, Beschnitt 608x1080 bei
+x=701 (Gesicht ueber alle Stuecke bei x 999-1021). Weder Schrift noch
+Bild koennen an irgendeiner Stelle springen.
 
 
-WAS IN FASSUNG 2 KAPUTT WAR — er hat es gehoert
+SEINE ZWEI AENDERUNGEN
 
-  Mein Schnitt endete Stueck 2 bei 3839,50 und begann Stueck 3 bei 3844,95.
-  Dazwischen lagen diese Woerter:
+  1. "know, so 49, yeah" am Anfang von Stueck 2 ist raus. Es beginnt jetzt
+     auf "when" (3832,30 statt 3831,05), gemessener Wortanfang.
+     Erste Einblendung dort: "WHEN I WAS | TAKING MY | EMBRYOLOGY".
 
-      you know that uh you know 49 you know DAYS OF
-
-  Ich hatte die Stelle fuer eine Denkpause gehalten. Sie ist keine: dort
-  stehen "days of". Der Short sagte dadurch
-
-      "...I also learned that, you know, 49 — fetal life is when the first
-       appearance of pineal tissue..."
-
-  statt "49 DAYS OF fetal life". Die Kernaussage des ganzen Shorts war
-  zerschnitten. Jetzt: Stueck 2 endet 3839,08 (direkt nach "49"), Stueck 3
-  beginnt 3844,20 (direkt auf "days"). Raus ist nur noch Ricks Wiederholung
-  "uh you know that uh you know 49 you know".
-
-  ZWEITER FEHLER an derselben Stelle: mit "days of" zurueck im Ton hoerte
-  large-v3 "40 days of fetal life" — ausgerechnet die Zahl, um die es geht.
-  Korrekturliste: "40 days -> 49 days". Alle fuenf Zahlen in der SRT sind
-  jetzt 49.
-
-  DRITTER, kleiner: Stueck 5 begann auf "know" statt auf "49". Jetzt
-  3915,66 statt 3915,60.
+  2. Stueck 3 laeuft 20,7 s laenger, bis "sexuality" (3881,15 statt
+     3860,50). Damit ist Ricks eigene Deutung drin:
+     "...so when I read about that I thought, well, maybe the soul comes
+      into the fetus - 49 days - the conflict, or the tension, or the
+      synergy between spirituality and sexuality."
+     Letzte Einblendung dort: "SPIRITUALITY AND | SEXUALITY".
 
 
-DER SCHNITT — 5 Stuecke, 1380 Bilder = 46,000 s -> 38,33 s
+DER SCHNITT — 5 Stuecke, 1962 Bilder = 65,400 s -> 54,50 s
 
    3675,20  3685,80  10,60  "49 days is when the Tibetans think the soul of
-                             the departed enters a new body - you know, 49 days"
-   3831,05  3839,08   8,03  "so 49 - when I was taking my embryology class in
-                             medical school, I also learned that 49"
-   3844,20  3860,50  16,30  "days of fetal life is when the first appearance of
+                             the departed enters a new body - 49 days"
+   3832,30  3839,08   6,78  "when I was taking my embryology class in medical
+                             school, I also learned that 49"
+   3844,20  3881,15  36,95  "days of fetal life is when the first appearance of
                              pineal tissue makes its appearance - and the
                              differentiation of the gonads into female and male
-                             occurs"
+                             occurs - so when I read about that I thought maybe
+                             the soul comes into the fetus, 49 days - the
+                             conflict or the tension or the synergy between
+                             spirituality and sexuality"
    3907,20  3913,20   6,00  "Later on I learned that between the time of the
                              Exodus from Egypt, the Hebrews leaving Egypt"
    3915,66  3920,72   5,06  "49 days elapsed between the Exodus and the
                              Revelation on Mount Sinai"
 
-
-WAS ER NOCH ENTSCHEIDEN MUSS: RICKS EIGENER VORBEHALT IST DRAUSSEN
-
-  Zwischen 3864,88 und 3901,12 sagt Rick:
-
-    "...maybe the soul comes into the fetus, 49 days, the conflict or the
-     tension or the synergy between spirituality and sexuality... and when
-     you think about the specifics, 49 days from the death of one person to
-     the birth of another, it really DOESN'T HAVE ANYTHING TO DO with 49
-     days in the fetus. It's just a COINCIDENCE, you know, but..."
-
-  Das sind 36 s, und sie sind weggeschnitten. Der Short stellt die drei
-  49er damit nebeneinander, als bedeuteten sie etwas — waehrend Rick selbst
-  sagt, es sei ein Zufall. Der Titel aus seinem Dokument lautet "The Crazy
-  Meaning Behind Number 49", also ist der Zufall vielleicht genau der Punkt.
-  Aber das ist eine inhaltliche Entscheidung, keine handwerkliche, und
-  deshalb steht sie hier und nicht nur in meinem Kopf.
-
-  Wenn der Vorbehalt rein soll: der kuerzeste brauchbare Ausschnitt waere
-  3895,84-3901,00 ("it really doesn't have anything to do with 49 days in
-  the fetus, it's just a coincidence"), rund 4,3 s im Short.
+  Alle fuenf Zahlen in der SRT sind 49 (geprueft).
 
 
-Das vollstaendige Skript beider Szenen mit Markierung, was drin ist und was
-nicht: video/rick-skript-49-und-glaube.txt
+WAS WEITERHIN DRAUSSEN IST
+
+  3685,80-3832,30  146 s  die Fentanyl-/Albuquerque-Abschweifung, aus der
+                          Rick selbst mit "but going back to the notorious
+                          number 49" zurueckkommt
+  3839,08-3844,20    5 s  Ricks Wiederholung "uh you know that uh you know
+                          49 you know" - DAVOR lag hier faelschlich auch
+                          "days of", siehe Fassung 3
+  3881,15-3907,20   26 s  "It was a bit inchoate" und sein Vorbehalt
+                          ("it really doesn't have anything to do with 49
+                          days in the fetus, it's just a coincidence").
+                          Nach seiner Durchsicht bewusst draussen - seine
+                          Aenderungsliste endet auf "sexuality".
+  3920,72 ff              "you know 49 you know 49 days so you know 49 is
+                          a big..." und der Uebergang zum naechsten Thema
+
+  Von 271,8 s Szene sind 65,4 s im Short (24 %).
+
+
+Vollstaendiges Skript beider Szenen mit Markierung:
+video/rick-skript-49-und-glaube.txt
