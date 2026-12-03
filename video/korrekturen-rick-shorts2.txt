@@ -87,3 +87,8 @@ my advice well -> my advice.
 # auf. Gemessen: der Fehler sitzt genau an der Schnittkante zwischen
 # "...learned that, you know, 49" und "days of fetal life".
 40 days -> 49 days
+
+# 03.12.: Whisper verdoppelt "sexuality" an der Naht 3881,70 (zwei Einblendungen,
+# 45,98 und 46,42 im fertigen Short). Im Master sagt er es EINMAL, 3880,26-3881,68 -
+# nachgemessen an Master und Montage. Greift ueber die Einblendungsgrenze, darum hier.
+sexuality sexuality -> sexuality

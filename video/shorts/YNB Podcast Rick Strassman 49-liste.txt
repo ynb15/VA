@@ -1,67 +1,61 @@
-YNB Podcast Rick Strassman 49.mp4
-Fassung 4 — 3.12.2026
+# Rick Strassman — „Die Zahl 49" (61,2 s · Hauptteil 57,0 s + Outro 4,2 s)
+#
+# Zeiten sind die im FERTIGEN Short — das, was Du im Player siehst.
+# Was raus soll: Zeile loeschen oder die Nummer nennen.
+#
+  1  [00:00.00–00:06.32]  49 DAYS IS YOU KNOW WHEN THE TIBETANS THINK THAT THE SOUL OF THE DEPARTED
+  2  [00:06.32–00:10.92]  ENTERS A NEW BODY YOU KNOW 49 DAYS YEAH WHEN I WAS TAKING MY
+  3  [00:10.92–00:18.13]  EMBRYOLOGY CLASS IN MEDICAL SCHOOL I ALSO LEARNED THAT 49 DAYS OF FETAL LIFE IS
+  4  [00:18.13–00:26.17]  WHEN THE FIRST APPEARANCE OF PINEAL TISSUE MAKES ITS APPEARANCE AND IT'S ALSO WHEN THE
+  5  [00:26.17–00:29.33]  DIFFERENTIATION OF THE GONADS INTO FEMALE AND MALE OCCURS
+  6  [00:30.47–00:38.08]  SO WHEN I READ ABOUT THAT I THOUGHT WELL MAYBE THE SOUL COMES INTO
+  7  [00:38.08–00:45.98]  THE FETUS 49 DAYS THE CONFLICT OR THE TENSION OR THE SYNERGY BETWEEN SPIRITUALITY AND
+  8  [00:45.98–00:50.57]  SEXUALITY YOU KNOW LATER ON I LEARNED THAT BETWEEN THE TIME OF THE EXODUS YOU
+  9  [00:50.57–00:54.75]  KNOW FROM EGYPT YOU KNOW THE HEBREWS LEAVING EGYPT 49 DAYS ELAPSED BETWEEN THE
+ 10  [00:54.75–00:56.68]  EXODUS AND THE REVELATION ON MOUNT SINAI
 
-1080x1920, 58,80 s (54,50 s Schnitt + Outro), -14,9 LUFS
-Vollbild, randlos, VERSALIEN, gelbes Aktivwort, Schrift am Kinn (792),
-Look warm, Tempo 1,2.
-EINE einzige Einstellung ueber den ganzen Short, Beschnitt 608x1080 bei
-x=701 (Gesicht ueber alle Stuecke bei x 999-1021). Weder Schrift noch
-Bild koennen an irgendeiner Stelle springen.
-
-
-SEINE ZWEI AENDERUNGEN
-
-  1. "know, so 49, yeah" am Anfang von Stueck 2 ist raus. Es beginnt jetzt
-     auf "when" (3832,30 statt 3831,05), gemessener Wortanfang.
-     Erste Einblendung dort: "WHEN I WAS | TAKING MY | EMBRYOLOGY".
-
-  2. Stueck 3 laeuft 20,7 s laenger, bis "sexuality" (3881,15 statt
-     3860,50). Damit ist Ricks eigene Deutung drin:
-     "...so when I read about that I thought, well, maybe the soul comes
-      into the fetus - 49 days - the conflict, or the tension, or the
-      synergy between spirituality and sexuality."
-     Letzte Einblendung dort: "SPIRITUALITY AND | SEXUALITY".
-
-
-DER SCHNITT — 5 Stuecke, 1962 Bilder = 65,400 s -> 54,50 s
-
-   3675,20  3685,80  10,60  "49 days is when the Tibetans think the soul of
-                             the departed enters a new body - 49 days"
-   3832,30  3839,08   6,78  "when I was taking my embryology class in medical
-                             school, I also learned that 49"
-   3844,20  3881,15  36,95  "days of fetal life is when the first appearance of
-                             pineal tissue makes its appearance - and the
-                             differentiation of the gonads into female and male
-                             occurs - so when I read about that I thought maybe
-                             the soul comes into the fetus, 49 days - the
-                             conflict or the tension or the synergy between
-                             spirituality and sexuality"
-   3907,20  3913,20   6,00  "Later on I learned that between the time of the
-                             Exodus from Egypt, the Hebrews leaving Egypt"
-   3915,66  3920,72   5,06  "49 days elapsed between the Exodus and the
-                             Revelation on Mount Sinai"
-
-  Alle fuenf Zahlen in der SRT sind 49 (geprueft).
-
-
-WAS WEITERHIN DRAUSSEN IST
-
-  3685,80-3832,30  146 s  die Fentanyl-/Albuquerque-Abschweifung, aus der
-                          Rick selbst mit "but going back to the notorious
-                          number 49" zurueckkommt
-  3839,08-3844,20    5 s  Ricks Wiederholung "uh you know that uh you know
-                          49 you know" - DAVOR lag hier faelschlich auch
-                          "days of", siehe Fassung 3
-  3881,15-3907,20   26 s  "It was a bit inchoate" und sein Vorbehalt
-                          ("it really doesn't have anything to do with 49
-                          days in the fetus, it's just a coincidence").
-                          Nach seiner Durchsicht bewusst draussen - seine
-                          Aenderungsliste endet auf "sexuality".
-  3920,72 ff              "you know 49 you know 49 days so you know 49 is
-                          a big..." und der Uebergang zum naechsten Thema
-
-  Von 271,8 s Szene sind 65,4 s im Short (24 %).
-
-
-Vollstaendiges Skript beider Szenen mit Markierung:
-video/rick-skript-49-und-glaube.txt
+# ══════════════════════════════════════════════════════════════════
+# WAS ICH HERAUSGENOMMEN HABE — vier Luecken
+# ══════════════════════════════════════════════════════════════════
+#
+# 1) 3686,40 -> 3832,26   (145,9 s)  der ganze Fentanyl-Abschnitt
+#    Nach „you know, 49 days" kommt Dein Zwischenruf zu den Sirenen draussen
+#    und daraus wird ein langes Gespraech ueber Fentanyl in Albuquerque, die
+#    DEA, Entzug. Er kommt selbst zurueck: „but going back to the notorious
+#    number 49 — oh yeah yeah, um, yeah, you know, so 49". Dieses Zurueck-
+#    kommen ist auch draussen, weil Du dann den Umweg mithoerst.
+#
+# 2) 3839,75 -> 3844,03   (4,3 s)   „you know, that, you know, 49"
+#    Reine Wiederholung zwischen „...I also learned that 49" und
+#    „days of fetal life...". Hier hing Dein letzter Einwand: „days of"
+#    ist JETZT drin, der Satz laeuft durch.
+#
+# 3) 3881,70 -> 3907,11   (25,4 s)  sein eigener Einwand
+#    „it was a bit inchoate... it really doesn't have anything to do with
+#    49 days in the fetus, it's just a coincidence... but still, 49 seems
+#    like a very cool number."
+#    ACHTUNG, Deine Entscheidung: er relativiert hier seine eigene These.
+#    Das Short laesst ihn ueberzeugt klingen. Sag ein Wort, dann nehme ich
+#    den Satz mit „just a coincidence" wieder herein — er kostet rund 8 s.
+#
+# 4) 3913,75 -> 3915,77   (2,0 s)   „so, you know, 49, you know,"
+#    Fuellwort-Doppelung. Er sagt „49" hier zweimal; die zweite Fassung
+#    („49 days elapsed") ist drin, die erste ist raus.
+#
+# ──────────────────────────────────────────────────────────────────
+# Gemessen, nicht geschaetzt
+# ──────────────────────────────────────────────────────────────────
+# Zu Deinem Einwand „Du schneidest das ab, so wo er noch im Wort ist":
+# Alle fuenf Teil-ENDEN sind sauber — letztes Wort vollstaendig, das
+# Transkript mit und ohne 0,8 s Luft dahinter identisch. Der Fehler lag
+# bei den ANFAENGEN: vier von fuenf lagen im Wort. Verschoben um
+# +110, -40, -170, -90, +110 ms, jeder Anfang jetzt in die gemessene
+# Luecke gesetzt (jede Teilgrenze in der Montage bei -30 dB oder tiefer,
+# Sprache steigt erst danach).
+#
+# Ein Bild, eine Kamera (Rick-Nah, Ausschnitt x=701), EINE Schriftzeile
+# auf 794 px fuer das ganze Short — sie wandert nicht.
+#
+# Keine Musik. Ortscheck sauber. Ton -14 LUFS / -1,5 dBTP, feste
+# Verstaerkung (nicht dynamisch, damit der Raumton zwischen den Worten
+# nicht mitgehoben wird).

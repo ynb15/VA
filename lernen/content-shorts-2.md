@@ -6,6 +6,84 @@ Alfred sammelt 06:40 und 15:54 Kapstadt ein und verteilt über `LERNEN.md`.
 
 <!-- Neue Einträge ab hier. -->
 
+## Nicht das Ende, der Anfang — mein Pegeltest hat am falschen Ende gemessen
+
+Sein Einwand: *„Sexuality, Mount Sinai und so, das schneidest du zu früh ab.
+Du schneidest das ab, so wo er noch im Wort ist."* Ich habe daraufhin alle
+zehn Teil-ENDEN auf den gemessenen Sprechschluss gesetzt. Das war die
+falsche Baustelle.
+
+Die Gegenprobe, die zählt: dieselbe Stelle zweimal transkribieren — einmal
+genau am Schnitt abgeschnitten, einmal mit 0,8 s Luft dahinter. Ist das
+letzte Wort in beiden gleich, ist es ganz. Ergebnis: **10 von 10 Enden
+sauber.** Dafür lagen **9 von 10 ANFÄNGEN** im Wort oder schnitten den
+Anlaut ab. Der schlimmste: der God-Short begann 150 ms in „What" hinein,
+nach dem Vokal, vor dem t — die erste Sekunde des Shorts.
+
+Verschiebungen: 49 um +110/−40/−170/−90/+110 ms, God um −190/+100/−50/−150/−50 ms.
+
+→ betrifft: jede Abnahme. Ein zu früher Schnitt klingt beim Hören wie ein
+abgeschnittenes Wort am Ende, ist aber meist ein zu späterer Anfang beim
+NÄCHSTEN Teil. Beide Seiten jeder Grenze prüfen, nicht nur die, auf die er
+zeigt.
+
+## Whispers Wortgrenzen am Clip-Rand sind keine Messung
+
+Zwei meiner Prüfungen haben falschen Alarm geschlagen, beide auf dieselbe
+Weise: Whisper schiebt das erste bzw. letzte Wort eines Ausschnitts auf den
+Clip-Rand und schluckt die Stille dabei. Bei 3839,75 hieß es „49 ragt 680 ms
+über den Schnitt" — die Hüllkurve zeigte: „forty-nine" endet 3839,65, Stille
+bis 3839,88, mein Schnitt lag mitten in der Lücke. Beim Anfangs-Nachtest
+stand sechsmal „FEHLT 600 ms", und 600 ms war genau die Länge des Vorlaufs,
+den ich dem Clip gegeben hatte.
+
+→ betrifft: `zeile-beruhigen.py`, jede Schnittprüfung. Wortzeiten taugen zum
+Finden einer Stelle, nicht zum Entscheiden über sie. Entschieden wird an der
+Hüllkurve (10 ms RMS), und zwar in der ZUSAMMENGESETZTEN Datei, weil nur die
+zeigt, ob die Montage den gemessenen Punkt auch trifft.
+
+## loudnorm dynamisch hebt den Raumton mit — und 96 kHz statt 48
+
+Mein Pegeldurchgang war `loudnorm=I=-14:TP=-1.5:LRA=11` in einem Lauf, also
+dynamisch. Nachgemessen am 49er: der Anteil der 20-ms-Fenster unter −45 dB
+fiel von 13,4 % auf 0,5 %. Fester Gewinn statt gleitender: erst
+`print_format=json` messen, dann mit `linear=true` und den vier
+`measured_*`-Werten anwenden. Dazu `-ar 48000` — ohne das kam AAC mit
+96000 Hz heraus, und `abnahme.py` prüft auf genau 48000.
+
+→ betrifft: jeden Pegeldurchgang. Zwei Durchläufe, nie einer.
+
+## „Kein Musikbett" schlägt bei diesem Master immer an
+
+`abnahme.py` verlangt das leiseste Prozent bei ≤ −65 dB. Dieser Podcast-
+Master hat vor dem Pegeln einen Raumboden von rund −55 dB; nach dem
+nötigen Gewinn von +15,9 dB auf −14 LUFS liegt er bei −36 dB. Der Test
+fällt also zwangsläufig durch — auch die alte Kasten-Fassung desselben
+Materials fällt durch (−52,9 dB), und die war gar nicht gepegelt. Die
+Flachheit (0,159 / 0,103) liegt ÜBER dem sauberen Band 0,077–0,089, der
+Boden ist also breitbandiger Raumton, nicht tonal. `--musik` wurde nie
+übergeben (Vorgabe `None`).
+
+→ betrifft: `abnahme.py` (nicht mein Werkzeug — Befund, keine Änderung).
+Der Schwellwert ist an Material mit tieferem Raumboden geeicht. Für dieses
+Haus wäre die aussagekräftigere Größe der Abstand zwischen Sprechpegel und
+Boden, nicht der Boden absolut.
+
+## Whisper verdoppelt ein Wort an der Nahtstelle
+
+Im 49er standen zwei Einblendungen „SEXUALITY" hintereinander (45,98 und
+46,42). Im Master sagt er es einmal (3880,26–3881,68), in der Montage
+ebenfalls einmal — die Doppelung entsteht erst im Durchgang über die ganze
+Datei, an der Naht zu Teil 4. Behoben über die Korrekturliste
+(`sexuality sexuality -> sexuality`), die laut `korrekturen_anwenden` auf
+der flachen Wortliste VOR der Gruppierung arbeitet und darum über
+Einblendungsgrenzen greift.
+
+→ betrifft: jede Abnahme. Nach jedem Rendern die SRT auf zwei gleiche Wörter
+hintereinander absuchen — an Nahtstellen entstehen sie von selbst.
+
+
+
 ## Die zentrierte Zeile steht still — es wandern die Ränder (2.12.)
 
 Sein Einwand ging acht Fassungen lang: *„in der Totale springt die Schrift

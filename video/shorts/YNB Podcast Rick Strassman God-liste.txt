@@ -1,70 +1,63 @@
-YNB Podcast Rick Strassman God.mp4
-Fassung 3 — 2.12.2026  (Fassung 1+2 waren der Kasten)
+# Rick Strassman — „What do you believe in?" (50,1 s · Hauptteil 45,9 s + Outro 4,2 s)
+#
+# Zeiten sind die im FERTIGEN Short — das, was Du im Player siehst.
+# Was raus soll: Zeile loeschen oder die Nummer nennen.
+#
+  1  [00:00.00–00:02.38]  YEAH WHAT DO YOU BELIEVE IN AFTER ALL?
+  2  [00:03.03–00:07.63]  WELL YOU KNOW I THINK THERE IS A GOD WHO CREATED AND SUSTAINED CAUSE
+  3  [00:07.63–00:08.02]  AND EFFECT
+  4  [00:08.60–00:10.95]  I WAS STRUGGLING LIKE WHAT IS GOD?
+  5  [00:11.08–00:11.60]  WHO IS GOD?
+  6  [00:13.08–00:15.23]  IS GOD LIKE A MALE?
+  7  [00:15.38–00:16.30]  IS GOD JEALOUS?
+  8  [00:16.55–00:17.32]  IS GOD PETTY?
+  9  [00:18.37–00:20.27]  DOES GOD WANT PEOPLE TO SUFFER?
+ 10  [00:20.27–00:24.27]  YOU KNOW WHAT'S REWARD AND PUNISHMENT YOU KNOW ALL THOSE THINGS THAT ARE YOU
+ 11  [00:24.27–00:27.80]  KNOW FRONT AND CENTER IN THE TEXT YOU KNOW SO I YOU KNOW I USE
+ 12  [00:27.80–00:32.47]  MY UNDERSTANDING OF YOU KNOW KARMA YOU KNOW CAUSE AND EFFECT AS A WAY TO
+ 13  [00:32.47–00:37.68]  GET A FOOTHOLD IN AN UNDERSTANDING OF GOD SORRY KARMA IMPLIES GOOD AND EVIL RIGHT
+ 14  [00:37.68–00:41.03]  WELL IT IMPLIES CAUSE AND EFFECT YOU KNOW THINGS ARE THE WAY NOW BECAUSE
+ 15  [00:41.03–00:44.63]  OF HOW THINGS WERE BEFORE THINGS WILL BE IN THE FUTURE BECAUSE OF OF
+ 16  [00:44.63–00:45.62]  YOU KNOW HOW THINGS ARE NOW
 
-1080x1920, 48,78 s (44,39 s Schnitt + Outro), -15,37 LUFS / -1,46 dBTP
-ALTER STAND: Vollbild, randlos, VERSALIEN, gelbes Aktivwort, Look warm,
-Schrift am Kinn.
-
-
-DER SCHNITT — 5 Textstuecke, 7 Bildstuecke, 1598 Bilder = 53,267 s -> 44,39 s
-
-   von        bis        wer   Inhalt
-   6083,30    6093,10    YNB   "what do you believe in, after all?" - "Well,
-                               I think there is a God who created and
-                               sustained cause and effect"
-   6115,00    6135,10    Rick  "I was struggling: what is God? Who is God?
-                               Is God male? Is God jealous? Is God petty?
-                               Does God want people to suffer? What's reward
-                               and punishment? All those things that are
-                               front and center in the text"
-   6136,00    6148,00    Rick  "So I used my understanding of karma, cause
-                               and effect, as a way to get a foothold in an
-                               understanding of God"
-   6152,00    6153,95    YNB   "Karma implies good and evil, right?"
-   6154,85    6164,30    Rick  "It implies cause and effect. Things are the
-                               way now because of how things were before.
-                               Things will be in the future because of how
-                               things are now"
-
-  Der Einstieg ist der zweite Anlauf Deiner Frage: Du sagst "what what do
-  you believe in" - das erste "what" bei 6083,16 bleibt draussen, der
-  Einstieg sitzt auf dem zweiten bei 6083,30.
-
-
-DREI KAMERAS, EINE ZEILE
-
-    x=  60   Totale, auf Dich gezogen      Stuecke 1, 5
-    x= 769   Nahaufnahme                   Stuecke 2, 3, 4, 7
-    x=1312   Totale, auf Rick gezogen      Stueck 6
-
-  Kinnlagen 505-796 -> EINE Zeile bei 808 fuer den ganzen Short. In den
-  Nahaufnahmen sitzt sie damit am Kinn, in den Totalen rund 300 px
-  darunter. Das ist der Preis dafuer, dass sie sich nirgends bewegt.
-
-
-WAS ICH DIR ZEIGEN MUSS: ZWEI KURZE BILDSTUECKE
-
-  Deine Zwischenfrage "Karma implies good and evil, right?" faellt genau
-  auf einen Kameraschnitt des Masters (6152,80). Sie zerfaellt dadurch in
-  0,80 s + 1,15 s mit verschiedenem Beschnitt. Zwei so kurze Stuecke
-  hintereinander sind genau das Hektische, das Du beim Meaningful-Short
-  beanstandet hast.
-
-  Zusammenlegen geht nicht: der eine Teil ist eine Nahaufnahme (x=769),
-  der andere die Totale (x=60). Ein gemeinsamer Beschnitt zeigt auf der
-  einen Seite die Wand, auf der anderen den Tisch.
-
-  Mein Vorschlag, wenn es Dich stoert: Deine Zwischenfrage ganz raus und
-  Stueck 5 direkt an Stueck 3 haengen. Dann heisst es "...a foothold in an
-  understanding of God. It implies cause and effect. Things are the way
-  now because of how things were before." Das "it" bezieht sich dann auf
-  Karma aus Stueck 3 und traegt. Ein Durchlauf, sag Bescheid.
-
-  Ebenfalls auffaellig: Stueck 6 (2,35 s, Totale auf Rick, bei 38 s) zeigt
-  ihn aus der Entfernung. Faellt weg, wenn die Zwischenfrage rausgeht.
-
-
-LAUTHEIT
-
-  Wie bei 49: loudnorm auf -14 nach dem Rendern, weil --laut aus rund
-  -30 LUFS liefert.
+# ══════════════════════════════════════════════════════════════════
+# WAS ICH HERAUSGENOMMEN HABE — vier Luecken
+# ══════════════════════════════════════════════════════════════════
+#
+# 1) 6093,65 -> 6115,10   (21,5 s)  die Lexika
+#    „When I started reading the Hebrew Bible and learning Biblical Hebrew
+#    again, I had three giant lexicons open at all times as I was beginning
+#    to dig into it." Schoener Satz, aber er fuehrt weg von der Frage; das
+#    Short geht von Deiner Frage direkt auf „I was struggling: what is God?".
+#    Sag ein Wort, dann kommt er herein — kostet rund 9 s netto.
+#
+# 2) 6135,24 -> 6135,95   (0,7 s)   „I don't know."
+#    Steht zwischen „what's reward and punishment?" und „so I used my
+#    understanding of karma". Fuellsatz.
+#
+# 3) 6148,40 -> 6151,85   (3,5 s)   Dein Versprecher
+#    „So, you know, one of the... But good and karma, sorry, karma..."
+#    Du setzt zweimal an und korrigierst Dich selbst. Drin ist der zweite,
+#    saubere Ansatz.
+#
+# 4) 6154,05 -> 6154,80   (0,8 s)   nichts gesprochen
+#    Luft zwischen Deinem „right?" und seinem „it implies cause and effect".
+#
+# ──────────────────────────────────────────────────────────────────
+# Gemessen, nicht geschaetzt
+# ──────────────────────────────────────────────────────────────────
+# Alle fuenf Teil-ENDEN sauber (letztes Wort vollstaendig, Transkript mit
+# und ohne 0,8 s Luft identisch). Die ANFAENGE lagen daneben: verschoben um
+# -190, +100, -50, -150, -50 ms. Der schlimmste war der erste — der Schnitt
+# lag MITTEN in „What", nach dem Vokal und vor dem t; das war die erste
+# Sekunde des Shorts.
+#
+# Dein Zwischenruf „Karma implies good and evil, right?" faellt auf einen
+# Kamerawechsel des Masters und zerfaellt in 0,95 s + 1,25 s. Steht noch
+# mein Vorschlag, ihn ganz herauszunehmen — Du hast noch nicht geantwortet,
+# darum ist er DRIN.
+#
+# Drei Kameras (Du x=61, Rick x=768, Totale x=1312), EINE Schriftzeile auf
+# 808 px fuer das ganze Short. Kein Split Screen.
+#
+# Keine Musik. Ortscheck sauber. Ton -14 LUFS / -1,5 dBTP, feste Verstaerkung.
