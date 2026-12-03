@@ -87,3 +87,88 @@ bauen und bewerten zu lassen.
 - **„the bit in your ad about AI is how I already work"** — gestrichen. Es war
   eine Beschreibung von Arbeitsweise, kein Beleg; und die Anzeige setzt das
   ohnehin voraus.
+
+---
+
+# Seine eigene Fassung vom 03.12. — was ich belegen kann
+
+Er hat selbst geschrieben und gefragt: *„Ich würd's so schreiben, irgendwelche
+Optimierungsvorschläge?"* Hier nur, was nachweisbar ist.
+
+## Fehler
+
+**1. Die Liste steht zweimal, wörtlich.** In Aufzählungspunkt 1:
+*„launches, storytelling, CRO, paid acquisition, content creation; you name it,
+I've done it"* — und acht Zeilen später nochmal als eigener Absatz:
+*„Launches, storytelling, CRO, paid acquisition, content creation - you name
+it, I've done it."* Derselbe Satz, dieselbe Reihenfolge, dieselbe Pointe.
+**Der zweite Absatz kann ganz weg**, dann bleibt dort nur die starke Zeile
+über Thumbnails, Titel und Hooks stehen.
+
+**2. Plurale aus Einzelpersonen.** *„NFL stars, quantum scientists, $100M
+founders, Hollywood actors, men's therapists, Burning Man CEOs."* Es gibt
+**einen** Burning-Man-CEO auf der Welt, und auf dem Kanal je **einen** NFL-Star
+(Eben Britton), **einen** Quantenphysiker (Scott Aaronson), **einen**
+Hollywood-Schauspieler (David Sutcliffe). Ben und Al kennen Matt — die schauen
+nach. Außerdem: Marian Goodell unter *„craftsmen"* zu führen geht nicht auf.
+**Mit Namen ist es stärker als im Plural**, und Namen sind das, was er sonst
+immer hinlegt.
+
+**3. `#1st year`.** Das Doppelkreuz gehört da nicht hin.
+
+**4. Satzbau im Einstieg.** *„I had a chat with Matt last night - our podcast
+goes live next week -  he told me…"* — nach dem Einschub fehlt das **and**,
+sonst stoßen zwei Hauptsätze aneinander. Dazu steht dort ein **doppeltes
+Leerzeichen**.
+
+**5. `retreat- and community-building space`.** Der hängende Bindestrich ist
+deutsch. Auf Englisch: *„the retreat and community-building space"*.
+
+## Eine Zahl, die hält
+
+**`100k views` stimmt und ist sogar zu bescheiden.** Heute am Kanal gemessen
+(`yt-dlp --flat-playlist`, 03.12.):
+
+| | Aufrufe | Stücke |
+|---|---|---|
+| Langvideos | 89.098 | 53 (8 ohne ausgewiesene Zahl) |
+| Shorts | 39.414 | 62 |
+| **Summe** | **128.512** | 115 |
+
+Er kann also **125k** schreiben. Bei einer Stelle, deren Anzeige ausdrücklich
+*„Tracking what works and why, including views, reads, opens and sign-ups"*
+verlangt, ist die belegbare höhere Zahl das bessere Argument.
+
+**Auch belegt: `4 months ago` ist exakt richtig.** Seine erste Mail an Ben ging
+am **03.08.2026**, heute ist der 03.12.
+
+## Zwei Dinge, die seine Entscheidung sind
+
+**`high-initiative generalist maverick`.** *Maverick* arbeitet gegen zwei
+Stellen der Anzeige: *„You're fast, but you check before you hit send or
+schedule"* und *„A current Working With Children Check … Good judgement on tone,
+particularly around mental health, consent and masculinity."* Die Anzeige sucht
+einen Generalisten mit Urteilsvermögen, nicht einen Einzelgänger. *„Maverick"*
+ersatzlos streichen reicht — *„high-initiative generalist"* ist genau ihr Wort.
+
+**Der stärkste Beleg fehlt.** Der Launch von Jascha Renners *Psychedelika*
+(Arkana / Penguin Random House) bis zum Bestseller, und derselbe gerade für
+Jamie Elkon. Für eine Rolle, in der *„blogs and EDMs for parents, teachers and
+supporters"* steht, ist das das härteste Ergebnis in seinem ganzen Ordner —
+und es steht nicht drin.
+
+## Der Schlusssatz, drei Fassungen
+
+Sein *„I've been waiting for this opportunity since I first reached out to you
+4 months ago"* ist passiv — warten ist das Einzige, was er nachweislich nicht
+getan hat. Drei Fassungen, er nimmt die, die stimmt:
+
+1. *„I've been knocking since I first reached out 4 months ago - tell me how I
+   can prove that I'm the one you're looking for."*
+2. *„4 months since I first reached out, and I'm still here - tell me how I can
+   prove it."*
+3. *„I called this 4 months before you wrote the ad - tell me how I can prove
+   I'm the one you're looking for."*
+
+Nr. 1 greift seine eigene Formulierung von Clare auf: *„I said I'd knock until
+my knuckles were raw."*
