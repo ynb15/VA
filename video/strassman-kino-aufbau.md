@@ -156,3 +156,35 @@ liegt dazwischen.
 
 `On The Nature Of Daylight` stand auf meiner Nie-Liste; seine Ansage vom
 01.12. sticht sie.
+
+## Musikfassungen, Stand 03.12.
+
+In This Shirt, On The Nature Of Daylight und The Most Beautiful Boy wurden
+alle drei gesperrt. Gleiches Bild, gleicher Schnitt, gleiche Einblendungen
+in jeder Fassung — nur das Bett unterscheidet sie.
+
+| Fassung | Einsatz | `volume` | Warum dieser Einsatz |
+|---|---|---|---|
+| Mom's Got Work | 20 s | −16,5 dB | durchgehend −17…−20, nur bei 0:10 ein Einbruch |
+| He's Alive | 44 s | −15,4 dB | 0–40 s schwankt zwischen −54 und −28, ab 44 trägt er |
+| Gajumaru | **68 s** | −18,4 dB | **erst dort singt die Stimme** |
+
+Alle landen bei 1,1–1,2 dB messbarem Unterschied zur Mischung ohne Bett —
+derselbe Pegel wie die Fassung, die er nicht beanstandet hat.
+
+### Den Gesangseinsatz misst man, man schätzt ihn nicht
+
+Gajumaru lief zuerst ab Songsekunde 20, und das waren 50 Sekunden reine
+Melodie. Zwei Messungen, die sich decken:
+
+* **Transkript:** erster gesungener Text bei **70 s** (*„Creating concrete
+  visions of a macrocosmic prism"*). Davor nichts — mit `vad_filter=False`
+  und auf −16 LUFS angehoben, sonst verwirft die VAD den ganzen Titel
+  (derselbe Fallstrick wie bei den Untertiteln).
+* **Zwei Bänder:** 200–1000 Hz gegen 2500–5000 Hz. Reine Melodie lässt den
+  Hochtonanteil 28–33 dB zurück; Gesang bringt Konsonanten und der Abstand
+  fällt auf 16–19 dB. Der Bruch liegt bei 74 s und hält bis 146 s.
+
+Einsatz **68 s**: nach der 1,5-s-Einblendung singt die Stimme ab
+Short-Sekunde 2 und läuft bis zum Schluss durch. Zwischen 54 und 70 liegen
+nur vereinzelte Vokalisen, darum nicht dort.
