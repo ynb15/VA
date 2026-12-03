@@ -72,3 +72,30 @@ you name it, I've done it."*
 
 **Nichts geht raus.** Keine Bewerbung, keine Registrierung, kein Formular —
 auch nicht in seinem Namen.
+
+---
+
+## Salt Escapes — die Rollen, gelesen am 03.12.2026
+
+`salt-escapes.com/team/careers` leitet auf `salt-escapes.com/careers` um. Elf
+offene Rollen, jede unter `/careers/<name>`: `chef`, `coach`, `host`,
+`marketing-lead`, `product-development-executive`, `retreat-team-manager`,
+`social-media-manager`, `ugc-content-creator`, `videographer`,
+`yoga-instructor`.
+
+**Er hat sich auf zwei beworben: `marketing-lead` und `host`** (seine Angabe
+vom 03.12.). **Auf beide kam keine Bestätigungsmail.**
+
+**Was die Host-Bewerbung verlangt:** CV · *„Your main social link (so we can
+see how you show up)"* · ein paar Zeilen Erfahrung · **ein 2–3-Minuten-Video**.
+**Ablauf:** Bewerbung → Recruitment Day in Person in **London, Okt/Nov** →
+**Academy April/Mai** (4 Tage, 3 Nächte) → erste Retreats ab Sommer, mit
+garantierter Mindestzahl. *„We review applications in windows, so you join the
+next one after you apply."*
+
+**Für den Dienstagslauf:** Salt Escapes steht nicht auf der Sechserliste, aber
+`salt-escapes.com` ist freigegeben, und `/careers` ist die einzige Quelle —
+Mikes eigener Hinweis vom 03.10. Drei der elf Rollen passen auf sein Profil,
+ohne dass er sie beworben hätte: `social-media-manager`,
+`ugc-content-creator`, `retreat-team-manager`. **Nicht gemeldet, nur notiert**
+— er hat nicht darum gebeten.
