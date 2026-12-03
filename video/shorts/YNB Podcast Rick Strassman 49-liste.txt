@@ -1,68 +1,75 @@
 YNB Podcast Rick Strassman 49.mp4
-Fassung 2 — 2.12.2026  (Fassung 1 war der Kasten, 28.11.)
+Fassung 3 — 3.12.2026
 
-1080x1920, 43,00 s (38,67 s Schnitt + Outro), -14,93 LUFS / -1,45 dBTP
-ALTER STAND: Vollbild, randlos, VERSALIEN, gelbes Aktivwort, Look warm,
-Schrift am Kinn. Kein Kasten, keine B-Roll, keine Blitze, keine Musik.
-
-
-FAENGT AN, WENN RICK SPRICHT
-
-  Deine Frage "That's a big number in quite a few traditions, talk to me
-  about that" ist raus. Einstieg bei 3675,20 — dem mit large-v3 gemessenen
-  Wortanfang von "49". Erste Einblendung: "49 DAYS IS".
-
-  Rick setzt genaugenommen schon bei 3673,14 mit "Yeah, well, you know" an.
-  Das habe ich weggelassen: auf der Zahl anzufangen traegt den Short, und
-  "yeah well you know" ist kein Einstieg. Wenn Du es woertlich willst,
-  sag es — dann beginnt er 2,1 s frueher.
+1080x1920, 42,70 s (38,33 s Schnitt + Outro), -14,9 LUFS
+Vollbild, randlos, VERSALIEN, gelbes Aktivwort, Schrift am Kinn (792),
+Look warm, Tempo 1,2. Eine einzige Einstellung, Beschnitt 608x1080 bei x=704.
 
 
-DER SCHNITT — 5 Stuecke, 1392 Bilder = 46,400 s -> 38,67 s bei Tempo 1,2
+WAS IN FASSUNG 2 KAPUTT WAR — er hat es gehoert
 
-   von        bis        s      Inhalt
-   3675,20    3685,80   10,60   "49 days is when the Tibetans think the soul
-                                 of the departed enters a new body"
-   3831,05    3839,50    8,45   "so 49 - when I was taking my embryology class
-                                 in medical school, I also learned that 49 days"
-   3844,95    3860,90   15,95   "fetal life is when the first appearance of
-                                 pineal tissue makes its appearance - and the
-                                 differentiation of the gonads into female and
-                                 male occurs"
-   3907,20    3913,20    6,00   "Later on I learned that between the time of the
-                                 Exodus from Egypt, the Hebrews leaving Egypt"
-   3915,60    3921,00    5,40   "49 days elapsed between the Exodus and the
-                                 Revelation on Mount Sinai"
+  Mein Schnitt endete Stueck 2 bei 3839,50 und begann Stueck 3 bei 3844,95.
+  Dazwischen lagen diese Woerter:
 
-  Tod -> Zeugung -> Exodus, die drei aus Deinem Dokument.
+      you know that uh you know 49 you know DAYS OF
 
+  Ich hatte die Stelle fuer eine Denkpause gehalten. Sie ist keine: dort
+  stehen "days of". Der Short sagte dadurch
 
-WAS RAUS IST
+      "...I also learned that, you know, 49 — fetal life is when the first
+       appearance of pineal tissue..."
 
-  3670,96-3675,20   Deine Frage und Ricks "yeah well you know"
-  3685,80-3831,05   zweieinhalb Minuten: Sirenen draussen, das Gespraech
-                    kippt auf Fentanyl in Albuquerque ("what the fuck is
-                    going on outside, is that normal for Albuquerque")
-  3839,50-3844,95   5,5 s Denkpause mitten in "49 days ... of fetal life"
-  3860,90-3907,20   46 s ueber die Zahl als "very cool number"
-  3921,00 ff        "you know 49 you know 49 days so you know 49 is a big..."
+  statt "49 DAYS OF fetal life". Die Kernaussage des ganzen Shorts war
+  zerschnitten. Jetzt: Stueck 2 endet 3839,08 (direkt nach "49"), Stueck 3
+  beginnt 3844,20 (direkt auf "days"). Raus ist nur noch Ricks Wiederholung
+  "uh you know that uh you know 49 you know".
+
+  ZWEITER FEHLER an derselben Stelle: mit "days of" zurueck im Ton hoerte
+  large-v3 "40 days of fetal life" — ausgerechnet die Zahl, um die es geht.
+  Korrekturliste: "40 days -> 49 days". Alle fuenf Zahlen in der SRT sind
+  jetzt 49.
+
+  DRITTER, kleiner: Stueck 5 begann auf "know" statt auf "49". Jetzt
+  3915,66 statt 3915,60.
 
 
-EINE EINZIGE EINSTELLUNG
+DER SCHNITT — 5 Stuecke, 1380 Bilder = 46,000 s -> 38,33 s
 
-  Alle fuenf Stuecke liegen in derselben Kamera. Gemessen: Gesicht ueber
-  alle Stuecke bei x 997-1021, Beschnitt 608x1080 bei x=702, Kinnlagen
-  761-780 -> EINE Zeile bei 792. Die Schrift kann sich also nirgends
-  bewegen, und auch das Bild springt an keinem Schnitt seitlich.
+   3675,20  3685,80  10,60  "49 days is when the Tibetans think the soul of
+                             the departed enters a new body - you know, 49 days"
+   3831,05  3839,08   8,03  "so 49 - when I was taking my embryology class in
+                             medical school, I also learned that 49"
+   3844,20  3860,50  16,30  "days of fetal life is when the first appearance of
+                             pineal tissue makes its appearance - and the
+                             differentiation of the gonads into female and male
+                             occurs"
+   3907,20  3913,20   6,00  "Later on I learned that between the time of the
+                             Exodus from Egypt, the Hebrews leaving Egypt"
+   3915,66  3920,72   5,06  "49 days elapsed between the Exodus and the
+                             Revelation on Mount Sinai"
 
-  Die Vermutung aus Fassung 1 ("beide Stuecke in derselben Einstellung, am
-  Bild zu pruefen") stimmt damit fuer diesen Schnitt — fuer den von
-  Fassung 1 stimmte sie nicht, dort lagen Stueck 1+2 in E1 und 3-5 in E8.
+
+WAS ER NOCH ENTSCHEIDEN MUSS: RICKS EIGENER VORBEHALT IST DRAUSSEN
+
+  Zwischen 3864,88 und 3901,12 sagt Rick:
+
+    "...maybe the soul comes into the fetus, 49 days, the conflict or the
+     tension or the synergy between spirituality and sexuality... and when
+     you think about the specifics, 49 days from the death of one person to
+     the birth of another, it really DOESN'T HAVE ANYTHING TO DO with 49
+     days in the fetus. It's just a COINCIDENCE, you know, but..."
+
+  Das sind 36 s, und sie sind weggeschnitten. Der Short stellt die drei
+  49er damit nebeneinander, als bedeuteten sie etwas — waehrend Rick selbst
+  sagt, es sei ein Zufall. Der Titel aus seinem Dokument lautet "The Crazy
+  Meaning Behind Number 49", also ist der Zufall vielleicht genau der Punkt.
+  Aber das ist eine inhaltliche Entscheidung, keine handwerkliche, und
+  deshalb steht sie hier und nicht nur in meinem Kopf.
+
+  Wenn der Vorbehalt rein soll: der kuerzeste brauchbare Ausschnitt waere
+  3895,84-3901,00 ("it really doesn't have anything to do with 49 days in
+  the fetus, it's just a coincidence"), rund 4,3 s im Short.
 
 
-LAUTHEIT
-
-  Der Renderer liefert mit --laut aus rund -30 LUFS. Darauf habe ich
-  einen loudnorm-Durchgang gesetzt: -14,93 LUFS, Spitze -1,45 dBTP.
-  Das ist die einzige Abweichung vom alten Stand, und zwar weil ein Short
-  bei -30 LUFS im Feed gegen alles andere anlaeuft.
+Das vollstaendige Skript beider Szenen mit Markierung, was drin ist und was
+nicht: video/rick-skript-49-und-glaube.txt

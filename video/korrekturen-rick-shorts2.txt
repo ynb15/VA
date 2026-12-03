@@ -81,3 +81,9 @@ really experienced -> ever experienced
 # Nach der Pause hinter "what's my advice" erfindet large-v3 ein "well",
 # das im Ton nicht mehr drin ist (der Schnitt endet 0,7 s davor).
 my advice well -> my advice.
+
+# 3.12., Short ueber die Zahl 49: large-v3 hoert an einer Stelle "40 days of
+# fetal life" statt "49 days of". In einem Short ueber die Zahl 49 faellt das
+# auf. Gemessen: der Fehler sitzt genau an der Schnittkante zwischen
+# "...learned that, you know, 49" und "days of fetal life".
+40 days -> 49 days
