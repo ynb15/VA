@@ -1776,3 +1776,46 @@ der nachgefragt werden kann. Die gerenderte Craig-Fassung liegt übrigens in
 keinem Zweig: `video/shorts/*.mp4` ist gitignoriert.
 
 → betrifft: alle Content-Agenten
+
+## 02.12. — `--auto-captions` fehlte, und der Planer kroppte die Totale auf den Falschen
+
+Zwei Befunde beim Zahlen-Short aus der Sutcliffe-Folge.
+
+**1. Ein ganzer 4K-Durchlauf ohne eine einzige Einblendung.** Ich habe
+`--model medium --cues-out …` gesetzt, aber **`--auto-captions` vergessen** —
+und der Renderer transkribiert nur mit diesem Schalter. Der Lauf meldet das
+auch nicht als Fehler: er schreibt weder eine Transkript- noch eine
+Einblendungszeile, sondern springt von „Tempo" direkt zur fertigen Datei.
+Bei 5 min 27 s je Iteration ist das ein teurer Leerlauf.
+
+**Die Lehre, die mehr taugt als „nächstes Mal dran denken":** die
+Einblendungen **einmal getrennt** erzeugen (`whisper_cues` aus
+`shorts-render.py` importiert, mit `korrekturen_lesen`), den Text lesen und
+korrigieren, **dann** mit `--cues-in` rendern. Dann kostet eine Textkorrektur
+keinen zweiten Renderlauf, und man sieht die Zahlen, bevor sie eingebrannt
+sind. Hier hat das sechs falsche „man" statt „men", fünf Prozentangaben und
+einen falsch gehörten Halbsatz vor dem Rendern gefunden.
+
+**Kontrolle am Lauf selbst:** steht in der Ausgabe weder
+„Transkript: N Einblendungen" noch „Einblendungen aus …", hat der Short
+keine Untertitel.
+
+**2. Die Totale wieder auf dem Falschen — und diesmal mit Inhalt.** In der
+Totale (Clipzeit 21,4–28,4) schlug `bildausschnitt.py` `1256:0:608:1080` vor,
+also die rechte Bildhälfte. Dort **steht Sutcliffe hinten und trinkt**,
+während er die Suizidzahlen vorliest. Der Planer kroppt, wo die Bewegung ist
+— und die Bewegung war der Trinkende, nicht der Sprecher. Derselbe Fehlertyp
+wie am 10.11. beim Garden-Short, aber hier mit einer Bildaussage, die dem
+Gesagten zuwiderläuft.
+
+**Behoben mit `100:0:495:880`:** Kasten nach links auf ihn, und nur 880 hoch,
+weil ein 608er Kasten ab x 100 das eingebrannte YNB-Logo (x 16–192,
+y 944–1072) mitgenommen hätte.
+
+**3. Nebenbefund zum Nachmessen:** `schnittgrenzen.py` hat in dieser Passage
+**13 von 13 Grenzen als echte Kamerawechsel bestätigt** (Unterschied
+38,6–43,1 gegen Ruhepegel 0,97–2,38) und **12 davon um 2 bis 5 Bilder
+verschoben**. Die Produktion schneidet hier dicht; ohne das Werkzeug hätte
+jeder zweite Schnitt ein Bild mit dem falschen Ausschnitt gezeigt.
+
+→ betrifft: content-*, alle Short-Agenten

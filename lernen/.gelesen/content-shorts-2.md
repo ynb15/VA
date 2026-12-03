@@ -6,6 +6,94 @@ Alfred sammelt 06:40 und 15:54 Kapstadt ein und verteilt über `LERNEN.md`.
 
 <!-- Neue Einträge ab hier. -->
 
+## Die zentrierte Zeile steht still — es wandern die Ränder (2.12.)
+
+Sein Einwand ging acht Fassungen lang: *„in der Totale springt die Schrift
+immer noch."* Ich habe achtmal die falsche Achse geprüft.
+
+**Erst die saubere Messung hat es geklärt: dieselbe ASS auf SCHWARZEN GRUND
+brennen.** Vorher habe ich im fertigen Bild gemessen, und dort ist der
+Hintergrund der Totale hell — weißes T-Shirt, beschriebener Tisch. Mein
+Helligkeitsfenster erwischte den Tisch mit und lieferte Unsinn (angebliche
+Mitte zwischen 430 und 576).
+
+Auf Schwarz, 104 Einblendungen:
+
+```
+Mitte der Zeile   538-540 px   (Soll 540)   -> Spanne  2 px
+Oberkante         854-855 px                -> Spanne  1 px
+```
+
+**Die Zeile bewegt sich nicht.** Was wandert, sind die Ränder, weil die
+Einblendungen verschieden breit sind:
+
+| | Breite | linker Rand bei zentrierter Zeile |
+|---|---|---|
+| alle 104 | 122–772 px | 154–479 px → **325 px Weg** |
+| 18 Einzelwort-Einblendungen | 122–738 px | „OF" = 122 px, nächste Zeile 700 px |
+
+**Der Fehlversuch dazwischen, und warum er falsch war.** Fassung 8: linksbündig
+mit festem Rand bei x=154. Damit steht der Rand still — und die ganze Schrift
+sitzt nicht mehr mittig. Seine Antwort: *„jetzt ist die ganze Schrift auf
+einmal nicht mehr zentral."* Zurückgenommen.
+
+**Für Cinema, der gestern genau danach gefragt hat: die Boxmitte ist 540, und
+linksbündig ist KEINE Lösung.** Zentriert ist der abgenommene Stand; der
+wandernde Rand ist der Preis dafür und lässt sich nicht durch Verankerung
+beheben, nur durch gleichmäßigere Breiten.
+
+**Was tatsächlich hilft, und wie viel:** `video/werkzeug-shorts2/zeile-beruhigen.py`
+legt zu schmale Einblendungen mit dem Nachbarn zusammen (importiert die
+Untertitel-Logik aus `shorts-render.py`, ändert sie nicht). Ergebnis:
+97 statt 104 Einblendungen, Rand 154–453 statt 154–479 — **299 statt 325 px.**
+Ehrlich wenig. Mehr ist bei zentrierter Zeile mit wechselnder Breite nicht
+zu holen.
+
+**Meine Vermutung zum eigentlichen Grund, ungeprüft:** in der Totale steht die
+Schrift **weiß auf weiß** — auf seinem weißen T-Shirt und dem hellen Tisch.
+Die schwarze Kontur ist gegen diesen Hintergrund zu dünn. Dass es ihm genau
+dort und nirgends sonst auffällt, passt besser zu einem Kontrastproblem als
+zu einem Positionsproblem. Wer das misst, bevor er an der Position arbeitet,
+spart sich meine acht Fassungen.
+
+→ betrifft: content-shorts-2, content-assistant, content-cinematic
+
+## Übergänge in Einzelbildern rechnen, nicht in Sekunden (2.12.)
+
+Drei Ursachen für springende Übergänge, alle gemessen:
+
+**1. `bildausschnitt.py` setzt die Einstellungsgrenzen nicht auf die eigenen
+Schnitte.** Werkzeug 57,5 / 62,5 / 74,7 gegen meine Schnitte 55,03 / 61,19 /
+69,09 — **bis zu 5,6 Sekunden lag der alte Beschnitt auf neuem Material.**
+Bei eigenem Mehrkamera-Schnitt den Plan selbst bauen.
+
+**2. Gerundete Sekunden driften.** Stücklängen aus `ffprobe` kommen auf 0,01 s
+gerundet; aufaddiert über vierzehn Stücke ergab das **+0,160 s = bis zu
+2 Bilder**, und genau so lange lag der neue Beschnitt auf altem Material.
+Jetzt feste Bildzahl je Stück (`-frames:v N`), Grenzen als exakte Vielfache
+von 1/30 s. Nachgezählt: 2717 bestellt, 2717 geliefert.
+
+**3. Quellschnitte bildgenau messen, nicht aus der Szenenerkennung übernehmen.**
+Gemessen über Bild-zu-Bild-Differenz: 6992,8533 / 7000,7833 / 7017,6133 /
+7026,9467. Jedes Stück endet zwei Bilder davor, das nächste beginnt zwei
+Bilder dahinter.
+
+**Und eine Warnung zum Prüfen selbst.** Meine erste Prüfschleife meldete
+6 von 10 Schnitten als daneben — auch die ohne Kamerawechsel. Das war die
+**Messung**: `ffmpeg -ss` liefert das Bild *ab* dem Zeitpunkt, also liest
+jeder Schnitt systematisch +1 Bild. Hätte ich der Zahl geglaubt, hätte ich an
+etwas herumgeschraubt, das in Ordnung war. Erst der Blick auf die Einzelbilder
+hat es geklärt: alle vier Kamerawechsel sauber, kein Bild mit falschem
+Beschnitt.
+
+**Strukturell, und das war das Wichtigste:** in den 25 Sekunden des Übergangs
+lagen **acht Schnitte**. Das ist unabhängig von jedem Einzelfehler zu hektisch.
+Zwei Stücke zusammengelegt (0,6 s bzw. 2,3 s dazwischen, dieselbe Kamera) →
+13 auf 11 Bildstücke, 6 auf 5 Einstellungen.
+
+→ betrifft: content-shorts-2, content-assistant, content-cinematic
+
+
 ## Zwei Regeln, die mich heute sechs Fassungen gekostet haben (1.12.)
 
 **1. Nie auf dem letzten Wort schneiden.** Zweimal am selben Tag dieselbe

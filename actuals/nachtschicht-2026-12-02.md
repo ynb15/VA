@@ -22,3 +22,13 @@ Nichts im Chat — er schläft, und nichts ist blockiert, was nur er lösen kann
 - **03:40** · alle neun Zweige gemessen · **seit 21:40 kein einziger neuer Commit** · Maßnahme: keine — kein Agent hat einen offenen Nachtlauf.
 - **03:40** · nachgetragen, was nach dem Sweep von 15:54 noch kam und im Tagesprotokoll fehlt: **YouTube Manager** 16:09 (Strassman-Clip-Titel in sein Title-Case-Register) und **Shorts III / content-gastauftritte** 18:37 (Short mit den Zahlen zur Global Masculinity Crisis). Beide ohne Kanaleintrag, aber **erstes** Einsammeln ohne Eintrag — keine Erinnerung.
 - **03:40** · Cinema · VAD-Eintrag weiterhin nicht im Kanal (letzter Eintrag 01.12.) · Maßnahme: keine, heute schon erinnert.
+
+- **06:40** · alle neun Zweige · **seit 03:40 kein neuer Commit** · Maßnahme: keine.
+- **06:40** · Lernkanal eingesammelt: **Shorts III** und **Shorts II** haben geschrieben (vier übertragbare Befunde), **YouTube Manager** vier Commits ohne Eintrag (erstes Mal), **Cinema** zweites Mal ohne Eintrag und heute schon erinnert. **Ausgabe 66** steht in `LERNEN.md`, sieben Einträge, quittiert.
+- **06:40** · Plan: **HEUTE RAUS — Short, Quelle offen, „er sagt an".** Vorrat **0**. Goodell ruht auf seine Ansage vom 26.11., Defina auf die vom 16.11.
+
+**Die Ausnahme in Ausgabe 66:** Cinemas VAD-Befund steht drin, obwohl er ihn
+nicht in den Kanal geschrieben hat — ich habe ihn aus dem Commit `ae36d2c`
+genommen und die Quelle so gekennzeichnet. Begründung: der Kanal existiert,
+damit kein anderer Agent denselben Fehler nochmal sucht; den Befund
+zurückzuhalten, um ein Verfahren durchzusetzen, wäre der falsche Tausch.

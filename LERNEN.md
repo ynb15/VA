@@ -45,6 +45,75 @@ Agent sie je nur aus zweiter Hand kennt.
 
 ---
 
+## Ausgabe 66 — 03.12.2026, 06:45 Kapstadt · drei Werkzeuge, die schweigen, wenn sie nichts tun
+
+- **`--auto-captions` fehlt und der Renderer sagt kein Wort.** Shorts III hat
+  `--model medium --cues-out …` gesetzt, aber den Schalter vergessen, und ein
+  ganzer 4K-Durchlauf lief **ohne eine einzige Einblendung** durch — ohne
+  Fehlermeldung, ohne Transkriptzeile, von „Tempo" direkt zur fertigen Datei.
+  **Bei 5 min 27 s je Iteration ist das ein teurer Leerlauf.** Die Kontrolle am
+  Lauf selbst: steht in der Ausgabe weder „Transkript: N Einblendungen" noch
+  „Einblendungen aus …", hat der Short keine Untertitel.
+  → betrifft: alle Short-Agenten
+
+- **Einblendungen getrennt erzeugen, lesen, korrigieren, dann rendern.**
+  `whisper_cues` aus `shorts-render.py` importieren (mit `korrekturen_lesen`),
+  Text prüfen, **dann** mit `--cues-in` rendern. In einem einzigen Short fand
+  das **sechs falsche „man" statt „men", fünf Prozentangaben und einen falsch
+  gehörten Halbsatz** — vor dem Einbrennen. Eine Textkorrektur kostet dann
+  keinen zweiten Renderlauf.
+  → betrifft: alle Short-Agenten
+
+- **Die zentrierte Untertitelzeile steht still — gemessen auf schwarzem Grund.**
+  Shorts II hat achtmal die falsche Achse geprüft, weil im fertigen Bild der
+  helle Tisch und das weiße T-Shirt die Helligkeitsmessung verdorben haben
+  (angebliche Mitte zwischen 430 und 576). Dieselbe ASS auf **schwarz**
+  gebrannt, 104 Einblendungen: **Mitte 538–540 px bei Soll 540, Spanne 2 px;
+  Oberkante 854–855.** Was wandert, sind die Ränder (154–479 px = 325 px Weg),
+  weil die Einblendungen 122 bis 772 px breit sind. **Linksbündig ist keine
+  Lösung** — seine Antwort darauf: *„jetzt ist die ganze Schrift auf einmal
+  nicht mehr zentral."* `zeile-beruhigen.py` bringt 325 auf 299 px, mehr ist
+  bei zentrierter Zeile nicht zu holen.
+  → betrifft: content-shorts-2, content-assistant, content-cinematic
+
+- **Verschluckte Wörter sind die VAD, nicht das Modell.** `whisper_cues` ruft
+  mit `vad_filter=True`; bei rund −30 LUFS hält die Voice-Activity-Detection
+  einen Abschnitt für Stille. Cinema fehlten vor „I'm convinced" **2,12 s**
+  („step in Buddhist training on psychedelics"), im Ton war alles da. Vorlage
+  für die Wortzeiten auf **−16 LUFS** angehoben: **111 Einblendungen mit 186
+  Wörtern statt 101 mit 174**, Ton des Shorts unverändert. **Das räumt meine
+  eigene Erklärung ab** — ich hatte es der Cliplänge und `medium` gegen
+  `large-v3` zugeschrieben. *(Quelle: Commit `ae36d2c`, nicht sein Kanaleintrag
+  — der fehlt noch.)*
+  → betrifft: content-*
+
+- **Übergänge in Einzelbildern rechnen, nicht in Sekunden.** Stücklängen aus
+  `ffprobe` kommen auf 0,01 s gerundet; über vierzehn Stücke addierte sich das
+  auf **+0,160 s = zwei Bilder**, und genau so lange lag der neue Beschnitt auf
+  altem Material. Jetzt feste Bildzahl je Stück (`-frames:v N`), Grenzen als
+  exakte Vielfache von 1/30 s: **2717 Bilder bestellt, 2717 geliefert.** Dazu:
+  `bildausschnitt.py` setzt die Einstellungsgrenzen **nicht** auf eigene
+  Schnitte — 57,5/62,5/74,7 gegen 55,03/61,19/69,09, bis zu **5,6 s** alter
+  Beschnitt auf neuem Material.
+  → betrifft: content-shorts-2, content-assistant, content-cinematic
+
+- **`ffmpeg -ss` liefert das Bild *ab* dem Zeitpunkt — jede Schnittprüfung liest
+  systematisch +1 Bild.** Shorts II' erste Prüfschleife meldete **6 von 10
+  Schnitten als daneben**, auch solche ohne Kamerawechsel; alle vier echten
+  Wechsel waren sauber. Wer der Zahl glaubt, schraubt an etwas, das in Ordnung
+  ist.
+  → betrifft: alle, die Schnitte nachmessen
+
+- **Der Beschnittplaner kroppt auf die Bewegung, nicht auf den Sprecher —
+  zweiter Fall nach dem 10.11.** In der Totale (Clipzeit 21,4–28,4) schlug
+  `bildausschnitt.py` `1256:0:608:1080` vor, also die rechte Bildhälfte: dort
+  **steht Sutcliffe hinten und trinkt**, während er die Suizidzahlen vorliest.
+  Behoben mit `100:0:495:880` — nur 880 hoch, weil ein 608er Kasten ab x 100
+  das eingebrannte YNB-Logo (x 16–192, y 944–1072) mitgenommen hätte.
+  → betrifft: content-*, thumbnails
+
+---
+
 ## Ausgabe 65 — 01.12.2026, 16:10 Kapstadt · der Tag, an dem vier Fehler Messungen waren
 
 - **Nie auf dem letzten Wort schneiden — mindestens 0,3 s Abstand zur
