@@ -1,0 +1,96 @@
+# Rick Strassman — „Die Zahl 49" Fassung mit Max Richter — On The Nature Of Daylight (61,2 s · Hauptteil 57,0 s + Outro 4,2 s)
+#
+# Zeiten sind die im FERTIGEN Short — das, was Du im Player siehst.
+# Was raus soll: Zeile loeschen oder die Nummer nennen.
+#
+  1  [00:00.00–00:06.32]  49 DAYS IS YOU KNOW WHEN THE TIBETANS THINK THAT THE SOUL OF THE DEPARTED
+  2  [00:06.32–00:10.92]  ENTERS A NEW BODY YOU KNOW 49 DAYS YEAH WHEN I WAS TAKING MY
+  3  [00:10.92–00:18.13]  EMBRYOLOGY CLASS IN MEDICAL SCHOOL I ALSO LEARNED THAT 49 DAYS OF FETAL LIFE IS
+  4  [00:18.13–00:26.17]  WHEN THE FIRST APPEARANCE OF PINEAL TISSUE MAKES ITS APPEARANCE AND IT'S ALSO WHEN THE
+  5  [00:26.17–00:29.33]  DIFFERENTIATION OF THE GONADS INTO FEMALE AND MALE OCCURS
+  6  [00:30.47–00:38.08]  SO WHEN I READ ABOUT THAT I THOUGHT WELL MAYBE THE SOUL COMES INTO
+  7  [00:38.08–00:45.98]  THE FETUS 49 DAYS THE CONFLICT OR THE TENSION OR THE SYNERGY BETWEEN SPIRITUALITY AND
+  8  [00:45.98–00:50.57]  SEXUALITY YOU KNOW LATER ON I LEARNED THAT BETWEEN THE TIME OF THE EXODUS YOU
+  9  [00:50.57–00:54.75]  KNOW FROM EGYPT YOU KNOW THE HEBREWS LEAVING EGYPT 49 DAYS ELAPSED BETWEEN THE
+ 10  [00:54.75–00:56.68]  EXODUS AND THE REVELATION ON MOUNT SINAI
+
+# ══════════════════════════════════════════════════════════════════
+# WAS ICH HERAUSGENOMMEN HABE — vier Luecken
+# ══════════════════════════════════════════════════════════════════
+#
+# 1) 3686,40 -> 3832,26   (145,9 s)  der ganze Fentanyl-Abschnitt
+#    Nach „you know, 49 days" kommt Dein Zwischenruf zu den Sirenen draussen
+#    und daraus wird ein langes Gespraech ueber Fentanyl in Albuquerque, die
+#    DEA, Entzug. Er kommt selbst zurueck: „but going back to the notorious
+#    number 49 — oh yeah yeah, um, yeah, you know, so 49". Dieses Zurueck-
+#    kommen ist auch draussen, weil Du dann den Umweg mithoerst.
+#
+# 2) 3839,75 -> 3844,03   (4,3 s)   „you know, that, you know, 49"
+#    Reine Wiederholung zwischen „...I also learned that 49" und
+#    „days of fetal life...". Hier hing Dein letzter Einwand: „days of"
+#    ist JETZT drin, der Satz laeuft durch.
+#
+# 3) 3881,70 -> 3907,11   (25,4 s)  sein eigener Einwand
+#    „it was a bit inchoate... it really doesn't have anything to do with
+#    49 days in the fetus, it's just a coincidence... but still, 49 seems
+#    like a very cool number."
+#    ACHTUNG, Deine Entscheidung: er relativiert hier seine eigene These.
+#    Das Short laesst ihn ueberzeugt klingen. Sag ein Wort, dann nehme ich
+#    den Satz mit „just a coincidence" wieder herein — er kostet rund 8 s.
+#
+# 4) 3913,75 -> 3915,77   (2,0 s)   „so, you know, 49, you know,"
+#    Fuellwort-Doppelung. Er sagt „49" hier zweimal; die zweite Fassung
+#    („49 days elapsed") ist drin, die erste ist raus.
+#
+# ──────────────────────────────────────────────────────────────────
+# Gemessen, nicht geschaetzt
+# ──────────────────────────────────────────────────────────────────
+# Zu Deinem Einwand „Du schneidest das ab, so wo er noch im Wort ist":
+# Alle fuenf Teil-ENDEN sind sauber — letztes Wort vollstaendig, das
+# Transkript mit und ohne 0,8 s Luft dahinter identisch. Der Fehler lag
+# bei den ANFAENGEN: vier von fuenf lagen im Wort. Verschoben um
+# +110, -40, -170, -90, +110 ms, jeder Anfang jetzt in die gemessene
+# Luecke gesetzt (jede Teilgrenze in der Montage bei -30 dB oder tiefer,
+# Sprache steigt erst danach).
+#
+# Ein Bild, eine Kamera (Rick-Nah, Ausschnitt x=701), EINE Schriftzeile
+# auf 794 px fuer das ganze Short — sie wandert nicht.
+#
+# Keine Musik. Ortscheck sauber. Ton -14 LUFS / -1,5 dBTP, feste
+# Verstaerkung (nicht dynamisch, damit der Raumton zwischen den Worten
+# nicht mitgehoben wird).
+
+# ══════════════════════════════════════════════════════════════════
+# MUSIK: Max Richter — On The Nature Of Daylight
+# ══════════════════════════════════════════════════════════════════
+#   Bett ab 0:24,50 — der Wert aus dem Ubuntu-Short. Die ersten 23 s sind
+#   eine Streicherflaeche 13 dB unter dem Schnitt; ab 0:24,50 liegt es
+#   2,8 dB darunter, bei einer Eigenschwankung des Stuecks von 2,3 dB.
+#
+#   Pegel: Stimme -16,2 dB, Bett -22,6 dB
+#   -> Bett auf -3,6 dB, also 10 dB unter der Stimme.
+#   Bett laeuft von 0,00 s bis zum letzten Bild, Einblende 0,3 s,
+#   Ausblende 4 s. Unter dem Outro (57,0–61,2 s) ist der Steuerton
+#   des Sidechain stumm, damit das Bett dort frei steht und INS Outro
+#   hineinfaellt — Deine Ansage vom 17.11.
+#
+#   Durch Subtraktion geprueft (Fassung mit Musik minus Fassung ohne; was
+#   uebrig bleibt, IST das Bett):
+#     Anfang 0,5 s          -34,1 dB
+#     unter der Frage       -37,2 dB
+#     Outro-Beginn          -24,8 dB   (steht frei)
+#     letztes Bild          -41,6 dB   (faellt, wird nicht abgeschaltet)
+#
+#   Quelle: Deine Datei aus Deinem Musikordner im Drive. Nichts
+#   Hinzugekauftes, nichts aus einer Bibliothek.
+#
+# ──────────────────────────────────────────────────────────────────
+# ACHTUNG, Sperrgefahr
+# ──────────────────────────────────────────────────────────────────
+# Dieser Titel ist geschuetzt. Content ID haengt an der KOMPOSITION, nicht
+# an der Aufnahme — ein Klaviercover reichte am 22.10. fuer eine Sperre.
+# Deine zwei Sperren lagen bei 63,2 s UND bei 59,47 s, unter 60 Sekunden
+# hat also nicht geschuetzt. Dieses Short ist 61,2 s lang.
+# `abnahme.py` meldet bei dieser Fassung zu Recht ein Musikbett.
+#
+# Entwurf. Nichts veroeffentlicht.

@@ -10,3 +10,20 @@ die Drive-Kennungen, damit es niemand mehr suchen muss.
 
 Holen:
   python3 -I video/werkzeug-shorts2/drive_holen.py <kennung> <bytes> <ziel>
+
+Musik, die ER mir gegeben hat (sein Drive-Ordner 1M_FhnC0GzERt0zyKvFDae-gumpn--o4O,
+Eigner ynb@yannick-noah.com). Nur diese drei sind freigegeben — nichts aus einer
+Bibliothek, nichts Hinzugekauftes:
+
+  The Irrepressibles — In This Shirt        19SBTcagOyPMb7gVwAYm250aF0wjKHQ21    8143833 Bytes
+      Bett ab 0:23,25 (gewaehlt am Ken-Aging-Short). 335,0 s, Mittel -12,9 dB.
+  Max Richter — On The Nature Of Daylight   1V17bYV8EiBOJrfdaWi6rano3V85sX9hW    9566898 Bytes
+      Bett ab 0:24,50 (gewaehlt am Ubuntu-Short). 396,1 s, Mittel -17,9 dB.
+      ACHTUNG: im selben Ordner liegt auch David Kushner — "Daylight"
+      (1_iCUQBNSP42fIA3ImSfPLmzAWIkYQHol). "Nature of Daylight" ist Max Richter.
+  Adam Taylor — He's Alive                  16riz1Avf-Ke3V6wMZvi4Chsivr4m9T6q    3537380 Bytes
+      Bett ab 0:29,0 (03.12. gemessen, vorher kein Wert). 143,0 s, Mittel -15,2 dB.
+      Durchgehender Aufbau ueber 42 s, keine flache Stelle.
+
+Alle drei sind geschuetzt. Content ID haengt an der Komposition, nicht an der
+Aufnahme. Seine zwei Sperren lagen bei 63,2 s UND bei 59,47 s.

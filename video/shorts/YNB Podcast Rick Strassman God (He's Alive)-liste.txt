@@ -1,0 +1,101 @@
+# Rick Strassman — „What do you believe in?" Fassung mit Adam Taylor — He's Alive (50,1 s · Hauptteil 45,9 s + Outro 4,2 s)
+#
+# Zeiten sind die im FERTIGEN Short — das, was Du im Player siehst.
+# Was raus soll: Zeile loeschen oder die Nummer nennen.
+#
+  1  [00:00.00–00:02.38]  YEAH WHAT DO YOU BELIEVE IN AFTER ALL?
+  2  [00:03.03–00:07.63]  WELL YOU KNOW I THINK THERE IS A GOD WHO CREATED AND SUSTAINED CAUSE
+  3  [00:07.63–00:08.02]  AND EFFECT
+  4  [00:08.60–00:10.95]  I WAS STRUGGLING LIKE WHAT IS GOD?
+  5  [00:11.08–00:11.60]  WHO IS GOD?
+  6  [00:13.08–00:15.23]  IS GOD LIKE A MALE?
+  7  [00:15.38–00:16.30]  IS GOD JEALOUS?
+  8  [00:16.55–00:17.32]  IS GOD PETTY?
+  9  [00:18.37–00:20.27]  DOES GOD WANT PEOPLE TO SUFFER?
+ 10  [00:20.27–00:24.27]  YOU KNOW WHAT'S REWARD AND PUNISHMENT YOU KNOW ALL THOSE THINGS THAT ARE YOU
+ 11  [00:24.27–00:27.80]  KNOW FRONT AND CENTER IN THE TEXT YOU KNOW SO I YOU KNOW I USE
+ 12  [00:27.80–00:32.47]  MY UNDERSTANDING OF YOU KNOW KARMA YOU KNOW CAUSE AND EFFECT AS A WAY TO
+ 13  [00:32.47–00:37.68]  GET A FOOTHOLD IN AN UNDERSTANDING OF GOD SORRY KARMA IMPLIES GOOD AND EVIL RIGHT
+ 14  [00:37.68–00:41.03]  WELL IT IMPLIES CAUSE AND EFFECT YOU KNOW THINGS ARE THE WAY NOW BECAUSE
+ 15  [00:41.03–00:44.63]  OF HOW THINGS WERE BEFORE THINGS WILL BE IN THE FUTURE BECAUSE OF OF
+ 16  [00:44.63–00:45.62]  YOU KNOW HOW THINGS ARE NOW
+
+# ══════════════════════════════════════════════════════════════════
+# WAS ICH HERAUSGENOMMEN HABE — vier Luecken
+# ══════════════════════════════════════════════════════════════════
+#
+# 1) 6093,65 -> 6115,10   (21,5 s)  die Lexika
+#    „When I started reading the Hebrew Bible and learning Biblical Hebrew
+#    again, I had three giant lexicons open at all times as I was beginning
+#    to dig into it." Schoener Satz, aber er fuehrt weg von der Frage; das
+#    Short geht von Deiner Frage direkt auf „I was struggling: what is God?".
+#    Sag ein Wort, dann kommt er herein — kostet rund 9 s netto.
+#
+# 2) 6135,24 -> 6135,95   (0,7 s)   „I don't know."
+#    Steht zwischen „what's reward and punishment?" und „so I used my
+#    understanding of karma". Fuellsatz.
+#
+# 3) 6148,40 -> 6151,85   (3,5 s)   Dein Versprecher
+#    „So, you know, one of the... But good and karma, sorry, karma..."
+#    Du setzt zweimal an und korrigierst Dich selbst. Drin ist der zweite,
+#    saubere Ansatz.
+#
+# 4) 6154,05 -> 6154,80   (0,8 s)   nichts gesprochen
+#    Luft zwischen Deinem „right?" und seinem „it implies cause and effect".
+#
+# ──────────────────────────────────────────────────────────────────
+# Gemessen, nicht geschaetzt
+# ──────────────────────────────────────────────────────────────────
+# Alle fuenf Teil-ENDEN sauber (letztes Wort vollstaendig, Transkript mit
+# und ohne 0,8 s Luft identisch). Die ANFAENGE lagen daneben: verschoben um
+# -190, +100, -50, -150, -50 ms. Der schlimmste war der erste — der Schnitt
+# lag MITTEN in „What", nach dem Vokal und vor dem t; das war die erste
+# Sekunde des Shorts.
+#
+# Dein Zwischenruf „Karma implies good and evil, right?" faellt auf einen
+# Kamerawechsel des Masters und zerfaellt in 0,95 s + 1,25 s. Steht noch
+# mein Vorschlag, ihn ganz herauszunehmen — Du hast noch nicht geantwortet,
+# darum ist er DRIN.
+#
+# Drei Kameras (Du x=61, Rick x=768, Totale x=1312), EINE Schriftzeile auf
+# 808 px fuer das ganze Short. Kein Split Screen.
+#
+# Keine Musik. Ortscheck sauber. Ton -14 LUFS / -1,5 dBTP, feste Verstaerkung.
+
+# ══════════════════════════════════════════════════════════════════
+# MUSIK: Adam Taylor — He's Alive
+# ══════════════════════════════════════════════════════════════════
+#   Bett ab 0:29,0 — fuer diesen Titel gab es keinen Wert, ich habe ihn
+#   gemessen. Das Stueck baut 42 s lang durch auf (-22 auf -14 dB), es gibt
+#   keine flache Stelle. Bei 0:29,0 liegt der Mittelwert ueber die Bettlaenge
+#   0,7 dB am Titelmittel und der Einsatz sitzt nicht in einem Loch
+#   (-21,8 dB); bei 0:34 waere der Mittelwert exakt, der Einsatz aber 8,3 dB
+#   tiefer.
+#
+#   Pegel: Stimme -16,3 dB, Bett -19,1 dB
+#   -> Bett auf -7,2 dB, also 10 dB unter der Stimme.
+#   Bett laeuft von 0,00 s bis zum letzten Bild, Einblende 0,3 s,
+#   Ausblende 4 s. Unter dem Outro (45,9–50,1 s) ist der Steuerton
+#   des Sidechain stumm, damit das Bett dort frei steht und INS Outro
+#   hineinfaellt — Deine Ansage vom 17.11.
+#
+#   Durch Subtraktion geprueft (Fassung mit Musik minus Fassung ohne; was
+#   uebrig bleibt, IST das Bett):
+#     Anfang 0,5 s          -29,8 dB
+#     unter der Frage       -31,2 dB
+#     Outro-Beginn          -24,3 dB   (steht frei)
+#     letztes Bild          -36,6 dB   (faellt, wird nicht abgeschaltet)
+#
+#   Quelle: Deine Datei aus Deinem Musikordner im Drive. Nichts
+#   Hinzugekauftes, nichts aus einer Bibliothek.
+#
+# ──────────────────────────────────────────────────────────────────
+# ACHTUNG, Sperrgefahr
+# ──────────────────────────────────────────────────────────────────
+# Dieser Titel ist geschuetzt. Content ID haengt an der KOMPOSITION, nicht
+# an der Aufnahme — ein Klaviercover reichte am 22.10. fuer eine Sperre.
+# Deine zwei Sperren lagen bei 63,2 s UND bei 59,47 s, unter 60 Sekunden
+# hat also nicht geschuetzt.
+# `abnahme.py` meldet bei dieser Fassung zu Recht ein Musikbett.
+#
+# Entwurf. Nichts veroeffentlicht.
