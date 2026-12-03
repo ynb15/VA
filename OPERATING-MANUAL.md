@@ -9852,3 +9852,69 @@ Für „draußen oder nicht" reicht die Liste, für „seit wann" nicht.
 
 Die Listen vom 27.11. liegen in `video/kanal-shorts-2026-11-27.txt` und
 `video/kanal-videos-2026-11-27.txt`.
+
+═══════════════════════════════════════════════════════════════
+SEIN ABSCHLUSS IST NIE EINE BITTE UM EIN GESPRÄCH — 03.12.2026
+═══════════════════════════════════════════════════════════════
+
+**Seine Kritik, wörtlich:** *„I'd like a conversation about it. Habe ich dir
+auch schon x-mal gesagt. Das machen wir nicht, dieses PA. Da fehlt meine ganze
+Erfahrung. Das ist richtig schwach. Geh mal in die Bewerbung und einen
+Bewerbungsordner und hol dir da die powerfulsten Punchlines raus."*
+
+**Gemessen an seinen eigenen Bewerbungen: in keiner einzigen endet er mit einer
+Bitte um ein Gespräch.** Sein Abschluss ist immer eine **Beweislast, die er
+sich selbst auflädt:**
+
+- an Clare (Flight Story), 25.11.: *„Tell me how you want me to prove that I'm
+  the one you're looking for."*
+- an Gabby (Modern Wisdom), 17.11.: *„what's the piece on the book list nobody
+  has time for? Name it and I'll build it, free. You judge it afterwards."* —
+  und davor: *„Not asking to jump the January queue. Just put me to work until
+  then."*
+- an Gabby, 01.10.: *„consider this me staying useful until then."*
+- an Gabby, 08.09.: *„I'll bend my whole schedule around whatever slot works -
+  and if necessary, I'll cancel the trip."*
+- an Chris Williamson, 19.08.: *„If I can book people like that for a nobody pod
+  no one's heard of yet, imagine what I'd do with the MW machine behind me."*
+
+**Und er stellt nie sich vor, sondern legt Belege hin.** Die Bausteine, aus
+denen jede seiner Bewerbungen besteht, wörtlich:
+
+| Beleg | Quelle |
+|---|---|
+| *„7 years of conversion copy before the podcast"* · *„Conversion copy is one of my trades"* | Gabby, 17.11. |
+| *„My own 6-figure copywriting agency with clients across 3 continents. 50+ 5-star reviews on Trustpilot."* | Jared/Salt Escapes 15.09., Clare 25.11. |
+| *„I ran the launch for Jascha Renner's Psychedelika (Arkana / Penguin Random House) in Germany and took it to bestseller. Right now I'm doing the same for Jamie Elkon, one of South Africa's leading therapists."* | Gabby, 17.11. |
+| *„5+ years of community building with some of the most impactful organizations out there (Art of Mondays, ManKindProject, Founder Sports Club)"* | Clare, 25.11. |
+| *„All booked cold as a no-name beginner podcast."* | seine eigene Einfügung, 25.11. |
+| *„Marketing is my craft. Community is where I come alive."* | Salt Escapes, 15.09. |
+| *„Marketing freak, research bloodhound, community architect - however I can contribute to the mission, I'm willing to earn my seat at the table."* | Gabby, 10.11. |
+| *„Everyone else sends a CV. I did the work."* (Sinn) | Jay Shetty, 21.07. |
+| *„I'm not someone who waits to be told what to do. I just execute."* | Gabby, 08.09. |
+| *„so here's the charge"* als Überleitung zum Belegblock | Clare, 25.11. |
+
+**Die Leiter der Belege** ist bei ihm ein eigenes Stilmittel — er zählt auf, was
+er schon geliefert hat, mit Datum: *„Formal application in March. A 90-second
+video in May. A public YouTube application with a 10-page retreat concept in
+June. A list of 10 booked-ready guests in July. Followed by the CultureTest
+Christiana asked for, completed on July 3rd."* (Clare, 25.11.)
+
+**WO DIE PUNCHLINES LIEGEN:** nicht in Drive, sondern in **seinem gesendeten
+Postfach**. `in:sent` plus die Labels der Bewerbungen. Die dichtesten Threads:
+Clare/Flight Story (`1a21313c13505556`), Gabby/Modern Wisdom
+(`1a07f29790e020a9`), Salt Escapes (`1a0a767962472c16`), Yes Theory
+(`1a212b751a2fcb35`, `1a212b7a1bc20adf`), Jay Shetty (`19f853f27ff0cb9a`),
+Mindbloom (`19f6123341c9dadf`).
+
+**Das war die zweite Rüge derselben Art.** Am 01.12. zu den
+Salt-Escapes-Feldern: *„Du hast Zugriff auf meinen ganzen Bewerbungsordner mit,
+keine Ahnung, 100 Bewerbungen oder so und dann schreibst du dann einfach
+irgendeine eigene Scheiße, die du dir ausgedacht hast."* **Regel: bevor ich
+einen Satz über ihn selbst schreibe, lese ich erst, wie er ihn schon einmal
+geschrieben hat.**
+
+**Und was keinen Wert hat:** Sätze über Umstände statt über Leistung. Er hat
+*„On-site in Brunswick is the part I'd actually want. A year in Australia has
+been the plan since Bali"* gestrichen mit *„Das hat kein Value."* Dass er
+irgendwo hinwill, ist kein Argument für ihn — es ist ein Argument über ihn.

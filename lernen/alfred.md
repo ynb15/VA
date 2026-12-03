@@ -92,3 +92,22 @@ den YouTube-Kanal gegengecheckt?"* — die Antwort war nein.
 (61 Zeilen, neueste zuerst). **Uploaddaten gehen nicht** — der Einzelabruf je
 Video läuft über `www.google.com`, den der Ausgangs-Proxy mit HTTP 403 ablehnt.
 → betrifft: alle Agenten, die „wartet auf seine Abnahme" schreiben
+
+## 03.12.2026
+- **Sein Abschluss in einer Bewerbung ist nie eine Bitte um ein Gespräch.**
+  Gemessen an über hundert eigenen Bewerbungen: er lädt sich eine Beweislast
+  auf. *„Tell me how you want me to prove that I'm the one you're looking for"*
+  (Clare, 25.11.) · *„Name it and I'll build it, free. You judge it
+  afterwards"* (Gabby, 17.11.). Seine Rüge dazu heute: *„I'd like a conversation
+  about it. Habe ich dir auch schon x-mal gesagt. Das machen wir nicht, dieses
+  PA."*
+  → betrifft: head-of-content, alle, die in seinem Namen schreiben
+- **Sätze über Umstände haben bei ihm keinen Wert, nur Sätze über Leistung.**
+  Er strich *„a year in Australia has been the plan since Bali"* mit *„Das hat
+  kein Value."* Wo er hinwill, ist kein Argument für ihn.
+  → betrifft: head-of-content, alle, die in seinem Namen schreiben
+- **Die Belege liegen im gesendeten Postfach, nicht in Drive.** `in:sent` plus
+  die Bewerbungs-Labels. Bevor ein Satz über ihn geschrieben wird, erst lesen,
+  wie er ihn schon einmal geschrieben hat — das war die zweite Rüge derselben
+  Art innerhalb von drei Tagen.
+  → betrifft: alle
