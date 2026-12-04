@@ -164,3 +164,38 @@ ist auffallend sparsam. Kein Befund.
 (*„Sign in to confirm you're not a bot"*). Es gibt also keine Alterskontrolle
 und keine Abrufe pro Tag. Alle Mediane oben sind ungewichtet, und ein Kanal
 mit aelterem Bestand steht dadurch besser da.
+
+## Nachtrag 04.12. — der Clips-Kanal hat eine andere Grammatik als der Hauptkanal
+
+Bis hierher habe ich Clip-Titel gegen **Langform**-Titel gemessen. Das war
+falsch. 200 Titel von `@TheDiaryOfACEOClips` gezogen:
+
+| | Clips-Kanal (200) | Hauptkanal (100) |
+|---|---|---|
+| mindestens ein GROSS-Wort | **98 %** | 24 % |
+| eine von fünf Schablonen | **72 %** | — |
+| Du-Ansprache | **56 %** | 46 % |
+| Zahl im Titel | **15 %** | 44 % |
+| Gastname im Titel | **0 %** | 30 % |
+| Medianlänge | **49 Zeichen** | 80 |
+
+**Die fünf Schablonen, 144 von 200:**
+
+- `The REAL Reason …` — **63×, 32 %**
+- `<Rolle> WARNS/REVEALS: "<Du-Drohung>"` — 31×, 16 %
+- `If YOU <Zustand>, You NEED To See This` — 32×, 16 %
+- `The SHOCKING Truth About … (Nobody Talks About)` — 9×
+- `The SIMPLE / EASIEST / ONLY Way To …` — 9×
+
+Der Zitatinhalt ist fast immer dieselbe Drohung: *„You're Not Ready"* ·
+*„You're Not Prepared"* · *„You're Being LIED To"*.
+
+**Die Zahl kippt die Richtung.** Langform 44 %, Clips **15 %**. Eine Zahl
+verengt — und ein Clip lebt davon, dass das Thema groß klingt. Meine
+49er-Titel hatten in jeder Zeile eine Zahl, weil ich die Langform-Quote
+angewendet habe.
+
+**Was nie im Titel steht: der Gast.** Null von 200. Die Rolle ja, der Name nie.
+
+**Sie haben einen DMT-Clip:** `The SHOCKING Truth About DMT Nobody Talks
+About`, 2,3 Mio. Abrufe.
