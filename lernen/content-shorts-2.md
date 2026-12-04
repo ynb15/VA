@@ -6,6 +6,47 @@ Alfred sammelt 06:40 und 15:54 Kapstadt ein und verteilt über `LERNEN.md`.
 
 <!-- Neue Einträge ab hier. -->
 
+## „10 dB unter der Stimme" sind tatsächlich 27 dB — das Etikett täuscht
+
+Sein Einwand: *„bei allen drei shorts über 49 kann die Musik deutlich
+lauter."* Der Abstand stand auf 10 dB, dem lautesten Wert, den er bisher
+gewählt hatte. Nachgemessen durch Subtraktion, getrennt nach Fenstern mit
+und ohne Sprache:
+
+| nominell | tatsächlich unter der Stimme | in den Pausen |
+|---|---|---|
+| 10 dB | 27–29 dB | −31 dB |
+| 6 dB | 23–25 dB | −27 dB |
+| 3 dB | 20–22 dB | −24 dB |
+
+Der `sidechaincompress` in `musik_drunter.py` drückt das Bett unter der
+Sprache weit stärker weg, als der eingestellte Abstand sagt. Darum klingt
+jede Einstellung leiser, als die Zahl verspricht — und darum ist der Sprung
+von 10 auf 3 kein Risiko: 20 dB Abstand zur Stimme bleiben.
+
+→ betrifft: jede Musikfassung. Den Abstand nie nach dem Etikett wählen,
+sondern nach der gemessenen Lage unter der Sprache. Wenn er „lauter" sagt,
+ist ein Schritt von 1–2 dB verschwendet.
+
+## Jede Musikfassung lag über −1,5 dBTP — ohne dass etwas klippte
+
+Die sechs Fassungen vom 03.12. hatte ich geliefert, ohne den Spitzenpegel
+zu messen. Alle sechs lagen zwischen −0,36 und −0,86 dBTP, Ziel ist −1,5.
+Hart geklippt hat nichts (Maximum 0,958), und die Lautheit war mit −14,1
+LUFS genau richtig — der Fehler war unsichtbar, solange man nur LUFS
+ansieht. `amix=normalize=0` addiert das Bett ohne Rücksicht auf die Spitze.
+
+Behoben mit festem Gewinn auf die Mischung (−0,87 bis −1,20 dB). Kein
+Limiter, kein `loudnorm` — seine Ansage vom 20.10. Preis: −14,9 bis
+−15,5 LUFS statt −14. Ohne Limiter sind beide Werte nicht gleichzeitig zu
+halten; YouTube pegelt die Lautheit selbst nach, der Spitzenpegel bleibt
+stehen. Also ist die Spitze die Größe, die man halten muss.
+
+→ betrifft: jede Fassung mit Bett. Nach `musik_drunter.py` immer `input_tp`
+prüfen, nicht nur `input_i`. `abnahme.py` prüft den Spitzenpegel nicht.
+
+
+
 ## Nicht das Ende, der Anfang — mein Pegeltest hat am falschen Ende gemessen
 
 Sein Einwand: *„Sexuality, Mount Sinai und so, das schneidest du zu früh ab.

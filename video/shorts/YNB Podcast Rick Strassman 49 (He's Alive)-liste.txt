@@ -71,18 +71,44 @@
 #   tiefer.
 #
 #   Pegel: Stimme -16,2 dB, Bett -18,1 dB
-#   -> Bett auf -8,1 dB, also 10 dB unter der Stimme.
+#   -> Bett auf -1,1 dB, also 3 dB unter der Stimme.
 #   Bett laeuft von 0,00 s bis zum letzten Bild, Einblende 0,3 s,
-#   Ausblende 4 s. Unter dem Outro (57,0–61,2 s) ist der Steuerton
-#   des Sidechain stumm, damit das Bett dort frei steht und INS Outro
-#   hineinfaellt — Deine Ansage vom 17.11.
+#   Ausblende 4 s. Unter dem Outro ist der Steuerton des Sidechain stumm,
+#   damit das Bett dort frei steht und INS Outro hineinfaellt.
 #
-#   Durch Subtraktion geprueft (Fassung mit Musik minus Fassung ohne; was
-#   uebrig bleibt, IST das Bett):
-#     Anfang 0,5 s          -32,7 dB
-#     unter der Frage       -38,8 dB
-#     Outro-Beginn          -19,3 dB   (steht frei)
-#     letztes Bild          -34,1 dB   (faellt, wird nicht abgeschaltet)
+#   Durch Subtraktion geprueft (Fassung mit Musik minus Fassung ohne,
+#   Referenz passend skaliert; was uebrig bleibt, IST das Bett):
+#     Anfang 0,5 s          -26,7 dB
+#     unter der Frage       -32,9 dB
+#     Outro-Beginn          -13,4 dB   (steht frei)
+#     letztes Bild          -28,1 dB   (faellt, wird nicht abgeschaltet)
+#
+# ──────────────────────────────────────────────────────────────────
+# 04.12.: deutlich lauter, auf seine Ansage
+# ──────────────────────────────────────────────────────────────────
+# Vorher 10 dB unter der Stimme, jetzt 3. Das Etikett taeuscht aber: der
+# Sidechain drueckt das Bett unter der Stimme viel weiter weg, als der
+# Abstand sagt. Gemessen an diesem Short:
+#     nominell 10 dB  ->  tatsaechlich 27-29 dB unter der Stimme
+#     nominell  6 dB  ->  tatsaechlich 23-25 dB
+#     nominell  3 dB  ->  tatsaechlich 20-22 dB
+# Darum ist der Sprung von 10 auf 3 kein Risiko fuer die Verstaendlichkeit:
+# unter der Sprache liegt das Bett hier bei -30,9 dB, die Stimme bei
+# -10,6 dB, also noch rund 20 dB Abstand. In den Pausen steht es bei
+# -24,4 dB. Die Fassung mit 6 dB ist gebaut und liegt bereit.
+#
+# ──────────────────────────────────────────────────────────────────
+# Spitzenpegel korrigiert
+# ──────────────────────────────────────────────────────────────────
+# Die am 03.12. gelieferten Musikfassungen lagen ALLE ueber seinen
+# -1,5 dBTP (-0,36 bis -0,86). Hart geklippt hat nichts, aber ueber
+# -1 dBTP kann die Umwandlung bei YouTube hoerbar verzerren.
+# Behoben mit einem festen Gewinn von -1,05 dB auf die Mischung - kein
+# Limiter und kein loudnorm, seine Ansage vom 20.10. gilt.
+# Preis dafuer: -15,01 LUFS statt -14, also rund 1 dB leiser als das Ziel.
+# Ohne Limiter sind beide Werte nicht gleichzeitig zu halten, und YouTube
+# pegelt die Lautheit ohnehin selbst nach; der Spitzenpegel dagegen bleibt
+# stehen. Endstand: -15,01 LUFS / -1,53 dBTP.
 #
 #   Quelle: Deine Datei aus Deinem Musikordner im Drive. Nichts
 #   Hinzugekauftes, nichts aus einer Bibliothek.
