@@ -3,16 +3,16 @@
 # Zeiten sind die im FERTIGEN Short — das, was Du im Player siehst.
 # Was raus soll: Zeile loeschen oder die Nummer nennen.
 #
-  1  [00:00.00–00:06.32]  49 DAYS IS YOU KNOW WHEN THE TIBETANS THINK THAT THE SOUL OF THE DEPARTED
-  2  [00:06.32–00:10.92]  ENTERS A NEW BODY YOU KNOW 49 DAYS YEAH WHEN I WAS TAKING MY
-  3  [00:10.92–00:18.13]  EMBRYOLOGY CLASS IN MEDICAL SCHOOL I ALSO LEARNED THAT 49 DAYS OF FETAL LIFE IS
-  4  [00:18.13–00:26.17]  WHEN THE FIRST APPEARANCE OF PINEAL TISSUE MAKES ITS APPEARANCE AND IT'S ALSO WHEN THE
-  5  [00:26.17–00:29.33]  DIFFERENTIATION OF THE GONADS INTO FEMALE AND MALE OCCURS
-  6  [00:30.47–00:38.08]  SO WHEN I READ ABOUT THAT I THOUGHT WELL MAYBE THE SOUL COMES INTO
-  7  [00:38.08–00:45.98]  THE FETUS 49 DAYS THE CONFLICT OR THE TENSION OR THE SYNERGY BETWEEN SPIRITUALITY AND
-  8  [00:45.98–00:50.57]  SEXUALITY YOU KNOW LATER ON I LEARNED THAT BETWEEN THE TIME OF THE EXODUS YOU
-  9  [00:50.57–00:54.75]  KNOW FROM EGYPT YOU KNOW THE HEBREWS LEAVING EGYPT 49 DAYS ELAPSED BETWEEN THE
- 10  [00:54.75–00:56.68]  EXODUS AND THE REVELATION ON MOUNT SINAI
+  1  [00:00.00–00:01.52]  49 DAYS IS
+  2  [00:02.07–00:07.55]  WHEN THE TIBETANS THINK THAT THE SOUL OF THE DEPARTED ENTERS A NEW BODY
+  3  [00:08.27–00:13.45]  49 DAYS YEAH WHEN I WAS TAKING MY EMBRYOLOGY CLASS IN MEDICAL SCHOOL I ALSO
+  4  [00:13.45–00:21.30]  LEARNED THAT 49 DAYS OF FETAL LIFE IS WHEN THE FIRST APPEARANCE OF PINEAL TISSUE
+  5  [00:21.30–00:28.62]  MAKES ITS APPEARANCE AND IT'S ALSO WHEN THE DIFFERENTIATION OF THE GONADS INTO FEMALE AND
+  6  [00:28.62–00:29.33]  MALE OCCURS
+  7  [00:30.47–00:38.08]  SO WHEN I READ ABOUT THAT I THOUGHT WELL MAYBE THE SOUL COMES INTO
+  8  [00:38.08–00:45.98]  THE FETUS 49 DAYS THE CONFLICT OR THE TENSION OR THE SYNERGY BETWEEN SPIRITUALITY AND
+  9  [00:45.98–00:51.30]  SEXUALITY LATER ON I LEARNED THAT BETWEEN THE TIME OF THE EXODUS FROM EGYPT THE
+ 10  [00:51.30–00:56.68]  HEBREWS LEAVING EGYPT 49 DAYS ELAPSED BETWEEN THE EXODUS AND THE REVELATION ON MOUNT SINAI
 
 # ══════════════════════════════════════════════════════════════════
 # WAS ICH HERAUSGENOMMEN HABE — vier Luecken
@@ -59,3 +59,35 @@
 # Keine Musik. Ortscheck sauber. Ton -14 LUFS / -1,5 dBTP, feste
 # Verstaerkung (nicht dynamisch, damit der Raumton zwischen den Worten
 # nicht mitgehoben wird).
+
+
+# ──────────────────────────────────────────────────────────────────
+# 04.12.: sechs Korrekturen an der TRANSKRIPTION, keine am Schnitt
+# ──────────────────────────────────────────────────────────────────
+# 1) Alle „you know" aus den Einblendungen gestrichen. Im Ton bleiben sie
+#    stehen, wie er es gesagt hat. Seine Ansage galt dem God-Short; die
+#    Korrekturliste gehoert beiden Shorts dieser Runde, darum auch hier.
+# 2) „sorry" gestrichen. Er wollte es herausgeschnitten haben — in der
+#    TONSPUR ist aber keins: nach „of God" (endet 6147,60) liegt bis
+#    6148,40 nur Grundrauschen bei -36 bis -54 dB, kein Sprechen. Whisper
+#    hat es auf den leisen Ausklang vor der Naht halluziniert.
+# 3) „and punishment" hat sein Fragezeichen. `_anzeige` streift .,!;:… ab,
+#    das Fragezeichen BLEIBT — es fehlte nur, weil Whisper keins lieferte.
+# 4) „evil right?" ebenso. Gleicher Fall, von mir gefunden, nicht gemeldet.
+# 5) „of of" in „because of of how things are now": Master (6161,50-6163,84)
+#    und Montage (roh 52,50) zeigen beide EIN „of". Whisper-Artefakt aus
+#    dem Lauf ueber die ganze Datei, wie das doppelte „sexuality".
+# 6) „I I" war ECHT — er sagt „so I, you know, I use my". Durch das
+#    gestrichene „you know" stiessen die zwei „I" im Text aneinander.
+#    Als Dreierfolge gestrichen, weil eine Regel „i i -> i" nicht greifen
+#    KANN: korrekturen_anwenden laeuft in einem Durchgang von links nach
+#    rechts, und da steht noch „I you know I".
+#
+# ──────────────────────────────────────────────────────────────────
+# Ton
+# ──────────────────────────────────────────────────────────────────
+# Lautheit und Spitze in EINEM Durchgang: `loudnorm` linear mit Spitzenziel
+# -2,1 dBTP, weil der AAC-Kodierer danach rund 0,3 dB zurueckgibt. Vorher
+# hatte ich zweimal kodiert (pegeln, dann Spitze nachziehen) und dabei
+# 1,6 dB Lautheit verloren.
+# Endstand ohne Musik: -14,05 LUFS / -1,83 dBTP

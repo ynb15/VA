@@ -4,21 +4,21 @@
 # Was raus soll: Zeile loeschen oder die Nummer nennen.
 #
   1  [00:00.00–00:02.38]  YEAH WHAT DO YOU BELIEVE IN AFTER ALL?
-  2  [00:03.03–00:07.63]  WELL YOU KNOW I THINK THERE IS A GOD WHO CREATED AND SUSTAINED CAUSE
-  3  [00:07.63–00:08.02]  AND EFFECT
-  4  [00:08.60–00:10.95]  I WAS STRUGGLING LIKE WHAT IS GOD?
-  5  [00:11.08–00:11.60]  WHO IS GOD?
-  6  [00:13.08–00:15.23]  IS GOD LIKE A MALE?
-  7  [00:15.38–00:16.30]  IS GOD JEALOUS?
-  8  [00:16.55–00:17.32]  IS GOD PETTY?
-  9  [00:18.37–00:20.27]  DOES GOD WANT PEOPLE TO SUFFER?
- 10  [00:20.27–00:24.27]  YOU KNOW WHAT'S REWARD AND PUNISHMENT YOU KNOW ALL THOSE THINGS THAT ARE YOU
- 11  [00:24.27–00:27.80]  KNOW FRONT AND CENTER IN THE TEXT YOU KNOW SO I YOU KNOW I USE
- 12  [00:27.80–00:32.47]  MY UNDERSTANDING OF YOU KNOW KARMA YOU KNOW CAUSE AND EFFECT AS A WAY TO
- 13  [00:32.47–00:37.68]  GET A FOOTHOLD IN AN UNDERSTANDING OF GOD SORRY KARMA IMPLIES GOOD AND EVIL RIGHT
- 14  [00:37.68–00:41.03]  WELL IT IMPLIES CAUSE AND EFFECT YOU KNOW THINGS ARE THE WAY NOW BECAUSE
- 15  [00:41.03–00:44.63]  OF HOW THINGS WERE BEFORE THINGS WILL BE IN THE FUTURE BECAUSE OF OF
- 16  [00:44.63–00:45.62]  YOU KNOW HOW THINGS ARE NOW
+  2  [00:03.03–00:08.02]  WELL I THINK THERE IS A GOD WHO CREATED AND SUSTAINED CAUSE AND EFFECT
+  3  [00:08.60–00:10.95]  I WAS STRUGGLING LIKE WHAT IS GOD?
+  4  [00:11.08–00:11.60]  WHO IS GOD?
+  5  [00:13.08–00:15.23]  IS GOD LIKE A MALE?
+  6  [00:15.38–00:16.30]  IS GOD JEALOUS?
+  7  [00:16.55–00:17.32]  IS GOD PETTY?
+  8  [00:18.37–00:20.27]  DOES GOD WANT PEOPLE TO SUFFER?
+  9  [00:21.65–00:22.52]  WHAT'S REWARD AND PUNISHMENT?
+ 10  [00:22.87–00:28.20]  ALL THOSE THINGS THAT ARE FRONT AND CENTER IN THE TEXT SO I USE MY
+ 11  [00:28.20–00:34.13]  UNDERSTANDING OF KARMA CAUSE AND EFFECT AS A WAY TO GET A FOOTHOLD IN AN
+ 12  [00:34.13–00:35.33]  UNDERSTANDING OF GOD
+ 13  [00:36.08–00:37.68]  KARMA IMPLIES GOOD AND EVIL RIGHT?
+ 14  [00:37.68–00:39.13]  WELL IT IMPLIES CAUSE AND EFFECT
+ 15  [00:39.80–00:43.08]  THINGS ARE THE WAY NOW BECAUSE OF HOW THINGS WERE BEFORE THINGS WILL BE IN
+ 16  [00:43.08–00:45.62]  THE FUTURE BECAUSE OF HOW THINGS ARE NOW
 
 # ══════════════════════════════════════════════════════════════════
 # WAS ICH HERAUSGENOMMEN HABE — vier Luecken
@@ -61,3 +61,35 @@
 # 808 px fuer das ganze Short. Kein Split Screen.
 #
 # Keine Musik. Ortscheck sauber. Ton -14 LUFS / -1,5 dBTP, feste Verstaerkung.
+
+
+# ──────────────────────────────────────────────────────────────────
+# 04.12.: sechs Korrekturen an der TRANSKRIPTION, keine am Schnitt
+# ──────────────────────────────────────────────────────────────────
+# 1) Alle „you know" aus den Einblendungen gestrichen. Im Ton bleiben sie
+#    stehen, wie er es gesagt hat. Seine Ansage galt dem God-Short; die
+#    Korrekturliste gehoert beiden Shorts dieser Runde, darum auch hier.
+# 2) „sorry" gestrichen. Er wollte es herausgeschnitten haben — in der
+#    TONSPUR ist aber keins: nach „of God" (endet 6147,60) liegt bis
+#    6148,40 nur Grundrauschen bei -36 bis -54 dB, kein Sprechen. Whisper
+#    hat es auf den leisen Ausklang vor der Naht halluziniert.
+# 3) „and punishment" hat sein Fragezeichen. `_anzeige` streift .,!;:… ab,
+#    das Fragezeichen BLEIBT — es fehlte nur, weil Whisper keins lieferte.
+# 4) „evil right?" ebenso. Gleicher Fall, von mir gefunden, nicht gemeldet.
+# 5) „of of" in „because of of how things are now": Master (6161,50-6163,84)
+#    und Montage (roh 52,50) zeigen beide EIN „of". Whisper-Artefakt aus
+#    dem Lauf ueber die ganze Datei, wie das doppelte „sexuality".
+# 6) „I I" war ECHT — er sagt „so I, you know, I use my". Durch das
+#    gestrichene „you know" stiessen die zwei „I" im Text aneinander.
+#    Als Dreierfolge gestrichen, weil eine Regel „i i -> i" nicht greifen
+#    KANN: korrekturen_anwenden laeuft in einem Durchgang von links nach
+#    rechts, und da steht noch „I you know I".
+#
+# ──────────────────────────────────────────────────────────────────
+# Ton
+# ──────────────────────────────────────────────────────────────────
+# Lautheit und Spitze in EINEM Durchgang: `loudnorm` linear mit Spitzenziel
+# -2,1 dBTP, weil der AAC-Kodierer danach rund 0,3 dB zurueckgibt. Vorher
+# hatte ich zweimal kodiert (pegeln, dann Spitze nachziehen) und dabei
+# 1,6 dB Lautheit verloren.
+# Endstand ohne Musik: -14,41 LUFS / -1,84 dBTP

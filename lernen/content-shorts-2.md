@@ -6,6 +6,58 @@ Alfred sammelt 06:40 und 15:54 Kapstadt ein und verteilt über `LERNEN.md`.
 
 <!-- Neue Einträge ab hier. -->
 
+## Eine Korrekturregel kann an der Reihenfolge scheitern — ein Durchgang, von links nach rechts
+
+Er wollte alle „you know" aus der Schrift. Danach stand `SO I I USE` im
+Bild, weil er „so I, you know, I use my" sagt — die zwei „I" werden erst
+durch die Streichung Nachbarn. Meine Regel `i i -> i` hat nicht gegriffen,
+und zwar nicht aus Zufall: `korrekturen_anwenden` läuft **einmal** über die
+flache Wortliste, von links nach rechts. An der Stelle des ersten „I" steht
+noch `I you know I`; die Regel passt dort nicht, und bis „you know"
+gestrichen ist, ist der Durchgang längst vorbei.
+
+Lösung: die ganze Folge in einer Regel — `so i you know i -> so i`.
+
+→ betrifft: `video/korrekturen-rick-shorts2.txt` und jede Korrekturliste.
+Zwei Regeln, von denen die zweite erst durch die erste anwendbar würde,
+funktionieren nicht. Immer die Folge im Urzustand treffen.
+
+## Er hört ein Wort, das nicht in der Tonspur ist
+
+*„kannst du mein sorry rausschneiden?"* — in der Tonspur ist keins. Nach
+„of God" (endet 6147,60) liegt bis 6148,40 nur Grundrauschen bei −36 bis
+−54 dB. Whisper hat „sorry" auf den leisen Ausklang vor der Naht
+halluziniert; er hat die Einblendung gelesen und für Ton genommen.
+
+Dasselbe bei „of of": Master und Montage zeigen beide ein einzelnes „of".
+Gegenprobe „I I" dagegen: das war echt.
+
+→ betrifft: jede Rückmeldung zu einem Wort. Bevor man schneidet, prüfen, ob
+das Wort überhaupt gesprochen ist — sonst schneidet man Ton heraus, der nie
+da war. Drei Meldungen, drei verschiedene Ursachen.
+
+## Lautheit und Spitze in einem Durchgang, sonst kostet jeder AAC-Lauf 0,3 dB
+
+Ich hatte zweimal kodiert: erst `loudnorm` linear auf −14 LUFS, dann die
+Spitze mit festem Gewinn nachgezogen. Ergebnis −15,6 LUFS — 1,6 dB unter
+dem Ziel. Ursache: der AAC-Kodierer gibt nach jedem Lauf rund 0,3 dB
+Überschwinger zurück, und `loudnorm` begrenzt seinen Gewinn selbst schon
+nach der Zielspitze. Die zweite Korrektur war also doppelt gerechnet.
+
+Richtig: EIN `loudnorm`-Lauf mit Spitzenziel −2,1 dBTP statt −1,5, dann
+landet die Datei nach dem Kodieren bei −1,83 dBTP und −14,05 LUFS.
+
+Nebenbei gelernt, dass mein Versuch, es per Hand in einem Durchgang zu
+rechnen, schlechter war als das Werkzeug: Lautheit −24,7 LUFS. Dieses
+Material hat 22,9 dB Abstand zwischen Spitze und Lautheit; ohne Limiter
+sind −14 LUFS und −1,5 dBTP nicht gleichzeitig zu halten, und `loudnorm`
+linear trifft den besten Kompromiss selbst.
+
+→ betrifft: jeden Pegeldurchgang. Spitzenziel 0,3 dB tiefer setzen als
+gewünscht und nur einmal kodieren.
+
+
+
 ## „10 dB unter der Stimme" sind tatsächlich 27 dB — das Etikett täuscht
 
 Sein Einwand: *„bei allen drei shorts über 49 kann die Musik deutlich

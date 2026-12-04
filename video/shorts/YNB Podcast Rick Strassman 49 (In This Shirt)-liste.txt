@@ -1,18 +1,18 @@
-# Rick Strassman — „Die Zahl 49" Fassung mit The Irrepressibles — In This Shirt (61,2 s · Hauptteil 57,0 s + Outro 4,2 s)
+# Rick Strassman — „Die Zahl 49" (61,2 s · Hauptteil 57,0 s + Outro 4,2 s) · Fassung mit The Irrepressibles — In This Shirt
 #
 # Zeiten sind die im FERTIGEN Short — das, was Du im Player siehst.
 # Was raus soll: Zeile loeschen oder die Nummer nennen.
 #
-  1  [00:00.00–00:06.32]  49 DAYS IS YOU KNOW WHEN THE TIBETANS THINK THAT THE SOUL OF THE DEPARTED
-  2  [00:06.32–00:10.92]  ENTERS A NEW BODY YOU KNOW 49 DAYS YEAH WHEN I WAS TAKING MY
-  3  [00:10.92–00:18.13]  EMBRYOLOGY CLASS IN MEDICAL SCHOOL I ALSO LEARNED THAT 49 DAYS OF FETAL LIFE IS
-  4  [00:18.13–00:26.17]  WHEN THE FIRST APPEARANCE OF PINEAL TISSUE MAKES ITS APPEARANCE AND IT'S ALSO WHEN THE
-  5  [00:26.17–00:29.33]  DIFFERENTIATION OF THE GONADS INTO FEMALE AND MALE OCCURS
-  6  [00:30.47–00:38.08]  SO WHEN I READ ABOUT THAT I THOUGHT WELL MAYBE THE SOUL COMES INTO
-  7  [00:38.08–00:45.98]  THE FETUS 49 DAYS THE CONFLICT OR THE TENSION OR THE SYNERGY BETWEEN SPIRITUALITY AND
-  8  [00:45.98–00:50.57]  SEXUALITY YOU KNOW LATER ON I LEARNED THAT BETWEEN THE TIME OF THE EXODUS YOU
-  9  [00:50.57–00:54.75]  KNOW FROM EGYPT YOU KNOW THE HEBREWS LEAVING EGYPT 49 DAYS ELAPSED BETWEEN THE
- 10  [00:54.75–00:56.68]  EXODUS AND THE REVELATION ON MOUNT SINAI
+  1  [00:00.00–00:01.52]  49 DAYS IS
+  2  [00:02.07–00:07.55]  WHEN THE TIBETANS THINK THAT THE SOUL OF THE DEPARTED ENTERS A NEW BODY
+  3  [00:08.27–00:13.45]  49 DAYS YEAH WHEN I WAS TAKING MY EMBRYOLOGY CLASS IN MEDICAL SCHOOL I ALSO
+  4  [00:13.45–00:21.30]  LEARNED THAT 49 DAYS OF FETAL LIFE IS WHEN THE FIRST APPEARANCE OF PINEAL TISSUE
+  5  [00:21.30–00:28.62]  MAKES ITS APPEARANCE AND IT'S ALSO WHEN THE DIFFERENTIATION OF THE GONADS INTO FEMALE AND
+  6  [00:28.62–00:29.33]  MALE OCCURS
+  7  [00:30.47–00:38.08]  SO WHEN I READ ABOUT THAT I THOUGHT WELL MAYBE THE SOUL COMES INTO
+  8  [00:38.08–00:45.98]  THE FETUS 49 DAYS THE CONFLICT OR THE TENSION OR THE SYNERGY BETWEEN SPIRITUALITY AND
+  9  [00:45.98–00:51.30]  SEXUALITY LATER ON I LEARNED THAT BETWEEN THE TIME OF THE EXODUS FROM EGYPT THE
+ 10  [00:51.30–00:56.68]  HEBREWS LEAVING EGYPT 49 DAYS ELAPSED BETWEEN THE EXODUS AND THE REVELATION ON MOUNT SINAI
 
 # ══════════════════════════════════════════════════════════════════
 # WAS ICH HERAUSGENOMMEN HABE — vier Luecken
@@ -60,64 +60,75 @@
 # Verstaerkung (nicht dynamisch, damit der Raumton zwischen den Worten
 # nicht mitgehoben wird).
 
+
+# ──────────────────────────────────────────────────────────────────
+# 04.12.: sechs Korrekturen an der TRANSKRIPTION, keine am Schnitt
+# ──────────────────────────────────────────────────────────────────
+# 1) Alle „you know" aus den Einblendungen gestrichen. Im Ton bleiben sie
+#    stehen, wie er es gesagt hat. Seine Ansage galt dem God-Short; die
+#    Korrekturliste gehoert beiden Shorts dieser Runde, darum auch hier.
+# 2) „sorry" gestrichen. Er wollte es herausgeschnitten haben — in der
+#    TONSPUR ist aber keins: nach „of God" (endet 6147,60) liegt bis
+#    6148,40 nur Grundrauschen bei -36 bis -54 dB, kein Sprechen. Whisper
+#    hat es auf den leisen Ausklang vor der Naht halluziniert.
+# 3) „and punishment" hat sein Fragezeichen. `_anzeige` streift .,!;:… ab,
+#    das Fragezeichen BLEIBT — es fehlte nur, weil Whisper keins lieferte.
+# 4) „evil right?" ebenso. Gleicher Fall, von mir gefunden, nicht gemeldet.
+# 5) „of of" in „because of of how things are now": Master (6161,50-6163,84)
+#    und Montage (roh 52,50) zeigen beide EIN „of". Whisper-Artefakt aus
+#    dem Lauf ueber die ganze Datei, wie das doppelte „sexuality".
+# 6) „I I" war ECHT — er sagt „so I, you know, I use my". Durch das
+#    gestrichene „you know" stiessen die zwei „I" im Text aneinander.
+#    Als Dreierfolge gestrichen, weil eine Regel „i i -> i" nicht greifen
+#    KANN: korrekturen_anwenden laeuft in einem Durchgang von links nach
+#    rechts, und da steht noch „I you know I".
+#
+# ──────────────────────────────────────────────────────────────────
+# Ton
+# ──────────────────────────────────────────────────────────────────
+# Lautheit und Spitze in EINEM Durchgang: `loudnorm` linear mit Spitzenziel
+# -2,1 dBTP, weil der AAC-Kodierer danach rund 0,3 dB zurueckgibt. Vorher
+# hatte ich zweimal kodiert (pegeln, dann Spitze nachziehen) und dabei
+# 1,6 dB Lautheit verloren.
+# Endstand ohne Musik: -14,05 LUFS / -1,83 dBTP
+
 # ══════════════════════════════════════════════════════════════════
 # MUSIK: The Irrepressibles — In This Shirt
 # ══════════════════════════════════════════════════════════════════
-#   Bett ab 0:23,25 des Titels — der Wert, den Du beim Ken-Aging-Short
-#   gewaehlt hast; dort, wo das Stueck arrangiert ist. Von 0:00 an waeren
-#   es 4-6 dB weniger, und genau daher kam Dein "da ist fast gar keine
-#   Musik".
+#   Bett ab 0:23,25 des Titels — Dein Wert vom Ken-Aging-Short.
 #
-#   Pegel: Stimme -16,2 dB, Bett -11,6 dB
-#   -> Bett auf -7,6 dB, also 3 dB unter der Stimme.
-#   Bett laeuft von 0,00 s bis zum letzten Bild, Einblende 0,3 s,
-#   Ausblende 4 s. Unter dem Outro ist der Steuerton des Sidechain stumm,
-#   damit das Bett dort frei steht und INS Outro hineinfaellt.
+#   Eingestellt 3 dB unter der Stimme. Bett laeuft von 0,00 s bis zum
+#   letzten Bild, Einblende 0,3 s, Ausblende 4 s. Unter dem Outro ist der
+#   Steuerton des Sidechain stumm, damit das Bett frei steht und INS Outro
+#   hineinfaellt.
 #
-#   Durch Subtraktion geprueft (Fassung mit Musik minus Fassung ohne,
-#   Referenz passend skaliert; was uebrig bleibt, IST das Bett):
-#     Anfang 0,5 s          -25,0 dB
-#     unter der Frage       -26,6 dB
-#     Outro-Beginn          -17,5 dB   (steht frei)
-#     letztes Bild          -29,5 dB   (faellt, wird nicht abgeschaltet)
+#   Durch Subtraktion geprueft (mit Musik minus ohne, Referenz passend
+#   skaliert; was uebrig bleibt, IST das Bett):
+#     Anfang 0,5 s        -25,4 dB
+#     unter der Sprache   -32,0 dB   (Stimme -10,6 dB, also 21,4 dB Abstand)
+#     in den Pausen       -25,3 dB
+#     Outro-Beginn        -17,8 dB   (steht frei)
+#     letztes Bild        -29,8 dB   (faellt, wird nicht abgeschaltet)
 #
-# ──────────────────────────────────────────────────────────────────
-# 04.12.: deutlich lauter, auf seine Ansage
-# ──────────────────────────────────────────────────────────────────
-# Vorher 10 dB unter der Stimme, jetzt 3. Das Etikett taeuscht aber: der
-# Sidechain drueckt das Bett unter der Stimme viel weiter weg, als der
-# Abstand sagt. Gemessen an diesem Short:
-#     nominell 10 dB  ->  tatsaechlich 27-29 dB unter der Stimme
-#     nominell  6 dB  ->  tatsaechlich 23-25 dB
-#     nominell  3 dB  ->  tatsaechlich 20-22 dB
-# Darum ist der Sprung von 10 auf 3 kein Risiko fuer die Verstaendlichkeit:
-# unter der Sprache liegt das Bett hier bei -30,7 dB, die Stimme bei
-# -10,6 dB, also noch rund 20 dB Abstand. In den Pausen steht es bei
-# -23,8 dB. Die Fassung mit 6 dB ist gebaut und liegt bereit.
+#   Das eingestellte Mass taeuscht: der sidechaincompress drueckt das Bett
+#   unter der Sprache weiter weg, als der Abstand sagt. Gemessen an diesem
+#   Material: nominell 10 dB -> tatsaechlich 26-28 dB, nominell 3 dB ->
+#   21-23 dB. Darum steht der 49er auf 3 und nicht auf 10.
 #
-# ──────────────────────────────────────────────────────────────────
-# Spitzenpegel korrigiert
-# ──────────────────────────────────────────────────────────────────
-# Die am 03.12. gelieferten Musikfassungen lagen ALLE ueber seinen
-# -1,5 dBTP (-0,36 bis -0,86). Hart geklippt hat nichts, aber ueber
-# -1 dBTP kann die Umwandlung bei YouTube hoerbar verzerren.
-# Behoben mit einem festen Gewinn von -1,05 dB auf die Mischung - kein
-# Limiter und kein loudnorm, seine Ansage vom 20.10. gilt.
-# Preis dafuer: -14,95 LUFS statt -14, also rund 1 dB leiser als das Ziel.
-# Ohne Limiter sind beide Werte nicht gleichzeitig zu halten, und YouTube
-# pegelt die Lautheit ohnehin selbst nach; der Spitzenpegel dagegen bleibt
-# stehen. Endstand: -14,95 LUFS / -1,52 dBTP.
+#   Spitzenpegel: nach dem Mischen -0,41 dBTP, mit festem Gewinn von
+#   -1,39 dB auf -1,77 gebracht — kein Limiter, kein loudnorm.
+#   Endstand -15,27 LUFS / -1,77 dBTP. Die Lautheit liegt damit unter dem
+#   Ziel -14; ohne Limiter sind beide Werte bei diesem Material nicht
+#   gleichzeitig zu halten (Abstand Spitze zu Lautheit 22,9 dB), und YouTube
+#   pegelt die Lautheit selbst nach, waehrend die Spitze stehen bleibt.
 #
-#   Quelle: Deine Datei aus Deinem Musikordner im Drive. Nichts
-#   Hinzugekauftes, nichts aus einer Bibliothek.
+#   Quelle: Deine Datei aus Deinem Musikordner im Drive.
 #
 # ──────────────────────────────────────────────────────────────────
 # ACHTUNG, Sperrgefahr
 # ──────────────────────────────────────────────────────────────────
-# Dieser Titel ist geschuetzt. Content ID haengt an der KOMPOSITION, nicht
-# an der Aufnahme — ein Klaviercover reichte am 22.10. fuer eine Sperre.
-# Deine zwei Sperren lagen bei 63,2 s UND bei 59,47 s, unter 60 Sekunden
-# hat also nicht geschuetzt. Dieses Short ist 61,2 s lang.
-# `abnahme.py` meldet bei dieser Fassung zu Recht ein Musikbett.
+# Content ID haengt an der KOMPOSITION, nicht an der Aufnahme — ein
+# Klaviercover reichte am 22.10. Deine zwei Sperren lagen bei 63,2 s UND
+# bei 59,47 s, unter 60 Sekunden hat also nicht geschuetzt. Dieses Short ist 61,2 s lang.
 #
 # Entwurf. Nichts veroeffentlicht.

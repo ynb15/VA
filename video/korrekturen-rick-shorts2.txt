@@ -92,3 +92,40 @@ my advice well -> my advice.
 # 45,98 und 46,42 im fertigen Short). Im Master sagt er es EINMAL, 3880,26-3881,68 -
 # nachgemessen an Master und Montage. Greift ueber die Einblendungsgrenze, darum hier.
 sexuality sexuality -> sexuality
+
+# 04.12., seine drei Punkte zum "What do you believe in"-Short.
+#
+# 1) "kannst du mein sorry rausschneiden?" - in der TONSPUR ist keins.
+#    Nach "of God" (endet 6147,60) liegt bis 6148,40 nur Grundrauschen,
+#    -36 bis -54 dB, kein Sprechen. Whisper halluziniert das Wort auf den
+#    leisen Ausklang vor der Naht. Nichts zu schneiden, nur zu streichen.
+sorry ->
+#
+# 2) "what's reward and punishment? - da fehlt ein Fragezeichen".
+#    `_anzeige` streift .,!;:… ab, das Fragezeichen BLEIBT - es fehlte,
+#    weil Whisper keins geliefert hat.
+punishment -> punishment?
+#
+# 3) "nimm mal bitte all diese you knows raus, also in der Transkription,
+#    nicht in dem Video". Gilt fuer beide Shorts dieser Runde, weil die
+#    Liste beiden gehoert: 7 Stellen im God-Short, mehr im 49er.
+you know ->
+#
+# 4) Folgefehler aus Punkt 3: er sagt "so I, you know, I use my". Mit dem
+#    gestrichenen "you know" stossen die zwei "I" im Text aneinander und es
+#    liest sich wie ein Stocker. Im Ton bleiben beide stehen.
+#    ACHTUNG: "i i -> i" kann NICHT greifen. korrekturen_anwenden laeuft in
+#    einem Durchgang von links nach rechts; zu dem Zeitpunkt steht noch
+#    "I you know I" da, die zwei "I" werden erst durch die Streichung
+#    Nachbarn. Also die ganze Folge in einer Regel.
+so i you know i -> so i
+#
+# 5) "of of" in "because of of how things are now": Master (6161,50-6163,84)
+#    und Montage (roh 52,50) zeigen beide EIN "of". Whisper-Artefakt aus dem
+#    Lauf ueber die ganze Datei, wie das doppelte "sexuality".
+of of -> of
+#
+# 6) Sein "right?" ist eine Frage und hatte in diesem Lauf kein
+#    Fragezeichen - derselbe Fall wie "punishment". Zweiwortregel, damit
+#    nicht jedes "right" eins bekommt.
+evil right -> evil right?
