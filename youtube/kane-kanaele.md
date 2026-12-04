@@ -199,3 +199,31 @@ angewendet habe.
 
 **Sie haben einen DMT-Clip:** `The SHOCKING Truth About DMT Nobody Talks
 About`, 2,3 Mio. Abrufe.
+
+## Nachtrag 04.12., zweiter Teil — die Nische schlaegt den Kanal
+
+Ich hatte DOACs Clip-Schablonen auf einen Clip geklebt, in dem es um eine
+Zahl geht, nicht um eine Drohung. 176 Titel aus der Zahlen-Mythos-Ecke
+gezogen (108, 432 Hz, Sacred Geometry, Numerologie, Zahlen in der Bibel),
+Laufzeit 2 bis 40 Minuten:
+
+| | Zahlen-Nische (176) | DOAC-Clips (200) |
+|---|---|---|
+| **Zahl im Titel** | **73 %** | 15 % |
+| Geheimnis-Wort (Secret/Hidden/Sacred/Mystery) | **39 %** | — |
+| GROSS-Wort | **18 %** | **98 %** |
+| Du-Ansprache | 11 % | 56 % |
+| faengt mit "Why" an | 18 % | — |
+| Frage | 27 % | — |
+| Gottes-/Bibelbezug | 20 % | — |
+| Medianlaenge | 59 Zeichen | 49 |
+
+**Die Richtung der Zahl kippt zwischen Nischen, nicht zwischen Formaten.**
+Langform 44 %, DOAC-Clips 15 %, Zahlen-Nische 73 % — und in deren Top 25
+nach Abrufen 15 von 25. Eine Quote aus einem Kanal auf ein fremdes Thema zu
+uebertragen ist derselbe Fehler wie eine Quote aus einem Format auf ein
+anderes.
+
+**Groesstes Stueck der Nische:** `Why is this number everywhere?`, 12,2 Mio,
+23 Minuten — klein geschrieben, ohne Caps, ohne genannte Zahl. Der Ausreisser
+macht das Gegenteil des Medians, wie bei AoD mit der geringsten Textflaeche.
