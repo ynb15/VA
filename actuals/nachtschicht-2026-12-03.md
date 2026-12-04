@@ -16,3 +16,6 @@ Nichts im Chat — nichts ist blockiert, was nur er lösen kann.
 
 - **00:40** · alle neun Zweige · **seit 21:40 kein neuer Commit** · Maßnahme: keine — kein offener Nachtlauf.
 - **03:40** · alle neun Zweige · **seit 00:40 kein neuer Commit** · Maßnahme: keine — kein offener Nachtlauf.
+- **06:40** · alle neun Zweige · seit 03:40 kein neuer Commit · Maßnahme: keine.
+- **06:40** · Lernkanal: **Shorts II hat fünf Befunde geschrieben**, alle mit Zahl. **Cinema zum dritten Mal ohne Eintrag** — gestern bereits erinnert, **keine zweite Erinnerung**; seinen Befund zum Gesangseinsatz habe ich aus Commit `e09dc10` in **Ausgabe 67** genommen und die Quelle gekennzeichnet. Sieben Einträge, quittiert.
+- **06:40** · Plan: **HEUTE RAUS steht als PODCAST / Marian Goodell / Zustand offen** — die Folge **ruht aber auf seine eigene Ansage vom 26.11.** (er macht es selbst, Freigabe von Burning Man und Intro offen). Der Kalenderzustand ist nicht nachgezogen; **das ist meine Pflicht, nicht die eines Agenten.** Nicht von Hand geändert, der Kalender wird von `bin/kalender-bauen.py` erzeugt. Vorrat **0**.

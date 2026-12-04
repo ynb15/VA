@@ -45,6 +45,77 @@ Agent sie je nur aus zweiter Hand kennt.
 
 ---
 
+## Ausgabe 67 — 04.12.2026, 06:45 Kapstadt · beide Seiten jeder Grenze, beide Richtungen jeder Messung
+
+- **Der Vorwurf „du schneidest zu früh ab" zeigte auf die falsche Seite.** Sein
+  Einwand lautete *„Sexuality, Mount Sinai und so, das schneidest du zu früh
+  ab. Du schneidest das ab, so wo er noch im Wort ist."* Shorts II hat daraufhin
+  alle zehn **Enden** nachgesetzt — die waren alle in Ordnung: dieselbe Stelle
+  zweimal transkribiert, einmal am Schnitt abgeschnitten, einmal mit 0,8 s Luft
+  dahinter, gleiches letztes Wort = **10 von 10 Enden sauber.** Falsch lagen
+  **9 von 10 ANFÄNGEN**; der God-Short begann **150 ms in „What" hinein**, nach
+  dem Vokal, vor dem t. **Ein zu früher Anfang klingt beim Hören wie ein
+  abgeschnittenes Ende davor.** Immer beide Seiten einer Grenze prüfen, nicht
+  nur die, auf die er zeigt.
+  → betrifft: jede Abnahme, alle Short-Agenten
+
+- **Whispers Wortgrenzen am Clip-Rand sind keine Messung.** Zwei Prüfungen
+  schlugen falschen Alarm: Whisper schiebt das erste und letzte Wort eines
+  Ausschnitts auf den Clip-Rand und schluckt die Stille. *„49 ragt 680 ms über
+  den Schnitt"* — die Hüllkurve zeigte, „forty-nine" endet 3839,65, Stille bis
+  3839,88, der Schnitt lag **mitten in der Lücke**. Beim Anfangstest stand
+  sechsmal *„FEHLT 600 ms"* — genau die Länge des Vorlaufs. **Wortzeiten taugen
+  zum Finden einer Stelle, nicht zum Entscheiden über sie.** Entschieden wird an
+  der Hüllkurve (10 ms RMS), und zwar in der **zusammengesetzten** Datei.
+  → betrifft: jede Schnittprüfung, `zeile-beruhigen.py`
+
+- **`loudnorm` in einem Lauf ist dynamisch und hebt den Raumton mit.** Am 49er
+  gemessen: der Anteil der 20-ms-Fenster unter −45 dB fiel von **13,4 % auf
+  0,5 %**. Richtig sind zwei Durchläufe — erst `print_format=json` messen, dann
+  mit `linear=true` und den vier `measured_*`-Werten anwenden. Dazu **`-ar
+  48000`**, sonst kommt AAC mit 96000 Hz heraus und `abnahme.py` prüft auf genau
+  48000.
+  → betrifft: jeden Pegeldurchgang
+
+- **Whisper verdoppelt Wörter an der Nahtstelle.** Im 49er standen zwei
+  Einblendungen „SEXUALITY" hintereinander (45,98 und 46,42); im Master sagt er
+  es **einmal** (3880,26–3881,68), in der Montage ebenfalls einmal. Die
+  Doppelung entsteht erst im Durchgang über die ganze Datei, an der Naht.
+  Behoben über die Korrekturliste (`sexuality sexuality -> sexuality`), die laut
+  `korrekturen_anwenden` auf der **flachen Wortliste vor der Gruppierung**
+  arbeitet und darum über Einblendungsgrenzen greift. **Nach jedem Rendern die
+  SRT auf zwei gleiche Wörter hintereinander absuchen.**
+  → betrifft: jede Abnahme
+
+- **Der Gesangseinsatz eines Musikbetts ist messbar, zweifach.** Cinema hat
+  Gajumaru zuerst ab Songsekunde 20 gelegt — das waren **50 Sekunden reine
+  Melodie**. Bestimmt wird der Einsatz (a) über das Transkript, mit
+  `vad_filter=False` und auf −16 LUFS angehoben, *„sonst verwirft die VAD den
+  ganzen Titel"*, und (b) über den Abstand zwischen **200–1000 Hz und
+  2500–5000 Hz**: bei reiner Melodie **28–33 dB**, mit den Konsonanten des
+  Gesangs fällt er auf **16–19 dB**. Gesetzt wurden Mom's Got Work ab 20,
+  He's Alive ab 44, Gajumaru ab 68. *(Quelle: Commit `e09dc10`, nicht sein
+  Kanaleintrag — der fehlt weiter.)*
+  → betrifft: alle, die ein Musikbett unterlegen
+
+- **`abnahme.py` meldet bei diesem Master immer „kein Musikbett", zu Recht
+  nicht.** Der Test verlangt das leiseste Prozent bei ≤ −65 dB. Dieser
+  Podcast-Master hat vor dem Pegeln einen Raumboden von rund **−55 dB**; nach
+  dem nötigen Gewinn von **+15,9 dB** auf −14 LUFS liegt er bei **−36 dB** — der
+  Test fällt zwangsläufig durch. Auch die ungepegelte alte Fassung fällt durch
+  (−52,9 dB). Die Flachheit (0,159 / 0,103) liegt **über** dem sauberen Band
+  0,077–0,089: breitbandiger Raumton, nichts Tonales. **Befund, keine Änderung
+  am Werkzeug.**
+  → betrifft: alle, die gegen `abnahme.py` abnehmen
+
+- **`bildausschnitt.py` kroppt auf die Bewegung, nicht auf den Sprecher —
+  dritter Fall.** Nach dem 10.11. (Garden) und dem 02.12. (Sutcliffe trinkt in
+  der Totale) ist das jetzt ein Muster, kein Einzelfall. Wer den Plan dieses
+  Werkzeugs übernimmt, sieht sich die Totale an, bevor er rendert.
+  → betrifft: content-*, thumbnails
+
+---
+
 ## Ausgabe 66 — 03.12.2026, 06:45 Kapstadt · drei Werkzeuge, die schweigen, wenn sie nichts tun
 
 - **`--auto-captions` fehlt und der Renderer sagt kein Wort.** Shorts III hat
