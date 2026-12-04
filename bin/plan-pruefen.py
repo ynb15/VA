@@ -149,7 +149,16 @@ if os.path.exists("plan/kalender.md"):
             zeile = m.groups(); break
 if zeile:
     print(f"HEUTE RAUS:  {zeile[0]} · Quelle {zeile[1]} · Zustand {zeile[2]}")
-    if zeile[2].strip() == "offen":
+    # Steht die Quelle von heute auf Halt, dann ist "offen" kein Rueckstand,
+    # sondern seine Entscheidung. Vorher stand hier "liegt es wirklich bei
+    # ihm?" direkt ueber einer ANGEHALTEN-Zeile zur selben Folge -- zwei
+    # Aussagen, die einander widersprechen. Dieselbe Klasse Fehler wie die
+    # Pausenzeile ohne Jahr am 27.11.2026.
+    halt_heute = WARTET.get(zeile[1].strip())
+    if halt_heute and heute < halt_heute[0]:
+        print(f"             ^^ ANGEHALTEN — {halt_heute[1]}. "
+              f"Kein Rueckstand, er sagt an.")
+    elif zeile[2].strip() == "offen":
         print("             ^^ steht noch auf offen — liegt es wirklich bei ihm?")
 else:
     print("HEUTE RAUS:  nichts im Kalender (ausserhalb des Zeitraums?)")
