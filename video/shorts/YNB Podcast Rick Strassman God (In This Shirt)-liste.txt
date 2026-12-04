@@ -1,4 +1,4 @@
-# Rick Strassman — „What do you believe in?" (50,1 s · Hauptteil 45,9 s + Outro 4,2 s) · Fassung mit The Irrepressibles — In This Shirt
+# Rick Strassman — „What do you believe in?" (49,6 s · Hauptteil 45,4 s + Outro 4,2 s) · Fassung mit The Irrepressibles — In This Shirt
 #
 # Zeiten sind die im FERTIGEN Short — das, was Du im Player siehst.
 # Was raus soll: Zeile loeschen oder die Nummer nennen.
@@ -12,125 +12,83 @@
   7  [00:16.55–00:17.32]  IS GOD PETTY?
   8  [00:18.37–00:20.27]  DOES GOD WANT PEOPLE TO SUFFER?
   9  [00:21.65–00:22.52]  WHAT'S REWARD AND PUNISHMENT?
- 10  [00:22.87–00:28.20]  ALL THOSE THINGS THAT ARE FRONT AND CENTER IN THE TEXT SO I USE MY
- 11  [00:28.20–00:34.13]  UNDERSTANDING OF KARMA CAUSE AND EFFECT AS A WAY TO GET A FOOTHOLD IN AN
- 12  [00:34.13–00:35.33]  UNDERSTANDING OF GOD
- 13  [00:36.08–00:37.68]  KARMA IMPLIES GOOD AND EVIL RIGHT?
- 14  [00:37.68–00:39.13]  WELL IT IMPLIES CAUSE AND EFFECT
- 15  [00:39.80–00:43.08]  THINGS ARE THE WAY NOW BECAUSE OF HOW THINGS WERE BEFORE THINGS WILL BE IN
- 16  [00:43.08–00:45.62]  THE FUTURE BECAUSE OF HOW THINGS ARE NOW
+ 10  [00:22.87–00:27.82]  ALL THOSE THINGS THAT ARE FRONT AND CENTER IN THE TEXT SO I USE
+ 11  [00:27.82–00:33.80]  MY UNDERSTANDING OF KARMA CAUSE AND EFFECT AS A WAY TO GET A FOOTHOLD
+ 12  [00:33.80–00:37.08]  IN AN UNDERSTANDING OF GOD KARMA IMPLIES GOOD AND EVIL RIGHT?
+ 13  [00:37.08–00:38.55]  WELL IT IMPLIES CAUSE AND EFFECT
+ 14  [00:39.22–00:42.50]  THINGS ARE THE WAY NOW BECAUSE OF HOW THINGS WERE BEFORE THINGS WILL BE IN
+ 15  [00:42.50–00:43.55]  THE FUTURE BECAUSE OF
+ 16  [00:44.35–00:45.02]  HOW THINGS ARE NOW
 
 # ══════════════════════════════════════════════════════════════════
-# WAS ICH HERAUSGENOMMEN HABE — vier Luecken
+# WAS ICH HERAUSGENOMMEN HABE — fuenf Luecken
 # ══════════════════════════════════════════════════════════════════
 #
 # 1) 6093,65 -> 6115,10   (21,5 s)  die Lexika
-#    „When I started reading the Hebrew Bible and learning Biblical Hebrew
+#    "When I started reading the Hebrew Bible and learning Biblical Hebrew
 #    again, I had three giant lexicons open at all times as I was beginning
-#    to dig into it." Schoener Satz, aber er fuehrt weg von der Frage; das
-#    Short geht von Deiner Frage direkt auf „I was struggling: what is God?".
-#    Sag ein Wort, dann kommt er herein — kostet rund 9 s netto.
+#    to dig into it." Fuehrt weg von der Frage.
 #
-# 2) 6135,24 -> 6135,95   (0,7 s)   „I don't know."
-#    Steht zwischen „what's reward and punishment?" und „so I used my
-#    understanding of karma". Fuellsatz.
+# 2) 6135,24 -> 6135,95   (0,7 s)   "I don't know." Fuellsatz.
 #
-# 3) 6148,40 -> 6151,85   (3,5 s)   Dein Versprecher
-#    „So, you know, one of the... But good and karma, sorry, karma..."
-#    Du setzt zweimal an und korrigierst Dich selbst. Drin ist der zweite,
-#    saubere Ansatz.
+# 3) 6147,68 -> 6151,85   (4,2 s)   NEU am 04.12.: 0,72 s mehr
+#    Auf seine Ansage "das sorry sollst du komplett rausschneiden" endet das
+#    Stueck jetzt direkt nach "God" (6147,68) statt 6148,40. Damit ist die
+#    ganze Stelle weg, um die es ging. Zur Sache selbst: in der Tonspur ist
+#    dort kein "sorry" - auch 24-fach verstaerkt transkribiert die Stelle
+#    nur "God", danach liegt bis 6148,40 Grundrauschen bei -36 bis -54 dB.
+#    Das Wort stand in der Einblendung, nicht im Ton. Geschnitten ist es
+#    trotzdem, weil er es so will.
+#    In der Luecke liegt weiter sein Versprecher: "So, you know, one of
+#    the... But good and karma, sorry, karma..."
 #
-# 4) 6154,05 -> 6154,80   (0,8 s)   nichts gesprochen
-#    Luft zwischen Deinem „right?" und seinem „it implies cause and effect".
+# 4) 6154,05 -> 6154,80   (0,8 s)   nichts gesprochen.
 #
 # ──────────────────────────────────────────────────────────────────
-# Gemessen, nicht geschaetzt
+# Transkription
 # ──────────────────────────────────────────────────────────────────
-# Alle fuenf Teil-ENDEN sauber (letztes Wort vollstaendig, Transkript mit
-# und ohne 0,8 s Luft identisch). Die ANFAENGE lagen daneben: verschoben um
-# -190, +100, -50, -150, -50 ms. Der schlimmste war der erste — der Schnitt
-# lag MITTEN in „What", nach dem Vokal und vor dem t; das war die erste
-# Sekunde des Shorts.
-#
-# Dein Zwischenruf „Karma implies good and evil, right?" faellt auf einen
-# Kamerawechsel des Masters und zerfaellt in 0,95 s + 1,25 s. Steht noch
-# mein Vorschlag, ihn ganz herauszunehmen — Du hast noch nicht geantwortet,
-# darum ist er DRIN.
+# Alle "you know" gestrichen, "sorry" gestrichen, "and punishment?" und
+# "evil right?" haben ihr Fragezeichen, "of of" auf ein "of" (Artefakt),
+# "so I you know I" auf "so I" (er sagt beide "I", im Ton bleiben sie).
 #
 # Drei Kameras (Du x=61, Rick x=768, Totale x=1312), EINE Schriftzeile auf
-# 808 px fuer das ganze Short. Kein Split Screen.
-#
-# Keine Musik. Ortscheck sauber. Ton -14 LUFS / -1,5 dBTP, feste Verstaerkung.
-
-
-# ──────────────────────────────────────────────────────────────────
-# 04.12.: sechs Korrekturen an der TRANSKRIPTION, keine am Schnitt
-# ──────────────────────────────────────────────────────────────────
-# 1) Alle „you know" aus den Einblendungen gestrichen. Im Ton bleiben sie
-#    stehen, wie er es gesagt hat. Seine Ansage galt dem God-Short; die
-#    Korrekturliste gehoert beiden Shorts dieser Runde, darum auch hier.
-# 2) „sorry" gestrichen. Er wollte es herausgeschnitten haben — in der
-#    TONSPUR ist aber keins: nach „of God" (endet 6147,60) liegt bis
-#    6148,40 nur Grundrauschen bei -36 bis -54 dB, kein Sprechen. Whisper
-#    hat es auf den leisen Ausklang vor der Naht halluziniert.
-# 3) „and punishment" hat sein Fragezeichen. `_anzeige` streift .,!;:… ab,
-#    das Fragezeichen BLEIBT — es fehlte nur, weil Whisper keins lieferte.
-# 4) „evil right?" ebenso. Gleicher Fall, von mir gefunden, nicht gemeldet.
-# 5) „of of" in „because of of how things are now": Master (6161,50-6163,84)
-#    und Montage (roh 52,50) zeigen beide EIN „of". Whisper-Artefakt aus
-#    dem Lauf ueber die ganze Datei, wie das doppelte „sexuality".
-# 6) „I I" war ECHT — er sagt „so I, you know, I use my". Durch das
-#    gestrichene „you know" stiessen die zwei „I" im Text aneinander.
-#    Als Dreierfolge gestrichen, weil eine Regel „i i -> i" nicht greifen
-#    KANN: korrekturen_anwenden laeuft in einem Durchgang von links nach
-#    rechts, und da steht noch „I you know I".
-#
-# ──────────────────────────────────────────────────────────────────
-# Ton
-# ──────────────────────────────────────────────────────────────────
-# Lautheit und Spitze in EINEM Durchgang: `loudnorm` linear mit Spitzenziel
-# -2,1 dBTP, weil der AAC-Kodierer danach rund 0,3 dB zurueckgibt. Vorher
-# hatte ich zweimal kodiert (pegeln, dann Spitze nachziehen) und dabei
-# 1,6 dB Lautheit verloren.
-# Endstand ohne Musik: -14,41 LUFS / -1,84 dBTP
+# 808 px fuer das ganze Short. Kein Split Screen. Ortscheck sauber.
 
 # ══════════════════════════════════════════════════════════════════
 # MUSIK: The Irrepressibles — In This Shirt
 # ══════════════════════════════════════════════════════════════════
-#   Bett ab 0:23,25 des Titels — Dein Wert vom Ken-Aging-Short.
-#
-#   Eingestellt 10 dB unter der Stimme. Bett laeuft von 0,00 s bis zum
-#   letzten Bild, Einblende 0,3 s, Ausblende 4 s. Unter dem Outro ist der
-#   Steuerton des Sidechain stumm, damit das Bett frei steht und INS Outro
-#   hineinfaellt.
-#
-#   Durch Subtraktion geprueft (mit Musik minus ohne, Referenz passend
-#   skaliert; was uebrig bleibt, IST das Bett):
-#     Anfang 0,5 s        -26,1 dB
-#     unter der Sprache   -36,9 dB   (Stimme -10,6 dB, also 26,3 dB Abstand)
-#     in den Pausen       -30,9 dB
-#     Outro-Beginn        -27,7 dB   (steht frei)
-#     letztes Bild        -36,5 dB   (faellt, wird nicht abgeschaltet)
-#
-#   Das eingestellte Mass taeuscht: der sidechaincompress drueckt das Bett
-#   unter der Sprache weiter weg, als der Abstand sagt. Gemessen an diesem
-#   Material: nominell 10 dB -> tatsaechlich 26-28 dB, nominell 3 dB ->
-#   21-23 dB. Darum steht der 49er auf 3 und nicht auf 10.
-#
-#   Spitzenpegel: nach dem Mischen -1,49 dBTP, mit festem Gewinn von
-#   -0,31 dB auf -1,83 gebracht — kein Limiter, kein loudnorm.
-#   Endstand -14,75 LUFS / -1,83 dBTP. Die Lautheit liegt damit unter dem
-#   Ziel -14; ohne Limiter sind beide Werte bei diesem Material nicht
-#   gleichzeitig zu halten (Abstand Spitze zu Lautheit 22,9 dB), und YouTube
-#   pegelt die Lautheit selbst nach, waehrend die Spitze stehen bleibt.
-#
-#   Quelle: Deine Datei aus Deinem Musikordner im Drive.
+#   Bett ab 0:23,25 des Titels, auf 4,5 dB.
 #
 # ──────────────────────────────────────────────────────────────────
-# ACHTUNG, Sperrgefahr
+# 04.12.: viel, viel lauter — zum zweiten Mal, und diesmal richtig
 # ──────────────────────────────────────────────────────────────────
-# Content ID haengt an der KOMPOSITION, nicht an der Aufnahme — ein
-# Klaviercover reichte am 22.10. Deine zwei Sperren lagen bei 63,2 s UND
-# bei 59,47 s, unter 60 Sekunden hat also nicht geschuetzt.
+# Seine Ansage: "die Musik muss viel, viel lauter. Ich moechte das nicht
+# nochmal sagen muessen." Ich hatte vorher von 10 auf 3 dB gestellt, das
+# war zu wenig. Jetzt steht der Abstand auf MINUS 9 dB, das Bett liegt
+# nominell also ueber der Stimme; der sidechaincompress drueckt es waehrend
+# der Sprache wieder herunter.
 #
+# Gemessen, drei Stufen durchprobiert, bevor ich eine genommen habe:
+#      -4 dB  ->  Bett 12,5 dB unter der Stimme, Pausen -16,7 dB
+#      -9 dB  ->  Bett  7,6 dB unter der Stimme, Pausen -12,1 dB   <- gewaehlt
+#     -14 dB  ->  Bett  2,9 dB unter der Stimme, Pausen  -9,1 dB
+#                 und +6,37 dBTP, also uebersteuert. Zu viel.
+#
+# Durch Subtraktion an der FERTIGEN Fassung geprueft (mit Musik minus ohne,
+# Referenz passend skaliert; was uebrig bleibt, IST das Bett):
+#     Anfang 0,5 s        -12,6 dB
+#     unter der Sprache   -21,5 dB   (Stimme -10,6 dB, also 10,9 dB Abstand)
+#     in den Pausen       -15,5 dB
+#     Outro-Beginn        -12,0 dB   (steht frei)
+#     letztes Bild        -21,0 dB   (faellt, wird nicht abgeschaltet)
+#
+# Zum Vergleich die Fassung von gestern: Bett 26-28 dB unter der Stimme,
+# Pausen -31 bis -33 dB. Das sind 16 dB Unterschied.
+#
+# Ton: -14,03 LUFS / -3,52 dBTP, in EINEM loudnorm-Durchgang (linear,
+# Spitzenziel -2,1 dBTP wegen des AAC-Ueberschwingers). Kein Limiter.
+#
+# Quelle: Deine Datei aus Deinem Musikordner im Drive.
+#
+# ACHTUNG: Content ID haengt an der Komposition, nicht an der Aufnahme.
 # Entwurf. Nichts veroeffentlicht.

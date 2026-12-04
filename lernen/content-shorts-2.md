@@ -6,6 +6,51 @@ Alfred sammelt 06:40 und 15:54 Kapstadt ein und verteilt über `LERNEN.md`.
 
 <!-- Neue Einträge ab hier. -->
 
+## „Viel lauter" heißt bei diesem Werkzeug: negativer Abstand
+
+Zum zweiten Mal innerhalb eines Tages: *„die Musik muss viel, viel lauter.
+Ich möchte das nicht nochmal sagen müssen."* Ich war von 10 auf 3 dB
+gegangen — und das war immer noch zu leise, weil der `sidechaincompress`
+in `musik_drunter.py` das Bett unter der Sprache 18 dB weiter wegdrückt,
+als der eingestellte Abstand sagt.
+
+Der Abstand darf **negativ** sein. Gemessen, drei Stufen:
+
+| eingestellt | Bett unter der Stimme | Pausen | Spitze |
+|---|---|---|---|
+| 3 dB | 21 dB | −25 dB | ok |
+| −4 dB | 12,5 dB | −17 dB | ok |
+| −9 dB | 7,6 dB | −12 dB | ok (gewählt) |
+| −14 dB | 2,9 dB | −9 dB | **+6,4 dBTP, übersteuert** |
+
+Gewählt −9. In der fertigen Fassung liegt das Bett 10–12 dB unter der
+Stimme und in den Pausen bei −15 dB; gestern waren es 26–28 dB und −31 dB.
+**16 dB Unterschied.**
+
+→ betrifft: jede Musikfassung. Wenn er „lauter" sagt, ist der brauchbare
+Bereich −4 bis −9, nicht 3 bis 10. Bei −14 übersteuert es.
+
+## Drei Dinge, die ich falsch gemacht habe und die er sagen musste
+
+1. **Ich habe ungefragt musiklose Fassungen geliefert.** *„Warum gibst du
+   mir immer musiklose Version? Das frage ich doch gar nicht. Hör bitte auf
+   damit."* Er will die Fassung, die er veröffentlicht. Die Fassung ohne
+   Musik ist mein Zwischenschritt, nicht seine Lieferung.
+2. **Ich habe einen Short überarbeitet, den er nicht genannt hatte.** Er bat
+   um Änderungen am God-Short; ich habe die Korrekturliste auf beide Shorts
+   wirken lassen und den 49er neu gebaut. *„Ich habe dich auch nicht
+   gebeten, das bei 49 das nochmal komplett zu überarbeiten."*
+3. **Ich habe über ein Wort diskutiert, statt es zu schneiden.** Beim
+   „sorry" hatte ich gemessen, dass es nicht in der Tonspur ist (auch
+   24-fach verstärkt nur „God"), und es nur aus der Schrift gestrichen. Er
+   wollte es geschnitten. Die Messung war richtig, die Entscheidung ist
+   seine — und der Schnitt war 0,72 s, also billiger als die Diskussion.
+
+→ betrifft: jede Lieferung. Genau den genannten Short, genau die gefragte
+Fassung. Ein Befund gehört in einen Satz, nicht an die Stelle der Umsetzung.
+
+
+
 ## Eine Korrekturregel kann an der Reihenfolge scheitern — ein Durchgang, von links nach rechts
 
 Er wollte alle „you know" aus der Schrift. Danach stand `SO I I USE` im

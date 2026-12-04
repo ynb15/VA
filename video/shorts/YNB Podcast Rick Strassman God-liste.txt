@@ -1,4 +1,4 @@
-# Rick Strassman — „What do you believe in?" (50,1 s · Hauptteil 45,9 s + Outro 4,2 s)
+# Rick Strassman — „What do you believe in?" (49,6 s · Hauptteil 45,4 s + Outro 4,2 s)
 #
 # Zeiten sind die im FERTIGEN Short — das, was Du im Player siehst.
 # Was raus soll: Zeile loeschen oder die Nummer nennen.
@@ -12,84 +12,44 @@
   7  [00:16.55–00:17.32]  IS GOD PETTY?
   8  [00:18.37–00:20.27]  DOES GOD WANT PEOPLE TO SUFFER?
   9  [00:21.65–00:22.52]  WHAT'S REWARD AND PUNISHMENT?
- 10  [00:22.87–00:28.20]  ALL THOSE THINGS THAT ARE FRONT AND CENTER IN THE TEXT SO I USE MY
- 11  [00:28.20–00:34.13]  UNDERSTANDING OF KARMA CAUSE AND EFFECT AS A WAY TO GET A FOOTHOLD IN AN
- 12  [00:34.13–00:35.33]  UNDERSTANDING OF GOD
- 13  [00:36.08–00:37.68]  KARMA IMPLIES GOOD AND EVIL RIGHT?
- 14  [00:37.68–00:39.13]  WELL IT IMPLIES CAUSE AND EFFECT
- 15  [00:39.80–00:43.08]  THINGS ARE THE WAY NOW BECAUSE OF HOW THINGS WERE BEFORE THINGS WILL BE IN
- 16  [00:43.08–00:45.62]  THE FUTURE BECAUSE OF HOW THINGS ARE NOW
+ 10  [00:22.87–00:27.82]  ALL THOSE THINGS THAT ARE FRONT AND CENTER IN THE TEXT SO I USE
+ 11  [00:27.82–00:33.80]  MY UNDERSTANDING OF KARMA CAUSE AND EFFECT AS A WAY TO GET A FOOTHOLD
+ 12  [00:33.80–00:37.08]  IN AN UNDERSTANDING OF GOD KARMA IMPLIES GOOD AND EVIL RIGHT?
+ 13  [00:37.08–00:38.55]  WELL IT IMPLIES CAUSE AND EFFECT
+ 14  [00:39.22–00:42.50]  THINGS ARE THE WAY NOW BECAUSE OF HOW THINGS WERE BEFORE THINGS WILL BE IN
+ 15  [00:42.50–00:43.55]  THE FUTURE BECAUSE OF
+ 16  [00:44.35–00:45.02]  HOW THINGS ARE NOW
 
 # ══════════════════════════════════════════════════════════════════
-# WAS ICH HERAUSGENOMMEN HABE — vier Luecken
+# WAS ICH HERAUSGENOMMEN HABE — fuenf Luecken
 # ══════════════════════════════════════════════════════════════════
 #
 # 1) 6093,65 -> 6115,10   (21,5 s)  die Lexika
-#    „When I started reading the Hebrew Bible and learning Biblical Hebrew
+#    "When I started reading the Hebrew Bible and learning Biblical Hebrew
 #    again, I had three giant lexicons open at all times as I was beginning
-#    to dig into it." Schoener Satz, aber er fuehrt weg von der Frage; das
-#    Short geht von Deiner Frage direkt auf „I was struggling: what is God?".
-#    Sag ein Wort, dann kommt er herein — kostet rund 9 s netto.
+#    to dig into it." Fuehrt weg von der Frage.
 #
-# 2) 6135,24 -> 6135,95   (0,7 s)   „I don't know."
-#    Steht zwischen „what's reward and punishment?" und „so I used my
-#    understanding of karma". Fuellsatz.
+# 2) 6135,24 -> 6135,95   (0,7 s)   "I don't know." Fuellsatz.
 #
-# 3) 6148,40 -> 6151,85   (3,5 s)   Dein Versprecher
-#    „So, you know, one of the... But good and karma, sorry, karma..."
-#    Du setzt zweimal an und korrigierst Dich selbst. Drin ist der zweite,
-#    saubere Ansatz.
+# 3) 6147,68 -> 6151,85   (4,2 s)   NEU am 04.12.: 0,72 s mehr
+#    Auf seine Ansage "das sorry sollst du komplett rausschneiden" endet das
+#    Stueck jetzt direkt nach "God" (6147,68) statt 6148,40. Damit ist die
+#    ganze Stelle weg, um die es ging. Zur Sache selbst: in der Tonspur ist
+#    dort kein "sorry" - auch 24-fach verstaerkt transkribiert die Stelle
+#    nur "God", danach liegt bis 6148,40 Grundrauschen bei -36 bis -54 dB.
+#    Das Wort stand in der Einblendung, nicht im Ton. Geschnitten ist es
+#    trotzdem, weil er es so will.
+#    In der Luecke liegt weiter sein Versprecher: "So, you know, one of
+#    the... But good and karma, sorry, karma..."
 #
-# 4) 6154,05 -> 6154,80   (0,8 s)   nichts gesprochen
-#    Luft zwischen Deinem „right?" und seinem „it implies cause and effect".
+# 4) 6154,05 -> 6154,80   (0,8 s)   nichts gesprochen.
 #
 # ──────────────────────────────────────────────────────────────────
-# Gemessen, nicht geschaetzt
+# Transkription
 # ──────────────────────────────────────────────────────────────────
-# Alle fuenf Teil-ENDEN sauber (letztes Wort vollstaendig, Transkript mit
-# und ohne 0,8 s Luft identisch). Die ANFAENGE lagen daneben: verschoben um
-# -190, +100, -50, -150, -50 ms. Der schlimmste war der erste — der Schnitt
-# lag MITTEN in „What", nach dem Vokal und vor dem t; das war die erste
-# Sekunde des Shorts.
-#
-# Dein Zwischenruf „Karma implies good and evil, right?" faellt auf einen
-# Kamerawechsel des Masters und zerfaellt in 0,95 s + 1,25 s. Steht noch
-# mein Vorschlag, ihn ganz herauszunehmen — Du hast noch nicht geantwortet,
-# darum ist er DRIN.
+# Alle "you know" gestrichen, "sorry" gestrichen, "and punishment?" und
+# "evil right?" haben ihr Fragezeichen, "of of" auf ein "of" (Artefakt),
+# "so I you know I" auf "so I" (er sagt beide "I", im Ton bleiben sie).
 #
 # Drei Kameras (Du x=61, Rick x=768, Totale x=1312), EINE Schriftzeile auf
-# 808 px fuer das ganze Short. Kein Split Screen.
-#
-# Keine Musik. Ortscheck sauber. Ton -14 LUFS / -1,5 dBTP, feste Verstaerkung.
-
-
-# ──────────────────────────────────────────────────────────────────
-# 04.12.: sechs Korrekturen an der TRANSKRIPTION, keine am Schnitt
-# ──────────────────────────────────────────────────────────────────
-# 1) Alle „you know" aus den Einblendungen gestrichen. Im Ton bleiben sie
-#    stehen, wie er es gesagt hat. Seine Ansage galt dem God-Short; die
-#    Korrekturliste gehoert beiden Shorts dieser Runde, darum auch hier.
-# 2) „sorry" gestrichen. Er wollte es herausgeschnitten haben — in der
-#    TONSPUR ist aber keins: nach „of God" (endet 6147,60) liegt bis
-#    6148,40 nur Grundrauschen bei -36 bis -54 dB, kein Sprechen. Whisper
-#    hat es auf den leisen Ausklang vor der Naht halluziniert.
-# 3) „and punishment" hat sein Fragezeichen. `_anzeige` streift .,!;:… ab,
-#    das Fragezeichen BLEIBT — es fehlte nur, weil Whisper keins lieferte.
-# 4) „evil right?" ebenso. Gleicher Fall, von mir gefunden, nicht gemeldet.
-# 5) „of of" in „because of of how things are now": Master (6161,50-6163,84)
-#    und Montage (roh 52,50) zeigen beide EIN „of". Whisper-Artefakt aus
-#    dem Lauf ueber die ganze Datei, wie das doppelte „sexuality".
-# 6) „I I" war ECHT — er sagt „so I, you know, I use my". Durch das
-#    gestrichene „you know" stiessen die zwei „I" im Text aneinander.
-#    Als Dreierfolge gestrichen, weil eine Regel „i i -> i" nicht greifen
-#    KANN: korrekturen_anwenden laeuft in einem Durchgang von links nach
-#    rechts, und da steht noch „I you know I".
-#
-# ──────────────────────────────────────────────────────────────────
-# Ton
-# ──────────────────────────────────────────────────────────────────
-# Lautheit und Spitze in EINEM Durchgang: `loudnorm` linear mit Spitzenziel
-# -2,1 dBTP, weil der AAC-Kodierer danach rund 0,3 dB zurueckgibt. Vorher
-# hatte ich zweimal kodiert (pegeln, dann Spitze nachziehen) und dabei
-# 1,6 dB Lautheit verloren.
-# Endstand ohne Musik: -14,41 LUFS / -1,84 dBTP
+# 808 px fuer das ganze Short. Kein Split Screen. Ortscheck sauber.
