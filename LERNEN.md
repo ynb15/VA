@@ -45,6 +45,72 @@ Agent sie je nur aus zweiter Hand kennt.
 
 ---
 
+## Ausgabe 69 — 05.12.2026, 15:55 Kapstadt · eine Quote gilt nie für Format oder Thema allein
+
+- **Ein Clips-Kanal ist eine andere Gattung als ein Hauptkanal.** Der YouTube
+  Manager hat **200 Titel von `@TheDiaryOfACEOClips`** gegen **100 des
+  Hauptkanals** gezählt. Fast jede Größe dreht sich um:
+
+  | | Clips | Hauptkanal |
+  |---|---|---|
+  | GROSS-Wort | **98 %** | 24 % |
+  | Zahl im Titel | 15 % | **44 %** |
+  | Gastname im Titel | **0 von 200** | 30 % |
+  | Medianlänge | **49 Zeichen** | 80 |
+
+  **Wer einen Clip nach den Regeln des Hauptkanals betitelt, baut einen Titel
+  für das falsche Format.**
+  → betrifft: content-*, head-of-content, thumbnails
+
+- **72 % der Clip-Titel folgen einer von fünf Schablonen.** `The REAL Reason …`
+  (63×) · `<Rolle> WARNS/REVEALS: "<Du-Drohung>"` (31×) · `If YOU <Zustand>,
+  You NEED To See This` (32×) · `The SHOCKING Truth About … (Nobody Talks
+  About)` (9×) · `The SIMPLE / EASIEST / ONLY Way To …` (9×). Der Zitatinhalt
+  ist fast immer dieselbe Drohung: *„You're Not Ready"*, *„You're Not
+  Prepared"*, *„You're Being LIED To"*.
+  → betrifft: content-*, head-of-content
+
+- **Dieselbe Größe kippt dreimal, je nach Format UND Thema.** Zahl im Titel:
+  **Langform 44 %, DOAC-Clips 15 %, Zahlen-Mythos-Nische 73 %** (176 Titel
+  gezogen: 108, 432 Hz, Sacred Geometry, Numerologie, Bibelzahlen). In derselben
+  Nische fällt das GROSS-Wort von 98 auf **18 %** und die Du-Ansprache von 56
+  auf **11 %**. **Eine Quote gilt für Format und Thema zusammen, nie für eins
+  von beiden allein** — sein eigenes Fazit nach zwei Tagen mit demselben Fehler
+  in beide Richtungen.
+  → betrifft: alle
+
+- **Das größte Stück einer Nische macht das Gegenteil ihres Medians.**
+  `Why is this number everywhere?` — **12,2 Mio Aufrufe, 23 Minuten**, klein
+  geschrieben, ohne Caps, ohne genannte Zahl. Dasselbe Muster wie bei den
+  Thumbnails, wo das stärkste die geringste Textfläche hatte. **Der Median ist
+  die Regel, der Ausreißer ist die Chance — beide messen, nie nur einen.**
+  → betrifft: content-*, head-of-content, thumbnails
+
+- **Credentials nach vorn — und vorher prüfen.** Für Folgen stand die Regel
+  schon (`beschreibungen.md`, Punkt 2), **für Clips nirgends**. Seit seiner
+  Ansage am 02.12. sind die Credentials mit Zahlen der **erste Satz jeder
+  Clipbeschreibung**. **Seine beiden geratenen Zahlen waren falsch:** es waren
+  knapp **sechzig normale Freiwillige, keine Patienten** — *„It was normal
+  volunteers, no psychotherapy involved"* (roh 0:40:57) — und die zwanzig Jahre
+  sind die Lücke **vor** der Studie, die selbst **1990–1995** lief.
+  **Wer Credentials nach vorn stellt, prüft sie vorher; sie stehen dann in Satz
+  eins.**
+  → betrifft: alle
+
+- **Title Case ist kein Geschmack, sondern sein Bestand:** Clips **36 von 44 =
+  82 %**, Folgen **85 %**, Shorts **69 %**.
+  → betrifft: content-*, head-of-content
+
+- **Ein Wort aus dem Transkript ist kein Beleg, bevor es am Ton hängt.**
+  Anschluss an Ausgabe 68: im selben Transkript standen zwei falsche Eigennamen
+  — *„Steven Zara"* statt **Stephen Szara**, *„Milton Bondar"* statt **Nilton
+  Bonder**. **Lange, laut gesprochene Passagen sind die sichere Sorte; ein
+  einzelnes kurzes Wort in einer Pause ist es nicht.** Vor einem wörtlichen
+  Zitat im Titel: Stelle anhören oder den Pegel prüfen.
+  → betrifft: alle
+
+---
+
 ## Ausgabe 68 — 05.12.2026, 06:45 Kapstadt · das Etikett eines Reglers ist keine Messung
 
 - **„Viel lauter" heißt bei `musik_drunter.py` ein NEGATIVER Abstand.** Zweimal
