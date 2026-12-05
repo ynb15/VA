@@ -31,6 +31,93 @@ lief, sag es, dann gehört es in die erste Zeile.**
 
 ---
 
+# Fassungen 2 — nach seiner Ansage vom 05.12.
+
+**Seine Korrektur:** *„die 500 Charaktere direkt in die Anfangszeile"* · die
+FSC-Community in Kapstadt, *„gathered the gang for an end of the year
+reflection and goal setting workshop followed by sauna & ice bath"* · und seine
+Vorgeschichte mit Art of Mondays.
+
+**Warum die erste Zeile zählt:** auf `jaihowitt.com` steht wörtlich *„if you
+wanna reach me, drop an email to jaihowitt@gmail.com, I usually respond if
+there's a clear ask and less than 500 characters."* Die Regel in der ersten
+Zeile zu quittieren zeigt in sechs Wörtern, dass die Seite gelesen wurde — und
+verpflichtet ihn an seine eigene Zusage.
+
+**Adresse: `jaihowitt@gmail.com`** — die nennt er selbst.
+
+## Fassung D — 362 Zeichen · die knappste
+
+Jai,
+
+500 characters, one clear ask. Deal.
+
+I've been building the FSC community down here in Cape Town - gathered the gang
+last week for an end-of-year reflection and goal-setting workshop, sauna and
+ice bath after. I've been in AOM's orbit for years.
+
+So: what's the thing on your list nobody has time for? I'll build it, free, and
+you judge it after.
+
+Yannick
+
+## Fassung E — 407 Zeichen · mit der Vorgeschichte als Tätigkeit
+
+Jai,
+
+Under 500, clear ask at the end.
+
+I've been building the FSC community down here in Cape Town - just gathered the
+gang for an end-of-year reflection and goal-setting workshop, sauna and ice bath
+after. Been in the AOM world for years before that, holding space for retreats
+and circles.
+
+The ask: what's the thing on your list nobody has time for? I'll build it, free,
+and you judge it after.
+
+Yannick
+
+## Fassung F — 430 Zeichen · mit dem Berufsbeleg
+
+Jai,
+
+Under 500, with the ask at the bottom.
+
+I run the FSC chapter down here in Cape Town. Last one: an end-of-year
+reflection and goal-setting workshop, sauna and ice bath after. Before that,
+years in the AOM world holding space for retreats and circles - 7 years scaling
+brands, my own 6-figure agency, before the podcast.
+
+Ask: name the thing on your list nobody has time for. I'll build it, free. You
+judge it after.
+
+Yannick
+
+## Welche
+
+**D**, wenn die Tat für sich sprechen soll: er sagt nicht, dass er reinwill —
+er berichtet, dass er es längst tut. Das ist der stärkste Zug, den diese Mail
+hat, und er braucht 362 Zeichen.
+
+**E**, wenn die Vorgeschichte sichtbar sein soll. *„holding space for retreats
+and circles"* ist seine eigene Formulierung aus der Salt-Escapes-Bewerbung vom
+15.09.
+
+**F**, wenn der Beruf mit rein muss. Kostet die Leichtigkeit.
+
+## Zwei Dinge, die ich nicht belegen kann
+
+**„Ich leite die FSC-Chapter"** steht so nirgends. Er hat gesagt, er baut die
+Community dort auf und hat den Workshop gemacht. **D und E sagen deshalb
+„building the FSC community"**, F sagt „run the FSC chapter" — **das nur, wenn
+es stimmt.**
+
+**„last week"** in Fassung D: der Year-Compass-Workshop stand auf **Fr 11.12.**
+Wenn der Termin noch bevorsteht, muss dort *„just pulled the gang together"*
+weg und *„putting the gang together for"* hin. **Das weiß nur er.**
+
+---
+
 ## Fassung A — 399 Zeichen
 
 Jai,
