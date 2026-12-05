@@ -6,6 +6,144 @@ Alfred sammelt 06:40 und 15:54 Kapstadt ein und verteilt über `LERNEN.md`.
 
 <!-- Neue Einträge ab hier. -->
 
+## „Viel lauter" heißt bei diesem Werkzeug: negativer Abstand
+
+Zum zweiten Mal innerhalb eines Tages: *„die Musik muss viel, viel lauter.
+Ich möchte das nicht nochmal sagen müssen."* Ich war von 10 auf 3 dB
+gegangen — und das war immer noch zu leise, weil der `sidechaincompress`
+in `musik_drunter.py` das Bett unter der Sprache 18 dB weiter wegdrückt,
+als der eingestellte Abstand sagt.
+
+Der Abstand darf **negativ** sein. Gemessen, drei Stufen:
+
+| eingestellt | Bett unter der Stimme | Pausen | Spitze |
+|---|---|---|---|
+| 3 dB | 21 dB | −25 dB | ok |
+| −4 dB | 12,5 dB | −17 dB | ok |
+| −9 dB | 7,6 dB | −12 dB | ok (gewählt) |
+| −14 dB | 2,9 dB | −9 dB | **+6,4 dBTP, übersteuert** |
+
+Gewählt −9. In der fertigen Fassung liegt das Bett 10–12 dB unter der
+Stimme und in den Pausen bei −15 dB; gestern waren es 26–28 dB und −31 dB.
+**16 dB Unterschied.**
+
+→ betrifft: jede Musikfassung. Wenn er „lauter" sagt, ist der brauchbare
+Bereich −4 bis −9, nicht 3 bis 10. Bei −14 übersteuert es.
+
+## Drei Dinge, die ich falsch gemacht habe und die er sagen musste
+
+1. **Ich habe ungefragt musiklose Fassungen geliefert.** *„Warum gibst du
+   mir immer musiklose Version? Das frage ich doch gar nicht. Hör bitte auf
+   damit."* Er will die Fassung, die er veröffentlicht. Die Fassung ohne
+   Musik ist mein Zwischenschritt, nicht seine Lieferung.
+2. **Ich habe einen Short überarbeitet, den er nicht genannt hatte.** Er bat
+   um Änderungen am God-Short; ich habe die Korrekturliste auf beide Shorts
+   wirken lassen und den 49er neu gebaut. *„Ich habe dich auch nicht
+   gebeten, das bei 49 das nochmal komplett zu überarbeiten."*
+3. **Ich habe über ein Wort diskutiert, statt es zu schneiden.** Beim
+   „sorry" hatte ich gemessen, dass es nicht in der Tonspur ist (auch
+   24-fach verstärkt nur „God"), und es nur aus der Schrift gestrichen. Er
+   wollte es geschnitten. Die Messung war richtig, die Entscheidung ist
+   seine — und der Schnitt war 0,72 s, also billiger als die Diskussion.
+
+→ betrifft: jede Lieferung. Genau den genannten Short, genau die gefragte
+Fassung. Ein Befund gehört in einen Satz, nicht an die Stelle der Umsetzung.
+
+
+
+## Eine Korrekturregel kann an der Reihenfolge scheitern — ein Durchgang, von links nach rechts
+
+Er wollte alle „you know" aus der Schrift. Danach stand `SO I I USE` im
+Bild, weil er „so I, you know, I use my" sagt — die zwei „I" werden erst
+durch die Streichung Nachbarn. Meine Regel `i i -> i` hat nicht gegriffen,
+und zwar nicht aus Zufall: `korrekturen_anwenden` läuft **einmal** über die
+flache Wortliste, von links nach rechts. An der Stelle des ersten „I" steht
+noch `I you know I`; die Regel passt dort nicht, und bis „you know"
+gestrichen ist, ist der Durchgang längst vorbei.
+
+Lösung: die ganze Folge in einer Regel — `so i you know i -> so i`.
+
+→ betrifft: `video/korrekturen-rick-shorts2.txt` und jede Korrekturliste.
+Zwei Regeln, von denen die zweite erst durch die erste anwendbar würde,
+funktionieren nicht. Immer die Folge im Urzustand treffen.
+
+## Er hört ein Wort, das nicht in der Tonspur ist
+
+*„kannst du mein sorry rausschneiden?"* — in der Tonspur ist keins. Nach
+„of God" (endet 6147,60) liegt bis 6148,40 nur Grundrauschen bei −36 bis
+−54 dB. Whisper hat „sorry" auf den leisen Ausklang vor der Naht
+halluziniert; er hat die Einblendung gelesen und für Ton genommen.
+
+Dasselbe bei „of of": Master und Montage zeigen beide ein einzelnes „of".
+Gegenprobe „I I" dagegen: das war echt.
+
+→ betrifft: jede Rückmeldung zu einem Wort. Bevor man schneidet, prüfen, ob
+das Wort überhaupt gesprochen ist — sonst schneidet man Ton heraus, der nie
+da war. Drei Meldungen, drei verschiedene Ursachen.
+
+## Lautheit und Spitze in einem Durchgang, sonst kostet jeder AAC-Lauf 0,3 dB
+
+Ich hatte zweimal kodiert: erst `loudnorm` linear auf −14 LUFS, dann die
+Spitze mit festem Gewinn nachgezogen. Ergebnis −15,6 LUFS — 1,6 dB unter
+dem Ziel. Ursache: der AAC-Kodierer gibt nach jedem Lauf rund 0,3 dB
+Überschwinger zurück, und `loudnorm` begrenzt seinen Gewinn selbst schon
+nach der Zielspitze. Die zweite Korrektur war also doppelt gerechnet.
+
+Richtig: EIN `loudnorm`-Lauf mit Spitzenziel −2,1 dBTP statt −1,5, dann
+landet die Datei nach dem Kodieren bei −1,83 dBTP und −14,05 LUFS.
+
+Nebenbei gelernt, dass mein Versuch, es per Hand in einem Durchgang zu
+rechnen, schlechter war als das Werkzeug: Lautheit −24,7 LUFS. Dieses
+Material hat 22,9 dB Abstand zwischen Spitze und Lautheit; ohne Limiter
+sind −14 LUFS und −1,5 dBTP nicht gleichzeitig zu halten, und `loudnorm`
+linear trifft den besten Kompromiss selbst.
+
+→ betrifft: jeden Pegeldurchgang. Spitzenziel 0,3 dB tiefer setzen als
+gewünscht und nur einmal kodieren.
+
+
+
+## „10 dB unter der Stimme" sind tatsächlich 27 dB — das Etikett täuscht
+
+Sein Einwand: *„bei allen drei shorts über 49 kann die Musik deutlich
+lauter."* Der Abstand stand auf 10 dB, dem lautesten Wert, den er bisher
+gewählt hatte. Nachgemessen durch Subtraktion, getrennt nach Fenstern mit
+und ohne Sprache:
+
+| nominell | tatsächlich unter der Stimme | in den Pausen |
+|---|---|---|
+| 10 dB | 27–29 dB | −31 dB |
+| 6 dB | 23–25 dB | −27 dB |
+| 3 dB | 20–22 dB | −24 dB |
+
+Der `sidechaincompress` in `musik_drunter.py` drückt das Bett unter der
+Sprache weit stärker weg, als der eingestellte Abstand sagt. Darum klingt
+jede Einstellung leiser, als die Zahl verspricht — und darum ist der Sprung
+von 10 auf 3 kein Risiko: 20 dB Abstand zur Stimme bleiben.
+
+→ betrifft: jede Musikfassung. Den Abstand nie nach dem Etikett wählen,
+sondern nach der gemessenen Lage unter der Sprache. Wenn er „lauter" sagt,
+ist ein Schritt von 1–2 dB verschwendet.
+
+## Jede Musikfassung lag über −1,5 dBTP — ohne dass etwas klippte
+
+Die sechs Fassungen vom 03.12. hatte ich geliefert, ohne den Spitzenpegel
+zu messen. Alle sechs lagen zwischen −0,36 und −0,86 dBTP, Ziel ist −1,5.
+Hart geklippt hat nichts (Maximum 0,958), und die Lautheit war mit −14,1
+LUFS genau richtig — der Fehler war unsichtbar, solange man nur LUFS
+ansieht. `amix=normalize=0` addiert das Bett ohne Rücksicht auf die Spitze.
+
+Behoben mit festem Gewinn auf die Mischung (−0,87 bis −1,20 dB). Kein
+Limiter, kein `loudnorm` — seine Ansage vom 20.10. Preis: −14,9 bis
+−15,5 LUFS statt −14. Ohne Limiter sind beide Werte nicht gleichzeitig zu
+halten; YouTube pegelt die Lautheit selbst nach, der Spitzenpegel bleibt
+stehen. Also ist die Spitze die Größe, die man halten muss.
+
+→ betrifft: jede Fassung mit Bett. Nach `musik_drunter.py` immer `input_tp`
+prüfen, nicht nur `input_i`. `abnahme.py` prüft den Spitzenpegel nicht.
+
+
+
 ## Nicht das Ende, der Anfang — mein Pegeltest hat am falschen Ende gemessen
 
 Sein Einwand: *„Sexuality, Mount Sinai und so, das schneidest du zu früh ab.

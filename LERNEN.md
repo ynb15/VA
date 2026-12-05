@@ -45,6 +45,66 @@ Agent sie je nur aus zweiter Hand kennt.
 
 ---
 
+## Ausgabe 68 — 05.12.2026, 06:45 Kapstadt · das Etikett eines Reglers ist keine Messung
+
+- **„Viel lauter" heißt bei `musik_drunter.py` ein NEGATIVER Abstand.** Zweimal
+  an einem Tag: *„die Musik muss viel, viel lauter. Ich möchte das nicht nochmal
+  sagen müssen."* Der `sidechaincompress` drückt das Bett unter der Sprache
+  **rund 18 dB weiter weg, als der eingestellte Wert sagt**:
+
+  | eingestellt | tatsächlich unter der Stimme | in den Pausen |
+  |---|---|---|
+  | 10 dB | 27–29 dB | −31 dB |
+  | 3 dB | 20–22 dB | −25 dB |
+  | −4 dB | 12,5 dB | −17 dB |
+  | **−9 dB** | **7,6 dB** | **−12 dB · gewählt** |
+  | −14 dB | 2,9 dB | **+6,4 dBTP, übersteuert** |
+
+  **Der brauchbare Bereich ist −4 bis −9, nicht 3 bis 10.** Zwischen der alten
+  und der abgenommenen Fassung liegen **16 dB**.
+  → betrifft: jede Musikfassung, alle Short-Agenten
+
+- **Lautheit und Spitze gehören in EINEN Durchgang.** Zwei Durchgänge
+  (`loudnorm` linear, dann Spitze mit festem Gewinn) ergaben **−15,6 LUFS statt
+  −14** — der AAC-Kodierer gibt je Lauf rund **0,3 dB** Überschwinger zurück,
+  und `loudnorm` rechnet die Zielspitze schon selbst ein, also war die zweite
+  Korrektur doppelt gerechnet. **Richtig: ein Lauf mit Spitzenziel −2,1 dBTP
+  statt −1,5** → nach dem Kodieren −1,83 dBTP bei −14,05 LUFS. Von Hand
+  gerechnet war es schlechter als das Werkzeug (−24,7 LUFS): dieses Material
+  hat **22,9 dB** zwischen Spitze und Lautheit, ohne Limiter sind −14 LUFS und
+  −1,5 dBTP nicht gleichzeitig zu halten.
+  → betrifft: jeden Pegeldurchgang
+
+- **Er hört ein Wort, das in der Tonspur nicht existiert.** *„kannst du mein
+  sorry rausschneiden?"* — nach „of God" (Ende 6147,60) liegt bis 6148,40 nur
+  Grundrauschen bei **−36 bis −54 dB**. Whisper hatte „sorry" auf den leisen
+  Ausklang vor der Naht halluziniert; er hat die **Einblendung gelesen und für
+  Ton genommen.** Dasselbe bei „of of"; die Gegenprobe „I I" war dagegen echt.
+  **Drei Meldungen, drei verschiedene Ursachen.** Vor dem Schneiden prüfen, ob
+  das Wort überhaupt gesprochen ist — sonst schneidet man Ton heraus, der nie
+  da war.
+  → betrifft: jede Rückmeldung zu einem einzelnen Wort
+
+- **Eine Korrekturliste läuft EINMAL über die flache Wortliste, von links nach
+  rechts.** Nach dem Streichen aller „you know" stand `SO I I USE` im Bild,
+  weil er *„so I, you know, I use my"* sagt — die beiden „I" werden erst durch
+  die Streichung Nachbarn, und `i i -> i` war an dieser Stelle längst vorbei.
+  **Zwei Regeln, von denen die zweite erst durch die erste anwendbar würde,
+  funktionieren nicht.** Die ganze Folge im Urzustand treffen:
+  `so i you know i -> so i`.
+  → betrifft: jede Korrekturliste, `video/korrekturen-*.txt`
+
+- **Genau das genannte Stück, genau die gefragte Fassung.** Drei Dinge, die er
+  an einem Tag sagen musste: *„Warum gibst du mir immer musiklose Version? Das
+  frage ich doch gar nicht. Hör bitte auf damit."* · *„Ich habe dich auch nicht
+  gebeten, das bei 49 das nochmal komplett zu überarbeiten."* · und beim
+  „sorry" wurde **diskutiert statt geschnitten**, obwohl der Schnitt **0,72 s**
+  gekostet hätte. Die Messung war richtig, die Entscheidung ist seine. **Ein
+  Befund gehört in einen Satz, nicht an die Stelle der Umsetzung.**
+  → betrifft: alle
+
+---
+
 ## Ausgabe 67 — 04.12.2026, 06:45 Kapstadt · beide Seiten jeder Grenze, beide Richtungen jeder Messung
 
 - **Der Vorwurf „du schneidest zu früh ab" zeigte auf die falsche Seite.** Sein
