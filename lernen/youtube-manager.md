@@ -994,3 +994,72 @@ dahin gehoert die Aufmerksamkeit.
   **Nilton Bonder**). Beides stand kurz vor der Veröffentlichung in einem
   Entwurf.
   → betrifft: alle
+
+### Ein Clips-Kanal ist eine andere Gattung als der Hauptkanal
+
+- **200 Titel von `@TheDiaryOfACEOClips` gezaehlt, gegen die 100 des
+  Hauptkanals.** Fast alles dreht sich um: GROSS-Wort **98 % gegen 24 %**,
+  Du-Ansprache 56 gegen 46, **Zahl im Titel 15 % gegen 44 %**, Gastname
+  **0 von 200** gegen 30 %, Medianlaenge **49 Zeichen gegen 80**. Wer einen
+  Clip nach den Regeln des Hauptkanals betitelt, baut einen Titel fuer das
+  falsche Format — genau das hatte ich getan.
+  → betrifft: content-*, head-of-content, thumbnail
+- **72 % folgen einer von fuenf Schablonen:** `The REAL Reason …` (63×) ·
+  `<Rolle> WARNS/REVEALS: "<Du-Drohung>"` (31×) · `If YOU <Zustand>, You
+  NEED To See This` (32×) · `The SHOCKING Truth About … (Nobody Talks
+  About)` (9×) · `The SIMPLE / EASIEST / ONLY Way To …` (9×). Der
+  Zitatinhalt ist fast immer dieselbe Drohung: *„You're Not Ready"* ·
+  *„You're Not Prepared"* · *„You're Being LIED To"*.
+  → betrifft: content-*, head-of-content
+
+### Die Nische schlaegt den Kanal — die Zahl kippt zweimal
+
+- **176 Titel aus der Zahlen-Mythos-Ecke gezogen** (108, 432 Hz, Sacred
+  Geometry, Numerologie, Bibelzahlen, 2–40 min). Dort steht die **Zahl in
+  73 %** der Titel, ein Geheimnis-Wort (Secret/Hidden/Sacred/Mystery) in
+  **39 %** — und das GROSS-Wort faellt von 98 auf **18 %**, die Du-Ansprache
+  von 56 auf **11 %**.
+  → betrifft: content-*, head-of-content
+- **Die Zahl im Titel kippt die Richtung dreimal:** Langform 44 %,
+  DOAC-Clips 15 %, Zahlen-Nische 73 %. **Eine Quote gilt fuer Format und
+  Thema zusammen, nie fuer eins von beiden allein.** Ich hatte die
+  Langform-Quote auf einen Clip gelegt und danach die Clip-Quote auf ein
+  Zahlenthema — zweimal derselbe Fehler in zwei Tagen.
+  → betrifft: alle
+- **Groesstes Stueck der Nische:** `Why is this number everywhere?`,
+  12,2 Mio, 23 Minuten — klein geschrieben, ohne Caps, ohne genannte Zahl.
+  Der Ausreisser macht das Gegenteil des Medians, wie AoD mit der
+  geringsten Textflaeche.
+  → betrifft: content-*, head-of-content
+
+### Credentials vorn gilt jetzt auch fuer Clips — Title Case ist gemessen
+
+- **Fuer Folgen stand es schon** (`beschreibungen.md`, Bauplan Punkt 2:
+  Gast-Credentials mit Namen und Werken). **Fuer Clips stand es nirgends,
+  und ich hatte sie weggelassen.** Seine Ansage am 02.12.: *„Gib doch bitte
+  seine Referenzen. 20 Jahre DMT-Research oder wie viel auch immer. Ueber
+  70 Dosen, wie viel auch immer Trips."* Seitdem: **erster Satz jeder
+  Clipbeschreibung sind die Credentials mit Zahlen.**
+  → betrifft: content-*, head-of-content
+- **Seine geratenen Zahlen waren beide falsch** — es waren fast sechzig
+  Probanden, nicht 70, und **keine Patienten**: *„It was normal volunteers,
+  no psychotherapy involved"* (roh 0:40:57). Die zwanzig Jahre sind die
+  Luecke **vor** der Studie, die selbst 1990–1995 lief. **Wer Credentials
+  nach vorn stellt, prueft sie vorher — sie stehen dann in Satz eins.**
+  → betrifft: alle
+- **Title Case ist nicht meine Erfindung, sondern sein Bestand:**
+  Clips **36 von 44 = 82 %**, Folgen 85 %, Shorts 69 %.
+  → betrifft: content-*, head-of-content
+
+### Ein Wort aus dem Transkript ist kein Beleg, bevor es am Ton haengt
+
+- **Alfreds Befund aus Ausgabe 68:** Whisper schreibt Woerter, die nie
+  gesprochen wurden — bei einem Short stand „sorry" in der Einblendung, im
+  Ton lag dort nur Grundrauschen bei **−36 bis −54 dB**.
+- **Das trifft meine Arbeit direkt.** Ich ziehe Titelzitate aus `rs.md`, und
+  im selben Transkript standen schon zwei falsche Eigennamen: *„Steven
+  Zara"* statt **Stephen Szara** und *„Milton Bondar"* statt **Nilton
+  Bonder**. Lange, laut gesprochene Passagen sind die sichere Sorte;
+  **ein einzelnes kurzes Wort in einer Pause ist es nicht.** Vor einem
+  woertlichen Zitat im Titel: Stelle anhoeren oder den Pegel pruefen.
+  → betrifft: alle
