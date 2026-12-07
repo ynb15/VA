@@ -218,3 +218,61 @@ hält.
 your videos and I'll send back the three things I'd change about the title, the
 thumbnail and the first three seconds"* — sein eigenes Bewerbungskriterium aus
 der Ausschreibung vom 29.11.
+
+---
+
+## Der Schluss der alten Mail — 07.12.
+
+**Sein Auftrag:** *„ursprünglich hatte ich geschrieben, I don't know if there's
+a role. Und das müssen wir jetzt nochmal anpassen… initially I wrote, I don't
+know if there's a role. But now the perfect role has opened… And the Man Cave
+has been calling me to Australia for over a year now. And I'm ready to pick
+up."*
+
+**So steht es im Original vom 03.08.:**
+
+> *„I don't know what a role would specifically look like – whether that's
+> facilitation, marketing or something I haven't thought of yet…*
+>
+> *…but The Man Cave's been calling me to Australia for over a year now.*
+>
+> *And I'm ready to pick up."*
+
+**Ein Hinweis, bevor wir daran schreiben: Angela hat das Original.** Sie hat es
+am 03.08. bekommen. Wenn die eingefügte Fassung anders endet als die, die in
+ihrem Postfach liegt, ist das sichtbar — und die Mail sagt *„Here's the long
+version"*. **Deshalb nicht still umschreiben, sondern datiert anhängen.**
+
+### Empfohlen: Nachsatz unter die alte Mail
+
+> *PS, December: back in August I wrote that I didn't know what a role would
+> look like. Now I do - you advertised it. The Man Cave's been calling me to
+> Australia for over a year, and I'm still ready to pick up.*
+
+Die alte Mail bleibt unangetastet, seine Kadenz steht am Ende, und das Datum
+macht aus einer Änderung eine Entwicklung.
+
+### Zwei Varianten des Nachsatzes
+
+1. *„PS, December: in August I didn't know what the role would be. Then you
+   wrote the ad. The Man Cave's been calling me to Australia for over a year -
+   and I'm still ready to pick up."*
+2. *„PS: that was August, when I didn't know what a role would look like. You
+   named it since. Everything else above still stands."*
+
+Nr. 1 trägt seine Kadenz, Nr. 2 ist das Nüchternste und verzichtet aufs
+Wiederholen des Australien-Satzes.
+
+### Wenn er die alte Mail doch direkt ändern will
+
+Dann gehört die Änderung **gekennzeichnet**, sonst liest sie sich wie ein
+stilles Umschreiben:
+
+> *„I don't know what a role would specifically look like* **[and then you
+> advertised one]** *…but The Man Cave's been calling me to Australia for over
+> a year now. And I'm ready to pick up."*
+
+**Zum Australien-Satz:** den hat er am 03.12. gestrichen (*„Das hat kein
+Value"*). Heute verlangt er ihn ausdrücklich zurück. **Seine Entscheidung,
+übernommen** — und hier trägt er auch anders: er steht in einer Mail von
+August, nicht als heutiges Argument.
