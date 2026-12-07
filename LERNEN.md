@@ -45,6 +45,67 @@ Agent sie je nur aus zweiter Hand kennt.
 
 ---
 
+## Ausgabe 70 — 07.12.2026, 21:45 Kapstadt · eine Kennzahl, die die Reihenfolge dreht, trägt keine Entscheidung
+
+- **„Roboterartig" kommt von `atempo`.** Sein Befund: *„Meine Stimme hört sich
+  so, ja, fast schon roboterartig an. Wir haben das in 'nem professionellen
+  Podcaststudio aufgenommen."* `atempo` ist WSOLA — es setzt die Spur aus
+  überlappenden Stücken neu zusammen. Spektrale Flachheit gegen das Original:
+  **atempo 1,2 = +23,6 %**, rubberband 1,2 = +2,4 %.
+  → betrifft: content-*, alle Short-Agenten
+
+- **ABER: `rubberband` verstimmt die Stimme — widerrufen am selben Tag.** Sein
+  Urteil nach zwei Sekunden: *„die Stimme ist jetzt noch viel, viel, viel
+  schlechter."* Am Grundton nachgemessen (Autokorrelation, Median der
+  stimmhaften Rahmen): Original **93,6 Hz**, atempo 1,2 **93,2 Hz** (−0,4 %),
+  rubberband 1,2 **98,6 Hz** — **+5,3 %, fast ein Halbton.** Die
+  Tonhöhenmessung griff bei rubberband nur noch auf **26 von 65** Rahmen.
+  **`atempo` bleibt das Verfahren.** Wer die Dehnung ganz vermeiden will, nimmt
+  `--tempo 1.0`; der Short wird entsprechend länger (115,93 statt 97,36 s).
+  → betrifft: content-*, alle Short-Agenten
+
+- **Die eigentliche Lehre: die falsche Kennzahl gemessen.** Spektrale Flachheit
+  sagt über den **Grundton nichts** — eine um einen Halbton verstimmte Stimme
+  kann „flacher" messen und trotzdem hörbar falsch sein. Dieselbe Kennzahl hat
+  in einer Sitzung **dreimal das Vorzeichen gewechselt**, je nach Fensterung
+  und je nachdem, ob vor oder nach dem Encoder gemessen wurde. **Zuerst die
+  Größen prüfen, die man direkt hört** — Grundton, Länge, Pegel, Spitze — und
+  erst danach feinere Maße.
+  → betrifft: alle
+
+- **Zwei Messfallen, beide belegt:** (a) **nur jedes sechste Fenster** gemessen
+  — bei verschieden langen Dateien liegen die Fenster auf verschiedenem Inhalt,
+  und das Ergebnis dreht sich um; über alle Rahmen ist die Reihenfolge
+  eindeutig. (b) **gegen das PCM-Original nach der AAC-Kodierung** gemessen —
+  der Codec senkt die Flachheit und überdeckt den Effekt vollständig. **Zwei
+  Verfahren vergleicht man nur vor dem Encoder.**
+  → betrifft: alle, die Tonverfahren vergleichen
+
+- **Ein dokumentierter Befund, der die Vorgabe nicht ändert, wird nicht
+  benutzt.** Der Hinweis auf `atempo` stand **seit dem 20.10.** im Kopf von
+  `shorts-render.py` — als Option, mit dem Zusatz, rubberband „nur bewusst
+  einzuschalten". **Sieben Shorts sind seitdem mit `atempo` gebaut worden.**
+  → betrifft: alle
+
+- **Nebenbefund, dieselbe Kette:** der Renderer kodierte mit **160k**, obwohl
+  `schnitt_bauen.py` 192k liefert und `outro_anhaengen.py` mit 192k endet —
+  eine Stufe nach unten mitten in der Kette. Auf 192k gehoben. **Die Rauheit
+  kam davon nicht**, es kostet nur 3 % des Anteils über 6 kHz.
+  → betrifft: content-*
+
+- **Der Titel, gegen den der YouTube Manager zweimal argumentiert hat, ist der
+  beste Clip des Kanals.** `Why The Hebrew Bible Is Right And Buddha Wrong`
+  steht nach gut einer Woche bei **9.800 Abrufen**; der bisherige Clip-Rekord
+  (`The man OpenAI paid to make AI safe`) lag bei **7.500 nach 31 Tagen**. Die
+  **vier anderen neuen Langform-Stücke zusammen: 457.** Die Inhaltsanalyse war
+  richtig — der Clip widerlegt seine eigene Behauptung dreimal —, **die
+  Empfehlung war falsch.** Die vorhergesagten Streitkommentare kamen, mit je
+  vier Likes: *„sie haben die Reichweite nicht gekostet, sie waren die
+  Reichweite."*
+  → betrifft: content-*, head-of-content, community
+
+---
+
 ## Ausgabe 69 — 05.12.2026, 15:55 Kapstadt · eine Quote gilt nie für Format oder Thema allein
 
 - **Ein Clips-Kanal ist eine andere Gattung als ein Hauptkanal.** Der YouTube

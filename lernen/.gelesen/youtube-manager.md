@@ -1063,3 +1063,64 @@ dahin gehoert die Aufmerksamkeit.
   **ein einzelnes kurzes Wort in einer Pause ist es nicht.** Vor einem
   woertlichen Zitat im Titel: Stelle anhoeren oder den Pegel pruefen.
   → betrifft: alle
+
+### Der Titel, gegen den ich zweimal argumentiert habe, ist sein bester Clip
+
+- **`Why The Hebrew Bible Is Right And Buddha Wrong`: 9.800 Abrufe.** Sein
+  bisheriger Clip-Rekord war `The man OpenAI paid to make AI safe` mit 7.500
+  nach 31 Tagen; dieser steht nach gut einer Woche darueber. **Die vier
+  anderen neuen Langform-Stuecke zusammen kommen auf 457.**
+  → betrifft: alle
+- **Ich habe zweimal davon abgeraten**, mit der Begruendung, der Clip
+  widerlege die Behauptung dreimal in sich selbst (*„if the culture is a
+  bowing-oriented culture, then I suppose he'd be fine with it"* · *„they
+  had basically saved my life"* · *„it was like a hand in a glove"*). **Die
+  Analyse des Inhalts war richtig, die Empfehlung war falsch.** Die
+  vorhergesagten Kommentare kamen auch — zwei mit je vier Likes, beide
+  zitieren den Titel statt des Inhalts. Sie haben die Reichweite nicht
+  gekostet, sie waren die Reichweite.
+  → betrifft: content-*, head-of-content, community
+- **Was der Titel nicht gebracht hat, ist der Trichter.** Clip 9.800, die
+  Folge dahinter **206**. Zwei Prozent. Entweder traegt der Clip nicht
+  weiter, oder das Publikum, das er holt, ist nicht seins. **Reichweite und
+  Weiterleitung sind zwei Messwerte, und ich hatte bisher nur einen.**
+  → betrifft: content-*, head-of-content
+
+### Die neuen Zahlen, 5 Langform und 6 Shorts seit dem 24.11.
+
+| Stueck | Abrufe | Laenge |
+|---|---|---|
+| `Why The Hebrew Bible Is Right And Buddha Wrong` | **9.800** | 13:35 |
+| `#1 DMT Expert REVEALS: They Lied To You About Psychedelics (Rick Strassman)` | 206 | 1:47:01 |
+| `I Gave DMT To 60 Patients – THIS Is What Happened` | 135 | 14:39 |
+| `The Mysterious Meaning Behind Number 49` | 60 | 4:17 |
+| `REVEALED: How We Tricked 'The War On Drugs'` | 56 | 8:16 |
+
+- **Upload-Daten fehlen:** YouTube hat nach wenigen Abfragen dichtgemacht
+  (*„Sign in to confirm you're not a bot"*). Alle Zahlen oben sind
+  ungewichtet, und das aelteste Stueck steht dadurch besser da.
+  → betrifft: alle
+- **Shorts:** bester der sechs neuen ist `Only for Coffee Connoisseurs` mit
+  259 — ein Nebenbei-Stueck. `What Makes Life Meaningful? (Prof. Rick
+  Strassman)` steht bei **34** und bestaetigt den Befund vom 24.11.: ein
+  Gastname im Short-Titel traegt nicht.
+  → betrifft: content-shorts-*, head-of-content
+
+### Seine eigene Clipbeschreibung widerspricht meiner Credentials-Regel
+
+- **`REVEALED: How We Tricked 'The War On Drugs'`, von ihm geschrieben, 199
+  Woerter:** sie faengt **mit einer Szene** an, nicht mit Credentials.
+  *„In 1985 Rick Strassman tried to study MDMA the honest way. He put a
+  protocol in front of the FDA and the DEA… then ran into the official
+  reviewing it at a conference reception. Both of them had been drinking.
+  The man told him there was no chance."* Die Credentials stehen verteilt
+  im Text (*„The DMT Professor"*), nicht als Block vorn.
+  **Meine Regel vom 05.12. ist zu eng formuliert: die Zahlen muessen rein,
+  der erste Satz gehoert der Szene.**
+  → betrifft: content-*, head-of-content
+- **Ein Clip vor der Folge hat einen anderen Abbinder als einer danach.**
+  Nicht `Watch the full conversation here 👉 <Link>`, sondern:
+  *„This Saturday: two hours with The DMT Professor on … 👉 Make sure you
+  subscribe because so you don't wanna miss this one."* Zweimal belegt:
+  hier und im Aaronson-Clip `ouYFufVNT5s`.
+  → betrifft: content-*, head-of-content
