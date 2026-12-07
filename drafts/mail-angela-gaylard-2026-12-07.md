@@ -27,17 +27,14 @@ build it)**"* · dann die lange Fassung darunter.
 
 Cheers Angela,
 
-Ben passed this over to you - four months after I sent you the long version
-myself. You've had my case since August; it's below, unchanged.
+Ben passed this over to you - 4 months after I sent you my first application.
+It's below, unchanged.
 
-The short version: 7+ years building mission-driven brands, my own agency
-across 3 continents, and a podcast I run end to end - every title, thumbnail,
-hook and cut, 100k views in its first year, all booked cold as a no-name. The
-ad has closed, I know. I'm not asking you to reopen it - I'm asking to be in
-the campaign you're running.
+The ad has closed, I know. I'd have come back to you long before it did, if a
+motorcycle hadn't come off a mountain road in Colorado with me on the back.
 
-Tell me what you need to see. A writing sample, a content plan for one of your
-channels, a call at whatever hour suits Melbourne - name it and it's done.
+So I'm not asking you to reopen it - I'm asking to be in the campaign you're
+running. Tell me what you need to see and it's done.
 
 Dreaming Big,
 Yannick
@@ -129,3 +126,27 @@ vor dem Abschluss würde es beantworten, falls er umziehen will:
 
 > *„And the practical side: I'm in Cape Town now, ready to relocate, and happy
 > to start the Working With Children and police checks before anyone asks."*
+
+---
+
+## Fassung 3, nach seiner Kürzung vom 07.12.
+
+**Seine Ansage:** *„das ist immer noch zu lang"* · *„4 months after I send you
+my first application"* · *„the ad has closed, und wenn es nicht wegen des
+Motorradunfalls gewesen wäre, dann hätte ich mich schon früher gemeldet"*.
+
+**Drei kurze Absätze statt vier plus Belegblock.** Der Belegblock ist weg —
+sie hat die lange Fassung darunter **und** seine Mail vom 04.12. mit allen
+Zahlen. Dreimal dieselben Belege wären Lärm.
+
+**Die Unfallzeile ist für sie neu.** Sie stand in der Mail vom 26.11., die nur
+an Ben und Al ging. **Ben und Al lesen hier mit** — deshalb die kurze Form
+ohne Tempo, ohne „what doesn't kill you", ohne den Nebensatz über die Reha. Für
+Angela erklärt sie die Lücke, für die beiden anderen wiederholt sie sich nicht.
+
+**Der Abschluss ist auf einen Satz eingedampft:** *„Tell me what you need to
+see and it's done."* Wenn er die drei konkreten Angebote doch will, gehen sie
+in denselben Satz:
+
+> *„Tell me what you need to see - a writing sample, a content plan for one of
+> your channels, a call at whatever hour suits Melbourne - and it's done."*
