@@ -1819,3 +1819,48 @@ verschoben**. Die Produktion schneidet hier dicht; ohne das Werkzeug hätte
 jeder zweite Schnitt ein Bild mit dem falschen Ausschnitt gezeigt.
 
 → betrifft: content-*, alle Short-Agenten
+
+## 07.12. — „roboterartig": `atempo` ist die Ursache, `rubberband` kostet 10× weniger
+
+**Sein Befund:** *„irgendwie ist da mit dem Sound was falsch … Meine Stimme
+hört sich so, ja, fast schon roboterartig an. Wir haben das in 'nem
+professionellen Podcaststudio aufgenommen."*
+
+**Gemessen, beide Verfahren direkt auf dieselbe unkomprimierte Tonspur
+angewandt** (spektrale Flachheit, alle Rahmen über 0,01 RMS — die Flachheit
+steigt, je rauschhafter ein Signal wird):
+
+| | Flachheit | gegen Original |
+|---|---|---|
+| Original, ungedehnt | 0,000255 | — |
+| **`atempo` 1,2** (Vorgabe) | 0,000316 | **+23,6 %** |
+| `rubberband` 1,2 | 0,000261 | **+2,4 %** |
+| `atempo` 1,1 | 0,000343 | +34,5 % |
+| `rubberband` 1,1 | 0,000267 | +4,6 % |
+
+`atempo` ist WSOLA: es setzt die Spur aus überlappenden Stücken neu zusammen,
+und genau das hört man. **Der Preis von rubberband:** der Anteil über 6 kHz
+fällt von 3,45 auf 2,25 % — es klingt eine Spur weicher, aber nicht rau.
+
+**Das stand seit dem 20.10. im Kopf von `shorts-render.py`** („`atempo=1.2`
+hebt die spektrale Flachheit um 8 %… `rubberband` bleibt darunter") — als
+Option, nicht als Vorgabe, und mit einem Hinweis, rubberband „nur bewusst
+einzuschalten". **Ein dokumentierter Befund, der die Vorgabe nicht ändert,
+wird nicht benutzt.** Sieben Shorts sind seitdem mit `atempo` gebaut worden.
+
+**Zwei Fallen bei der Messung selbst, beide hier reingetappt:**
+1. **Nur jedes sechste Fenster gemessen** — bei verschieden langen Dateien
+   landen die Fenster auf verschiedenem Inhalt, und das Ergebnis dreht sich
+   um (`rubberband` 1,1 kam als *schlechter* heraus). Über alle Rahmen
+   gerechnet ist die Reihenfolge eindeutig.
+2. **Die fertige Datei gegen das PCM-Original gemessen** — dazwischen liegt
+   die AAC-Kodierung, und die **senkt** die Flachheit. Der Codec überdeckt
+   den Effekt vollständig. Zwei Verfahren vergleicht man nur vor dem Encoder.
+
+**Nebenbefund, derselbe Ton:** der Renderer kodierte mit **160k**, obwohl
+`schnitt_bauen.py` 192k liefert und `outro_anhaengen.py` mit 192k endet — eine
+Stufe nach unten mitten in der Kette. Auf 192k gehoben. Gemessen über die drei
+Generationen: die Rauhheit kommt davon **nicht**, es kostet nur 3 % des
+Anteils über 6 kHz.
+
+→ betrifft: content-*, alle Short-Agenten
