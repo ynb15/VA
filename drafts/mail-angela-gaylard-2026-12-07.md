@@ -28,23 +28,22 @@ build it)**"* · dann die lange Fassung darunter.
 Cheers Angela,
 
 Ben passed this over to you - 4 months after I sent you my first application.
-It's below, unchanged.
-
-The ad has closed, I know. I'd have come back to you long before it did, if a
-motorcycle hadn't come off a mountain road in Colorado with me on the back.
 
 The short version: 7+ years building mission-driven brands, my own copywriting
 agency with clients on 3 continents and 50+ 5-star reviews, and a podcast I run
 end to end - every title, thumbnail, hook and cut, 100k views in the first year,
 all booked cold as a no-name.
 
+The ad has closed, I know. I'd have come back to you long before it did, if a
+motorcycle hadn't come off a mountain road in Colorado with me on the back.
+
 So I'm not asking you to reopen anything. I'm asking for a chance to prove I'm
-the one you're looking for: point me at one of your videos and I'll send back
-the three things I'd change about the title, the thumbnail and the first three
-seconds. Free, by Wednesday.
+the one you're looking for.
 
 Dreaming Big,
 Yannick
+
+Here's the long version:
 
 ---
 
@@ -193,3 +192,29 @@ hergibt. Nr. 3 kostet sie nichts und ist am leichtesten zuzusagen.
 **„Free, by Wednesday" ist streichbar.** Es ist eine Frist, die **er** sich
 auflädt — heute ist Montag, das wären zwei Tage. Stark, aber nur, wenn er sie
 hält.
+
+---
+
+## Fassung 5 — endgültige Reihenfolge, 07.12.
+
+**Seine vier Korrekturen, alle übernommen:**
+
+1. **„Send me your worst performing video" ist gestrichen.** Sein Einwand:
+   *„das ist ja öffentlich einsehbar, du. Auf YouTube."* Stimmt — die Aufrufe
+   jedes Videos stehen am Video. Um das schwächste zu finden, braucht er
+   niemanden zu fragen; die Zeile hätte ihn als jemanden gezeigt, der nicht
+   nachsieht. **Mein Fehler, und ein vermeidbarer: ich messe seit Tagen selbst
+   Aufrufzahlen über die Kanalliste.**
+2. **Der Belegabsatz steht jetzt VOR der abgelaufenen Anzeige.** Erst was er
+   kann, dann der Umstand — nicht umgekehrt.
+3. **Das konkrete Angebot ist raus und bleibt für das Follow-up.** Die Mail
+   endet auf der Beweislast selbst: *„I'm asking for a chance to prove I'm the
+   one you're looking for."*
+4. **Nach der Verabschiedung kommt die Brücke:** *„Here's the long version:"*,
+   darunter die Mail vom 03.08. Deshalb ist *„It's below, unchanged"* aus dem
+   ersten Absatz verschwunden — es stand sonst zweimal da.
+
+**Für das Follow-up aufgehoben** (nicht in dieser Mail): *„point me at one of
+your videos and I'll send back the three things I'd change about the title, the
+thumbnail and the first three seconds"* — sein eigenes Bewerbungskriterium aus
+der Ausschreibung vom 29.11.
