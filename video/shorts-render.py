@@ -1578,7 +1578,12 @@ def main():
                 "-r", "30",
                 "-c:v", "libx264", "-preset", "medium", "-crf", str(a.crf),
                 "-pix_fmt", "yuv420p", "-profile:v", "high",
-                "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
+                # 160k war eine Stufe NACH UNTEN: schnitt_bauen.py liefert
+                # 192k und outro_anhaengen.py kodiert am Ende wieder mit 192k.
+                # Gemessen am 07.12.2026 ueber drei Generationen (192 -> 160 ->
+                # 192): die Rauhheit kommt davon nicht, aber der Anteil ueber
+                # 6 kHz faellt um 3 % (2,184 auf 2,114 %). Kostet nichts.
+                "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                 "-movflags", "+faststart", a.out]
         run(cmd)
 
