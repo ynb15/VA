@@ -33,8 +33,15 @@ It's below, unchanged.
 The ad has closed, I know. I'd have come back to you long before it did, if a
 motorcycle hadn't come off a mountain road in Colorado with me on the back.
 
-So I'm not asking you to reopen it - I'm asking to be in the campaign you're
-running. Tell me what you need to see and it's done.
+The short version: 7+ years building mission-driven brands, my own copywriting
+agency with clients on 3 continents and 50+ 5-star reviews, and a podcast I run
+end to end - every title, thumbnail, hook and cut, 100k views in the first year,
+all booked cold as a no-name.
+
+So I'm not asking you to reopen anything. I'm asking for a chance to prove I'm
+the one you're looking for: point me at one of your videos and I'll send back
+the three things I'd change about the title, the thumbnail and the first three
+seconds. Free, by Wednesday.
 
 Dreaming Big,
 Yannick
@@ -150,3 +157,39 @@ in denselben Satz:
 
 > *„Tell me what you need to see - a writing sample, a content plan for one of
 > your channels, a call at whatever hour suits Melbourne - and it's done."*
+
+---
+
+## Fassung 4, nach seinen drei Korrekturen vom 07.12.
+
+| Seine Kritik | Was geändert ist |
+|---|---|
+| *„jetzt hast du aber die wichtigen Dinge rausgenommen. The Short Version, 7 Years"* | Der Belegabsatz steht wieder drin, in einem Satz statt in vier Zeilen. |
+| *„I'm asking to be in the campaign you're running … das landet bei mir nicht"* | Ersetzt durch *„I'm asking for a chance to prove I'm the one you're looking for"* — seine eigene Formel aus der Clare-Mail vom 25.11. |
+| *„Content Plan ist so umständlich, so unkonkret"* | Weg. An seiner Stelle **ein** greifbares Angebot mit Gegenstand und Frist. |
+
+**Warum ausgerechnet dieses Angebot:** es ist **sein eigenes**. In die
+Stellenausschreibung, die er am 29.11. selbst geschrieben hat, hat er genau das
+als Bewerbungsbedingung gesetzt — *„3 konkrete Dinge, die derjenige zur
+Optimierung sieht, sei es Thumbnails, Titel oder was auch immer"*. Er verlangt
+es von Bewerbern; es anzubieten ist dieselbe Währung, nur andersherum.
+
+**Und es ist überprüfbar:** sie nennt ein Video, er liefert, sie urteilt. Kein
+„content plan", über den man diskutieren muss, bevor man ihn beurteilen kann.
+
+## Drei Fassungen des Angebots
+
+1. *„point me at one of your videos and I'll send back the three things I'd
+   change about the title, the thumbnail and the first three seconds. Free, by
+   Wednesday."*
+2. *„send me your worst-performing video and I'll tell you why it died, with
+   the fix."*
+3. *„pick any post from the last month and I'll rewrite the hook five ways.
+   You keep whichever one you like."*
+
+Nr. 2 ist das mutigste und setzt voraus, dass sie ihre eigenen Zahlen
+hergibt. Nr. 3 kostet sie nichts und ist am leichtesten zuzusagen.
+
+**„Free, by Wednesday" ist streichbar.** Es ist eine Frist, die **er** sich
+auflädt — heute ist Montag, das wären zwei Tage. Stark, aber nur, wenn er sie
+hält.
