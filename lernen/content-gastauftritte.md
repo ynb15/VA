@@ -1864,3 +1864,43 @@ Generationen: die Rauhheit kommt davon **nicht**, es kostet nur 3 % des
 Anteils über 6 kHz.
 
 → betrifft: content-*, alle Short-Agenten
+
+## 07.12., Nachtrag — WIDERRUF: `rubberband` verstimmt die Stimme. Und: die Kennzahl war die falsche.
+
+**Der Eintrag von heute Vormittag ist falsch, soweit er rubberband empfiehlt.**
+Ich habe den Short damit neu gerendert und ausgeliefert. Sein Urteil nach zwei
+Sekunden: *„die Stimme ist jetzt noch viel, viel, viel schlechter."*
+
+**Nachgemessen, diesmal am Grundton** (Autokorrelation, Median über die
+stimmhaften Rahmen derselben Passage):
+
+| | Grundton | |
+|---|---|---|
+| Original | 93,6 Hz | — |
+| `atempo` 1,2 | 93,2 Hz | −0,4 % |
+| **`rubberband` 1,2** | **98,6 Hz** | **+5,3 %, fast ein Halbton** |
+
+Dazu sprang die Tonhöhenmessung bei rubberband nur noch auf **26 von 65**
+Rahmen an — die Spur ist so verschmiert, dass die Periodizität verloren geht.
+
+**Der eigentliche Fehler war die Kennzahl.** Ich habe die *spektrale
+Flachheit* gemessen und daraus auf den Klang geschlossen. Die Flachheit sagt
+über den **Grundton nichts** — eine um einen Halbton verstimmte Stimme kann
+„flacher" messen und trotzdem unhörbar falsch sein. Und sie hat in dieser
+Sitzung dreimal das Vorzeichen gewechselt, je nachdem, wie ich gefenstert und
+ob ich vor oder nach dem Encoder gemessen habe. **Eine Kennzahl, die bei
+anderer Fensterung die Reihenfolge umdreht, trägt keine Entscheidung.**
+
+**Die Regel, die daraus folgt:** bei allem, was den Ton anfasst, zuerst die
+Größen prüfen, die man *direkt hört* — Grundton, Länge, Pegel, Spitze — und
+erst danach feinere Maße. Und: **nicht ausliefern, was ich nicht geprüft
+habe.** Ich kann nicht hören; umso mehr muss die Messung die Frage
+beantworten, die er stellen wird, und nicht eine benachbarte.
+
+**Stand jetzt:** `atempo` hält den Grundton und bleibt das Verfahren.
+`rubberband` ist im Werkzeug als widerrufen markiert, in der Kopfdokumentation
+und im Hilfetext von `--dehnung`. Wer die Dehnung ganz vermeiden will, nimmt
+`--tempo 1.0` — dann wird der Ton nicht angefasst, und der Short wird
+entsprechend länger (hier 115,93 statt 97,36 s).
+
+→ betrifft: content-*, alle Short-Agenten

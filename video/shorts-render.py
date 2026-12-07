@@ -1218,9 +1218,11 @@ def main():
                          "Schnittplatz: CapCut Desktop liest .srt.")
     ap.add_argument("--dehnung", choices=("atempo", "rubberband"),
                     default="atempo",
-                    help="Verfahren fuer --tempo. atempo (WSOLA) ist messbar "
-                         "rauher, aber es ist der Klang, den er abgenommen "
-                         "hat. rubberband nur bewusst einschalten.")
+                    help="Verfahren fuer --tempo. atempo haelt den "
+                         "Grundton (93,2 gegen 93,6 Hz im Original). "
+                         "rubberband verstimmt um +5,3 Prozent und ist am "
+                         "07.12.2026 widerrufen worden - nicht benutzen. "
+                         "Gar keine Dehnung: --tempo 1.0.")
     ap.add_argument("--laut", default="aus",
                     help="Ziellautheit in LUFS fuer Hauptteil UND Outro, "
                          "'aus' laesst den Pegel wie er ist (Vorgabe). Der "

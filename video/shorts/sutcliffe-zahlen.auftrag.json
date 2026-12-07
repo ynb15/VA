@@ -1,7 +1,7 @@
 {
  "name": "Sutcliffe-Folge - die Zahlen zur Global Masculinity Crisis",
  "datei": "YNB Podcast David Sutcliffe Numbers.mp4",
- "stand": "2026-12-07 - zweite Fassung: Zeitdehnung ueber rubberband statt atempo",
+ "stand": "2026-12-07 - dritte Fassung: OHNE Zeitdehnung, Tempo 1,0",
  "wer_spricht": "Er liest die Zahlen vor, Sutcliffe wirft zweimal ein und stellt am Ende die Frage.",
  "quelle": {
   "master_drive_id": "1oJjeQXjfIYtYph0gxfe8V1dhv17BBlPT",
@@ -57,7 +57,7 @@
  },
  "bild": {
   "ausgabe": "2160x3840",
-  "tempo": 1.2,
+  "tempo": 1.0,
   "look": "preset",
   "worte_je_einblendung": 3,
   "tiefer_px": 120,
@@ -71,8 +71,8 @@
   "warum_ein_kasten": "Der Planer schlug fuer die 13 Nahaufnahmen Werte von 464 bis 668 vor - das sind dieselben zwei festen Kameras, unterschiedliche Kaesten heissen also Nachrahmen bei jedem Schnitt. An den Extremwerten geprueft (464 und 668 durch 608 ersetzt): das Gesicht sitzt bei allen 13 mittig im Bild, nichts angeschnitten. Darum ein Kasten, und eine Lippenhoehe.",
   "warum_die_totale_anders": "Der Planer schlug 1256:0:608:1080 vor - das ist die rechte Bildhaelfte, dort STEHT Sutcliffe hinten und trinkt, waehrend ER die Zahlen vorliest. Der Kasten gehoert auf ihn, also nach links. Ein 608er Kasten ab x 100 wuerde aber das im Master eingebrannte YNB-Logo (x 16-192, y 944-1072) mitnehmen: zwei Logos. Darum 495x880 - der Kasten endet bei y 880 und damit oberhalb des Logos.",
   "pruefung": "Kontaktabzug ueber zehn Zeitpunkte am fertigen Short: ein Logo je Bild, Sprecher jeweils im Kasten, eine Zeilenhoehe.",
-  "dehnung": "rubberband (--dehnung rubberband), nicht atempo",
-  "warum_rubberband": "Sein Befund vom 07.12.: 'Meine Stimme hoert sich so, ja, fast schon roboterartig an. Wir haben das in einem professionellen Podcaststudio aufgenommen.' Nachgemessen an derselben Tonspur, beide Verfahren direkt auf das unkomprimierte Original angewandt, spektrale Flachheit ueber ALLE Rahmen ueber 0,01 RMS: Original 0,000255, atempo 1,2 0,000316 (+23,6 %), rubberband 1,2 0,000261 (+2,4 %). atempo ist WSOLA und setzt die Spur aus Stuecken zusammen - genau die Rauhheit, die er hoert. Der Preis von rubberband: der Anteil ueber 6 kHz faellt von 3,45 auf 2,25 %, es klingt also eine Spur weicher."
+  "dehnung": "keine",
+  "warum_kein_tempo": "Zwei Rueckmeldungen am 07.12. Erst: 'Meine Stimme hoert sich fast schon roboterartig an. Wir haben das in einem professionellen Podcaststudio aufgenommen.' Darauf habe ich auf rubberband umgestellt - und es verschlimmbessert: 'die Stimme ist jetzt noch viel, viel, viel schlechter.' Nachgemessen (Autokorrelation, Median ueber die stimmhaften Rahmen): Original 93,6 Hz, atempo 1,2 93,2 Hz, rubberband 1,2 98,6 Hz - rubberband verstimmt um +5,3 Prozent, fast einen Halbton, und verschmiert die Spur so, dass die Tonhoehenmessung nur noch auf 26 von 65 Rahmen anspringt. Ich hatte mich auf die spektrale Flachheit verlassen; die sagt ueber den Grundton nichts. Diese Fassung laeuft darum ohne jede Dehnung: der Ton ist unveraendert der aus dem Studio, gemessen 93,4 Hz gegen 93,6 Hz der Quelle (der Rest ist die AAC-Kodierung)."
  },
  "text": {
   "einblendungen": 86,
@@ -92,9 +92,9 @@
   "bitrate": "Der Renderer kodierte den Zwischenton mit 160k, obwohl schnitt_bauen.py 192k liefert und das Outro mit 192k endet. Auf 192k gehoben (Commit 85c4ffa). Gemessen bringt das 3 % mehr Anteil ueber 6 kHz; die Rauhheit kam davon NICHT."
  },
  "laenge": {
-  "ohne_outro_s": 93.13,
-  "mit_outro_s": 97.36,
-  "hinweis": "Ueber 90 s. Falls Musik gewuenscht wird: He's Alive faellt damit aus (seine Sperrmeldung vom 05.11.), und In This Shirt hat zwei weltweite Sperren in der Vorgeschichte."
+  "ohne_outro_s": 111.7,
+  "mit_outro_s": 115.93,
+  "hinweis": "18,6 s laenger als die Fassung mit Tempo 1,2. Das Short laeuft damit langsamer als der Rest des Kanals - das ist der Preis dafuer, den Ton nicht anzufassen, und seine Entscheidung."
  },
  "ortscheck": "video/ortscheck.py sauber.",
  "offen": [
