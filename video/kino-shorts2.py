@@ -378,21 +378,55 @@ def sprechfenster(pfad, schritt=0.01):
     return db, schwelle, schritt
 
 
+def worte_am_ton(cues, db, schwelle, schritt, rand=0.06):
+    """Jedes einzelne Wort an den gemessenen Ton klemmen.
+
+    Der Kern des Problems, dreimal beanstandet: Whisper setzt die
+    Wortgrenzen nicht am Ton. Es dehnt ein Wort nach einer Pause
+    rueckwaerts in die Stille und schneidet Wortenden frueh ab. Nur die
+    Einblendungsgrenzen nachzubessern reichte nicht — es muss JEDES Wort
+    getroffen sein, sonst sitzt die Hervorhebung des zweiten Wortes falsch,
+    auch wenn der Einblendebeginn stimmt.
+
+    Fuer jedes Wort wird im Whisper-Fenster der erste und der letzte
+    Zeitpunkt ueber der Sprechschwelle gesucht. Liegt davor Stille, wandert
+    der Wortbeginn dorthin; klingt das Wort frueher aus, das Wortende.
+    Woerter, die ganz in der Stille liegen (das kommt vor), bleiben.
+    """
+    def ueber(i):
+        return 0 <= i < len(db) and db[i] > schwelle
+
+    gerueckt = verschoben = 0.0
+    raus = []
+    for c in cues:
+        ws = []
+        for w in c["woerter"]:
+            a, b = w["start"], w["end"]
+            i, j = int(a / schritt), int(b / schritt)
+            treffer = [k for k in range(i, min(j + 1, len(db))) if ueber(k)]
+            if treffer:
+                a2 = treffer[0] * schritt
+                b2 = (treffer[-1] + 1) * schritt
+                if a2 - a > rand:
+                    gerueckt += 1
+                    verschoben += a2 - a
+                    a = a2
+                if b - b2 > rand:
+                    b = max(b2, a + 0.08)
+            ws.append({**w, "start": a, "end": b})
+        raus.append({**c, "woerter": ws,
+                     "start": ws[0]["start"], "end": ws[-1]["end"]})
+    return raus, gerueckt, (verschoben / gerueckt if gerueckt else 0.0)
+
+
 def cues_nachbessern(cues, db, schwelle, schritt, min_dauer=0.55,
-                     max_vor=0.70, max_nach=0.45):
-    """Jede Einblendung an den gemessenen Sprechbeginn und -schluss ruecken.
+                     max_nach=0.45):
+    """Mindeststandzeit sichern, nachdem die Woerter am Ton sitzen.
 
-    Drei Eingriffe, alle am Ton gemessen, keiner geraten:
-
-    1. **Beginn.** Liegt am Anfang der Einblendung Stille, wandert der
-       Beginn nach vorn bis zum ersten Fenster ueber der Schwelle
-       (hoechstens `max_vor`). Sonst fliegt die Schrift vor dem Wort herein
-       — sein Einwand „resistance kommt viel zu frueh reingeflogen".
-    2. **Schluss.** Spricht er am Ende der Einblendung noch, wandert der
-       Schluss nach hinten bis zur naechsten Stille (hoechstens `max_nach`).
-    3. **Mindeststandzeit.** Keine Einblendung unter `min_dauer` — 0,32 s
-       sind nicht lesbar, und genau das waren „important?" und „of life.".
-       Verlaengert wird nur bis kurz vor die naechste Einblendung.
+    Verlaengert wird nur in freien Platz: bis kurz vor die naechste
+    Einblendung. Wo keiner ist, bleibt es kurz — zwei Woerter koennen in
+    0,3 s gesprochen sein, und die naechste Einblendung zu ueberschreiben
+    waere schlimmer als eine kurze Standzeit.
     """
     def ueber(i):
         return 0 <= i < len(db) and db[i] > schwelle
@@ -401,21 +435,13 @@ def cues_nachbessern(cues, db, schwelle, schritt, min_dauer=0.55,
     for k, c in enumerate(cues):
         s, e = c["start"], c["end"]
         naechster = cues[k + 1]["start"] if k + 1 < len(cues) else e + 9.9
-        i = int(s / schritt)
-        if not ueber(i):                       # 1. Beginn in der Stille
-            grenze = int((s + max_vor) / schritt)
-            j = i
-            while j < grenze and not ueber(j):
-                j += 1
-            if ueber(j):
-                s = min(j * schritt, e - 0.12)
-        j = int(e / schritt)                   # 2. Schluss mitten im Wort
+        j = int(e / schritt)                   # spricht er beim Verschwinden?
         if ueber(j):
             grenze = int((e + max_nach) / schritt)
             while j < grenze and ueber(j):
                 j += 1
             e = max(e, min(j * schritt, naechster - 0.04))
-        if e - s < min_dauer:                  # 3. Mindeststandzeit
+        if e - s < min_dauer:
             e = min(s + min_dauer, max(naechster - 0.04, s + 0.2))
         raus.append({**c, "start": s, "end": e})
     return raus
@@ -485,17 +511,16 @@ def main():
                                  paare=paare, pause=a.pause)
     print(f"  Transkript: {len(cues)} Einblendungen, Sprache {lang}")
     db, schwelle, schritt = sprechfenster(a.vorlage)
-    vorher = [(c["start"], c["end"]) for c in cues]
+    worte_ges = sum(len(c["woerter"]) for c in cues)
+    cues, n_wort, mittel = worte_am_ton(cues, db, schwelle, schritt)
     cues = cues_nachbessern(cues, db, schwelle, schritt,
                             min_dauer=a.min_standzeit)
-    gerueckt = sum(1 for (s0, e0), c in zip(vorher, cues)
-                   if abs(c["start"] - s0) > 0.02)
-    gedehnt = sum(1 for (s0, e0), c in zip(vorher, cues)
-                  if abs(c["end"] - e0) > 0.02)
     kurz = sum(1 for c in cues if c["end"] - c["start"] < a.min_standzeit - 0.01)
-    print(f"  Am Ton nachgebessert: {gerueckt} Beginn, {gedehnt} Schluss, "
+    print(f"  Am Ton festgemacht: {n_wort:.0f} von {worte_ges} Woertern "
+          f"gerueckt, im Mittel {mittel * 1000:.0f} ms, "
           f"Schwelle {schwelle:.1f} dB"
-          + (f", {kurz} bleiben unter {a.min_standzeit:.2f}s" if kurz else ""))
+          + (f"; {kurz} Standzeiten bleiben unter {a.min_standzeit:.2f}s"
+             if kurz else ""))
     if a.srt_out:
         n = SR.cues_als_srt(cues, a.srt_out, tempo=a.tempo)
         print(f"  {n} Zeilen nach {a.srt_out}")
