@@ -1124,3 +1124,38 @@ dahin gehoert die Aufmerksamkeit.
   subscribe because so you don't wanna miss this one."* Zweimal belegt:
   hier und im Aaronson-Clip `ouYFufVNT5s`.
   → betrifft: content-*, head-of-content
+
+### Bullet-Punkte nur in ungerader Anzahl — und die Regel stand nirgends
+
+- **Seine Ansage am 08.12.: „Ich habe dir schon 5000 Mal gesagt, dass Bullet
+  Points immer nur in ungerader Zahl vorkommen duerfen. Das ist ein
+  neuropsychologisches Konzept."** Im ganzen Repo steht sie nicht — weder in
+  `beschreibungen.md` noch hier. **Eine muendlich gegebene Regel, die ich nie
+  aufgeschrieben habe, ist eine Regel, die ich wieder brechen werde.**
+  Ab jetzt: 3 oder 5, nie 4, nie 6.
+  → betrifft: alle
+- **Sein Bestand passt dazu, ohne dass es jemand notiert hatte:** beide
+  veroeffentlichten Folgenbeschreibungen haben **exakt 5** Bullets. Die Zahl
+  stand in `beschreibungen.md`, der Grund nicht.
+  → betrifft: content-*, head-of-content
+
+### Vier Sorten Fuellsatz, die er einzeln gestrichen hat
+
+- **Erfundener Kontext.** Ich schrieb „published on a 650-subscriber channel"
+  ueber ein Video von vor fuenf Monaten. Die 650 sind sein Stand vom
+  **24.11.2026**. **Eine heutige Zahl auf ein vergangenes Ereignis zu legen ist
+  dasselbe wie eine erfundene Zahl.**
+  → betrifft: alle
+- **Negativ-Aufzaehlung ohne Substanz:** „no promotion budget and no existing
+  audience for business content". Seine Wertung: *„Da ist ueberhaupt gar keine
+  Substanz drin."* Was nicht da war, ist keine Leistung.
+  → betrifft: alle
+- **Haltungsfloskeln:** „It treated the audience as adults" — *„der schlechteste
+  Satz von allen da drin."*
+  → betrifft: alle
+- **Eine Behauptung ueber die Kommentare, ohne die Kommentare zu lesen.** Ich
+  schrieb, die Leute haetten engagiert *statt* zu verteidigen. In derselben
+  Sitzung hatte ich selbst zwei Hormozi-Verteidigungskommentare bearbeitet
+  (@iapaganar und @Thanksgivingdludla, 250 Woerter). **Ueber einen
+  Kommentarstrang schreibe ich nur, was ich darin gelesen habe.**
+  → betrifft: community, content-*
