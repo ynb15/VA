@@ -32,6 +32,32 @@ except SystemExit:
     pass
 
 
+def sprechpegel(pfad, tor=20.0):
+    """Der Pegel NUR dort, wo gesprochen wird.
+
+    Warum das hier steht: `stimme_db` ist der Mittelwert ueber die ganze
+    Datei, und der liegt umso tiefer, je mehr Stille ein Short enthaelt. Beim
+    Dreizeilen-Short sind 19 % der Datei unter -60 dB; der Mittelwert ist
+    -31,8 dB, gesprochen wird aber bei -27,9 dB. "0 dB unter der Stimme"
+    hiess dort also in Wahrheit 6,5 dB unter der Sprache - viel zu laut fuer
+    ein Bett, und genau das war sein Befund am 08.12.2026: *"meine Stimme ist
+    viel zu leise."* Die Zeile, die diese Funktion druckt, macht das sichtbar,
+    bevor jemand ausliefert.
+    """
+    roh = subprocess.run([FF, "-nostdin", "-v", "error", "-i", pfad,
+                          "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    import numpy as np
+    a = np.frombuffer(roh, dtype=np.float32).astype(np.float64)
+    n = 800                                   # 50-ms-Rahmen
+    k = len(a) // n
+    r = a[:k * n].reshape(k, n)
+    leist = (r ** 2).mean(axis=1) + 1e-20
+    db = 10 * np.log10(leist)
+    laut = leist[db > db.max() - tor]
+    return float(10 * np.log10(laut.mean()))
+
+
 def dauer(pfad):
     p = subprocess.run([FF, "-hide_banner", "-i", pfad], capture_output=True, text=True)
     import re
@@ -97,8 +123,12 @@ def main():
                     "-ss", str(ab_s), "-t", f"{laenge:.2f}", "-i", musik,
                     schnipsel], check=True)
     bett_db = sr.mittlerer_pegel(schnipsel, dauer=laenge)
+    sprech_db = sprechpegel(video)
     print(f"Stimme {stimme_db:.1f} dB · Bett ab {int(ab_s)//60}:{int(ab_s)%60:02d} "
           f"{bett_db:.1f} dB · Laenge {laenge:.2f} s")
+    print(f"  Sprechpegel (nur Sprache, Tor 20 dB unter der Spitze): "
+          f"{sprech_db:.1f} dB · Mittelwert {stimme_db:.1f} dB · "
+          f"Unterschied {sprech_db - stimme_db:+.1f} dB")
     for ab in abstaende:
         db = round(stimme_db - bett_db - ab, 1)
         out = f"{stamm}-{int(ab)}db.mp4"
@@ -122,7 +152,10 @@ def main():
                         "-i", video, "-i", musik, "-filter_complex", graph,
                         "-map", "0:v", "-map", "[amix]", "-c:v", "copy",
                         "-c:a", "aac", "-b:a", "192k", out], check=True)
+        unter_sprache = sprech_db - (bett_db + db)
         print(f"  {ab:>4.0f} dB unter der Stimme  ->  Bett {db:+.1f} dB  ->  {out}")
+        print(f"       davon ausgehend liegt das Bett {unter_sprache:.1f} dB "
+              f"unter der SPRACHE")
 
 
 if __name__ == "__main__":
