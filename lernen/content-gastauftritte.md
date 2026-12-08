@@ -1904,3 +1904,52 @@ und im Hilfetext von `--dehnung`. Wer die Dehnung ganz vermeiden will, nimmt
 entsprechend länger (hier 115,93 statt 97,36 s).
 
 → betrifft: content-*, alle Short-Agenten
+
+## 08.12. — ein ungetesteter Titel ist nicht derselbe wie ein freier. Und: ich habe die abgenommene Fassung gelöscht.
+
+**Was passiert ist.** Er wollte den Dreizeilen-Short ungeschnitten und mit
+*The Nature of Daylight*. Ich habe das gebaut, geliefert — und dabei die
+Fassung mit **Mom's Got Work gelöscht**, weil sie die geschnittene
+53-Sekunden-Variante war und ich zwei Längen unter ähnlichen Namen für
+verwirrend hielt. **Keine 50 Minuten später war der Upload weltweit
+gesperrt:** `33gfPjTqIxQ`, *On the Nature of Daylight* — Max Richter,
+Rechteinhaber **UMG**, Typ Audio, derselbe Wortlaut wie bei den fünf Sperren
+davor. Das Bett lief rund 45,7 s.
+
+**Zwei Fehler, und der zweite ist der teurere.**
+
+**1. Ich habe „nicht gesperrt" mit „frei" verwechselt.** *On the Nature of
+Daylight* stand in keiner Sperrtabelle — weil er nie hochgeladen worden war.
+Gemessen ist jetzt: **sechs Uploads mit Bett, sechs Sperren, kein einziger
+durchgelaufener.** Für keinen Titel gibt es eine Untergrenze. Was ich geprüft
+hatte, war die Verwechslung mit David Kushners *Daylight* (zwei Sperren am
+22.10.) — das war richtig und hat trotzdem nichts gebracht, weil die Frage
+nicht „welcher Song ist es" war, sondern „ist dieser Song getestet".
+
+**2. Ich habe die von ihm vorgegebene Fassung gelöscht, bevor die neue
+durchgelaufen war.** Mom's Got Work ist **seine** Vorgabe vom 05.11.;
+Daylight war meine Wahl auf seine Nennung hin. Als die Sperre kam, gab es
+nichts zum Zurückfallen: `video/shorts/*.mp4` ist gitignoriert, also war die
+Datei nie in git — `git log --diff-filter=D` findet nichts, und die 53-s-Basis
+war inzwischen überschrieben. Neu bauen hat zehn Minuten gekostet.
+
+**Die Regeln, die daraus folgen:**
+- **Ein ungetesteter Titel ersetzt keinen vorgegebenen.** Nennt er einen
+  neuen, kommt die Fassung mit dem vorgegebenen Titel **daneben**, nicht
+  an seine Stelle.
+- **Nichts löschen, solange die neue Fassung nicht durchgelaufen ist.** Eine
+  gelöschte Datei aus `video/shorts/` ist unwiederbringlich; das Repo hält
+  nur die Auftragsdatei, nicht das Ergebnis.
+- **Zu jeder Musikfassung gehört die Fassung ohne Bett**, und zwar in
+  derselben Länge. Die ist hier da gewesen und hat den Ausfall abgefedert.
+
+**Was ich beim Wechsel gemessen hatte** — richtig gemessen, nur an der
+falschen Frage: Einsatz ab 0:23,3, weil dort das Arrangement einsetzt
+(Hochband −63,5 → −45 dB); 6 dB unter der Stimme, unter der Sprache 0,2 dB
+Beitrag, in den Pausen 26,7 dB über dem Raumton. Technisch sauber, rechtlich
+ungeprüft.
+
+**Stand jetzt:** die ungeschnittene 69,00-s-Fassung liegt dreifach — ohne
+Bett, mit Mom's Got Work (0 dB, Bett −13,9 dB) und die gesperrte mit Daylight.
+
+→ betrifft: alle Content-Agenten, youtube-manager
