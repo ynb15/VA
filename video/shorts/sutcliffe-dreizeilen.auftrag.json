@@ -1,7 +1,7 @@
 {
  "name": "Sutcliffe-Folge - die drei Zeilen, die jeder Mann hoeren will",
- "datei": "YNB Podcast David Sutcliffe Lines.mp4 (ohne Bett) / ... (Moms Got Work).mp4 / ... (On The Nature Of Daylight).mp4 - letztere GESPERRT",
- "stand": "2026-12-08 - ungeschnitten, 69,00 s; Daylight gesperrt, Mom's Got Work daneben gebaut",
+ "datei": "YNB Podcast David Sutcliffe Lines.mp4 (ohne Bett) / ... (Moms Got Work).mp4 / ... (Two Men in Love).mp4 / ... (The Silence).mp4 / ... (eigenes Bett).mp4 / ... (On The Nature Of Daylight).mp4 - letztere GESPERRT",
+ "stand": "2026-12-08 - ungeschnitten, 69,00 s; vier Bettfassungen zur Wahl",
  "wer_spricht": "Er erzaehlt die Stelle (von Chris Williamson uebernommen), Sutcliffe hakt nach und ordnet sie ein.",
  "quelle": {
   "master_drive_id": "1oJjeQXjfIYtYph0gxfe8V1dhv17BBlPT",
@@ -76,7 +76,12 @@
   "outro": "video/outro_anhaengen.py --kopie, 4,21 s - vor der Musik.",
   "sperre_daylight": "YouTube am 08.12. um 13:14 UTC: Short 33gfPjTqIxQ weltweit gesperrt. Beanstandet 'On the Nature of Daylight' - Max Richter u. a., Rechteinhaber UMG, Typ Audio, Wortlaut 'exceeds the length limits set by the copyright holder'. Das Bett lief rund 45,7 s. Damit sechs Uploads mit Bett und sechs Sperren; fuer keinen Titel gibt es eine Untergrenze.",
   "moms_got_work": "Adam Taylor - Mom's Got Work, ab Songsekunde 0, 0 dB unter der Stimme (Stimme -31,5 dB, Bett -17,6 dB -> Bett -13,9 dB), Spitze -5,7 dBFS. Auf dieselbe ungeschnittene Grundfassung gelegt, nicht auf die geschnittene 53-s-Variante: er hat am 08.12. ausdruecklich die ungeschnittene verlangt.",
-  "was_ich_falsch_gemacht_habe": "Ich hatte die Mom's-Got-Work-Fassung geloescht, bevor die Daylight-Fassung durchgelaufen war. video/shorts/*.mp4 ist gitignoriert, die Datei war also nie in git und mit git nicht zurueckzuholen; die 53-s-Grundfassung war ueberdies ueberschrieben. Neu gebaut."
+  "was_ich_falsch_gemacht_habe": "Ich hatte die Mom's-Got-Work-Fassung geloescht, bevor die Daylight-Fassung durchgelaufen war. video/shorts/*.mp4 ist gitignoriert, die Datei war also nie in git und mit git nicht zurueckzuholen; die 53-s-Grundfassung war ueberdies ueberschrieben. Neu gebaut.",
+  "weitere_titel_08_12": {
+   "two_men_in_love": "The Irrepressibles - Two Men in Love, 298,03 s, Drive 1rjF564mOeugXvSV30ABr0du-1QxPnKkq. Ab Songsekunde 0: der Titel faengt sofort arrangiert an, gemessen steigt er in 1,2 s von -32 auf -21 dB, es gibt also keinen duennen Vorlauf zu ueberspringen. Bett -10,6 dB, unter der Sprache +0,9 dB, in den Pausen +34,2 dB ueber dem Raumton. Spitze -5,5 dBFS.",
+   "the_silence": "Manchester Orchestra - The Silence, 525,56 s, Drive 1ld-IzbQ156uv2NivMWkFb9Kh5wj-aF7T. Ab 0:12,0: die ersten zwoelf Sekunden sind duenn (-27 bis -25 dB), bei 12,0 setzt die Band ein (rms -25 auf -17,8, Hochband -50 auf -34). Bett -10,1 dB, unter der Sprache +1,0 dB, in den Pausen +35,8 dB. Spitze -5,6 dBFS. Das Fenster 12-77 s endet vor dem grossen Teil ab 84 s, der unter Sprache zu dicht waere.",
+   "achtung_rechte": "Beide sind ungetestet - so wie On the Nature of Daylight es war, bevor es nach keinen 50 Minuten gesperrt wurde. Die Fassung mit Mom's Got Work bleibt daneben liegen und wird nicht geloescht."
+  }
  },
  "laenge": {
   "ohne_outro_s": 64.77,
