@@ -1,7 +1,7 @@
 {
  "name": "Sutcliffe-Folge - die drei Zeilen, die jeder Mann hoeren will",
- "datei": "YNB Podcast David Sutcliffe Lines.mp4 (ohne Musik) / ... (Moms Got Work).mp4",
- "stand": "2026-12-08 - 53,06 s, Mom's Got Work statt In This Shirt",
+ "datei": "YNB Podcast David Sutcliffe Lines.mp4 (ohne Musik) / ... (On The Nature Of Daylight).mp4",
+ "stand": "2026-12-08 - ungeschnittene Fassung, 69,00 s, mit Max Richter - On The Nature Of Daylight",
  "wer_spricht": "Er erzaehlt die Stelle (von Chris Williamson uebernommen), Sutcliffe hakt nach und ordnet sie ein.",
  "quelle": {
   "master_drive_id": "1oJjeQXjfIYtYph0gxfe8V1dhv17BBlPT",
@@ -22,28 +22,25 @@
   "stuecke_fenster_s": [
    [
     29.9333,
-    78.8
-   ],
-   [
-    97.9333,
     107.6
    ]
   ],
   "bilder": [
-   1466,
-   290
+   2330
   ],
-  "dauer_roh_s": 58.5333,
-  "werkzeug": "video/schnitt_bauen.py (zwei Stuecke, Bild und Ton gleich)",
-  "heraus": "Clip2 48,87-68,00: 'If you have kids, you're going to want your kid to be successful. And you can do your best to eliminate the demand, but you have an ego. You're human. It's going to exist. So the only place you're going to find that is, you could say, from within, that you give it to yourself,' - 19,13 s.",
-  "warum_diese_stelle": "Der Satz davor endet auf '100% clean.', der danach faengt mit 'but you're only going to get that from God' an - das liest sich als ein Satz. Beide Schnittpunkte liegen in gemessener Stille: Fenster 78,68-78,86 (0,18 s) und 97,56-98,40 (0,84 s).",
+  "dauer_roh_s": 77.6667,
+  "werkzeug": "video/schnitt_bauen.py (ein Stueck, innen nichts heraus)",
+  "warum_ungeschnitten": "Seine Ansage vom 08.12.: 'ich will die ungeschnittene Variante'. Die 19,13 s, die am 23.11. fuer die 60-Sekunden-Grenze herausfielen ('If you have kids ... that you give it to yourself'), sind wieder drin. Die 60 Sekunden waren an In This Shirt gebunden; mit einem anderen Titel faellt der Grund weg.",
+  "warum_anfang": "Einstieg 29,9333 auf 'I keep saying that we are in a global masculinity crisis' - Luecke 29,92-30,05, 0,13 s Vorlauf.",
+  "warum_ende": "107,6 nach 'humans are not capable of that', in der Luecke davor.",
   "kamerawechsel_clipzeit_s": [
    8.6667,
    15.6667,
-   35.1667
+   35.1667,
+   56.8,
+   61.6667
   ],
-  "naht": "Die Naht bei 48,8667 ist KEIN Kamerawechsel: schnittgrenzen.py misst dort Unterschied 8,9 gegen Ruhepegel 1,94, echte Wechsel liegen bei 40,6-43,1. Es ist also ein Sprungschnitt innerhalb derselben Kamera - Kopfhaltung und Haende springen, Hintergrund und Rahmen bleiben. Dazu kommen 36 px Kastenunterschied (680 vs 644). Sichtbar, aber ohne Ausweichbild nicht zu vermeiden: ein Zwischenschnitt wuerde die Lippensynchronitaet brechen.",
-  "wie_gemessen": "video/schnittgrenzen.py: alle drei geerbten Grenzen bestaetigt, 0 Bilder Versatz."
+  "wie_gemessen": "video/schnittgrenzen.py am neuen Clip nachgemessen."
  },
  "bild": {
   "ausgabe": "2160x3840",
@@ -64,24 +61,23 @@
   "warum_tempo": "Zweite Fassung lief auf 1,15 - dem Vorgabewert des Renderers. Seine Rueckfrage: 'Was ist das fuer eine Geschwindigkeit?'. Alle fuenf uebrigen Sutcliffe-Shorts laufen auf 1,2; das ist der Wert der Reihe."
  },
  "text": {
-  "einblendungen": 63,
-  "quelle": "aus den 84 der dritten Fassung uebernommen: 21 verworfen, der Rest um 19,1333 s verschoben.",
-  "doppeltext": "Sein Befund vom 26.11.: 'anything like this.' (34,89-36,03) und 'Well, you're only' (35,63-36,13) lagen 0,40 s uebereinander, ASS zeichnete beide an dieselbe Stelle. Behoben ueber die neue Funktion ohne_ueberlappung() in shorts-render.py - gilt ab jetzt fuer jeden Short, nicht nur fuer diesen."
+  "einblendungen": 84,
+  "hinweis": "Die bekannte Ueberlappung von 0,40 s zwischen 'anything like this.' und 'Well, you're only' kuerzt jetzt ohne_ueberlappung() im Renderer automatisch - beim ersten Lauf dieser Fassung am 17.11. stand dort noch Doppeltext."
  },
  "ton": {
-  "musik": "Adam Taylor - Mom's Got Work, ab Songsekunde 0, 0 dB unter der Stimme (Stimme -32,1 dB, Bett -18,0 dB -> Bett -14,1 dB).",
-  "warum_gewechselt": "Seine Ansage vom 08.12.: 'unterleg mal den Song Mom's Got Work darunter, weil In This Shirt wurde ja geblockt.' In This Shirt hat zwei weltweite Sperren in der Vorgeschichte (5nl--61ZBBI am 22.10., jcCd7KDcPlk am 17.11., beide FUGA, beide 'Blocked globally'). Mom's Got Work ist der einzige Titel, der bei ihm noch nie gesperrt wurde. Die Fassung mit In This Shirt ist damit weggefallen.",
-  "quelle": "Drive 1z01tjaFm_tjUNelau9l9DTc3sjHbmsYo ('Kopie von Adam Taylor - Mom's Got Work.mp3'), 117,79 s.",
-  "kein_loop": "Song 117,79 s gegen 48,78 s Hauptteil - ab Songsekunde 0 ohne Schleife.",
+  "musik": "Max Richter - On The Nature Of Daylight, ab 0:23,3, 6 dB unter der Stimme (Stimme -31,5 dB, Bett -22,8 dB -> Bett -14,7 dB).",
+  "warum_dieser_titel": "Seine Ansage vom 08.12. Nicht zu verwechseln mit 'Daylight' von David Kushner - das ist ein anderer Song und wurde am 22.10. zweimal weltweit gesperrt (jnAHk2_xWBI, 9iRza-eDKcc, Virgin Music Group).",
+  "quelle": "Drive 1V17bYV8EiBOJrfdaWi6rano3V85sX9hW ('Kopie von Max Richter - On The Nature Of Daylight.mp3'), 396,15 s.",
+  "warum_ab_23_3": "Gemessen in 0,1-s-Schritten: bis 23,2 traegt nur eine einzelne Linie (rms -45 dB, Hochband -63,5 dB), ab 23,3 steigt beides an und ist bei 24,5 voll da (rms -27, Hochband -45 dB). Dieselbe Regel wie bei In This Shirt: der Einsatz gehoert auf den Punkt, an dem der Titel arrangiert losgeht.",
+  "warum_6_db": "Dieser Schnitt besteht zu rund einem Viertel aus Stille, und Richter ist durchgehend besetzt - das Bett steht in den Pausen frei. 6 dB ist der Abstand, mit dem dieser Short am 26.11. zuletzt ausgeliefert wurde. Gemessen: unter der Sprache traegt das Bett 0,2 dB bei, in den dreizehn halben Sekunden unter -55 dB steht es 26,7 dB ueber dem Raumton (-68,3 auf -41,6 dB) - deutlich zurueckhaltender als Mom's Got Work bei 0 dB (+36 dB).",
+  "kein_loop": "Song 396,15 s gegen 64,77 s Hauptteil.",
   "ausblende_s": 4.21,
-  "ins_outro_hinein": "--outro 4.21, das Bett faellt ueber das Outro aus.",
-  "pegel_gemessen": "Unter der Sprache traegt das Bett 1,0 dB bei (-28,7 auf -27,7 dB). In den zwoelf halben Sekunden unter -55 dB steht es 36,1 dB ueber dem Raumton (-69,1 auf -32,9 dB) - derselbe Wert wie beim Zahlen-Short, den er abgenommen hat. Die 0 dB sind sein Wert fuer diesen Titel vom 05.11.",
-  "spitze": "-6,1 dBFS, kein Sample am Anschlag.",
+  "spitze": "-5,6 dBFS, kein Sample am Anschlag.",
   "outro": "video/outro_anhaengen.py --kopie, 4,21 s - vor der Musik."
  },
  "laenge": {
-  "ohne_outro_s": 48.78,
-  "mit_outro_s": 53.06
+  "ohne_outro_s": 64.77,
+  "mit_outro_s": 69.0
  },
  "ortscheck": "video/ortscheck.py sauber - kein Hinweis auf den Wohnort.",
  "offen": [
@@ -89,5 +85,6 @@
   "'Mr. X' fehlt weiter in der Einblendung - soll der Name rein, und wie schreibt er sich?",
   "Bett in den Pausen: 0 dB ist sein abgenommener Wert fuer Mom's Got Work. Falls zu praesent, waeren 6 dB der gemessene Gegenwert."
  ],
- "warum_unter_60": "Seine Ansage vom 23.11.: 'wir muessen das Ganze doch noch mal unter 60 Sekunden bekommen, weil sonst wird der Song In This Shirt gesperrt.' Anlass ist die Sperre von jcCd7KDcPlk am 17.11. ACHTUNG, gemessener Widerspruch: der Rob-Paddock-Short mit demselben Song laeuft 59,65 s und das Bett 55 s - unter 60 also, und eine Freigabe ist fuer ihn trotzdem nicht belegt. Belegt sind zwei Uploads mit In This Shirt und zwei weltweite Sperren. Die 60 Sekunden sind seine Entscheidung, keine gemessene Schwelle."
+ "warum_unter_60": "Seine Ansage vom 23.11.: 'wir muessen das Ganze doch noch mal unter 60 Sekunden bekommen, weil sonst wird der Song In This Shirt gesperrt.' Anlass ist die Sperre von jcCd7KDcPlk am 17.11. ACHTUNG, gemessener Widerspruch: der Rob-Paddock-Short mit demselben Song laeuft 59,65 s und das Bett 55 s - unter 60 also, und eine Freigabe ist fuer ihn trotzdem nicht belegt. Belegt sind zwei Uploads mit In This Shirt und zwei weltweite Sperren. Die 60 Sekunden sind seine Entscheidung, keine gemessene Schwelle.",
+ "entfallen": "Die Fassungen mit In This Shirt und mit Mom's Got Work sind weggefallen; letztere war die geschnittene 53-s-Variante."
 }
