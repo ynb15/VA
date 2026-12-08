@@ -351,6 +351,76 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 # ------------------------------------------------------------ Kastenmaske
 
+
+def sprechfenster(pfad, schritt=0.01):
+    """Pegelkurve und Sprechschwelle der Tonspur, in `schritt`-Sekunden.
+
+    Gebraucht, weil Whisper die Wortgrenzen NICHT am Ton festmacht. Es
+    dehnt ein Wort nach einer Pause rueckwaerts in die Stille hinein und
+    schneidet das Wortende frueh ab. Beides steht dann im Bild: die
+    Einblendung fliegt vor dem Wort herein oder verschwindet, bevor es
+    ausgesprochen ist.
+    """
+    import numpy as np
+    roh = subprocess.run([SR.FFMPEG, "-nostdin", "-v", "quiet", "-i", pfad,
+                          "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
+                         capture_output=True).stdout
+    x = np.frombuffer(roh, dtype=np.float32)
+    n = int(16000 * schritt)
+    f = x[:len(x) // n * n].reshape(-1, n)
+    db = 20 * np.log10(np.maximum(np.sqrt((f ** 2).mean(axis=1)), 1e-9))
+    # Schwelle aus dem Material selbst: 12 dB ueber dem Grundrauschen, aber
+    # nie ueber 18 dB unter dem lauten Teil. An diesem Studiomaterial liegt
+    # der Boden bei rund -85 dB und die Sprache bei -30.
+    boden = float(np.percentile(db, 5))
+    laut = float(np.percentile(db, 85))
+    schwelle = min(boden + 12.0, laut - 18.0)
+    return db, schwelle, schritt
+
+
+def cues_nachbessern(cues, db, schwelle, schritt, min_dauer=0.55,
+                     max_vor=0.70, max_nach=0.45):
+    """Jede Einblendung an den gemessenen Sprechbeginn und -schluss ruecken.
+
+    Drei Eingriffe, alle am Ton gemessen, keiner geraten:
+
+    1. **Beginn.** Liegt am Anfang der Einblendung Stille, wandert der
+       Beginn nach vorn bis zum ersten Fenster ueber der Schwelle
+       (hoechstens `max_vor`). Sonst fliegt die Schrift vor dem Wort herein
+       — sein Einwand „resistance kommt viel zu frueh reingeflogen".
+    2. **Schluss.** Spricht er am Ende der Einblendung noch, wandert der
+       Schluss nach hinten bis zur naechsten Stille (hoechstens `max_nach`).
+    3. **Mindeststandzeit.** Keine Einblendung unter `min_dauer` — 0,32 s
+       sind nicht lesbar, und genau das waren „important?" und „of life.".
+       Verlaengert wird nur bis kurz vor die naechste Einblendung.
+    """
+    def ueber(i):
+        return 0 <= i < len(db) and db[i] > schwelle
+
+    raus = []
+    for k, c in enumerate(cues):
+        s, e = c["start"], c["end"]
+        naechster = cues[k + 1]["start"] if k + 1 < len(cues) else e + 9.9
+        i = int(s / schritt)
+        if not ueber(i):                       # 1. Beginn in der Stille
+            grenze = int((s + max_vor) / schritt)
+            j = i
+            while j < grenze and not ueber(j):
+                j += 1
+            if ueber(j):
+                s = min(j * schritt, e - 0.12)
+        j = int(e / schritt)                   # 2. Schluss mitten im Wort
+        if ueber(j):
+            grenze = int((e + max_nach) / schritt)
+            while j < grenze and ueber(j):
+                j += 1
+            e = max(e, min(j * schritt, naechster - 0.04))
+        if e - s < min_dauer:                  # 3. Mindeststandzeit
+            e = min(s + min_dauer, max(naechster - 0.04, s + 0.2))
+        raus.append({**c, "start": s, "end": e})
+    return raus
+
+
 def maske_bauen(pfad, seite=KASTEN_SEITE, radius=KASTEN_RADIUS):
     from PIL import Image, ImageDraw
     m = Image.new("L", (seite, seite), 0)
@@ -400,6 +470,8 @@ def main():
     # auf dunklem Grund nicht auffaellt und auf hellem traegt.
     # Die geschwungene Kursive hat Haarlinien und verschwindet auf Weiss
     # eher als die Grotesk — darum traegt sie eine Spur mehr.
+    ap.add_argument("--min-standzeit", type=float, default=0.55,
+                    help="kuerzeste Standzeit einer Einblendung in Sekunden")
     ap.add_argument("--kontur", type=float, default=1.8)
     ap.add_argument("--kontur-stark", type=float, default=2.3)
     ap.add_argument("--schatten", type=float, default=3.5)
@@ -412,6 +484,18 @@ def main():
     cues, lang = SR.whisper_cues(a.vorlage, a.model, a.lang, worte=a.worte,
                                  paare=paare, pause=a.pause)
     print(f"  Transkript: {len(cues)} Einblendungen, Sprache {lang}")
+    db, schwelle, schritt = sprechfenster(a.vorlage)
+    vorher = [(c["start"], c["end"]) for c in cues]
+    cues = cues_nachbessern(cues, db, schwelle, schritt,
+                            min_dauer=a.min_standzeit)
+    gerueckt = sum(1 for (s0, e0), c in zip(vorher, cues)
+                   if abs(c["start"] - s0) > 0.02)
+    gedehnt = sum(1 for (s0, e0), c in zip(vorher, cues)
+                  if abs(c["end"] - e0) > 0.02)
+    kurz = sum(1 for c in cues if c["end"] - c["start"] < a.min_standzeit - 0.01)
+    print(f"  Am Ton nachgebessert: {gerueckt} Beginn, {gedehnt} Schluss, "
+          f"Schwelle {schwelle:.1f} dB"
+          + (f", {kurz} bleiben unter {a.min_standzeit:.2f}s" if kurz else ""))
     if a.srt_out:
         n = SR.cues_als_srt(cues, a.srt_out, tempo=a.tempo)
         print(f"  {n} Zeilen nach {a.srt_out}")
