@@ -131,7 +131,10 @@ def main():
           f"Unterschied {sprech_db - stimme_db:+.1f} dB")
     for ab in abstaende:
         db = round(stimme_db - bett_db - ab, 1)
-        out = f"{stamm}-{int(ab)}db.mp4"
+        # Nicht runden: ein Lauf mit 3,5 dB hiess sonst wie einer mit 3 dB und
+        # ueberschrieb ihn. Am 08.12.2026 genau so passiert.
+        marke = f"{ab:g}".replace(".", ",")
+        out = f"{stamm}-{marke}db.mp4"
         bett = (f"[1:a]atrim=start={ab_s},asetpts=PTS-STARTPTS,"
                 f"aloop=loop=-1:size=2000000000,volume={db}dB,"
                 f"afade=t=in:st=0:d={blende_ein},atrim=0:{laenge:.2f},"

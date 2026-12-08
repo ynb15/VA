@@ -1,7 +1,7 @@
 {
  "name": "Sutcliffe-Folge - die drei Zeilen, die jeder Mann hoeren will",
  "datei": "YNB Podcast David Sutcliffe Lines.mp4 (ohne Bett) / ... (Moms Got Work).mp4 / ... (Two Men in Love).mp4 / ... (The Silence).mp4 / ... (eigenes Bett).mp4 / ... (On The Nature Of Daylight).mp4 - letztere GESPERRT",
- "stand": "2026-12-08 - The Silence geht durch; Bett auf 7 dB, damit es 13,4 dB unter der Sprache liegt",
+ "stand": "2026-12-08 - The Silence ab 1:21, Bett 10,0 dB unter der Sprache",
  "wer_spricht": "Er erzaehlt die Stelle (von Chris Williamson uebernommen), Sutcliffe hakt nach und ordnet sie ein.",
  "quelle": {
   "master_drive_id": "1oJjeQXjfIYtYph0gxfe8V1dhv17BBlPT",
@@ -82,7 +82,8 @@
    "the_silence": "Manchester Orchestra - The Silence, 525,56 s, Drive 1ld-IzbQ156uv2NivMWkFb9Kh5wj-aF7T. Ab 81,0 s (seine Ansage 'erst ab 1:21'); dort liegt ein Schlagwerk-Teil mit Schlaegen alle 0,9 s, die Einblende von 0,3 s endet auf dem ersten Schlag bei 81,3. DER EINZIGE TITEL, DER BISHER DURCHGEGANGEN IST - seine Meldung vom 08.12. nach sechs Sperren mit sechs anderen Titeln. Pegel: 7 dB unter dem Mittelwert, Bett -22,6 dB. Damit liegt es 13,4 dB unter der SPRACHE.",
    "achtung_rechte": "Beide sind ungetestet - so wie On the Nature of Daylight es war, bevor es nach keinen 50 Minuten gesperrt wurde. Die Fassung mit Mom's Got Work bleibt daneben liegen und wird nicht geloescht."
   },
-  "pegelkorrektur_08_12": "Sein Befund: 'meine Stimme ist viel zu leise, offensichtlich hast du da was verstellt.' An der Stimme war nichts verstellt - sieben Pruefungen am fertigen File: die Differenz zwischen der Fassung mit und ohne Bett enthaelt -0,0006 des Originals (Pegelaenderung -0,01 dB), die Korrelation zwischen Differenz und Stimme ist -0,0016, und der Grundton stimmt auf den voice-dominanten Rahmen bis auf +0,12 % ueberein (98 % der Rahmen identisch). Der Fehler war der Bezugspunkt: 0 dB 'unter der Stimme' bezieht sich auf den Mittelwert ueber die ganze Datei (-31,5 dB), gesprochen wird aber bei -24,9 dB - bei 19 % Stille klaffen 6,6 dB dazwischen. Das Bett lag damit nur 6,5 dB unter der Sprache. Mit 7 dB Abstand sind es 13,4 dB, und musik_drunter.py druckt diese Zahl jetzt bei jedem Lauf mit."
+  "pegelkorrektur_08_12": "Sein Befund: 'meine Stimme ist viel zu leise, offensichtlich hast du da was verstellt.' An der Stimme war nichts verstellt - sieben Pruefungen am fertigen File: die Differenz zwischen der Fassung mit und ohne Bett enthaelt -0,0006 des Originals (Pegelaenderung -0,01 dB), die Korrelation zwischen Differenz und Stimme ist -0,0016, und der Grundton stimmt auf den voice-dominanten Rahmen bis auf +0,12 % ueberein (98 % der Rahmen identisch). Der Fehler war der Bezugspunkt: 0 dB 'unter der Stimme' bezieht sich auf den Mittelwert ueber die ganze Datei (-31,5 dB), gesprochen wird aber bei -24,9 dB - bei 19 % Stille klaffen 6,6 dB dazwischen. Das Bett lag damit nur 6,5 dB unter der Sprache. Mit 7 dB Abstand sind es 13,4 dB, und musik_drunter.py druckt diese Zahl jetzt bei jedem Lauf mit.",
+  "pegelsuche_08_12": "Drei Stufen, seine Rueckmeldung dazu: 6,5 dB unter der Sprache (Abstand 0) - 'meine Stimme ist viel zu leise'. 13,4 dB (Abstand 7) - 'jetzt ist die Musik im Hintergrund wieder zu leise'. Jetzt die Mitte: Abstand 3,5, gemessen 10,0 dB unter der Sprache (Sprechpegel -27,9 dB, Bett -37,8 dB). In der Stille steht das Bett 35,8 dB ueber dem Raumton. Spitze -5,4 dBFS. Stimme unveraendert: Anteil des Originals in der Differenz +0,0003."
  },
  "laenge": {
   "ohne_outro_s": 64.77,
