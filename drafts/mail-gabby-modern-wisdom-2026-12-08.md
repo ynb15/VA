@@ -18,28 +18,28 @@ Satz *„Tell me what you need to see…"* bleibt, mit **before Christmas**.
 
 Cheers Gabby,
 
-The GM line in Monday's 3MM. Going to hello@ as well, but you've seen my work
-for half a year, so you get it first.
+Yesterday's 3MM: Chris is hiring a General Manager to be his right hand in all
+things. That's the job I've been auditioning for since February.
 
-New episode goes live this weekend - booked, recorded, cut, titled,
-thumbnailed, published, all of it mine. That's the shortest version of what I'd
-bring:
+**Intrapreneur:** I've worked directly with founders as strategic right-hand. A
+high-initiative generalist who moves fast, thinks in first principles and takes
+ownership without needing hand-holding.
 
-- 7+ years marketing mission-driven brands into industry leaders - CMO at Set &
-  Setting, grown into Germany's leading psychedelic retreat company: channel
-  from 0 to 70k, co-organiser of the country's first Psychedelic Summit
-- My own agency since then - clients on three continents, 50+ 5-star reviews
-- My own show, every single function mine - 300 personalised cold emails put
-  Burning Man's CEO, Rick Strassman, a quantum physicist, an NFL star and a
-  Hollywood actor on it while I was a no-name
-- Book launches - I took Jascha Renner's Psychedelika (Arkana / Penguin Random
-  House) to bestseller in Germany and I'm running Jamie Elkon's now
-- Launches, storytelling, CRO, paid acquisition, content systems - you name it,
-  I've done it
+**Zero-to-one builder:** I've been the marketer behind dozens of startups that
+grew into million dollar businesses. Plus, I've built my own 6-figure agency.
+All from zero.
 
-I won't pretend I've run operations at Modern Wisdom's scale. I've run every
-function of a small one myself, which is exactly the part that breaks without
-systems.
+**7 years marketing industry leaders. 7 figure launches:** I built Germany's
+leading psychedelic therapy company, marketed the country's most recognized
+psychologist and promoted Richard Branson's semi-legal retreats on his private
+island in the Caribbean. Everything backed up by nothing but 5-star
+testimonials.
+
+I just published a breakdown of the biggest podcasts on the planet - Modern
+Wisdom among them, Chris on the thumbnail.
+
+I'm not looking for a job, Gabby. I'm looking for a mission: Modern Wisdom as
+the #1 show on the planet. Past Huberman.
 
 Tell me what you need to see and I'll have it with you before Christmas. You
 judge it after.
@@ -49,22 +49,28 @@ Yannick
 
 ---
 
-## Woher jede Zahl kommt
+## Woher die Bausteine kommen
 
-| Zeile | Beleg |
+| Zeile | Quelle |
 |---|---|
-| *„300 personalised emails"* | seine Zahl, Seek-Discomfort-Mail 25.11. |
-| *„CMO at Set & Setting… 0 to 70k… first Psychedelic Summit"* | seine Salt-Escapes-Bewerbung 15.09., wörtlich |
-| *„clients on three continents, 50+ 5-star reviews"* | dieselbe Mail und die an Clare, 25.11. |
-| *„Psychedelika… bestseller… Jamie Elkon"* | seine Mail an Gabby, 17.11., wörtlich |
-| Burning Man's CEO | seine Mail an Chris, 19.08.: *„Marian Goodell – CEO of Burning Man – read my outreach and invited me to their HQ"* |
+| Die drei Bullets | woertlich aus seiner Diary-of-a-CEO-Bewerbung |
+| *„right hand in all things"* | Chris' eigener Wortlaut im 3MM vom 07.12. |
+| *„since February"* | seine erste Bewerbung an `careers@chriswillx.com`, 20.02.2026 |
+| *„I'm not looking for a job… I'm looking for a mission"* | sein Satz, zuletzt an Gabby am 08.09. |
+| *„past damn Andrew Huberman"* | seine Mail an Gabby, 10.09. |
+| Der Abschluss | sein Muster: *„Name it and I'll build it, free. You judge it afterwards"* (17.11.) |
 
-## Zwei Dinge, die bewusst nicht drin stehen
+## Was raus ist und warum
 
-**Der Gastname der Folge.** Matt Defina zieht bei Modern Wisdom nicht, der
-Betrieb schon. Deshalb steht da *„new episode"* und die Funktionen, nicht der
-Name. Soll er rein, ist es ein Halbsatz.
+**„Nobody asked me to make it" und „ten months of studying your show".** Seine
+Wertung: *„dann interessiert es auch niemanden"* — eine Bemerkung darueber, dass
+niemand gefragt hat, wertet die Arbeit ab statt sie hinzustellen.
 
-**Special Forces level of intensity.** Eine Behauptung über die eigene Härte ist
-das Gegenteil eines Belegs. Die 300 Mails und die Namen sagen dasselbe,
-nachprüfbar.
+**„This week I'm publishing".** Wenn die Mail rausgeht, ist das Video
+veroeffentlicht. Also Vergangenheit, kein Ankuendigen.
+
+**„the five biggest podcast formulas".** Das Video ist ein Breakdown der
+groessten Podcasts der Welt, nicht eine Abhandlung ueber Formeln.
+
+**Der Hedge „I won't pretend I've run operations at Modern Wisdom's scale".**
+Das war das Passive, das er beanstandet hat.
