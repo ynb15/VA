@@ -1953,3 +1953,49 @@ ungeprüft.
 Bett, mit Mom's Got Work (0 dB, Bett −13,9 dB) und die gesperrte mit Daylight.
 
 → betrifft: alle Content-Agenten, youtube-manager
+
+## 08.12., abends — „meine Stimme ist zu leise": der Bezugspunkt war falsch, nicht die Stimme
+
+**Erst die gute Nachricht:** *„wir haben jetzt endlich einen Song, der
+durchgeht"* — **Manchester Orchestra, The Silence**. Nach sechs Sperren mit
+sechs Titeln ist das der erste Upload mit Bett, der steht.
+
+**Dann sein Befund:** *„irgendwie hast du meine Stimme verkackt … Meine Stimme
+ist viel zu leise. Offensichtlich hast du da was verstellt."*
+
+**Sieben Prüfungen am ausgelieferten File. An der Stimme war nichts
+verstellt:**
+
+| | |
+|---|---|
+| 1 Anteil des Originals in der Differenz | −0,0006 → **−0,01 dB** Pegeländerung |
+| 1b Korrelation Differenz/Stimme | −0,0016 (das Bett enthält keine Stimme) |
+| 7 Grundton auf stimmdominanten Rahmen | 118,1 → 118,2 Hz, **+0,12 %**, 98 % der Rahmen identisch |
+| 4 Lautheit | −27,9 → −28,4 LUFS |
+| 5 Spitze | −5,5 → −5,7 dBFS |
+| 6 Bild/Ton | 68,967 / 68,996 s in beiden Dateien |
+
+**Der Fehler steckte im Bezugspunkt der Pegelformel.** `musik_drunter.py`
+rechnet `Bett = stimme_db − bett_db − abstand`, und `stimme_db` ist der
+**Mittelwert über die ganze Datei**. Bei 19 % Stille liegt der bei −31,5 dB,
+**gesprochen wird aber bei −24,9 dB** — 6,6 dB Unterschied. „0 dB unter der
+Stimme" hieß deshalb in Wahrheit **6,5 dB unter der Sprache**, und ein Bett,
+das nur 6,5 dB unter der Sprache liegt, verdeckt sie. Mit 7 dB Abstand sind
+es **13,4 dB** — der übliche Bereich für ein Bett.
+
+**Im Werkzeug behoben, nicht im Einzelfall:** neue Funktion `sprechpegel()`
+misst den Pegel nur dort, wo gesprochen wird (Tor 20 dB unter der Spitze),
+und jeder Lauf druckt jetzt beides — den Abstand zwischen Mittelwert und
+Sprechpegel, und für jede Fassung, wie weit das Bett **unter der Sprache**
+liegt. Die Formel selbst bleibt, damit alle früheren Werte vergleichbar
+bleiben.
+
+**Und eine Falle bei der Prüfung selbst:** der Grundton, naiv über alle lauten
+Rahmen gemessen, kam mit **−5,42 %** heraus — also scheinbar verstimmt. Das
+war die Messung, nicht das Signal: das Bett bringt eigene Energie in das
+Suchband 70–300 Hz und zieht die Autokorrelation mit, und es hebt andere
+Rahmen über das Tor (81 gegen 119). Auf den Rahmen, in denen die Stimme
+trägt, sind es +0,12 %. **Wer in einem Mix die Stimme messen will, muss die
+Rahmen festlegen, bevor er misst** — sonst misst er die Musik.
+
+→ betrifft: content-*, alle Short-Agenten

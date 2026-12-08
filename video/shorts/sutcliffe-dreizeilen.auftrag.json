@@ -1,7 +1,7 @@
 {
  "name": "Sutcliffe-Folge - die drei Zeilen, die jeder Mann hoeren will",
  "datei": "YNB Podcast David Sutcliffe Lines.mp4 (ohne Bett) / ... (Moms Got Work).mp4 / ... (Two Men in Love).mp4 / ... (The Silence).mp4 / ... (eigenes Bett).mp4 / ... (On The Nature Of Daylight).mp4 - letztere GESPERRT",
- "stand": "2026-12-08 - ungeschnitten, 69,00 s; vier Bettfassungen zur Wahl",
+ "stand": "2026-12-08 - The Silence geht durch; Bett auf 7 dB, damit es 13,4 dB unter der Sprache liegt",
  "wer_spricht": "Er erzaehlt die Stelle (von Chris Williamson uebernommen), Sutcliffe hakt nach und ordnet sie ein.",
  "quelle": {
   "master_drive_id": "1oJjeQXjfIYtYph0gxfe8V1dhv17BBlPT",
@@ -79,9 +79,10 @@
   "was_ich_falsch_gemacht_habe": "Ich hatte die Mom's-Got-Work-Fassung geloescht, bevor die Daylight-Fassung durchgelaufen war. video/shorts/*.mp4 ist gitignoriert, die Datei war also nie in git und mit git nicht zurueckzuholen; die 53-s-Grundfassung war ueberdies ueberschrieben. Neu gebaut.",
   "weitere_titel_08_12": {
    "two_men_in_love": "The Irrepressibles - Two Men in Love, 298,03 s, Drive 1rjF564mOeugXvSV30ABr0du-1QxPnKkq. Ab Songsekunde 0: der Titel faengt sofort arrangiert an, gemessen steigt er in 1,2 s von -32 auf -21 dB, es gibt also keinen duennen Vorlauf zu ueberspringen. Bett -10,6 dB, unter der Sprache +0,9 dB, in den Pausen +34,2 dB ueber dem Raumton. Spitze -5,5 dBFS.",
-   "the_silence": "Manchester Orchestra - The Silence, 525,56 s, Drive 1ld-IzbQ156uv2NivMWkFb9Kh5wj-aF7T. Seine Ansage vom 08.12.: 'The Silence erst ab 1:21 abspielen'. Also ab 81,0 s statt der von mir gemessenen 12,0 s. Was dort liegt, nachgemessen in 0,1-s-Schritten: ein Schlagwerk-Teil mit Schlaegen alle 0,9 s (81,3 / 82,2 / 83,1 / 84,0 / 84,9), dazwischen faellt der Pegel auf -40 dB. Bei 84,9 geht der grosse Teil auf und bleibt laut. Die Einblende von 0,3 s endet damit genau auf dem ersten Schlag. Bett -15,6 dB, unter der Sprache +1,0 dB, in den Pausen +36,7 dB ueber dem Raumton. Spitze -5,6 dBFS.",
+   "the_silence": "Manchester Orchestra - The Silence, 525,56 s, Drive 1ld-IzbQ156uv2NivMWkFb9Kh5wj-aF7T. Ab 81,0 s (seine Ansage 'erst ab 1:21'); dort liegt ein Schlagwerk-Teil mit Schlaegen alle 0,9 s, die Einblende von 0,3 s endet auf dem ersten Schlag bei 81,3. DER EINZIGE TITEL, DER BISHER DURCHGEGANGEN IST - seine Meldung vom 08.12. nach sechs Sperren mit sechs anderen Titeln. Pegel: 7 dB unter dem Mittelwert, Bett -22,6 dB. Damit liegt es 13,4 dB unter der SPRACHE.",
    "achtung_rechte": "Beide sind ungetestet - so wie On the Nature of Daylight es war, bevor es nach keinen 50 Minuten gesperrt wurde. Die Fassung mit Mom's Got Work bleibt daneben liegen und wird nicht geloescht."
-  }
+  },
+  "pegelkorrektur_08_12": "Sein Befund: 'meine Stimme ist viel zu leise, offensichtlich hast du da was verstellt.' An der Stimme war nichts verstellt - sieben Pruefungen am fertigen File: die Differenz zwischen der Fassung mit und ohne Bett enthaelt -0,0006 des Originals (Pegelaenderung -0,01 dB), die Korrelation zwischen Differenz und Stimme ist -0,0016, und der Grundton stimmt auf den voice-dominanten Rahmen bis auf +0,12 % ueberein (98 % der Rahmen identisch). Der Fehler war der Bezugspunkt: 0 dB 'unter der Stimme' bezieht sich auf den Mittelwert ueber die ganze Datei (-31,5 dB), gesprochen wird aber bei -24,9 dB - bei 19 % Stille klaffen 6,6 dB dazwischen. Das Bett lag damit nur 6,5 dB unter der Sprache. Mit 7 dB Abstand sind es 13,4 dB, und musik_drunter.py druckt diese Zahl jetzt bei jedem Lauf mit."
  },
  "laenge": {
   "ohne_outro_s": 64.77,
