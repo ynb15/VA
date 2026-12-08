@@ -101,43 +101,85 @@ def main():
 
     befunde = []
 
+    def erste_stille(von, bis, mindest=0.28):
+        """Laengste Stille im Fenster, in Sekunden, und wo sie beginnt."""
+        i, j = int(von / schritt), int(bis / schritt)
+        lauf = best = 0
+        start = None
+        for k in range(i, min(j, len(db))):
+            if db[k] <= schwelle:
+                lauf += 1
+                if lauf > best:
+                    best, start = lauf, (k - lauf + 1) * schritt
+            else:
+                lauf = 0
+        d = best * schritt
+        return (d, start) if d >= mindest else (0.0, None)
+
     for k, c in enumerate(cues):
         s, e = c["start"], c["end"]
+        naechster = cues[k + 1]["start"] if k + 1 < len(cues) else e + 9.9
+        luft = naechster - e            # Platz bis zur naechsten Einblendung
         wo = f"{mmss(s)} (Short {mmss(s / a.tempo)})"
-        if e - s < a.min_standzeit:
-            befunde.append(("Standzeit", wo, c["text"],
-                            f"{e - s:.2f}s, noetig {a.min_standzeit:.2f}s"))
-        if not ueber(s):
-            # wie lange steht sie vor dem ersten Ton?
-            t, grenze = s, s + 1.5
-            while t < grenze and not ueber(t):
-                t += schritt
-            if t < grenze and t - s > a.vor_grenze:
-                befunde.append(("Beginn in der Stille", wo, c["text"],
-                                f"{t - s:.2f}s vor dem Wort"))
-        if ueber(e) and ueber(e + 0.06):
-            befunde.append(("Schluss mitten im Wort", wo, c["text"],
-                            "er spricht beim Verschwinden noch"))
 
-    # Wortwiederholungen: derselbe Wortlaut zweimal dicht hintereinander.
+        # 1. Standzeit — nur melden, wenn Platz zum Verlaengern da ist.
+        #    Bei fliessender Rede sind zwei Woerter manchmal in 0,3 s
+        #    gesprochen; dann ist die kurze Standzeit kein Fehler, sondern
+        #    die Folge der Zwei-Wort-Vorgabe, und Verlaengern wuerde die
+        #    naechste Einblendung ueberschreiben.
+        if e - s < a.min_standzeit and luft > 0.08:
+            befunde.append(("Standzeit", wo, c["text"],
+                            f"{e - s:.2f}s, {luft:.2f}s Platz waere da"))
+
+        # 2. Beginn zu frueh. Nicht am Pegel bei `start` messen — ein
+        #    ausklingendes Wort davor haelt den Pegel oben. Entscheidend
+        #    ist, ob INNERHALB des ersten Wortes eine Stille liegt: dann hat
+        #    Whisper das Wort rueckwaerts in die Pause gedehnt. Genau so
+        #    bekam „Resistance" 1,12 s, obwohl es kuerzer gesprochen ist.
+        w0 = c["woerter"][0]
+        d, wann = erste_stille(w0["start"], w0["end"])
+        if d and wann is not None and wann - w0["start"] < 0.30:
+            befunde.append(("Beginn zu frueh", wo, c["text"],
+                            f"{d:.2f}s Stille im ersten Wort"))
+
+        # 3. Schluss mitten im Wort — nur dann ein Fehler, wenn danach eine
+        #    Luecke kommt. Schliesst die naechste Einblendung direkt an,
+        #    uebernimmt sie, und es steht nichts leer.
+        if luft > 0.20 and ueber(e) and ueber(e + 0.06):
+            befunde.append(("Schluss mitten im Wort", wo, c["text"],
+                            f"er spricht weiter, dann {luft:.2f}s nichts"))
+
+    # 4. Wortwiederholung. Auch mit Versatz suchen: ein Versprecher wird
+    #    selten Wort fuer Wort wiederholt, sondern abgebrochen und neu
+    #    angesetzt — „they will keep, they will burn". Der gemeinsame Teil
+    #    ist „they will", dazwischen steht das abgebrochene Wort.
     worte = [(w["t"].strip(" ,.?!").lower(), w["start"], w["end"])
              for c in cues for w in c["woerter"]]
-    for n in (3, 2):
-        i = 0
-        while i + 2 * n <= len(worte):
-            a1 = [w[0] for w in worte[i:i + n]]
-            a2 = [w[0] for w in worte[i + n:i + 2 * n]]
-            luecke = worte[i + n][1] - worte[i + n - 1][2]
-            if a1 == a2 and luecke < 1.2 and len(" ".join(a1)) > 6:
-                s = worte[i][1]
-                befunde.append(("Wortwiederholung",
-                                f"{mmss(s)} (Short {mmss(s / a.tempo)})",
-                                " ".join(a1) + " / " + " ".join(a2),
-                                "Versprecher? Zum Schnitt vorschlagen"))
-                i += 2 * n
-            else:
-                i += 1
+    gemeldet = set()
+    for n in (4, 3, 2):
+        for i in range(len(worte) - 2 * n):
+            folge = [w[0] for w in worte[i:i + n]]
+            if len(" ".join(folge)) <= 6:
+                continue
+            for j in range(i + n, min(i + n + 3, len(worte) - n + 1)):
+                if [w[0] for w in worte[j:j + n]] != folge:
+                    continue
+                if worte[j][1] - worte[i + n - 1][2] > 1.5:
+                    continue
+                if any(abs(worte[i][1] - g) < 1.0 for g in gemeldet):
+                    continue
+                gemeldet.add(worte[i][1])
+                dazwischen = " ".join(w[0] for w in worte[i + n:j]) or "—"
+                s0 = worte[i][1]
+                befunde.append(
+                    ("Wortwiederholung",
+                     f"{mmss(s0)} (Short {mmss(s0 / a.tempo)})",
+                     " ".join(folge) + f"  [dazwischen: {dazwischen}]",
+                     f"Versprecher? Schnitt {worte[i + n - 1][2]:.2f}"
+                     f"-{worte[j][1]:.2f} pruefen"))
+                break
 
+    befunde.sort(key=lambda b: b[1])
     if not befunde:
         print("  ok    nichts gefunden")
         return 0
