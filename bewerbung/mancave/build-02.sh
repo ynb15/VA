@@ -37,7 +37,7 @@ cat > 02-anschreiben.html <<HTML
   ul li { position:relative; padding-left:5mm; margin-bottom:1.6mm; }
   ul li:before { content:""; position:absolute; left:0; top:1.7mm;
                  width:1.7mm; height:1.7mm; background:#00904D; border-radius:50%; }
-  ul li a { color:#00904D; font-weight:600; }
+  ul li a { color:#00904D; font-weight:700; }
 
   .close { border-top:1px solid #242424; margin-top:5mm; padding-top:5mm;
            font-size:12pt; font-weight:900; color:#00904D; letter-spacing:-.015em; }
@@ -51,12 +51,11 @@ cat > 02-anschreiben.html <<HTML
   <div class="eyebrow">A Personal Letter From YNB</div>
   <h1>&ldquo;Boys don&rsquo;t need perfect role models. They need present ones.&rdquo;</h1>
 
-  <p class="hook">The Man Cave&rsquo;s been calling me to Australia for over a year now.<br>
-     And I&rsquo;m ready to pick up.</p>
+  <p class="hook">The Man Cave&rsquo;s been calling me to Australia for over a year now. And I&rsquo;m ready to pick up.</p>
 
-  <p class="sal">Cheers Angela,</p>
+  <p class="sal">Cheers Angela, Cheers Team,</p>
 
-  <p>Back in October 2025, I met Matt in Bali. We connected right away, he told me about The Man Cave
+  <p>Back in October 2025, I met Matt Defina in Bali. We connected right away, he told me about The Man Cave
      &ndash; and it hasn&rsquo;t left my head since. Here&rsquo;s why:</p>
 
   <p>I grew up without a father. Violent household. Kicked out of schools. No role models. No language
@@ -67,30 +66,30 @@ cat > 02-anschreiben.html <<HTML
 
   <p>My background: I spent 7 years in the personal development space &ndash; running a marketing agency,
      building brands, scaling businesses. At the same time, I deliberately moved deeper into the retreat
-     and community-building space working as a facilitator, mentor and consultant&hellip; &hellip;collaborating
-     with globally operating organizations like ManKindProject, AdventureYogi and Art of Mondays.</p>
+     and community-building space working as a facilitator, mentor and consultant, collaborating
+     with globally operating organizations like <em>ManKindProject</em>, <em>Founder Sports Club</em>
+     and <em>Art of Mondays</em>.</p>
 
   <p>And the further I went, the clearer it became: the work that actually matters happens in real life,
      in relationships with other humans. Not on the screen.</p>
 
   <p>That&rsquo;s the professional side. Here&rsquo;s the personal one: I&rsquo;ve sat 10 days of Vipassana
      in Thailand; I lived for 2 months in an Indian ashram; I spent extended time with the indigenous Khoi
-     and San tribes in South Africa. I experienced life-changing initiations with <em>Sacred Sons</em> and
-     <em>ManKindProject</em>. And I&rsquo;m actively involved in our own men&rsquo;s circle in Cape Town,
+     and San tribes in South Africa. I experienced life-changing initiations with <em>Sacred Sons</em> and <em>MKP</em>. And I&rsquo;m actively involved in our own men&rsquo;s circle in Cape Town,
      <em>Brothers Rising</em>.</p>
 
   <p>Plus, I host <a href="https://youtube.com/playlist?list=PLVod_EadS51L-3NIOqw8dtrxodqy6ro2m"><em>Man&rsquo;s
      Search for Meaning</em></a> &ndash; a podcast about humans who&rsquo;ve walked through the fire and came out
      different. People like&hellip;</p>
   <ul>
-    <li><a href="https://youtu.be/ud5kr_LoqU4">my mentor, former IronMan athlete and \$100M
-        EdTech-founder Rob Paddock</a></li>
-    <li><a href="https://youtu.be/frNOUgxE0IM">Hollywood actor turned men&rsquo;s therapist
-        David Sutcliffe</a></li>
-    <li>Burning Man CEO Marian Goodell</li>
-    <li><a href="https://youtu.be/RG-K0fIA2-w">ex-NFL star Eben Britton</a></li>
-    <li><a href="https://youtu.be/o9lM8i6XUWo">my 77 y/o therapist, apartheid activist and techno icon
-        Rob Bennett</a></li>
+    <li>my mentor, former IronMan athlete and \$100M EdTech-founder
+        <a href="https://youtu.be/ud5kr_LoqU4">Rob Paddock</a></li>
+    <li>Hollywood actor turned men&rsquo;s therapist
+        <a href="https://youtu.be/frNOUgxE0IM">David Sutcliffe</a></li>
+    <li>Burning Man CEO Marian Goodell (to be published)</li>
+    <li>ex-NFL star <a href="https://youtu.be/RG-K0fIA2-w">Eben Britton</a></li>
+    <li>my 77 y/o therapist, apartheid activist and techno icon
+        <a href="https://youtu.be/o9lM8i6XUWo">Rob Bennett</a></li>
   </ul>
   <p>&hellip;where I talk openly about the experiences that shaped us &ndash; the breakdowns, the
      breakthroughs and the kind of raw inner work most people in this industry only theorize about.</p>
