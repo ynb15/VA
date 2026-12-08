@@ -1,0 +1,118 @@
+# Rick Strassman — „Eines Tages war die Depression weg" (53,7 s · Hauptteil 49,5 s + Outro 4,2 s) · Fassung mit The Irrepressibles — In This Shirt
+#
+# Zeiten sind die im FERTIGEN Short — das, was Du im Player siehst.
+# Was raus soll: Zeile loeschen oder die Nummer nennen.
+#
+  1  [00:00.00–00:00.25]  DEPRESSION
+  2  [00:00.70–00:06.38]  I SUPPOSE IT MAY HAVE RESULTED FROM A CLASH BETWEEN MY LSD-FUELED IDEALS AND THE REALITY
+  3  [00:06.38–00:09.78]  OF BEING A MEDICAL STUDENT IN THE BRONX YEAH SO I DROPPED OUT
+  4  [00:10.20–00:14.30]  I ENDED UP AT THE ZEN MONASTERY WAS THINKING OF BECOMING A MONK
+  5  [00:14.68–00:19.18]  BUT ONE DAY MY DEPRESSION JUST LIFTED I WAS COMING BACK FROM A WORK PERIOD
+  6  [00:19.47–00:21.72]  BECAUSE I WAS A MEDICAL STUDENT THEY REALLY
+  7  [00:22.13–00:23.70]  WANTED TO HUMBLE ME CLEANING TOILETS
+  8  [00:24.47–00:26.42]  PULLING NAILS FROM LUMBER IN THE LUMBER YARD
+  9  [00:27.08–00:29.95]  KNOCKING DOWN A HILLSIDE SO I WAS WALKING BACK TO THE TOOL SHED AND MY
+ 10  [00:29.95–00:32.55]  DEPRESSION JUST LIFTED OFF MY SHOULDERS LIKE OVER THE SPACE OF
+ 11  [00:33.02–00:37.62]  30 SECONDS AND I THOUGHT THAT'S WEIRD YOU ACTUALLY FELT A PHYSICAL RELIEF YEAH IT WAS
+ 12  [00:37.62–00:40.75]  A VERY STRANGE EXPERIENCE SO IT WAS THE END OF THE DAY WENT TO BED
+ 13  [00:40.75–00:44.78]  WOKE UP FELT PRETTY GOOD YEAH SO I SPOKE TO THE MONKS THERE AND I
+ 14  [00:44.78–00:47.30]  SAID WELL I THINK I'M FEELING BETTER I THINK I'M GOING TO GO BACK TO
+ 15  [00:47.30–00:47.77]  MEDICAL SCHOOL
+ 16  [00:48.30–00:49.28]  YEAH SO I DID
+
+# ══════════════════════════════════════════════════════════════════
+# WOHER
+# ══════════════════════════════════════════════════════════════════
+# Master 729,58-813,04 s, also 12:09-13:33 - Du hattest "ungefaehr Minute
+# 14" gesagt, es liegt eine Minute frueher. Dafuer musste ich das Fenster
+# 11:00-20:00 neu aus dem Drive holen (1,5 GB), der lokale Master hatte
+# dort ein Loch.
+#
+# EINE Kamera ueber die ganze Szene. Nachgemessen in 2-s-Schritten ueber
+# alle 93 s: ein Gesicht, immer bei x=960-1040, Breite 190 - die
+# Rick-Nahkamera, dieselbe wie im 49er. Die Szenenerkennung meldete zwei
+# "Wechsel" bei 791,0 und 792,6; dort steht das Gesicht aber unveraendert
+# bei x=1013 und 1021, das sind Gesten. Also ein Ausschnitt (x=699) und
+# EINE Schriftzeile auf 788 px fuer das ganze Short. Auch Deine
+# Zwischenfrage "you actually felt a physical relief?" bleibt auf ihm -
+# die Folge schneidet dort selbst nicht um.
+#
+# ══════════════════════════════════════════════════════════════════
+# WAS ICH HERAUSGENOMMEN HABE — sieben Luecken, 24,3 s
+# ══════════════════════════════════════════════════════════════════
+#
+# 1) 732,96 -> 735,36   (2,4 s)  "you know, a, you know" zwischen
+#    "resulted from a" und "clash". Reine Fuellzeit.
+#
+# 2) 748,38 -> 749,56   (1,2 s)  "I'm about to"
+#    Im Master sagt er "was thinking of I'm about to becoming a monk" -
+#    er verhaspelt sich. Ohne die drei Worte laeuft der Satz.
+#
+# 3) 756,31 -> 759,39   (3,1 s)  "you know, they, uh, you know, um"
+#    zwischen "work period" und "because I was a medical student".
+#
+# 4) 763,70 -> 766,15   (2,5 s)  "I was, you know, so I was unassigned,
+#    you know". ACHTUNG, inhaltlich: "unassigned" ist weg. Das war der
+#    Begriff dafuer, dass man ihm im Kloster keine Aufgabe nach seinem
+#    Stand gab. Sag ein Wort, dann hole ich es herein - kostet 1,0 s.
+#
+# 5) 772,28 -> 780,69   (8,4 s)  die zweite Haelfte der Arbeitsliste
+#    "that was my assignment that day was knocking down a hillside, um,
+#    with, uh, you know, with some picks and some shovels, yeah". Er
+#    wiederholt den Huegel und zaehlt die Werkzeuge auf. Die Aufzaehlung
+#    ist drin (Toiletten, Naegel, Huegel), die Wiederholung nicht.
+#
+# 6) 793,04 -> 796,97   (3,9 s)  "yeah, you know, so I thought, oh,
+#    strange, yeah, yeah". Er sagt "strange" direkt davor schon.
+#
+# 7) 799,16 -> 802,01   (2,9 s)  "um, you know, uh, you know" zwischen
+#    "the end of the day" und "went to bed".
+#
+# Und nach 813,04 ist Schluss: danach kommt "and I just kept my nose to
+# the grindstone after I returned to medical school" und der Zen-Gedanke
+# "you just do what needs to be done". Schoene Stelle, aber ein eigener
+# Gedanke - das waere ein zweites Short.
+#
+# ──────────────────────────────────────────────────────────────────
+# Gemessen, nicht geschaetzt
+# ──────────────────────────────────────────────────────────────────
+# Jede der 16 Schnittgrenzen auf ihren gemessenen Talpunkt gesetzt
+# (Huellkurve, 10 ms). Drei Enden lagen beim ersten Versuch im Wort und
+# sind nachgezogen: "period" (+400 ms), "humble me" (+520 ms, sonst waere
+# "me" weggefallen), "hillside" (-50 ms).
+#
+# Gegengeprueft wurde nicht der Bauplan, sondern die MONTAGE selbst: ihr
+# Ton transkribiert, Wort fuer Wort gegen das Soll gelegt. Alle Worte
+# vollstaendig. (Die Vorhersage aus dem Bauplan taeuscht, weil der
+# AAC-Ton je Stueck um bis zu 20 ms versetzt liegt und sich das ueber
+# acht Stuecke summiert.)
+#
+# Transkription: alle "you know" gestrichen, "yeah yeah" auf ein "yeah",
+# und "so when i was the end of the day" auf "so it was" - im Master
+# steht "it was" (so[797,02] it[797,28] was[797,62]), die Erkennung
+# kippte an der Montagegrenze.
+#
+# Ortscheck sauber.
+
+# ══════════════════════════════════════════════════════════════════
+# MUSIK: The Irrepressibles — In This Shirt
+# ══════════════════════════════════════════════════════════════════
+#   Bett ab 0:23,25 des Titels, auf 4,6 dB, Abstand MINUS 9 dB - der
+#   Wert vom God-Short, nachdem 3 dB noch zu leise waren. Der
+#   sidechaincompress drueckt es waehrend der Sprache wieder herunter.
+#
+#   Durch Subtraktion an der fertigen Fassung geprueft:
+#     Anfang 0,5 s        -12,1 dB
+#     unter der Sprache   -21,5 dB   (Stimme -10,5 dB, also 11,0 dB Abstand)
+#     in den Pausen       -15,6 dB
+#     Outro-Beginn        -12,3 dB   (steht frei)
+#     letztes Bild        -21,4 dB   (faellt, wird nicht abgeschaltet)
+#
+#   Ton -13,99 LUFS / -2,08 dBTP, ein loudnorm-Durchgang, kein Limiter.
+#   Quelle: Deine Datei aus Deinem Musikordner im Drive.
+#
+# ACHTUNG: Content ID haengt an der Komposition, nicht an der Aufnahme.
+# Dieses Short ist 53,7 s lang, bleibt also unter 60 - geschuetzt hat das
+# bei Dir aber schon einmal nicht (Sperre bei 59,47 s).
+#
+# Entwurf. Nichts veroeffentlicht.

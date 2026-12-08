@@ -129,3 +129,18 @@ of of -> of
 #    Fragezeichen - derselbe Fall wie "punishment". Zweiwortregel, damit
 #    nicht jedes "right" eins bekommt.
 evil right -> evil right?
+
+# 08.12., Depression/Kloster-Short (Minute 12-13 des Masters).
+#
+# An der Naht zu Teil 7 hoert Whisper "so when i was the end of the day".
+# Im Master steht "so it was the end of the day" (so[797,02] it[797,28]
+# was[797,62]), der Anfang liegt 50 ms davor - der Ton ist vollstaendig,
+# nur die Erkennung kippt an der Montagegrenze.
+so when i was the end -> so it was the end
+#
+# Vier "yeah yeah" und ein "yeah yeah yeah" in den Einblendungen. Gesprochen
+# sind sie echt, im Ton bleiben sie; als Schrift sind sie Lärm, gleiche
+# Klasse wie die "you know"s. Eines bleibt stehen, weil "Yeah, so I did"
+# etwas sagt. Dreierfolge zuerst, weil der Durchgang nur einmal laeuft.
+yeah yeah yeah -> yeah
+yeah yeah -> yeah
