@@ -414,11 +414,18 @@ def worte_am_ton(cues, db, schwelle, schritt, rand=0.06):
             if treffer:
                 a2 = treffer[0] * schritt
                 b2 = (treffer[-1] + 1) * schritt
-                # Hoechstens bis kurz vor die Wortmitte rucken: eine zu
-                # hohe Schwelle wuerde eine leise Anfangssilbe sonst
-                # verschlucken und die Einblendung zu SPAET setzen.
-                grenze = a + 0.6 * (b - a)
-                if a2 - a > rand and a2 <= grenze:
+                # Hoechstens 0,9 s rucken, ABSOLUT — nicht anteilig an der
+                # Wortdauer. Die anteilige Grenze (0,6 der Dauer) hat genau
+                # die Faelle blockiert, um die es geht: Whisper gibt einem
+                # Wort nach einer Pause ein langes Fenster, und dann liegt
+                # der echte Sprechbeginn jenseits von 60 %. Gemessen am
+                # 08.12.: "THERE'S NO" stand 590 ms vor dem Ton bei einem
+                # Pegel von -66,8 dB, also in echter Stille, und wurde
+                # trotzdem nicht gerueckt.
+                # Ein Hauch Vorlauf bleibt, damit eine leise Anfangssilbe
+                # (ein stimmloses s) nicht abgeschnitten wirkt.
+                if a2 - a > rand and a2 - a <= 0.90:
+                    a2 = max(a, a2 - 0.06)
                     gerueckt += 1
                     verschoben += a2 - a
                     a = a2
