@@ -455,6 +455,49 @@ def worte_am_ton(cues, db, schwelle, schritt, rand=0.06):
     return raus, gerueckt, (verschoben / gerueckt if gerueckt else 0.0)
 
 
+def an_stille_trennen(cues, db, schwelle, schritt, max_stille=0.35):
+    """Eine Einblendung aufteilen, in der eine echte Sprechpause liegt.
+
+    `whisper_cues` erkennt die Satzgrenze an der Luecke ZWISCHEN den
+    Wortzeiten — und die ist unbrauchbar, wenn Whisper ein Wort vor einer
+    Pause nach hinten dehnt. So landeten "…does your strength." und
+    "Why are initiations…" in EINER Zeile ("STRENGTH WHY"), obwohl zwischen
+    beiden 1,58 s Stille liegen, und zwar in jeder Fassung gleich.
+
+    Hier wird nach dem Anklemmen am Ton nachgesehen: liegt zwischen zwei
+    Woertern einer Einblendung eine Stille ueber `max_stille`, wird dort
+    getrennt. Die Satzgrenze ist damit gemessen statt geraten.
+    """
+    def stille(von, bis):
+        i0, i1 = int(von / schritt), int(bis / schritt)
+        lauf = best = 0
+        for k in range(max(0, i0), min(i1, len(db))):
+            if db[k] <= schwelle:
+                lauf += 1
+                best = max(best, lauf)
+            else:
+                lauf = 0
+        return best * schritt
+
+    raus = []
+    for c in cues:
+        ws = c["woerter"]
+        teil = [ws[0]]
+        for vor, w in zip(ws, ws[1:]):
+            if stille(vor["end"], w["start"]) > max_stille:
+                raus.append({**c, "woerter": list(teil),
+                             "start": teil[0]["start"], "end": teil[-1]["end"],
+                             "text": " ".join(x["t"] for x in teil),
+                             "grund": "stille"})
+                teil = []
+            teil.append(w)
+        if teil:
+            raus.append({**c, "woerter": list(teil),
+                         "start": teil[0]["start"], "end": teil[-1]["end"],
+                         "text": " ".join(x["t"] for x in teil)})
+    return raus
+
+
 def kurze_zusammenfassen(cues, min_dauer, db=None, schwelle=None,
                         schritt=0.01, max_zeichen=22, luecke=0.10,
                         max_stille=0.25):
@@ -611,6 +654,11 @@ def main():
     # Die Vorlage laeuft auf Tempo 1,0, das Short auf `--tempo` - 0,55 s in
     # der Vorlage sind bei Tempo 1,2 nur 0,46 s im Bild. Genau darum stand
     # das letzte Wort "life" wieder zu kurz, obwohl die Grenze gesetzt war.
+    vor_trennen = len(cues)
+    cues = an_stille_trennen(cues, db, schwelle, schritt)
+    if len(cues) != vor_trennen:
+        print(f"  An gemessenen Sprechpausen getrennt: "
+              f"{vor_trennen} -> {len(cues)}")
     min_vorlage = a.min_standzeit * a.tempo
     vor_zusammen = len(cues)
     cues = kurze_zusammenfassen(cues, min_vorlage, db, schwelle, schritt)
