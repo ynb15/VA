@@ -21,13 +21,14 @@ cat > 02-anschreiben.html <<HTML
              object-fit:cover; }
 
   .eyebrow { text-align:center; font-size:7.6pt; font-weight:800; letter-spacing:.18em;
-             text-transform:uppercase; color:#00904D; margin:4.5mm 0 2.5mm 0; }
+             text-transform:uppercase; color:#fff; margin:4.5mm 0 2.5mm 0; }
   h1 { text-align:center; font-size:15.4pt; font-weight:900; letter-spacing:-.025em;
-       color:#fff; white-space:nowrap; margin-bottom:7mm; }
+       color:#fff; white-space:nowrap; margin-bottom:2.5mm; }
+  h1 .g { color:#00904D; }
+  .subhead { text-align:center; font-size:10.2pt; font-weight:600; color:#b4b4b4;
+             letter-spacing:-.005em; margin-bottom:7mm; }
 
   p { margin-bottom:3mm; }
-  .hook { font-size:10.6pt; font-weight:900; color:#fff; letter-spacing:-.015em;
-          line-height:1.32; margin-bottom:4.5mm; }
   .sal { font-weight:800; color:#fff; font-size:10pt; margin-bottom:3mm; }
   b, strong { color:#fff; font-weight:800; }
   i, em { font-style:italic; }
@@ -49,9 +50,8 @@ cat > 02-anschreiben.html <<HTML
   <div class="por"><img src="data:image/png;base64,$P" alt=""></div>
 
   <div class="eyebrow">A Personal Letter From YNB</div>
-  <h1>&ldquo;Boys don&rsquo;t need perfect role models. They need present ones.&rdquo;</h1>
-
-  <p class="hook">The Man Cave&rsquo;s been calling me to Australia for over a year now. And I&rsquo;m ready to pick up.</p>
+  <h1><span class="g">&ldquo;Boys don&rsquo;t need perfect role models.</span> They need present ones.&rdquo;</h1>
+  <div class="subhead">The Man Cave&rsquo;s been calling me to Australia for over a year now. And I&rsquo;m ready to pick up.</div>
 
   <p class="sal">Cheers Angela, Cheers Team,</p>
 
