@@ -27,16 +27,11 @@ seine eigene Seite.
 
 Cheers Angela,
 
-Attached, ahead of COB: resume, cover letter, and the story of a piece of
-content I'm proud of - what I made, what was mine, why it worked, and what I'd
-do differently.
+Attached, ahead of COB: resume, cover letter and the content piece.
 
-One thing that's only true since this week: my episode with Matt Defina is live.
-[LINK] Booked, recorded, cut, titled, thumbnailed and published - all of it
-mine. That's the short version of the role you're hiring for, and Matt is the
-reason I know The Man Cave from the inside rather than from the website.
-
-Everything in there is work I've already done, not a plan for what I'd do.
+Timing couldn't be better - my episode with Matt Defina went live this week.
+[LINK] He's the reason I know The Man Cave from the inside and not off the
+website.
 
 Dreaming Big,
 Yannick
@@ -45,18 +40,18 @@ Yannick
 
 ## Was am Freitag noch eingesetzt werden muss
 
-1. **`[LINK]`** — die YouTube-URL der Defina-Folge. Die Folge ist bis heute
-   nicht veröffentlicht; die Zeile *„is live"* stimmt erst, wenn sie draußen
-   ist. Geht sie Freitag nicht raus, fällt der ganze Absatz weg.
-2. **Die Mappe.** Stand heute: Deckblatt, Anschreiben, Content-Stück, CV,
-   Testimonials — Seite 3 (Content) und Seite 4 (CV) sind noch nicht gebaut.
-3. **Der Dateiname des Anhangs.** Ein PDF, nicht fünf.
+1. **`[LINK]`** — die YouTube-URL der Defina-Folge. Geht sie Freitag nicht raus,
+   fällt der Absatz weg; *„went live this week"* stimmt sonst nicht.
+2. **Die Mappe.** Seite 3 (Content-Stück) und Seite 4 (CV) sind noch nicht
+   gebaut.
+3. **Ein PDF als Anhang, nicht fünf.**
 
-## Zwei Sätze, die bewusst nicht drin stehen
+## Was raus ist
 
-**Nichts über die Frist, die Shortlist oder ihren Prozess.** *„fair and
-equitable"* ist ihr Satz; ihn aufzugreifen hieße, über ihre Seite zu schreiben.
+**Ihre eigene Aufzählung** (*„what I made, what was mine, why it worked"*) — das
+steht in der Mappe, hier wäre es Nachplappern.
 
-**Nichts über Australien.** Das steht in der Mappe, und dass er irgendwo hinwill,
-ist ohnehin kein Argument für ihn — seine Streichung vom 03.12.: *„Das hat kein
-Value."*
+**Die Funktionskette** (*„booked, recorded, cut, titled, thumbnailed"*) — er
+will sie nicht mehr sehen.
+
+**„Everything in there is work I've already done, not a plan"** — ohne Substanz.
