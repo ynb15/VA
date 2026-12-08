@@ -455,7 +455,9 @@ def worte_am_ton(cues, db, schwelle, schritt, rand=0.06):
     return raus, gerueckt, (verschoben / gerueckt if gerueckt else 0.0)
 
 
-def kurze_zusammenfassen(cues, min_dauer, max_zeichen=22, luecke=0.10):
+def kurze_zusammenfassen(cues, min_dauer, db=None, schwelle=None,
+                        schritt=0.01, max_zeichen=22, luecke=0.10,
+                        max_stille=0.25):
     """Zwei zu kurze Einblendungen zu einer machen, statt sie flackern zu lassen.
 
     Bei schneller Rede sind zwei Woerter in 0,17 s gesprochen — fuenf Bilder,
@@ -468,6 +470,27 @@ def kurze_zusammenfassen(cues, min_dauer, max_zeichen=22, luecke=0.10):
     eine Einblendung laeuft nie ueber eine Satzgrenze, eine Atempause oder
     einen Abschnittswechsel.
     """
+    def stille_dazwischen(von, bis):
+        """Liegt zwischen zwei Einblendungen eine echte Sprechpause?
+
+        Die Luecke zwischen den Zeiten allein genuegt nicht: Whisper dehnt
+        ein Wort vor einer Pause nach hinten, dann sieht die Luecke klein
+        aus, obwohl eine Pause dazwischenliegt. So wurde "…does your
+        strength." mit "Why are…" zu einer Zeile "STRENGTH WHY" verschmolzen,
+        ueber die Satzgrenze hinweg. Gemessen wird deshalb am Ton.
+        """
+        if db is None or schwelle is None:
+            return False
+        i0, i1 = int(von / schritt), int(bis / schritt)
+        lauf = best = 0
+        for k in range(max(0, i0), min(i1, len(db))):
+            if db[k] <= schwelle:
+                lauf += 1
+                best = max(best, lauf)
+            else:
+                lauf = 0
+        return best * schritt > max_stille
+
     raus = []
     i = 0
     while i < len(cues):
@@ -476,7 +499,8 @@ def kurze_zusammenfassen(cues, min_dauer, max_zeichen=22, luecke=0.10):
                and c.get("grund") == "voll"
                and i + 1 < len(cues)
                and cues[i + 1]["start"] - c["end"] <= luecke
-               and len(c["text"]) + 1 + len(cues[i + 1]["text"]) <= max_zeichen):
+               and len(c["text"]) + 1 + len(cues[i + 1]["text"]) <= max_zeichen
+               and not stille_dazwischen(c["start"], cues[i + 1]["end"])):
             n = cues[i + 1]
             c = {**n,
                  "start": c["start"],
@@ -589,7 +613,7 @@ def main():
     # das letzte Wort "life" wieder zu kurz, obwohl die Grenze gesetzt war.
     min_vorlage = a.min_standzeit * a.tempo
     vor_zusammen = len(cues)
-    cues = kurze_zusammenfassen(cues, min_vorlage)
+    cues = kurze_zusammenfassen(cues, min_vorlage, db, schwelle, schritt)
     cues = cues_nachbessern(cues, db, schwelle, schritt,
                             min_dauer=min_vorlage)
     if len(cues) != vor_zusammen:
