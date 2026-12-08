@@ -554,6 +554,19 @@ def korrekturen_anwenden(woerter, paare):
         gruppe = woerter[i:i + n]
         schwanz = gruppe[-1]["t"][len(gruppe[-1]["t"].rstrip(".,!?;:")):]
         von, bis = gruppe[0]["start"], gruppe[-1]["end"]
+        # Ein geloeschtes Wort, das eine lange Strecke abdeckt, ist kein
+        # Fuellwort. Am 08.12. hoerte das Modell 1,12 s als "Um," - gesprochen
+        # wurden dort "That's it." und "That's a copyright.". Die Fuellwort-
+        # Regel loeschte es, und im Short lief Sprache ohne Schrift durch.
+        # Gemeldet, nicht stillschweigend behalten: die Regel ist richtig,
+        # nur muss jemand hinsehen, wenn sie eine Sekunde mitnimmt.
+        if not ersatz:
+            nachher = woerter[i + n]["start"] if i + n < len(woerter) else bis
+            if nachher - von > 0.60:
+                print(f"  ACHTUNG: '{' '.join(w['t'] for w in gruppe)}' bei "
+                      f"{von:.2f}s geloescht, deckt aber {nachher - von:.2f}s "
+                      f"bis zum naechsten Wort ab - dort steht Sprache ohne "
+                      f"Schrift. Gegen die Quelle pruefen.")
         schritt = (bis - von) / max(len(ersatz), 1)
         for k, t in enumerate(ersatz):
             raus.append({"t": t + (schwanz if k == len(ersatz) - 1 else ""),

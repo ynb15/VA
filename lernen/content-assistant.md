@@ -163,3 +163,29 @@ Dazu zwei Lesefehler von mir am selben Werkzeug:
 * Am A/B-Stoß **fehlt** Bild 886 im Zeitraster: die Messung springt von
   885,64 auf 887,64. Die Grenze gehört auf 29,5667 (Bild 887), nicht auf die
   gerechneten 29,5333. Wieder: zählen, nicht rechnen.
+
+## 08.12. — Die Fuellwort-Regel hat echte Sprache geloescht
+
+Im Entreprisoneur-Short laufen 1,22 s Sprache (bis -19 dB) **ohne Schrift**
+durch: "That's it." und "That's a copyright.". Gefunden hat es nicht meine
+Abnahme, sondern Yannick, als er nach dem Volltext fragte.
+
+Die Kette, Glied fuer Glied:
+1. Whisper hoerte diese 1,12 s auf dem GESCHNITTENEN Fenster als ein
+   einziges Wort: `Um,` (34,62-35,10).
+2. Die Fuellwort-Regel vom 26.11. (`um ->`) loeschte es.
+3. Damit war die Stelle aus der Wortliste verschwunden, und keine Pruefung
+   hat gemerkt, dass dort Ton ohne Schrift liegt.
+
+Das Transkript des UNGESCHNITTENEN Fensters (dasselbe Modell, dieselbe
+Sprache) hatte die Worte korrekt. **Dieselbe Aufnahme, anders geschnitten,
+ergibt eine andere Transkription** — das Fenster-Transkript ist also kein
+Ersatz fuer das des Renderers, aber ein brauchbarer Gegenleser.
+
+Eingebaut: `korrekturen_anwenden` meldet jede Loeschung, die mehr als 0,60 s
+bis zum naechsten Wort abdeckt. Ein echtes "um" dauert 0,2 bis 0,3 s. Im
+ganzen Short schlug die Pruefung genau einmal an — genau an dieser Stelle.
+
+**Regel: eine Luecke zwischen zwei Einblendungen von mehr als etwa 0,8 s
+gegen die Huellkurve pruefen.** Liegt dort Sprache, fehlt Schrift. Das ist
+billig zu messen und war der einzige Weg, das hier zu finden.
