@@ -424,7 +424,14 @@ def worte_am_ton(cues, db, schwelle, schritt, rand=0.06):
                 # trotzdem nicht gerueckt.
                 # Ein Hauch Vorlauf bleibt, damit eine leise Anfangssilbe
                 # (ein stimmloses s) nicht abgeschnitten wirkt.
-                if a2 - a > rand and a2 - a <= 0.90:
+                # Grenze 2,5 s, nicht 0,9: Whisper kann einem Wort ein
+                # Fenster geben, das fast zwei Sekunden vor dem Wort in der
+                # Stille beginnt. Gemessen am 08.12.: "why" bekam
+                # 39,14-41,06, gesprochen wird es ab 40,95 - also 1,81 s
+                # Vorlauf, der an der alten Grenze haengenblieb. Zwischen a
+                # und a2 liegt per Konstruktion durchgehend Stille, darum ist
+                # das Ruecken auch ueber eine lange Strecke richtig.
+                if a2 - a > rand and a2 - a <= 2.50:
                     a2 = max(a, a2 - 0.06)
                     gerueckt += 1
                     verschoben += a2 - a
@@ -440,7 +447,7 @@ def worte_am_ton(cues, db, schwelle, schritt, rand=0.06):
                 # Woerter unangetastet. Jetzt wandert das Wort auf den
                 # naechsten Sprechbeginn.
                 k = j
-                grenze = int((a + 0.90) / schritt)
+                grenze = int((a + 2.50) / schritt)
                 while k < min(grenze, len(db)) and not ueber(k):
                     k += 1
                 if ueber(k):
