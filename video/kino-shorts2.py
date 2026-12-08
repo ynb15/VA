@@ -414,6 +414,22 @@ def worte_am_ton(cues, db, schwelle, schritt, rand=0.06):
             if treffer:
                 a2 = treffer[0] * schritt
                 b2 = (treffer[-1] + 1) * schritt
+                # Der ERSTE Ton im Fenster ist nicht immer der Wortanfang:
+                # am Fensterbeginn klingt oft noch das Wort davor aus.
+                # Gemessen am 08.12.: "why" bekam das Fenster 39,14-41,06,
+                # bei 39,14 lief noch das Ende von "strength", dann 1,5 s
+                # Stille, und erst ab 40,95 das Wort selbst. Der erste
+                # Treffer lag also bei 39,15 und es wurde nicht gerueckt.
+                # Regel: ein Wort beginnt nach der LETZTEN langen Stille in
+                # seinem Fenster.
+                lauf = 0
+                for k in range(i, min(j + 1, len(db))):
+                    if not ueber(k):
+                        lauf += 1
+                    else:
+                        if lauf * schritt > 0.25:
+                            a2 = k * schritt
+                        lauf = 0
                 # Hoechstens 0,9 s rucken, ABSOLUT — nicht anteilig an der
                 # Wortdauer. Die anteilige Grenze (0,6 der Dauer) hat genau
                 # die Faelle blockiert, um die es geht: Whisper gibt einem
