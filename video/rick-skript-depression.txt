@@ -1,0 +1,107 @@
+Rick Strassman — die Depression, die im Kloster verschwand
+Master 727,00-818,50 s (12:07-13:38). Short: 59,2 s drin, 32,3 s raus.
+
+Zeiten sind MASTER-Sekunden. Die Wortgrenzen stammen von faster-whisper
+large-v3 und liegen 70-200 ms neben dem Ton, darum kann ein Wort hier
+scheinbar auf einer Blockgrenze liegen, obwohl der Schnitt im Tal sitzt.
+Entschieden wurde immer an der Huellkurve (10 ms RMS), nicht an diesen
+Zahlen. Drei Stellen sind deshalb einzeln nachgemessen und am Ende
+dokumentiert.
+
+
+raus   727.00- 729.58  ( 2.58s)
+    X so I think you know the depression
+
+DRIN   729.58- 732.96  ( 3.38s)
+      I suppose it may have resulted from a you
+
+raus   732.96- 735.36  ( 2.40s)
+    X know a you know
+
+DRIN   735.36- 748.38  (13.02s)
+      clash between my LSD fueled ideals and the reality of being a medical
+       student in the Bronx yeah so I dropped out I ended up at the Zen
+       monastery was you know thinking of I'm
+
+raus   748.38- 749.56  ( 1.18s)
+    X about to becoming
+
+DRIN   749.56- 756.31  ( 6.75s)
+      a monk but you know one day my depression just lifted I I was coming
+       back from a work period,
+
+raus   756.31- 759.39  ( 3.08s)
+    X you know, they, uh, you know, um,
+
+DRIN   759.39- 763.70  ( 4.31s)
+      because I was a medical student, they really wanted to humble me.
+
+raus   763.70- 766.15  ( 2.45s)
+    X I was, you know, so I was unassigned, you
+
+DRIN   766.15- 772.28  ( 6.13s)
+      know, cleaning toilets, you know, pulling nails from lumber in the
+       lumber yard, you know, knocking down a hillside,
+
+raus   772.28- 780.69  ( 8.41s)
+    X you know, that was my assignment that day was knocking down a
+       hillside, um, with, uh, you know, with, you know, some picks and, you
+       know, some shovels. Yeah. You know, so i
+
+DRIN   780.69- 793.04  (12.35s)
+      was walking back you know to the tool shed and my depression just
+       lifted off my shoulders like over the space of you know 30 seconds
+       and i thought that's weird you actually felt a physical relief yeah
+       yeah it was a very strange experience
+
+raus   793.04- 796.97  ( 3.93s)
+    X yeah you know so i thought oh strange yeah yeah
+
+DRIN   796.97- 799.16  ( 2.19s)
+      so it was the end of the day um
+
+raus   799.16- 802.01  ( 2.85s)
+    X you know uh you
+
+DRIN   802.01- 813.04  (11.03s)
+      know went to bed woke up felt pretty good yeah yeah so i spoke to the
+       monks there and i said well i think i'm feeling better i think i'm
+       I'm going to go back to medical school. Yeah, so I did.
+
+raus   813.04- 818.50  ( 5.46s)
+    X And I just kept my nose to the grindstone after I returned to medical
+       school. You know, like one thing.
+
+
+NACHGEMESSEN — die drei Stellen, die im Transkript falsch aussehen
+------------------------------------------------------------------
+1) Anfang 729,58, "depression"
+   Whisper setzt das Wort auf 729,46-729,76, mein Anfang liegt scheinbar
+   120 ms darin. Die Huellkurve zeigt: "the" 729,49-729,52, dann ein Tal
+   729,53-729,58 mit Grund -56 dB, dann "depression" 729,59-729,96 (mit
+   dem /p/-Verschluss bei 729,66-729,73 als Luecke darin). Ein 56 dB
+   tiefes Tal liegt nicht in einem Vokal. Gegenprobe: die ersten 0,38 s
+   der Montage isoliert transkribiert ergeben "Depression." - ganz.
+
+2) Naht 748,38 / 749,56, "becoming"
+   Whisper setzt "becoming" auf 749,50, mein Anfang auf 749,56. Huellkurve:
+   "of" endet 748,21, Tal 748,30-748,40 (-42 bis -53), dann "I'm about to"
+   bis 749,52, Tal 749,53-749,58 (Grund -46), "becoming" ab 749,57.
+   Beide Schnitte liegen im Tal, "I'm about to" ist raus, "becoming a monk"
+   ist ganz drin.
+
+3) Ende 732,96, "from a"
+   Whisper setzt "a" auf 732,60-732,76 und "you" ab 732,76. Huellkurve:
+   "from" endet 732,44, Tal 732,45-732,57, "a" 732,58-732,88, Tal
+   732,89-732,98 mit Grund -63 dB. Der Schnitt sitzt im Tal nach "a".
+   In der Montage liest Whisper dort trotzdem ein "you know" - das ist am
+   Stossrand erfunden, in der Schrift ist es ohnehin gestrichen.
+
+OFFEN, seine Entscheidung
+-------------------------
+- 763,70-766,15: "unassigned" ist weg. Sein Wort dafuer, dass man ihm im
+  Kloster keine Aufgabe nach seinem Stand gab. Hereinholen kostet 1,0 s.
+- ab 813,04: "I just kept my nose to the grindstone" und der Zen-Gedanke
+  "you just do what needs to be done". Eigener Gedanke, waere ein
+  zweites Short.
+
