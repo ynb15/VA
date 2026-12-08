@@ -372,9 +372,16 @@ def sprechfenster(pfad, schritt=0.01):
     # Schwelle aus dem Material selbst: 12 dB ueber dem Grundrauschen, aber
     # nie ueber 18 dB unter dem lauten Teil. An diesem Studiomaterial liegt
     # der Boden bei rund -85 dB und die Sprache bei -30.
+    # Die Schwelle MUSS hoch genug liegen, um Raumton und Atmen
+    # auszuschliessen. Mein Fehler bis zum 08.12.: `min(boden+12, laut-18)`
+    # nahm die GROSSZUEGIGERE der beiden und landete an diesem Material bei
+    # -57,2 dB — da gilt der Studio-Raumton schon als Sprache, und darum
+    # wurden nur 6 von 193 Woertern gerueckt, obwohl 16 Einblendungen bis
+    # zu 0,59 s vor dem Wort standen. Gemessen an derselben Datei: bei
+    # -42 dB werden sie gefunden, bei -57 keine einzige.
     boden = float(np.percentile(db, 5))
-    laut = float(np.percentile(db, 85))
-    schwelle = min(boden + 12.0, laut - 18.0)
+    mitte = float(np.percentile(db, 50))
+    schwelle = max(boden + 10.0, mitte - 18.0)
     return db, schwelle, schritt
 
 
@@ -407,7 +414,11 @@ def worte_am_ton(cues, db, schwelle, schritt, rand=0.06):
             if treffer:
                 a2 = treffer[0] * schritt
                 b2 = (treffer[-1] + 1) * schritt
-                if a2 - a > rand:
+                # Hoechstens bis kurz vor die Wortmitte rucken: eine zu
+                # hohe Schwelle wuerde eine leise Anfangssilbe sonst
+                # verschlucken und die Einblendung zu SPAET setzen.
+                grenze = a + 0.6 * (b - a)
+                if a2 - a > rand and a2 <= grenze:
                     gerueckt += 1
                     verschoben += a2 - a
                     a = a2
