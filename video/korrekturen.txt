@@ -101,3 +101,10 @@ erm ->
 # Ziffern - "3 and 1 half hours" stand im Bild.
 3 and 1 half hours -> three and a half hours
 3 and a half hours -> three and a half hours
+
+# Defina 69:23 und 72:24 — sein eigenes Wort ist "Entreprisoneur"
+# (entrepreneur + prisoner). Whisper kennt es nicht und schreibt jedes Mal
+# "entrepreneur", an einer Stelle sogar "entrepreneur prisoners".
+the concept of entrepreneur to me -> the concept of Entreprisoneur to me
+entrepreneur prisoners -> Entreprisoneurs
+an entrepreneur entrepreneur whatever -> an entrepreneur Entreprisoneur whatever
