@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:210mm; height:297mm; }
+  body {
+    font-family:'Figtree',Arial,sans-serif;
+    background:#000; color:#fff;
+    padding:16mm 16mm 14mm 16mm;
+    display:flex; flex-direction:column; justify-content:space-between;
+  }
+  .eyebrow { font-size:8pt; font-weight:800; letter-spacing:.18em;
+             text-transform:uppercase; color:#00904D; }
+  .head { display:flex; justify-content:space-between; align-items:baseline; }
+  .head .src { font-size:8pt; font-weight:700; letter-spacing:.1em;
+               text-transform:uppercase; color:#6c6c6c; }
+  h2 { font-size:29pt; font-weight:900; letter-spacing:-.02em; line-height:1.1; }
+  h2 em { font-style:normal; color:#00904D; }
+
+  .stars { display:flex; gap:1px; margin-bottom:3.5mm; }
+  .stars i { width:3.6mm; height:3.6mm; background:#00904D; display:block;
+             position:relative; }
+  .stars i:after {
+    content:""; position:absolute; inset:0.55mm;
+    background:#fff;
+    -webkit-mask:var(--s) center/contain no-repeat;
+            mask:var(--s) center/contain no-repeat;
+  }
+
+  .lead { border-top:2.5px solid #00904D; padding-top:6.5mm; }
+  .lead p { font-size:15.2pt; font-weight:500; line-height:1.42; letter-spacing:-.01em; }
+  .lead .who { margin-top:4.5mm; font-size:9pt; font-weight:700; letter-spacing:.04em; }
+  .lead .who s { text-decoration:none; color:#6c6c6c; font-weight:600; }
+
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:11mm 10mm;
+          padding-top:9.5mm; border-top:1px solid #2a2a2a; }
+  .grid .t h3 { font-size:11pt; font-weight:800; letter-spacing:-.01em;
+                margin-bottom:2.5mm; }
+  .grid .t p { font-size:10.1pt; font-weight:400; line-height:1.5; color:#e4e4e4; }
+  .grid .t .who { margin-top:3mm; font-size:8.2pt; font-weight:700; letter-spacing:.04em; }
+  .grid .t .who s { text-decoration:none; color:#6c6c6c; font-weight:600; }
+  .grid .t .stars { margin-bottom:2.5mm; }
+  .grid .t .stars i { width:3mm; height:3mm; }
+
+  .foot { padding-top:7mm; border-top:1px solid #1d1d1d; font-size:8pt; font-weight:700;
+          letter-spacing:.1em; text-transform:uppercase; color:#4a4a4a;
+          display:flex; justify-content:space-between; }
+</style></head><body>
+
+  <div class="head">
+    <div class="eyebrow">What other people say</div>
+    <div class="src">Trustpilot &nbsp;&middot;&nbsp; 5.0 out of 5</div>
+  </div>
+
+  <h2>I don&rsquo;t have to tell you<br>what I do. <em>They already did.</em></h2>
+
+  <div class="lead">
+    <div class="stars"><i></i><i></i><i></i><i></i><i></i></div>
+    <p>&ldquo;I met Yannick during a men&rsquo;s retreat in Bali, where he led a &lsquo;Men&rsquo;s Circle&rsquo;
+       discussion around a fire pit. He guided the session with real mastery &mdash; creating a safe, open,
+       and supportive space for everyone to share personal challenges without judgment. Yannick&rsquo;s
+       ability to foster trust, connection, and honest conversation among men was truly inspiring.&rdquo;</p>
+    <div class="who">Chris Abbott &nbsp;<s>&mdash;&nbsp; &ldquo;A transformative and powerful experience&rdquo; &nbsp;&middot;&nbsp; October 2025</s></div>
+  </div>
+
+  <div class="grid">
+    <div class="t">
+      <div class="stars"><i></i><i></i><i></i><i></i><i></i></div>
+      <h3>An Empathetic Guide</h3>
+      <p>&ldquo;I have never known anyone with such a gift for connecting with people; Yannick seems to
+         hear what remains unsaid, and patiently waits for the truth, should you be courageous enough
+         to share it.&rdquo;</p>
+      <div class="who">Kara &nbsp;<s>&middot;&nbsp; July 2025</s></div>
+    </div>
+
+    <div class="t">
+      <div class="stars"><i></i><i></i><i></i><i></i><i></i></div>
+      <h3>Just&hellip;wow</h3>
+      <p>&ldquo;He doesn&rsquo;t just write pretty words &mdash; he thinks in full marketing systems:
+         audience, positioning, psychology, customer journey&hellip; everything is connected and
+         everything has a purpose.&rdquo;</p>
+      <div class="who">Patrick Farsch &nbsp;<s>&middot;&nbsp; December 2025</s></div>
+    </div>
+
+    <div class="t">
+      <div class="stars"><i></i><i></i><i></i><i></i><i></i></div>
+      <h3>Great collaboration</h3>
+      <p>&ldquo;His writing flows so naturally that you forget you&rsquo;re reading marketing copy.
+         Our newsletter numbers have shot up since he came on board, and we keep getting comments
+         about how engaging our content is.&rdquo;</p>
+      <div class="who">Wouter van de Velde &nbsp;<s>&middot;&nbsp; February 2025</s></div>
+    </div>
+
+    <div class="t">
+      <div class="stars"><i></i><i></i><i></i><i></i><i></i></div>
+      <h3>Yannick&rsquo;s work is excellent</h3>
+      <p>&ldquo;He created content for 3 different audiences in Dubai, the US, and South Africa&hellip;
+         he worked as a thought partner, pushing back on things that I had said &mdash; it really
+         helped us to get a better end-result.&rdquo;</p>
+      <div class="who">Simon &nbsp;<s>&middot;&nbsp; March 2025</s></div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>Yannick Noah Bernard</span>
+    <span>Digital Content &amp; Communications Creator</span>
+  </div>
+
+<script>
+document.documentElement.style.setProperty('--s',
+  "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 1.6l3.1 6.9 7.5.8-5.6 5 1.6 7.4-6.6-3.8-6.6 3.8 1.6-7.4-5.6-5 7.5-.8z'/></svg>\")");
+</script>
+</body></html>
