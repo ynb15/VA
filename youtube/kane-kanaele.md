@@ -227,3 +227,48 @@ anderes.
 **Groesstes Stueck der Nische:** `Why is this number everywhere?`, 12,2 Mio,
 23 Minuten — klein geschrieben, ohne Caps, ohne genannte Zahl. Der Ausreisser
 macht das Gegenteil des Medians, wie bei AoD mit der geringsten Textflaeche.
+
+## Nachtrag 08.12. — was ausserhalb des Kanals ueber CTAs gemessen wurde
+
+Seine Vermutung: ein Abo-CTA in der Mitte laesst die Abozahl deutlich
+wachsen. **Die beste verfuegbare Evidenz sagt das Gegenteil.**
+
+**Begutachtet, und der einzige saubere Befund:** Anderson, Nguyen & Anderson
+(2025), *Like, comment, and subscribe: investigating the effectiveness of
+digital engagement prompts*, Journal of Research in Interactive Marketing,
+DOI 10.1108/JRIM-12-2024-0573. Methode: CTA und seine Position aus den
+Transkripten geholt, Engagement ueber die YouTube-API, nur gesprochene CTAs.
+Ergebnis: **„Like"-Aufforderungen heben die Likes, besonders in der Mitte des
+Videos. „Comment"- und „Subscribe"-Aufforderungen haben keinen signifikanten
+Effekt auf ihre jeweilige Kennzahl.** Die Stichprobengroesse steht nicht im
+Abstract; eine Drittseite nennt 8.500 Videos, gegen die Zeitschrift selbst
+konnte ich das nicht pruefen.
+
+**Der eine Datenpunkt, der fuer die Mitte spricht:** Content Labs, 4.914
+Kurzvideos — CTA in der Mitte 1,37x, CTA am Ende 0,96x, jeweils gegen die
+normalen Abrufe desselben Erstellers. **Aber: Kurzform, und die Zielgroesse
+sind Abrufe, nicht Abos.** Fuer seine Frage das falsche Format und die
+falsche Kennzahl.
+
+**Nicht belastbar:** „412 % mehr Klicks fuer interaktive Mid-Roll-CTAs
+zwischen 55 und 70 % Fortschritt gegen statische Endscreens" — Sekundaer­quelle,
+Wistia zugeschrieben, Klicks statt Abos, keine Primaerquelle gefunden.
+
+**Endscreens: es gibt keinen belastbaren Benchmark.** Die kursierenden 3 bis
+7 % Klickrate stammen von Werkzeuganbietern ohne Methode; eine Aufschluesselung
+nennt Abo-Button 0,5–2 %, Videoempfehlung 1–5 %, Playlist 0,5–3 %, alles
+unbelegt. YouTubes einziger veroeffentlichter CTR-Benchmark betrifft die
+**Impressions**-CTR (die Haelfte aller Kanaele liegt zwischen 2 und 10 %) und
+ist eine andere Groesse.
+
+**Ein verbreiteter Fehlschluss, den ich nicht weitergebe:** TubeBuddys Zahl,
+Endscreen-Klicker schauten im Schnitt 3:32 statt 1:40. Das vergleicht
+Menschen, die geklickt haben, mit allen — Selektion, kein Effekt.
+
+**Keine der Quellen misst gewonnene Abonnenten.** Alle messen Abrufe, Likes
+oder Klicks. Genau die Zahl, um die es geht, wird nirgends erhoben.
+
+**Was dazu zu seinem Bestand passt:** sein Mid-Roll sitzt bei 55 bis 64 % der
+Laufzeit (Aaronson 60:36 = 64 %, Kingsbury 71:51 = 59 %, Strassman
+58:24 = 55 %) — also im Fenster, das die eine unbelegte Zahl nennt.
+→ betrifft: content-*, head-of-content, alle
