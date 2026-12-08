@@ -100,3 +100,99 @@ liegt bei ihm.
 Die Folge liegt als **17,4-GB-mp4** im Drive. `video/master_schnitt.py` mit
 `video/drive_fernzugriff.py` holt per Bereichsanfrage nur die Blöcke im
 Fenster: für 125 s waren es **344 MB in 43 Anfragen**.
+
+---
+
+# Zweite Runde, 08.12. — seine fünf Punkte
+
+`YNB Podcast Matt Defina Initiation.mp4` · **74,9 s** · Tempo 1,2 · ohne
+Musik · ohne Fotoblitze · mit Outro. Die Abnahme läuft erstmals in allen
+acht Prüfungen durch.
+
+## Der Schnitt, wie er ihn wollte
+
+Komplett neu aus dem Master aufgebaut, nicht aus der Kette der Vorfassungen
+— nur so blieb am Ende Luft für das letzte Wort. Alle Grenzen am Pegel in
+0,05-s-Schritten geprüft.
+
+| roh von–bis | Inhalt | Einstellung |
+|---|---|---|
+| 6,60–8,80 | „There's this African proverb," | Totale 1 |
+| 11,44–14,12 | „when we don't initiate the boys," | Yannick nah |
+| 15,45–34,01 | „burn the village … Substack … no victory" | Yannick nah |
+| 34,01–38,61 | Mitte der Note | Totale 2 |
+| 38,61–56,05 | Ende der Note **+ die Frage** | Yannick nah |
+| 79,50–107,48 | „they forge your character …" | Matt nah |
+| 107,48–115,61 | weiter | Totale 3 |
+| 115,61–118,55 | „…new stage of life." + 0,75 s Luft | Matt nah |
+
+Geschnitten: die Denkpause (8,80–11,44), der Versprecher „they will keep"
+(14,12–15,45), Matts Anlauf (56,05–79,50). **Jeder Abschnitt liegt in genau
+einer Kameraeinstellung** — Bild- und Tonschnitt fallen zusammen.
+
+## Die Übergänge: eine Kamerafahrt statt eines Sprungs
+
+In der Nahaufnahme ist der Kopf **440 px** hoch, in der Totale **100** —
+Faktor 4,4. Daher der Sprung. Ein engerer Zuschnitt bringt nur auf 2,2
+(550 px, enger wird 1080p-Material matschig), eine Überblendung kostet je
+Übergang 0,3 s Laufzeit, die dem Ton fehlen.
+
+Also: **die Totale beginnt eng auf dem Kopf (`zoompan` z=1,55) und weitet
+sich über eine Sekunde; vor dem Rückschnitt fährt sie wieder hinein.** Der
+Schnitt liegt zwischen zwei gleich großen Köpfen. Alle sieben Übergänge
+Bild für Bild geprüft.
+
+Zuschnitte: Totale 1 `550:550:120:160`, Totale 2 `550:550:80:170`,
+Totale 3 `550:550:1280:150`. **Die drei Totalen sind unterschiedlich
+gerahmt** — einen Wert an einer Stelle zu messen und überall zu verwenden,
+war mein Fehler im ersten Anlauf.
+
+## Die Timing-Ursache, die ich dreimal verfehlt habe
+
+**Am Anfang eines Whisper-Fensters klingt oft noch das Wort davor aus.**
+`why` bekam 39,14–41,06; bei 39,14 lief das Ende von `strength`, dann 1,5 s
+Stille, das Wort selbst erst ab 40,95. Mein Verfahren nahm den **ersten**
+Ton im Fenster — 39,15 — und rückte folglich nichts.
+
+Daran konnten die Grenzwerte nichts ändern, an denen ich vorher gedreht
+hatte (erst 0,6 der Wortdauer, dann 0,9 s, dann 2,5 s). Die Regel musste
+eine andere sein: **ein Wort beginnt nach der LETZTEN langen Stille in
+seinem Fenster.**
+
+| | beanstandete Fassung | jetzt |
+|---|---|---|
+| schlimmster Vorlauf | 730 ms | **140 ms** |
+| Mittel | 104 ms | 59 ms |
+| gerückte Wörter | 7 von 196 | **25 von 196** |
+| letzte Einblendung | 0,46 s | 0,72 s |
+
+Dabei fiel auf, dass *„…does your strength."* und *„Why are…"* in **einer**
+Zeile standen (`STRENGTH WHY`), über die Satzgrenze hinweg — in jeder
+Fassung gleich, weil `whisper_cues` die Grenze an der Lücke zwischen den
+Wortzeiten erkennt und die hier null war. `an_stille_trennen()` misst sie
+jetzt am Ton.
+
+## Die weiteren Griffe in `kino-shorts2.py`
+
+* **Mindeststandzeit gilt im Short, nicht in der Vorlage.** Bei Tempo 1,2
+  wurden aus 0,55 s im Bild 0,46 s — darum stand „life" wieder zu kurz.
+* **Wörter, deren Fenster ganz in einer Stille liegt**, wandern auf den
+  nächsten Sprechbeginn. („WHEN YOU'RE": 730 ms vor dem Ton.)
+* **Zu kurze Einblendungen werden zusammengelegt**, 109 → 88. Zehn standen
+  nur 0,17 s — fünf Bilder, die niemand liest. Verschmolzen wird nur, was
+  bloß wegen der Wortzahl geschlossen wurde, bis 22 Zeichen, und nie über
+  eine gemessene Sprechpause hinweg.
+* **Die Sprechschwelle** war als `min(boden+12, laut-18)` berechnet, also
+  die großzügigere der beiden — an diesem Material −57,2 dB, wo schon der
+  Raumton als Sprache gilt. Jetzt `max(boden+10, median-18)` = −42,6 dB.
+
+## `video/untertitelprobe.py`
+
+Neu. Meldet **vor** dem Rendern: Standzeiten unter der Grenze (nur wo Platz
+zum Verlängern ist), Beginn in der Stille, Schluss mitten im Wort mit
+folgender Lücke, und Wortwiederholungen — letztere hätten den Versprecher
+gefunden, den ich im Bild stehen ließ.
+
+Die erste Fassung des Werkzeugs meldete 185 Befunde, davon rund 110 falsch,
+und war damit nutzlos. Geschärft auf 28. **Ein Prüfwerkzeug, das den
+bekannten Fehler nicht findet oder in Fehlalarmen ertränkt, ist keins.**
