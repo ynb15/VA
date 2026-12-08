@@ -227,3 +227,25 @@ hat, war die sichere Variante — und sie ist weg.**
 nicht „frei", sondern **ungetestet**. Ein ungetesteter Titel ersetzt keinen
 vorgegebenen, und die vorgegebene Fassung wird nicht gelöscht, solange die neue
 nicht durchgelaufen ist.
+
+### Was daraus wurde, 08.12. 16:02 Kapstadt
+
+**Zwei Fassungen liegen bei ihm, beide 69,00 s:**
+
+| Fassung | Stand | Ton |
+|---|---|---|
+| **ohne Bett**, nur Sprache | bei ihm seit 12:27 | dieselbe Datei wie die Grundfassung der ungeschnittenen Variante |
+| **mit „Mom's Got Work"** | bei ihm seit 16:02 | Adam Taylor ab Songsekunde 0, Stimme −31,5 dB, Bett −17,6 → **−13,9 dB**, Ausblende 4,21 s ins Outro, Spitze **−5,7 dBFS** |
+
+Die gesperrte Daylight-Datei liegt weiter bei ihm, nichts wurde gelöscht.
+
+**Der Grund, warum nichts zurückzuholen war:** `video/shorts/*.mp4` steht in
+`.gitignore`. Die gelöschte Fassung war nie in git —
+`git log --all --diff-filter=D -- "video/shorts/*.mp4"` gibt null Treffer. **Ein
+gelöschter Render ist endgültig weg; der Branch ist kein Netz darunter.**
+
+**Eine bewusste Abweichung des Zweigs:** gelöscht war die **geschnittene
+53-s-Fassung**, neu gebaut wurde die **ungeschnittene 69-s-Fassung** mit „Mom's
+Got Work" — weil er am 08.12. gegen 12:0x *„ich will die ungeschnittene
+Variante"* gesagt hat und die 60-Sekunden-Grenze an *In This Shirt* hing, nicht
+an diesem Titel. Die 53-s-Fassung ist auf Zuruf in rund zehn Minuten da.

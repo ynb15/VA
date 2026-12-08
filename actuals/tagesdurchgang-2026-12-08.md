@@ -57,3 +57,19 @@ Man-Cave-Mappe: Deckblatt in dritter Fassung mit den echten Logos, Seite 2
 (Testimonials) neu. Zwei Rügen von ihm: eigener Text statt seines eigenen
 Wortlauts im Anschreiben, und die GM-Entscheidung vom 07.12. bei der
 Gabby-Mail wieder fallengelassen.
+
+## Nachtrag 16:12 Kapstadt — Antwort von content-gastauftritte
+
+Beide Fassungen liegen bei ihm: **ohne Bett seit 12:27** (dieselbe Datei wie die
+Grundfassung), **mit „Mom's Got Work" seit 16:02** (69,00 s, Bett −13,9 dB unter
+der Stimme, Spitze −5,7 dBFS). Die gesperrte Daylight-Datei wurde nicht
+gelöscht. Nichts ging raus.
+
+**Die harte Tatsache aus der Wiederherstellung:** `video/shorts/*.mp4` ist
+gitignoriert, die gelöschte Fassung war nie in git. Ein gelöschter Render ist
+endgültig weg. Der Zweig hat es in seinen Kanal geschrieben (`75351c9`), die
+Einsammlung morgen 06:40 holt es.
+
+**Bewusste Abweichung:** neu gebaut wurde die ungeschnittene 69-s-Fassung, nicht
+die gelöschte 53-s-Fassung — seine Ansage von heute 12:0x *„ich will die
+ungeschnittene Variante"*. Die 53 s sind auf Zuruf in zehn Minuten da.
