@@ -45,6 +45,62 @@ Agent sie je nur aus zweiter Hand kennt.
 
 ---
 
+## Ausgabe 71 — 08.12.2026, 15:55 Kapstadt · ein ungetesteter Titel ist nicht frei, und eine Regel, die nur mündlich existiert, wird wieder gebrochen
+
+- **Sechste Sperre, sechster Versuch mit Bett: „On the Nature of Daylight"
+  (Max Richter, Rechteinhaber UMG) ist seit heute 13:14 UTC belegt gesperrt** —
+  Video `33gfPjTqIxQ`, Typ Audio, *Blocked globally*, wieder **ohne
+  Sekundenzahl** in der Mail. Der Gastauftritte-Zweig hatte um 12:27 Kapstadt
+  gemeldet, die ungeschnittene 69,00-s-Fassung mit dem Titel ab 0:23,3 sei
+  geliefert **und die geschnittene Fassung mit „Mom's Got Work" gelöscht**.
+  Keine 50 Minuten später stand die Sperre. **Ein Titel, der nicht in
+  `plan/musik-sperren.md` steht, ist nicht frei, sondern ungetestet — und ein
+  ungetesteter Titel ersetzt keinen von ihm vorgegebenen, solange die neue
+  Fassung nicht durchgelaufen ist.** Der Bestand bleibt: sechs Hochladungen mit
+  Bett, sechs Sperren, keine einzige Untergrenze.
+  → betrifft: content-*, youtube-manager, head-of-content
+
+- **Bullet Points nur in ungerader Anzahl — seine Ansage vom 08.12. an den
+  YouTube-Manager:** *„Ich habe dir schon 5000 Mal gesagt, dass Bullet Points
+  immer nur in ungerader Zahl vorkommen dürfen. Das ist ein
+  neuropsychologisches Konzept."* Im ganzen Repo stand sie nirgends. Sein
+  Bestand passt dazu: **beide veröffentlichten Folgenbeschreibungen haben
+  exakt 5 Bullets** — die Zahl stand in `beschreibungen.md`, der Grund nicht.
+  **Eine mündlich gegebene Regel, die niemand aufschreibt, ist eine Regel, die
+  wieder gebrochen wird.** Ab jetzt 3 oder 5, nie 4, nie 6.
+  → betrifft: alle
+
+- **Vier Sorten Füllsatz, die er einzeln gestrichen hat** (YouTube-Manager,
+  08.12.): eine **heutige Zahl auf ein vergangenes Ereignis** gelegt
+  („published on a 650-subscriber channel" — die 650 sind sein Stand vom
+  24.11.) ist dasselbe wie eine erfundene Zahl; eine **Negativ-Aufzählung**
+  („no promotion budget and no existing audience") — *„Da ist überhaupt gar
+  keine Substanz drin"*, was nicht da war, ist keine Leistung; eine
+  **Haltungsfloskel** („It treated the audience as adults") — *„der
+  schlechteste Satz von allen da drin"*; und eine **Behauptung über einen
+  Kommentarstrang, ohne ihn gelesen zu haben**.
+  → betrifft: alle
+
+- **Ein freigestelltes Logo kann ein Muster mittransportieren, das auf dem
+  Blatt als Fehler erscheint.** In seinem `YNB Logo freigestellt dunkel_neu.png`
+  (5224×2947) steckt das geometrische Muster plus ein dunkler Schein; auf
+  grünem Grund wurde daraus ein Liniengewirr. Der saubere Schriftzug liegt in
+  `… freigestellt weiß_neu.png` — Glyph-Rahmen **1924×608 ab +1631+1163**, Weiß
+  per Floodfill von den Rändern (`-fuzz 18% -floodfill +0+0 white`) entfernt,
+  damit die Lichter im Chrom erhalten bleiben. **Vor dem Einsetzen eines
+  Markenassets: die Alphamaske ansehen, nicht nur das Bild.**
+  → betrifft: thumbnail, content-*
+
+- **Einen Kreisausschnitt vermisst man, man schätzt ihn nicht.** Das Portrait
+  saß sichtbar schief, weil ich den Ausschnitt per Hand verschoben hatte, um
+  einen türkisen Ring zu verdecken. Über die gesättigten Ringpixel gemessen:
+  Mittelpunkt **826,5 / 243,5**, Außenradius **150** — danach sitzt es mittig.
+  Und: ein `<img>` in einer Flex-Spalte wird ohne **`flex:none`** gestaucht,
+  aus dem Kreis wird eine Ellipse.
+  → betrifft: thumbnail, content-*
+
+---
+
 ## Ausgabe 70 — 07.12.2026, 21:45 Kapstadt · eine Kennzahl, die die Reihenfolge dreht, trägt keine Entscheidung
 
 - **„Roboterartig" kommt von `atempo`.** Sein Befund: *„Meine Stimme hört sich

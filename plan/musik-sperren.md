@@ -27,6 +27,7 @@ die He's-Alive-Mail nachgelesen: keine Zahl.
 | 22.10. 14:21 | `nHQIvWANN04` | Comptine d'un autre été, **Klaviercover** | LatinAutor-UMPG u. a. | **Melody or lyrics** | dito |
 | **29.10. 14:28** | `SKhewF6PZzc` · „YNB Podcast German Scandal" | **HE'S ALIVE — Adam Taylor** | LatinAutorPerf, SOLAR, UMPG Publishing, UMPI | **Melody or lyrics** | **98,82 s** (Hauptteil 94,57 s + Outro), Bett ab Songsekunde **109** |
 | 16.10. | „YNB Podcast David Sutcliffe Hollywood" | unbekannt | — | — | Mail im Papierkorb |
+| **08.12. 13:14** | `33gfPjTqIxQ` · „YNB Podcast David Sutcliffe Lines On The Nature Of Daylight 1" | **On the Nature of Daylight — Max Richter** (Louisa Fuller, Natalia Bonner, John Metcalfe, Philip Sheppard, Chris Worsey) | **UMG** | Audio | **Bett ab 0:23,3 in der 69,00-s-Fassung** — also ~45,7 s |
 
 **Alle: `Blocked globally`.** Vier davon hatte Cinematic am 22.10. im Volltext
 nachgelesen, die fünfte habe ich heute selbst in der Mail vom 29.10. geprüft.
@@ -203,3 +204,26 @@ gebaut.
 gilt: nach seiner Bestätigung wird gebaut, nicht nachgefasst.** Das hier ist
 kein vierter Anlauf derselben Argumente, sondern zwei Sperren, die es am 22.10.
 noch nicht gab. **Einmal gesagt, dann liegt es bei ihm.**
+
+## Nachtrag 08.12.2026, 15:5x Kapstadt — sechste Sperre, sechster Versuch
+
+**„On the Nature of Daylight" ist jetzt belegt gesperrt.** Die Mail kam heute
+13:14 UTC, Video `33gfPjTqIxQ`, Rechteinhaber **UMG**, Typ Audio, *Blocked
+globally*. Derselbe Satz wie immer, wieder **ohne Sekundenzahl**:
+*„exceeds the length limits set by the copyright holder."*
+
+**Der Befund von oben hält damit unverändert: sechs Hochladungen mit Bett,
+sechs Sperren.** Es gibt weiterhin keinen einzigen durchgelaufenen Short mit
+Musikbett, und damit keine Untergrenze für irgendeinen Titel.
+
+**Was heute neu ist: der Titel war bis heute ungetestet.** Der
+Gastauftritte-Zweig hat um 12:27 Kapstadt gemeldet, die ungeschnittene
+69,00-s-Fassung mit *The Nature of Daylight* ab 0:23,3 sei geliefert **und die
+geschnittene Fassung mit „Mom's Got Work" gelöscht**. Keine 50 Minuten später
+stand die Sperre. **Der Ersatztitel, den Yannick am 05.11. selbst vorgegeben
+hat, war die sichere Variante — und sie ist weg.**
+
+**Regel, die daraus folgt:** ein Titel, der nicht in dieser Tabelle steht, ist
+nicht „frei", sondern **ungetestet**. Ein ungetesteter Titel ersetzt keinen
+vorgegebenen, und die vorgegebene Fassung wird nicht gelöscht, solange die neue
+nicht durchgelaufen ist.
