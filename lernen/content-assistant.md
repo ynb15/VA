@@ -108,3 +108,58 @@ gemacht.
 OFFEN, nicht von mir zu entscheiden: Shorts III gibt auf Wunsch 2160x3840
 aus, weil seine eigenen Exporte so liegen. Vorgabe bleibt bis zu seiner
 Antwort 1080x1920 — das Format, in dem er bisher alles abgenommen hat.
+
+## 08.12. — Whisper erfindet am stillen Schluss ein Outro
+
+Der Entreprisoneur-Short endete in der Schrift mit **„THANKS FOR WATCHING"**.
+In der Aufnahme sagt das niemand. Whisper hängt das an jeden Schluss, der in
+Stille ausläuft — dasselbe Muster wie das erfundene „Uhh" an einem harten
+Toneinsatz. Erkennbar daran, dass es beim ersten Durchlauf (Schnitt 0,75 s
+früher, also mitten im Wort) fehlte und erst auftauchte, als der Schnitt in
+die Stille hineinreichte.
+
+Gegenmittel in `korrekturen.txt`, aber **eng gefasst**: nicht
+`thanks for watching ->`, sondern mit den beiden Wörtern davor als Anker.
+Sonst verschwindet ein echtes Danke, das irgendwann jemand sagt.
+
+**Regel: die letzte Einblendung jedes Shorts einzeln ansehen.** Sie steht am
+Rand der Tonspur und ist damit die Stelle, an der das Modell am ehesten
+dichtet. Prüfen kostet eine Zeile, Nichtprüfen kostet eine Runde bei ihm.
+
+## 08.12. — Ein Standbild ist kein Ausweg, wenn der Mund spricht
+
+Zwischen den beiden Nahaufnahmen liegt 0,67 s Totale (beide im Bild, in 9:16
+nicht darstellbar). Ich hatte sie als `"tot": true` mit Standbild überbrückt.
+Darin liegt aber **„productivism"** (28,960–29,440) — die Pointe seiner
+Definition. Ein stehendes Bild zu einem sprechenden Mund ist ein Defekt:
+Bild und Ton widersprechen sich sichtbar. 0,67 s eingefrorene Lippen liest
+jeder als technischen Fehler, nicht als Schnitt.
+
+Richtig ist das Gegenteil: die Totale **zeigen**, eng auf den Sprecher
+zugeschnitten (`143:132:425:756` statt `51:0:608:1080`). Zwei Gründe, beide
+nachgemessen, nicht geschätzt:
+* Der enge Kasten hält den Kopf nahe an der Größe der Nachbar-Einstellungen;
+  der volle 9:16-Kasten macht ihn winzig.
+* Der volle Kasten holt das **eingebrannte YNB-Wasserzeichen** (Quelle
+  x 30–190, unten) für 0,6 s ins Bild — in den Nahaufnahmen ist es außerhalb.
+  Ein aufblitzendes Wasserzeichen ist für sich schon ein Fehler.
+
+`"tot"` gehört nur dorthin, wo auch **nicht gesprochen** wird.
+
+## 08.12. — Die Nahtprobe schweigt über überbrückte Grenzen
+
+An der Grenze 28,900 meldete `nahtprobe.py` *0 Sprünge → FEHLER*. Die Datei
+war in Ordnung: dort stand das Bild still, also ändert sich nichts. Und
+umgekehrt gefährlicher: die zweite Grenze meldete *1 Sprung → OK*, obwohl
+die Probe sie gar nicht prüfen konnte — das erste Bild der neuen Kamera war
+vom Standbild verdeckt. **Eine überbrückte Grenze ist von der Nahtprobe nicht
+prüfbar, in keine Richtung.** Erst mit lebender Einstellung sagt sie etwas.
+
+Dazu zwei Lesefehler von mir am selben Werkzeug:
+* `schnittgrenze.py` nimmt ein Fenster von **±0,7 s**, nicht ±0,5. Eine Sonde
+  auf 29,55 meldete den Schnitt bei 28,92 — völlig korrekt, denn der lag im
+  Fenster. Bei zwei Schnitten unter 1,4 s Abstand muss die Sonde so gesetzt
+  werden, dass nur einer im Fenster liegt (hier 29,95).
+* Am A/B-Stoß **fehlt** Bild 886 im Zeitraster: die Messung springt von
+  885,64 auf 887,64. Die Grenze gehört auf 29,5667 (Bild 887), nicht auf die
+  gerechneten 29,5333. Wieder: zählen, nicht rechnen.

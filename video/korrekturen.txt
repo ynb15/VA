@@ -108,3 +108,6 @@ erm ->
 the concept of entrepreneur to me -> the concept of Entreprisoneur to me
 entrepreneur prisoners -> Entreprisoneurs
 an entrepreneur entrepreneur whatever -> an entrepreneur Entreprisoneur whatever
+# Whisper haengt an stillen Schluessen gern "Thanks for watching" an - das
+# steht in KEINER Aufnahme. Eng gefasst, damit ein echtes Danke stehen bleibt.
+optimization game thanks for watching -> optimization game
