@@ -3,7 +3,7 @@ const { chromium } = require('playwright');
   const b = await chromium.launch();
   const p = await b.newPage();
   await p.goto('file:///home/user/VA/drafts/mancave/content.html', { waitUntil: 'load' });
-  await p.pdf({ path: '/home/user/VA/drafts/mancave/Yannick Bernard - Content Piece.pdf',
+  await p.pdf({ path: '/home/user/VA/drafts/mancave/YNB-Content-Piece.pdf',
                 format: 'A4', printBackground: true });
   await b.close();
 })();
