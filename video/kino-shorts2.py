@@ -455,6 +455,40 @@ def worte_am_ton(cues, db, schwelle, schritt, rand=0.06):
     return raus, gerueckt, (verschoben / gerueckt if gerueckt else 0.0)
 
 
+def kurze_zusammenfassen(cues, min_dauer, max_zeichen=22, luecke=0.10):
+    """Zwei zu kurze Einblendungen zu einer machen, statt sie flackern zu lassen.
+
+    Bei schneller Rede sind zwei Woerter in 0,17 s gesprochen — fuenf Bilder,
+    die niemand liest. Verlaengern geht nicht, die naechste Einblendung
+    schliesst direkt an. Also werden sie zusammengelegt: aus „where you" +
+    „learn about" wird eine Zeile, die doppelt so lange steht.
+
+    Verschmolzen wird NUR, was ohnehin bloss wegen der Wortzahl geschlossen
+    wurde (`grund == "voll"`). Seine Regel vom 20.10. bleibt unangetastet:
+    eine Einblendung laeuft nie ueber eine Satzgrenze, eine Atempause oder
+    einen Abschnittswechsel.
+    """
+    raus = []
+    i = 0
+    while i < len(cues):
+        c = dict(cues[i])
+        while (c["end"] - c["start"] < min_dauer
+               and c.get("grund") == "voll"
+               and i + 1 < len(cues)
+               and cues[i + 1]["start"] - c["end"] <= luecke
+               and len(c["text"]) + 1 + len(cues[i + 1]["text"]) <= max_zeichen):
+            n = cues[i + 1]
+            c = {**n,
+                 "start": c["start"],
+                 "end": n["end"],
+                 "text": c["text"] + " " + n["text"],
+                 "woerter": list(c["woerter"]) + list(n["woerter"])}
+            i += 1
+        raus.append(c)
+        i += 1
+    return raus
+
+
 def cues_nachbessern(cues, db, schwelle, schritt, min_dauer=0.55,
                      max_nach=0.45):
     """Mindeststandzeit sichern, nachdem die Woerter am Ton sitzen.
@@ -554,8 +588,13 @@ def main():
     # der Vorlage sind bei Tempo 1,2 nur 0,46 s im Bild. Genau darum stand
     # das letzte Wort "life" wieder zu kurz, obwohl die Grenze gesetzt war.
     min_vorlage = a.min_standzeit * a.tempo
+    vor_zusammen = len(cues)
+    cues = kurze_zusammenfassen(cues, min_vorlage)
     cues = cues_nachbessern(cues, db, schwelle, schritt,
                             min_dauer=min_vorlage)
+    if len(cues) != vor_zusammen:
+        print(f"  Zu kurze Einblendungen zusammengelegt: "
+              f"{vor_zusammen} -> {len(cues)}")
     kurz = sum(1 for c in cues if c["end"] - c["start"] < min_vorlage - 0.01)
     print(f"  Am Ton festgemacht: {n_wort:.0f} von {worte_ges} Woertern "
           f"gerueckt, im Mittel {mittel * 1000:.0f} ms, "
