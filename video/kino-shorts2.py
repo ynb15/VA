@@ -431,6 +431,24 @@ def worte_am_ton(cues, db, schwelle, schritt, rand=0.06):
                     a = a2
                 if b - b2 > rand:
                     b = max(b2, a + 0.08)
+            else:
+                # Das Wort liegt GANZ in der Stille — Whisper hat es vor die
+                # Pause gesetzt, in die es nicht gehoert. Der schlimmste
+                # Einzelfall am 08.12.: "WHEN YOU'RE" stand 730 ms vor dem
+                # Ton, weil sein ganzes Fenster (52,32-53,26) in einer Pause
+                # lag, die erst bei 53,00 endet. Bis dahin blieben solche
+                # Woerter unangetastet. Jetzt wandert das Wort auf den
+                # naechsten Sprechbeginn.
+                k = j
+                grenze = int((a + 0.90) / schritt)
+                while k < min(grenze, len(db)) and not ueber(k):
+                    k += 1
+                if ueber(k):
+                    neu_a = max(a, k * schritt - 0.06)
+                    gerueckt += 1
+                    verschoben += neu_a - a
+                    b = max(b, neu_a + 0.15)
+                    a = neu_a
             ws.append({**w, "start": a, "end": b})
         raus.append({**c, "woerter": ws,
                      "start": ws[0]["start"], "end": ws[-1]["end"]})
@@ -531,14 +549,22 @@ def main():
     db, schwelle, schritt = sprechfenster(a.vorlage)
     worte_ges = sum(len(c["woerter"]) for c in cues)
     cues, n_wort, mittel = worte_am_ton(cues, db, schwelle, schritt)
+    # Die Mindeststandzeit gilt im FERTIGEN Short, nicht in der Vorlage.
+    # Die Vorlage laeuft auf Tempo 1,0, das Short auf `--tempo` - 0,55 s in
+    # der Vorlage sind bei Tempo 1,2 nur 0,46 s im Bild. Genau darum stand
+    # das letzte Wort "life" wieder zu kurz, obwohl die Grenze gesetzt war.
+    min_vorlage = a.min_standzeit * a.tempo
     cues = cues_nachbessern(cues, db, schwelle, schritt,
-                            min_dauer=a.min_standzeit)
-    kurz = sum(1 for c in cues if c["end"] - c["start"] < a.min_standzeit - 0.01)
+                            min_dauer=min_vorlage)
+    kurz = sum(1 for c in cues if c["end"] - c["start"] < min_vorlage - 0.01)
     print(f"  Am Ton festgemacht: {n_wort:.0f} von {worte_ges} Woertern "
           f"gerueckt, im Mittel {mittel * 1000:.0f} ms, "
           f"Schwelle {schwelle:.1f} dB"
           + (f"; {kurz} Standzeiten bleiben unter {a.min_standzeit:.2f}s"
              if kurz else ""))
+    if kurz:
+        print(f"  (Mindeststandzeit {a.min_standzeit:.2f}s im Short = "
+              f"{min_vorlage:.2f}s in der Vorlage)")
     if a.srt_out:
         n = SR.cues_als_srt(cues, a.srt_out, tempo=a.tempo)
         print(f"  {n} Zeilen nach {a.srt_out}")
