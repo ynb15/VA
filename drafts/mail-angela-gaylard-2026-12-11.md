@@ -30,8 +30,9 @@ Cheers Angela,
 Attached, ahead of COB: resume, cover letter and the content piece.
 
 Timing couldn't be better - my episode with Matt Defina went live this week.
-[LINK] He's the reason I know The Man Cave from the inside and not off the
-website.
+[LINK] He's the one who put The Man Cave on my radar in Bali.
+
+I've been waiting for this opportunity for over a year now.
 
 Dreaming Big,
 Yannick
@@ -42,16 +43,16 @@ Yannick
 
 1. **`[LINK]`** — die YouTube-URL der Defina-Folge. Geht sie Freitag nicht raus,
    fällt der Absatz weg; *„went live this week"* stimmt sonst nicht.
-2. **Die Mappe.** Seite 3 (Content-Stück) und Seite 4 (CV) sind noch nicht
-   gebaut.
-3. **Ein PDF als Anhang, nicht fünf.**
+2. **Ein PDF als Anhang:** `bewerbung/mancave/YNB-The-Man-Cave-Application.pdf`,
+   sechs Seiten.
 
 ## Was raus ist
 
-**Ihre eigene Aufzählung** (*„what I made, what was mine, why it worked"*) — das
-steht in der Mappe, hier wäre es Nachplappern.
+**„I know The Man Cave from the inside"** — stimmt nicht, er war nie drin. Was
+stimmt: Matt hat ihm in Bali davon erzählt.
 
-**Die Funktionskette** (*„booked, recorded, cut, titled, thumbnailed"*) — er
-will sie nicht mehr sehen.
+**Ihre eigene Aufzählung** (*„what I made, what was mine, why it worked"*) — steht
+in der Mappe, hier wäre es Nachplappern.
 
-**„Everything in there is work I've already done, not a plan"** — ohne Substanz.
+**Die Funktionskette** (*„booked, recorded, cut, titled, thumbnailed"*) und
+*„Everything in there is work I've already done"*.
