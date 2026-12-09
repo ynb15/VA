@@ -34,28 +34,54 @@ print(f"Schwelle {schwelle:.1f} dBFS, {len(einsaetze)} Spracheinsaetze")
 
 roh_cues = json.load(open(ein))
 idx = [i for i, q in enumerate(roh_cues) if q.get("start") is not None]
-letzte = -1.0
+S = [roh_cues[i]["start"]/tempo for i in idx]
+O = einsaetze
+
+# Zuordnung Einblendung -> Spracheinsatz, der Reihe nach und eindeutig.
+# Die erste Fassung nahm je Einblendung "den letzten Einsatz davor". Das
+# bricht, sobald Whisper um mehr als ein Wort hinterherhaengt: am 09.12. sass
+# "HARNESSED FOR" auf dem gesprochenen "productivity", weil beide Einblendungen
+# denselben spaeten Einsatz griffen. Eine monotone Zuordnung kann das nicht.
+GROSS = 1e9
+VOR, NACH = 1.60, 0.35          # soweit darf eine Einblendung wandern
+n, m = len(S), len(O)
+dp = [[GROSS]*(m+1) for _ in range(n+1)]
+wahl = [[None]*(m+1) for _ in range(n+1)]
+dp[0][0] = 0.0
+for i in range(n+1):
+    for j in range(m+1):
+        if dp[i][j] >= GROSS: continue
+        if j < m and dp[i][j] < dp[i][j+1]:      # diesen Einsatz auslassen
+            dp[i][j+1] = dp[i][j]; wahl[i][j+1] = ("x", i, j)
+        if i < n and j < m:
+            d = S[i] - O[j]
+            if -NACH <= d <= VOR:
+                k = dp[i][j] + abs(d)
+                if k < dp[i+1][j+1]:
+                    dp[i+1][j+1] = k; wahl[i+1][j+1] = ("=", i, j)
+        if i < n and dp[i][j] + 0.9 < dp[i+1][j]:  # Einblendung bleibt, wo sie ist
+            dp[i+1][j] = dp[i][j] + 0.9; wahl[i+1][j] = ("-", i, j)
+j = min(range(m+1), key=lambda q: dp[n][q])
+zuordnung = {}
+i = n
+while i > 0 or j > 0:
+    art, pi, pj = wahl[i][j]
+    if art == "=": zuordnung[pi] = O[pj]
+    i, j = pi, pj
 versetzt = 0
 for k, i in enumerate(idx):
+    if k not in zuordnung: continue
     q = roh_cues[i]
-    s = q["start"]/tempo
-    kand = [e for e in einsaetze if letzte + 0.02 < e <= s + 0.25 and e >= s - 1.20]
-    if not kand:
-        letzte = max(letzte, s)
-        continue
-    neu = kand[-1]
-    d = neu - s
-    if abs(d) < 0.08:
-        letzte = max(letzte, neu)
-        continue
+    neu_s = zuordnung[k]*tempo
+    d = neu_s - q["start"]
+    if abs(d)/tempo < 0.08: continue
     versetzt += 1
-    q["start"] = neu*tempo
-    if q["end"]/tempo < neu + 0.25:
-        q["end"] = (neu + 0.25)*tempo
+    q["start"] = neu_s
+    if q["end"] < neu_s + 0.25*tempo: q["end"] = neu_s + 0.25*tempo
     if q.get("woerter"):
-        q["woerter"] = [{**w, "start": w["start"] + d*tempo,
-                         "end": w["end"] + d*tempo} for w in q["woerter"]]
-    letzte = neu
+        q["woerter"] = [{**w, "start": w["start"]+d, "end": w["end"]+d}
+                        for w in q["woerter"]]
+
 # Mindeststandzeit. Ohne sie quetscht das Ausrichten Einblendungen auf
 # Bruchteile einer Sekunde: am 09.12. stand "PEOPLE ARE JUST" 0,22 s im Bild,
 # und Yannick fragte zu Recht, wo das Wort hin sei. Wer zu eng am Vorgaenger
