@@ -222,3 +222,32 @@ Drei Lehren, und die erste ist die teuerste:
 Dazu `video/gleichlauf.py`: Whispers Einblendezeiten laufen auf diesem
 Material bis zu 1,4 s hinter dem Ton her. Man hoert das Wort und liest es
 erst danach — auch das klingt wie "verschluckt".
+
+## 09.12. — Drei Gruende, aus denen ein Wort "fehlt", und keiner war der Ton
+
+Yannick hat sieben Runden lang gesagt, "productivity" sei nicht zu hoeren.
+Der Ton war in allen Fassungen bitgleich (gleiche Pruefsumme), der Wortlaut
+nachweislich vollstaendig (185 Woerter Quelle, 186 Short bei large-v3). Die
+drei echten Ursachen, nacheinander gefunden:
+
+1. **Die Stummschaltung** lag auf den letzten beiden Silben. Ihre Grenze kam
+   aus Whispers Wortzeiten. Behoben, siehe oben.
+2. **Die Einblendung stand 0,44 s im Bild.** Ein Fuenfsilber blitzt dann nur
+   auf. Mindeststandzeit 0,45 s, Luecken bis zur naechsten Einblendung
+   schliessen, Obergrenze 2,2 s.
+3. **Die Schrift lag auf dem falschen Wort.** `medium` hatte die Wortgrenzen
+   um fast ein Wort verschoben: "HARNESSED FOR" stand von 9,82 bis 10,72,
+   also genau waehrend "productivity" gesprochen wurde. Keine Nachjustierung
+   richtet das, wenn die Zuordnung selbst falsch ist.
+
+Was hilft: die Einblendungen aus **large-v3** bauen statt aus `medium`. Auf
+derselben Stelle setzt large-v3 "harnessed for productivity." auf 9,12-11,16,
+also ueber die ganze gesprochene Strecke. Kostet etwa vier Minuten je Short.
+
+Und: **nach Zeichen gruppieren, nicht nur nach Woertern.** "HARNESSED FOR
+PRODUCTIVITY" sind drei Woerter und 26 Zeichen - das bricht zweizeilig um.
+Grenze 18 Zeichen, dann bleibt alles einzeilig.
+
+Letzte Lehre, die teuerste: wenn er sagt, er hoere etwas nicht, dann stimmt
+etwas - auch wenn jede Messung sagt, der Ton sei in Ordnung. Dreimal lag die
+Ursache woanders, als ich gesucht habe.
