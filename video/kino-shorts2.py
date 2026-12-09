@@ -521,6 +521,18 @@ def an_stille_trennen(cues, db, schwelle, schritt, max_stille=0.35):
     return raus
 
 
+# Woerter, die einen neuen Satzteil eroeffnen. Vor ihnen wird nie
+# zusammengelegt. Seine Ansage vom 09.12.: *„du kannst eigentlich nicht die
+# Woerter, wenn 'n Hauptsatz in den Nebensatz geht, kannst du die nicht
+# einfach so zusammen zeigen."*
+SATZTEIL_BEGINN = {
+    "and", "but", "or", "nor", "yet", "so", "because", "that", "which",
+    "who", "whom", "whose", "when", "where", "while", "if", "though",
+    "although", "since", "unless", "until", "after", "before", "than",
+    "whether", "as", "for",
+}
+
+
 def kurze_zusammenfassen(cues, min_dauer, db=None, schwelle=None,
                         schritt=0.01, max_zeichen=22, luecke=0.10,
                         max_stille=0.25):
@@ -566,7 +578,11 @@ def kurze_zusammenfassen(cues, min_dauer, db=None, schwelle=None,
                and i + 1 < len(cues)
                and cues[i + 1]["start"] - c["end"] <= luecke
                and len(c["text"]) + 1 + len(cues[i + 1]["text"]) <= max_zeichen
-               and not stille_dazwischen(c["start"], cues[i + 1]["end"])):
+               and not stille_dazwischen(c["start"], cues[i + 1]["end"])
+               # nicht ueber eine Satzteilgrenze hinweg
+               and not c["text"].rstrip().endswith((",", ";", ":", "—", "-"))
+               and cues[i + 1]["woerter"][0]["t"].strip(" ,.?!").lower()
+                   not in SATZTEIL_BEGINN):
             n = cues[i + 1]
             c = {**n,
                  "start": c["start"],
