@@ -75,7 +75,7 @@ for k in range(len(idx)-2, -1, -1):
 # Grund, aus dem Woerter zu kurz im Bild stehen.
 for k in range(len(idx)-1):
     a, b = roh_cues[idx[k]], roh_cues[idx[k+1]]
-    a["end"] = min(b["start"], a["start"] + 1.30*tempo)
+    a["end"] = min(b["start"], a["start"] + 2.20*tempo)
 kurz = [q for q in (roh_cues[i] for i in idx)
         if (q["end"]-q["start"])/tempo < 0.40]
 print(f"{len(kurz)} Einblendungen stehen noch unter 0,40 s")
