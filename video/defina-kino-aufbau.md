@@ -410,3 +410,55 @@ Fragezeichen."* Aufgelöst, ohne eine der beiden zu brechen: **der Punkt
 fällt weiter, das Fragezeichen bleibt.** Ein Punkt sagt nichts, was die
 nächste Einblendung nicht ohnehin zeigt; ohne Fragezeichen liest sich
 „WHY ARE INITIATIONS SO ESSENTIAL" wie eine Behauptung.
+
+## 09.12., vierte Runde — die Zwei-Sekunden-Regel
+
+> * 0:17 zu happy die Szenen
+> * 0:22 Szene aufm Berg viel zu kurz - warum schneidest du die so kurz?
+> * 0:31 lass diese perfekte Szene doch bitte ein bisschen länger laufen
+> * 0:40 - 0:42 keine Menschen zu sehen
+> * Du musst irgendwie eine Regel erstellen, dass eine Szene mindestens
+>   2 Sekunden laufen muss. Da sind Szenen drin, die blitzen für eine
+>   Millisekunde auf und das ist anstrengend.
+> * Und wo sind jetzt die geilen Interstellar-Szenen? Ich sag dir
+>   spezifisch, lass diese Szenen, die ich nicht kritisiert habe, lass die
+>   drin. Und du nimmst die doch raus.
+
+**Mein Fehler, und er war grob.** Seine Kritik lautete *„0:32 interstellar
+szenen viel zu schnell und unnötig geschnitten"* — das ist eine Kritik am
+SCHNITT, nicht am Material. Ich habe den Film trotzdem ganz
+herausgeworfen. Cooper, der nach oben blickt (interstellar 22,30–25,07),
+ist zurück, ruhig geschnitten, zusammen mit der Einstellung davor
+(19,00–22,30).
+
+**Die Regel ist jetzt gerechnet, nicht geschätzt.** Vier Blitzer steckten
+in der Fassung davor, und drei davon waren genau seine Punkte:
+
+| Stelle | was blitzte |
+|---|---|
+| 0:22 | die Bergszene lief 0,81 s, weil der Block 0,81 s vor dem Schnitt der Quelle begann |
+| 0:40–0:42 | zwei Abschnitte von 0,33 s und 0,47 s — Weißwasser ohne Menschen |
+| 0:30 | 1,73 s |
+
+Die Ursache ist immer dieselbe: **eine Blockgrenze, die nicht auf einem
+Schnitt der Quelle liegt**, erzeugt am Anfang oder Ende einen Rest. Zwei
+neue Werkzeuge:
+
+* **`video/szenenlaenge.py`** misst die Einstellungslängen im gebauten
+  Bild und meldet jede unter `--mindest` (Vorgabe 2,0 s).
+* **`blitzer()` im Bauskript** prüft beim Bauen gegen die Schnitte der
+  Quelle, Block für Block, und schreibt `!!` hinter die Zeile.
+* **`passung.py`** rechnet umgekehrt: zu einer gewünschten Blocklänge die
+  Startzeiten, bei denen jeder Abschnitt über 2 s bleibt. Damit ist das
+  Legen der Blöcke kein Probieren mehr. Für die 7,25 s von v04 gab es in
+  Interstellar **keine** gültige Startzeit — die längste zulässige Folge
+  ist 19,00–25,07 (6,07 s), also wanderte die Blockgrenze, nicht das Bild.
+
+**Die Enthüllung der Statue ist in der Quelle nur 1,56 s lang**
+(batman 115,50–117,06). Die Regel ließ sich dort nur durch eine Dehnung auf
+2,00 s halten (Faktor 1,283). Bei einem fast stehenden Bild fällt das nicht
+als Zeitlupe auf, und das Bild wollte er ausdrücklich.
+
+Unangetastet geblieben: der Wüstenlauf (nur auf die Schnittgrenze gelegt,
+73,66 statt 73,00 — zwei Blitzer weg, Inhalt gleich), Sean und Will,
+McCandless weint, Robin auf der Brücke, die verhüllte Statue.
