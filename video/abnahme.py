@@ -10,7 +10,7 @@ Tonquelle.
 Geprueft wird, was sich messen laesst. Was nur das Auge sieht, steht am
 Ende als Liste da und wird nicht als „bestanden" ausgegeben.
 
-    python3 video/abnahme.py short.mp4 [--srt short.srt] [--outro marke/ynb-outro-9-16.mp4]
+    python3 video/abnahme.py short.mp4 [--srt short.srt] [--outro marke/outro_9_16.mov]
 
 Rueckgabe 1, sobald eine Pruefung fehlschlaegt.
 """
@@ -55,7 +55,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("short")
     p.add_argument("--srt", default=None)
-    p.add_argument("--outro", default=os.path.join(HIER, "marke", "ynb-outro-9-16.mp4"))
+    p.add_argument("--outro", default=os.path.join(HIER, "marke", "outro_9_16.mov"))
     p.add_argument("--tmp", default="/tmp")
     a = p.parse_args()
 

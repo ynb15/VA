@@ -521,6 +521,47 @@ def an_stille_trennen(cues, db, schwelle, schritt, max_stille=0.35):
     return raus
 
 
+def gruende_nachmessen(cues, db, schwelle, schritt, max_stille=0.25):
+    """Die Trenngruende am Ton nachpruefen, nachdem die Woerter geklemmt sind.
+
+    `whisper_cues` vergibt den Grund, aus dem eine Einblendung schliesst
+    ("stille", "pause", "abschnitt"), noch an Whispers eigenen Zeiten — und
+    die sind genau das, was `worte_am_ton` danach korrigiert. Was dann als
+    Satzgrenze gilt, ist oft keine: "and" trug am 09.12. den Grund "stille",
+    obwohl das naechste Wort lueckenlos anschloss, und war damit vom
+    Zusammenlegen ausgeschlossen. 27 von 88 Einblendungen bestanden deshalb
+    aus einem einzigen Wort.
+
+    Hier wird nach dem Klemmen nachgesehen: liegt an der Naht wirklich eine
+    Pause? Wenn nicht, war es bloss eine volle Zeile. "satz" bleibt
+    unangetastet — ein Punkt ist eine Grenze, auch ohne Pause davor.
+    """
+    if db is None or schwelle is None:
+        return cues
+    def pause_an_der_naht(c, n, rand=0.30):
+        von = max(c["start"], c["end"] - rand)
+        bis = min(n["end"], n["start"] + rand)
+        i0, i1 = int(von / schritt), int(bis / schritt)
+        lauf = best = 0
+        for k in range(max(0, i0), min(i1, len(db))):
+            if db[k] <= schwelle:
+                lauf += 1
+                best = max(best, lauf)
+            else:
+                lauf = 0
+        return best * schritt > max_stille
+
+    raus, geloest = [], 0
+    for i, c in enumerate(cues):
+        if (c.get("grund") in {"stille", "pause", "abschnitt"}
+                and i + 1 < len(cues)
+                and not pause_an_der_naht(c, cues[i + 1])):
+            c = {**c, "grund": "voll"}
+            geloest += 1
+        raus.append(c)
+    return raus, geloest
+
+
 # Woerter, die einen neuen Satzteil eroeffnen. Vor ihnen wird nie
 # zusammengelegt. Seine Ansage vom 09.12.: *„du kannst eigentlich nicht die
 # Woerter, wenn 'n Hauptsatz in den Nebensatz geht, kannst du die nicht
@@ -531,6 +572,31 @@ SATZTEIL_BEGINN = {
     "although", "since", "unless", "until", "after", "before", "than",
     "whether", "as", "for",
 }
+
+# Woerter, die allein in einer Einblendung nichts sagen. Er am 09.12.:
+# „are steht da ganz alllein wtf?!" — „ARE" stand 0,55 s lang fuer sich,
+# waehrend „INITIATION YOU" davor eine eigene Einblendung war. Die
+# Mindeststandzeit greift da nicht: „ARE" steht lange genug, es ist nur
+# sinnlos ohne seinen Satz. Ein Inhaltswort wie „RESISTANCE" darf allein
+# stehen, ein Hilfsverb oder eine Konjunktion nicht.
+FUELLWORT = {
+    "a", "an", "the", "and", "but", "or", "nor", "so", "as", "yet",
+    "is", "are", "was", "were", "be", "been", "am",
+    "do", "does", "did", "have", "has", "had",
+    "will", "would", "can", "could", "should", "may", "might", "must",
+    "to", "of", "in", "on", "at", "by", "for", "with", "from", "into",
+    "i", "you", "he", "she", "it", "we", "they", "me", "him", "her",
+    "my", "your", "his", "its", "our", "their",
+    "that", "this", "these", "those", "there", "here",
+    "no", "not", "if", "when", "where", "why", "how", "than", "then",
+}
+
+
+def bloss_fuellwort(c):
+    """Traegt die Einblendung nur ein einziges Funktionswort?"""
+    w = [x.strip(" ,.?!—-") for x in c["text"].split()]
+    w = [x for x in w if x]
+    return len(w) == 1 and w[0].lower() in FUELLWORT
 
 
 def kurze_zusammenfassen(cues, min_dauer, db=None, schwelle=None,
@@ -548,7 +614,7 @@ def kurze_zusammenfassen(cues, min_dauer, db=None, schwelle=None,
     eine Einblendung laeuft nie ueber eine Satzgrenze, eine Atempause oder
     einen Abschnittswechsel.
     """
-    def stille_dazwischen(von, bis):
+    def stille_dazwischen(c, n, rand=0.30):
         """Liegt zwischen zwei Einblendungen eine echte Sprechpause?
 
         Die Luecke zwischen den Zeiten allein genuegt nicht: Whisper dehnt
@@ -556,9 +622,18 @@ def kurze_zusammenfassen(cues, min_dauer, db=None, schwelle=None,
         aus, obwohl eine Pause dazwischenliegt. So wurde "…does your
         strength." mit "Why are…" zu einer Zeile "STRENGTH WHY" verschmolzen,
         ueber die Satzgrenze hinweg. Gemessen wird deshalb am Ton.
+
+        Gemessen wird aber nur um die Naht herum, nicht ueber beide
+        Einblendungen hinweg. Die alte Fassung nahm die ganze Spanne von
+        `c.start` bis `n.end` — damit blockierte jede Stille INNERHALB der
+        zweiten Einblendung das Zusammenlegen. So blieb am 09.12. "ARE"
+        allein stehen: das Wort selbst stand 0,2 s, sein Fenster 0,63 s,
+        und die 0,4 s Nachlauf darin galten als Satzgrenze.
         """
         if db is None or schwelle is None:
             return False
+        von = max(c["start"], c["end"] - rand)
+        bis = min(n["end"], n["start"] + rand)
         i0, i1 = int(von / schritt), int(bis / schritt)
         lauf = best = 0
         for k in range(max(0, i0), min(i1, len(db))):
@@ -569,20 +644,43 @@ def kurze_zusammenfassen(cues, min_dauer, db=None, schwelle=None,
                 lauf = 0
         return best * schritt > max_stille
 
+    def zusammen_gehoert(c, n):
+        """Muss diese Einblendung mit der naechsten zu einer werden?
+
+        Zwei Gruende: sie steht zu kurz, um gelesen zu werden — oder eine
+        der beiden traegt bloss ein Funktionswort, das allein nichts sagt.
+        Fuer den zweiten Fall ist die Zeile ein paar Zeichen laenger
+        erlaubt, weil ein „BUT" oder „ARE" die Zeile kaum verbreitert.
+        """
+        kurz = c["end"] - c["start"] < min_dauer
+        fuell = bloss_fuellwort(c) or bloss_fuellwort(n)
+        if not (kurz or fuell):
+            return False
+        # Nur zwei Zeichen Zugabe: bei 26 lief "and in that soul searching"
+        # am 09.12. bis an den Kastenrand.
+        grenze = max_zeichen + 2 if fuell else max_zeichen
+        return len(c["text"]) + 1 + len(n["text"]) <= grenze
+
     raus = []
     i = 0
     while i < len(cues):
         c = dict(cues[i])
-        while (c["end"] - c["start"] < min_dauer
-               and c.get("grund") == "voll"
+        while (c.get("grund") == "voll"
                and i + 1 < len(cues)
                and cues[i + 1]["start"] - c["end"] <= luecke
-               and len(c["text"]) + 1 + len(cues[i + 1]["text"]) <= max_zeichen
-               and not stille_dazwischen(c["start"], cues[i + 1]["end"])
+               and zusammen_gehoert(c, cues[i + 1])
+               and not stille_dazwischen(c, cues[i + 1])
                # nicht ueber eine Satzteilgrenze hinweg
                and not c["text"].rstrip().endswith((",", ";", ":", "—", "-"))
-               and cues[i + 1]["woerter"][0]["t"].strip(" ,.?!").lower()
-                   not in SATZTEIL_BEGINN):
+               # Seine Regel vom 09.12. — kein Hauptsatz mit seinem Nebensatz
+               # in einer Zeile. Sie gilt nicht, wenn die erste Einblendung
+               # selbst nur ein Funktionswort traegt: "AND" allein stand
+               # 0,19 s im Bild und gehoert ohnehin zu dem Nebensatz, den
+               # "WHEN" eroeffnet — "AND WHEN YOU'RE IN THE" ist eine Zeile,
+               # kein Satzbruch.
+               and (bloss_fuellwort(c)
+                    or cues[i + 1]["woerter"][0]["t"].strip(" ,.?!").lower()
+                        not in SATZTEIL_BEGINN)):
             n = cues[i + 1]
             c = {**n,
                  "start": c["start"],
@@ -698,6 +796,10 @@ def main():
     if len(cues) != vor_trennen:
         print(f"  An gemessenen Sprechpausen getrennt: "
               f"{vor_trennen} -> {len(cues)}")
+    cues, geloest = gruende_nachmessen(cues, db, schwelle, schritt)
+    if geloest:
+        print(f"  Trenngruende am Ton nachgemessen: {geloest} Naehte "
+              f"waren doch keine Pause")
     min_vorlage = a.min_standzeit * a.tempo
     vor_zusammen = len(cues)
     cues = kurze_zusammenfassen(cues, min_vorlage, db, schwelle, schritt)

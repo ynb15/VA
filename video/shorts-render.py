@@ -601,6 +601,50 @@ def _packen(woerter, worte, max_px):
     return gruppen
 
 
+# Fuellgeraeusche. Seine Ansage vom 05.12.: *„Schneid mal dieses
+# anfaengliche uhm raus."* Im Ton bleibt es stehen, in der Schrift nicht:
+# „AN INITIATION UM" stand am 09.12. 1,14 s im Bild.
+GERAEUSCH_EN = {"um", "uh", "uhm", "erm", "mm", "mhm", "hmm", "uhh", "umm"}
+
+
+def entschleifen(flach, min_n=2, max_n=6):
+    """Unmittelbar wiederholte Wortfolgen auf eine Kopie zusammenziehen.
+
+    Whisper wiederholt an undeutlichen Stellen, was es gerade gesagt hat,
+    und legt die Wiederholungen auf fast dieselbe Zeit. Im Bild stehen sie
+    dann uebereinander. Eine Folge von zwei bis sechs Woertern, die direkt
+    noch einmal kommt, ist am Studiomikrofon nie echt gesprochen.
+
+    Einzelne Woerter bleiben unangetastet. Der Versuch, auch sie zu
+    entschleifen, kostete am 09.12. ein echtes Wort: auf „to save you"
+    folgt „you have to", und das zweite „you" verschwand. Fuer die
+    Doppelungen, die faster-whisper am Studiomaterial wirklich erzeugt,
+    steht die Korrekturliste.
+    """
+    raus = list(flach)
+    weg = []
+    def norm(w):
+        return w["t"].lower().strip(" ,.?!—-'\"")
+    geaendert = True
+    while geaendert:
+        geaendert = False
+        for n in range(max_n, min_n - 1, -1):
+            for i in range(len(raus) - 2 * n + 1):
+                a = [norm(w) for w in raus[i:i + n]]
+                b = [norm(w) for w in raus[i + n:i + 2 * n]]
+                if a != b or not all(a):
+                    continue
+                weg.append(" ".join(a))
+                raus = raus[:i + n] + raus[i + 2 * n:]
+                geaendert = True
+                break
+            if geaendert:
+                break
+    if weg:
+        print(f"  Wiederholungen entschleift: {', '.join(weg)}")
+    return raus
+
+
 def whisper_cues(clip, model_size="small", lang=None, worte=3, paare=None,
                  pause=0.45, max_px=MAX_BREITE):
     """Wortgenaue Zeiten fuer den bereits geschnittenen Clip.
@@ -627,8 +671,15 @@ def whisper_cues(clip, model_size="small", lang=None, worte=3, paare=None,
                          capture_output=True, check=True).stdout
     ton = np.frombuffer(roh, dtype=np.float32)
     m = WhisperModel(model_size, device="cpu", compute_type="int8")
+    # `condition_on_previous_text` fuettert Whisper seinen eigenen Text
+    # zurueck. An einer undeutlichen Stelle haengt es sich darin auf: am
+    # 09.12. stand ueber „you are no longer where you were" fuenfmal
+    # uebereinander „ARE NOT A FAILURE" — die Wendung stammte aus einem
+    # Satz zwanzig Sekunden davor. Ohne die Rueckkopplung entscheidet jeder
+    # Abschnitt fuer sich.
     segments, info = m.transcribe(ton, language=lang, word_timestamps=True,
-                                  vad_filter=True)
+                                  vad_filter=True,
+                                  condition_on_previous_text=False)
     # Der Abschnitt, aus dem ein Wort stammt, wird mitgefuehrt: Whisper
     # trennt Saetze zuverlaessiger ueber seine eigenen Abschnitte als ueber
     # die Satzzeichen, die es setzt. `too afraid to touch.` und `This is why`
@@ -650,7 +701,36 @@ def whisper_cues(clip, model_size="small", lang=None, worte=3, paare=None,
                            "end": w["end"]}
         else:
             gezogen.append(w)
-    flach = korrekturen_anwenden(gezogen, paare)
+    flach = entschleifen(gezogen)
+    flach = korrekturen_anwenden(flach, paare)
+
+    if (lang or "").lower().startswith("en"):
+        laut = [w["t"] for w in flach
+                if w["t"].lower().strip(" ,.?!…-—") in GERAEUSCH_EN]
+        if laut:
+            flach = [w for w in flach
+                     if w["t"].lower().strip(" ,.?!…-—") not in GERAEUSCH_EN]
+            print(f"  Fuellgeraeusche aus der Schrift: {', '.join(laut)}")
+
+    # An undeutlichen Stellen halluziniert Whisper gelegentlich ein Wort in
+    # fremder Schrift. Am 09.12. stand mitten im englischen Satz
+    # „initiation you好像" — das Zeichen hatte das gesprochene „are"
+    # verdraengt und waere so ins Bild gebrannt worden. Bei lateinisch
+    # geschriebener Sprache fliegt raus, was keinen einzigen lateinischen
+    # Buchstaben traegt.
+    if (lang or "").lower() not in {"zh", "ja", "ko", "ru", "uk", "el",
+                                    "ar", "he", "fa", "th", "hi", "bn"}:
+        # Geputzt wird im Wort, nicht am Wort: die Halluzination klebte als
+        # „you好像" an einem echten Wort, ein Filter ueber ganze Woerter
+        # haette sie durchgelassen.
+        def putzen(wort):
+            return "".join(c for c in wort
+                           if not (c.isalpha() and ord(c) > 0x24F))
+        weg = [w["t"] for w in flach if putzen(w["t"]) != w["t"]]
+        if weg:
+            flach = [{**w, "t": putzen(w["t"])} for w in flach]
+            flach = [w for w in flach if w["t"].strip(" ,.?!-—")]
+            print(f"  Fremdschrift geputzt: {', '.join(weg)}")
 
     # Pausen aus dem Ton: sie markieren die Satzgrenzen, die Whisper
     # verschluckt. Jede Stille schliesst das Wort ab, das vor ihr beginnt.

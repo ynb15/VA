@@ -41,12 +41,17 @@ import sys
 HIER = os.path.dirname(os.path.abspath(__file__))
 
 
-def renderer_laden():
-    pfad = os.path.join(HIER, "shorts-render.py")
-    spec = importlib.util.spec_from_file_location("shorts_render", pfad)
+def modul_laden(name, datei):
+    pfad = os.path.join(HIER, datei)
+    spec = importlib.util.spec_from_file_location(name, pfad)
     mod = importlib.util.module_from_spec(spec)
+    sys.modules[name] = mod
     spec.loader.exec_module(mod)
     return mod
+
+
+def renderer_laden():
+    return modul_laden("shorts_render", "shorts-render.py")
 
 
 def pegelkurve(pfad, ffmpeg, schritt=0.01):
@@ -87,12 +92,26 @@ def main():
     a = ap.parse_args()
 
     SR = renderer_laden()
+    K = modul_laden("kino_shorts2", "kino-shorts2.py")
     paare = SR.korrekturen_lesen(a.korrekturen)
     cues, lang = SR.whisper_cues(a.vorlage, a.model, a.lang, worte=a.worte,
                                  paare=paare, pause=a.pause)
-    db, schwelle, schritt = pegelkurve(a.vorlage, SR.FFMPEG)
+    # Gemessen wird, was ins Bild kommt — nicht, was Whisper roh ausgibt.
+    # Die erste Fassung prueffte die Rohausgabe und meldete am 09.12. zehn
+    # Befunde, von denen acht die Schichten danach laengst behoben hatten
+    # („person" 0,46 s wurde zu „BECOME A NEW PERSON" 0,92 s). Eine Probe,
+    # die Behobenes meldet, wird nicht gelesen. Darum hier dieselbe Kette
+    # wie im Renderer, mit derselben Schwelle.
+    db, schwelle, schritt = K.sprechfenster(a.vorlage)
+    cues, _, _ = K.worte_am_ton(cues, db, schwelle, schritt)
+    cues = K.an_stille_trennen(cues, db, schwelle, schritt)
+    cues, _ = K.gruende_nachmessen(cues, db, schwelle, schritt)
+    min_vorlage = a.min_standzeit * a.tempo
+    cues = K.kurze_zusammenfassen(cues, min_vorlage, db, schwelle, schritt)
+    cues = K.cues_nachbessern(cues, db, schwelle, schritt,
+                              min_dauer=min_vorlage)
     print(f"Untertitelprobe {os.path.basename(a.vorlage)} — "
-          f"{len(cues)} Einblendungen, Sprache {lang}, "
+          f"{len(cues)} Einblendungen wie im Bild, Sprache {lang}, "
           f"Sprechschwelle {schwelle:.1f} dB")
 
     def ueber(t):
@@ -127,7 +146,9 @@ def main():
         #    gesprochen; dann ist die kurze Standzeit kein Fehler, sondern
         #    die Folge der Zwei-Wort-Vorgabe, und Verlaengern wuerde die
         #    naechste Einblendung ueberschreiben.
-        if e - s < a.min_standzeit and luft > 0.08:
+        # Die Grenze gilt im fertigen Short, die Zeiten hier stehen in
+        # Vorlagenzeit — bei Tempo 1,2 waeren 0,55 s im Bild nur 0,46 s.
+        if e - s < min_vorlage and luft > 0.08:
             befunde.append(("Standzeit", wo, c["text"],
                             f"{e - s:.2f}s, {luft:.2f}s Platz waere da"))
 

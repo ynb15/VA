@@ -196,3 +196,88 @@ gefunden, den ich im Bild stehen ließ.
 Die erste Fassung des Werkzeugs meldete 185 Befunde, davon rund 110 falsch,
 und war damit nutzlos. Geschärft auf 28. **Ein Prüfwerkzeug, das den
 bekannten Fehler nicht findet oder in Fehlalarmen ertränkt, ist keins.**
+
+## 09.12. — seine sechs Punkte, und was dahinter lag
+
+Seine Liste:
+
+> * tagebuch szene passt hier überhaupt nicht rein
+> * „in a post i found on your substack" rausnehmen
+> * die Beerdigungs Szene pvon Batman asst hier auch nicht rein
+> * nach inherently ist ein you drin, das da gar nicht reingehört
+> * „are" steht da ganz alllein wtf?!
+> * warum ist Matt ab 1:06 nicht im Zentrum des Bildes?!
+
+**Tagebuch und Substack hängen zusammen.** Die schreibende Hand lag auf dem
+Satz, der raus sollte. Der Tonschnitt (roh 22,27–26,30, am Pegel gesetzt: in
+der 0,12-s-Lücke nach „beautifully", Ende 0,34 s vor „there's no victory")
+nimmt 4,03 s; der Bildblock war 6,70 s lang. Statt Ersatz zu suchen läuft
+Yannick jetzt lippensynchron weiter bis zum Schnitt — ein Block weniger,
+und der Ton stimmt mit dem Bild.
+
+**Statt der Beerdigung die Brücke.** `batman.bin 16,5–23,70`: ein Mann geht
+allein über einen Stahlträger über der Stadt, durchgehende Einstellung bis
+24,3. Zu „no longer where you were and you're not yet where you're going".
+
+**Matts Totale** sass bei x=1280 am linken Rand; am Bild geprüft sitzt sie
+bei **x=1130, y=170**.
+
+**„are" war kein Einzelfall, sondern drei Fehler übereinander:**
+
+1. `stille_dazwischen` mass über BEIDE Einblendungen (`c.start` bis
+   `n.end`). Jede Stille innerhalb der zweiten galt als Satzgrenze. „ARE"
+   stand 0,2 s gesprochen in einem 0,63-s-Fenster — die 0,4 s Nachlauf
+   blockierten das Zusammenlegen. Jetzt wird nur um die Naht herum gemessen
+   (±0,30 s, auf die Cue-Grenzen geklemmt).
+2. Die Trenngründe aus `whisper_cues` („stille", „pause", „abschnitt")
+   stammen von Whispers Zeiten — genau denen, die `worte_am_ton` danach
+   korrigiert. 25 von 111 Nähten trugen einen Grund, an dem am Ton keine
+   Pause lag. `gruende_nachmessen()` setzt sie auf „voll" zurück.
+3. Ein einzelnes Funktionswort ist nie eine Zeile. `FUELLWORT` +
+   `bloss_fuellwort()`; solche Einblendungen hebeln auch die
+   SATZTEIL_BEGINN-Sperre aus, weil „AND" ohnehin zu dem Nebensatz gehört,
+   den „WHEN" eröffnet.
+
+Ergebnis: **27 Einzelwortzeilen → 9**, alle neun Inhaltswörter; 29
+Standzeiten unter der Grenze → 13; **Überlappungen 5 → 0**.
+
+### Was beim Messen sonst noch auffiel
+
+* **Whisper hängt sich auf.** Über „you are no longer where you were"
+  standen fünf Einblendungen übereinander, alle „ARE NOT A FAILURE" — die
+  Wendung stammte aus einem Satz zwanzig Sekunden davor.
+  `condition_on_previous_text=False` nimmt die Rückkopplung raus;
+  `entschleifen()` (Folgen von 2–6 Wörtern) fängt den Rest. Einzelne
+  Wörter bleiben unangetastet: der Versuch kostete das echte „you" in
+  „to save you / you have to".
+* **Fremdschrift.** Mitten im englischen Satz stand „initiation you好像" —
+  das Zeichen hatte das gesprochene „are" verdrängt. Geputzt wird im Wort,
+  nicht am Wort.
+* **Füllgeräusche.** „AN INITIATION UM" stand 1,14 s im Bild. `GERAEUSCH_EN`
+  wirft sie aus der Schrift, nicht aus dem Ton.
+* **Die Bildspur lief gegen den Ton.** Jeder Block war durch
+  Keyframe-Rundung ein paar Bilder zu lang; bis zu Matts Nahaufnahme
+  summierten sich 0,41 s. Bei einer Totalen fällt das nicht auf, bei einem
+  Gesicht in Grossaufnahme schon. `bauen9.py` rechnet die Grenzen aus den
+  **gemessenen** Tonblocklängen und schneidet mit `-frames:v`.
+* **Der Ton lief 0,95 s über das letzte Wort hinaus** ins nächste hinein —
+  daher stand „YOU" hinter „stage of life". Ende jetzt roh 118,10, 0,5 s
+  nach dem Wort.
+* **Die Filmszenen füllten den Kasten nicht.** `batman.bin` und
+  `happyness.bin` tragen im 2622×1206-Container oben und unten je ~156 px
+  Schwarz; der alte 1206er-Beschnitt nahm sie mit. Jetzt
+  `crop=890:890:866:156` bzw. `892:892:866:156` — randlos, dafür 1,36×
+  enger, weshalb der erste Happyness-Block von 100 auf **110,5** wandern
+  musste (bei 100 stand ein Rücken im Bild). `goodwill.bin` hat keine
+  Balken, ist aber dunkel: dort liegt jetzt `HELL` drauf.
+* **Die Untertitelprobe prüfte das Falsche.** Sie mass Whispers Rohausgabe
+  und meldete zehn Befunde, von denen acht die Schichten danach längst
+  behoben hatten. Sie läuft jetzt dieselbe Kette wie der Renderer, mit
+  derselben Schwelle, und misst die Standzeit in Vorlagenzeit gegen
+  `min_standzeit × tempo`.
+
+### Die Fassung
+
+`bauen12.py` — Ton 80,07 s in 9 Blöcken, Bild in 14, Tempo 1,2 → 66,95 s,
+mit Outro 71,0 s. In This Shirt ab Songsekunde 8 bei −21,4 dB
+(Stimme −34,5, Bett −17,1, Formel −4).
