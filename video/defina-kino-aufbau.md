@@ -281,3 +281,78 @@ Standzeiten unter der Grenze → 13; **Überlappungen 5 → 0**.
 `bauen12.py` — Ton 80,07 s in 9 Blöcken, Bild in 14, Tempo 1,2 → 66,95 s,
 mit Outro 71,0 s. In This Shirt ab Songsekunde 8 bei −21,4 dB
 (Stimme −34,5, Bett −17,1, Formel −4).
+
+## 09.12., zweite Runde — drei Untertitelfehler und die B-Roll
+
+> * 0:09 beuatifully ist mal wieder abgeschnitten
+> * without no challenge - da ist kein "no"
+> * no story without - da sno sollte erst hier stehen
+> * Und ich möchte dich sensibilisieren, den Content, den du auswählst, dir
+>   wirklich Gedanken darüber zu machen.
+
+**„beautifully" hatte zwei Ursachen, beide in meiner Messung.**
+
+1. Der Substack-Schnitt lag bei roh 22,27 — mitten im Wort. Gemessen hatte
+   ich mit einer **von Hand gesetzten Schwelle** (−42,6 dB) statt mit der,
+   die `sprechfenster` fuer dieses Material liefert (−55,6 dB). Mit der
+   richtigen Schwelle laeuft „beautifully" 22,03–22,82, nicht bis 22,18.
+   Der Schnitt liegt jetzt in der Luecke danach (22,87). **Lehre: nie eine
+   Schwelle raten, wo `sprechfenster` eine misst.**
+2. `worte_am_ton` kannte nur eine Richtung. Es kuerzt ein zu langes
+   Wortfenster, aber der letzte Ton im Fenster kann nicht hinter dem
+   Fenster liegen — ein zu frueh endendes Wort blieb zu frueh.
+   `wortenden_nachziehen()` schiebt das Ende bis zum Ende der Sprechstrecke,
+   hoechstens bis zum naechsten Wort. 20 Woerter betroffen; dieselbe
+   Ursache hatten „important" (08.12.) und „life" (07.12.).
+
+**Das zweite Richtungsproblem:** Ein einzelner Ausreisser ueber der
+Schwelle machte ein Wort zum „Treffer", auch wenn sein Fenster zu zwei
+Dritteln in der Stille lag — dann blieb es, wo Whisper es hingelegt hatte.
+So klebte „WHEN" am Satz davor („INHERENTLY WHEN"), obwohl 1,2 s Pause
+dazwischenliegen. Jetzt entscheidet der **Sprachanteil** (ab 0,35), und der
+Stille-Zweig sucht in **beide** Richtungen: rueckwaerts bis zum Ende des
+vorigen Wortes, vorwaerts auf den naechsten Sprechbeginn, und nimmt die
+naehere Strecke.
+
+**„no" am Zeilenende.** `ZEILENENDE_TABU` + `satzteil_umhaengen()`: ein
+Wort, das den naechsten Satzteil eroeffnet (Artikel, Possessiv,
+Aufzaehlungs-„no"), wandert an den Anfang der naechsten Einblendung, wenn
+es zeitlich daran klebt. Aus
+
+    THERE'S NO VICTORY / WITHOUT CHALLENGE NO / WINS WITHOUT AN / OPPONENT NO / STORY WITHOUT
+
+wird
+
+    THERE'S NO VICTORY / WITHOUT CHALLENGE / NO WINS / WITHOUT AN OPPONENT / NO STORY WITHOUT
+
+### Die B-Roll, neu gedacht
+
+Seine Vorgaben: kein Kind aus Pursuit of Happyness, McCandless weinend
+statt auf dem Berg, Good Will Hunting nicht mehrfach, Gordons Trauerrede
+raus, Statue und Bruecke ans Ende.
+
+Das vorhandene Material gab neun verschiedene starke Bilder nicht her, also
+kamen **Interstellar cut** und **Arrival Trailer cut** aus dem Filmordner
+dazu (beide 4692×2160, Balken `crop=4692:1976:0:94` bzw. `:1968:0:100`).
+Into The Wild taugt nur fuer die Weinszene: der Wildwasser-Lauf ist bloss
+4,7 s, danach dunkle Wueste, und der Trailer traegt ab 136 den Titel im
+Bild.
+
+| Satz | Bild |
+|---|---|
+| no wins without an opponent | Gardner schlaegt an die Glastuer (happyness 56,8) |
+| resistance is not a sign of failure | das Schiff ueber dem Land (arrival 3,8) |
+| as your goals get bigger | Bahnsteig, Weite (happyness 170,5) |
+| why are initiations essential | Cooper blickt hoch (interstellar 22,8) |
+| they forge your character | Sean und Will (goodwill 120) |
+| you're in the void | Nebel und Zeichen (arrival 15,4) |
+| no tools to save you | McCandless weint (itw.mov 173) |
+| something within yourself | Robin auf der Bruecke (batman 16,5) |
+| in that soul searching void | die verhuellte Statue (batman 103,9) |
+| where you eventually | die Enthuellung (batman 115,85) |
+
+Die Statue-Szene traegt Gordons Rede in der Mitte (111–115,9) — genau die,
+die ihm nicht passt. Der Block springt darueber hinweg: erst die verhuellte
+Statue, dann die Enthuellung, 1,17 s, als letztes Bild vor Matt.
+Interstellars Weltraum (36,5–43,7) schied aus: ausser der Raumstation
+(36,3–38,3) ist er fast schwarz.

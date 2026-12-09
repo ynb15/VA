@@ -403,15 +403,57 @@ def worte_am_ton(cues, db, schwelle, schritt, rand=0.06):
     def ueber(i):
         return 0 <= i < len(db) and db[i] > schwelle
 
+    def sprachanteil(von, bis):
+        i0, i1 = int(von / schritt), int(bis / schritt)
+        if i1 <= i0:
+            return 0.0
+        n = sum(1 for k in range(max(0, i0), min(i1, len(db))) if ueber(k))
+        return n / (i1 - i0)
+
+    def strecke_davor(a, nicht_vor, hoechstens=1.50, mindestens=0.10):
+        """Die letzte Sprechstrecke vor `a`, die nach `nicht_vor` beginnt.
+
+        Whisper setzt ein Wort nicht nur zu frueh an, sondern auch zu
+        SPAET. „beautifully" bekam am 09.12. das Fenster 11,49-11,72 und
+        stand damit ganz in der Pause — gesprochen wurde es 10,94-11,26.
+        Die Schrift erschien, als das Wort laengst vorbei war, und er
+        meldete es zum zweiten Mal. Bis hierher kannte `worte_am_ton` nur
+        die Richtung nach hinten.
+
+        `nicht_vor` ist das Ende des vorigen Wortes: was davor liegt,
+        gehoert ihm, nicht diesem Wort.
+        """
+        i_a = int(a / schritt)
+        i_stop = max(int(nicht_vor / schritt), int((a - hoechstens) / schritt), 0)
+        k = i_a - 1
+        while k > i_stop and not ueber(k):
+            k -= 1
+        if k <= i_stop or not ueber(k):
+            return None
+        ende = (k + 1) * schritt
+        while k > i_stop and ueber(k - 1):
+            k -= 1
+        anfang = k * schritt
+        if anfang < nicht_vor or ende - anfang < mindestens:
+            return None
+        return anfang, ende
+
     gerueckt = verschoben = 0.0
     raus = []
+    letztes_ende = 0.0
     for c in cues:
         ws = []
         for w in c["woerter"]:
             a, b = w["start"], w["end"]
             i, j = int(a / schritt), int(b / schritt)
             treffer = [k for k in range(i, min(j + 1, len(db))) if ueber(k)]
-            if treffer:
+            # Ein einzelner Ausreisser ueber der Schwelle machte ein Wort
+            # bisher zum „Treffer", auch wenn sein Fenster zu zwei Dritteln
+            # in der Stille lag — dann blieb es stehen, wo Whisper es
+            # hingelegt hatte. So klebte „when" am 09.12. am Satz davor,
+            # obwohl zwischen beiden 1,2 s Pause liegen. Entscheidend ist
+            # der Anteil, nicht die blosse Existenz eines Treffers.
+            if treffer and sprachanteil(a, b) >= 0.35:
                 a2 = treffer[0] * schritt
                 b2 = (treffer[-1] + 1) * schritt
                 # Der ERSTE Ton im Fenster ist nicht immer der Wortanfang:
@@ -455,27 +497,80 @@ def worte_am_ton(cues, db, schwelle, schritt, rand=0.06):
                 if b - b2 > rand:
                     b = max(b2, a + 0.08)
             else:
-                # Das Wort liegt GANZ in der Stille — Whisper hat es vor die
+                # Das Wort liegt (fast) GANZ in der Stille — Whisper hat es vor die
                 # Pause gesetzt, in die es nicht gehoert. Der schlimmste
                 # Einzelfall am 08.12.: "WHEN YOU'RE" stand 730 ms vor dem
                 # Ton, weil sein ganzes Fenster (52,32-53,26) in einer Pause
                 # lag, die erst bei 53,00 endet. Bis dahin blieben solche
                 # Woerter unangetastet. Jetzt wandert das Wort auf den
                 # naechsten Sprechbeginn.
+                # Erst rueckwaerts: liegt direkt davor eine Sprechstrecke,
+                # die keinem anderen Wort gehoert, wurde das Wort zu SPAET
+                # angesetzt. Sonst vorwaerts auf den naechsten Sprechbeginn.
+                zurueck = strecke_davor(a, letztes_ende)
                 k = j
                 grenze = int((a + 2.50) / schritt)
                 while k < min(grenze, len(db)) and not ueber(k):
                     k += 1
-                if ueber(k):
-                    neu_a = max(a, k * schritt - 0.06)
+                vor = k * schritt if ueber(k) else None
+                if zurueck and (vor is None or a - zurueck[1] < vor - b):
+                    gerueckt += 1
+                    verschoben += a - zurueck[0]
+                    a, b = zurueck[0], max(zurueck[1], zurueck[0] + 0.15)
+                elif vor is not None:
+                    neu_a = max(a, vor - 0.06)
                     gerueckt += 1
                     verschoben += neu_a - a
                     b = max(b, neu_a + 0.15)
                     a = neu_a
             ws.append({**w, "start": a, "end": b})
+            letztes_ende = b
         raus.append({**c, "woerter": ws,
                      "start": ws[0]["start"], "end": ws[-1]["end"]})
     return raus, gerueckt, (verschoben / gerueckt if gerueckt else 0.0)
+
+
+def wortenden_nachziehen(cues, db, schwelle, schritt, hoechstens=0.60):
+    """Ein Wort, das noch gesprochen wird, darf nicht verschwinden.
+
+    `worte_am_ton` kuerzt ein zu langes Wortfenster, verlaengert aber nie
+    ein zu kurzes — der letzte Ton im Fenster kann ja nicht hinter dem
+    Fenster liegen. Genau daran lag sein „abgeschnitten": „beautifully"
+    wird 11,55-12,35 gesprochen, Whisper gab ihm bis 11,72, und die
+    Schrift war weg, waehrend er das Wort noch sprach. Dieselbe Ursache
+    hatten „important" am 08.12. und „life" am 07.12.
+
+    Laeuft am Wortende noch Sprache, wandert das Ende bis zum Ende dieser
+    Strecke — hoechstens bis zum Beginn des naechsten Wortes, denn das
+    gehoert ihm.
+    """
+    def ueber(i):
+        return 0 <= i < len(db) and db[i] > schwelle
+
+    flach = [(ci, wi) for ci, c in enumerate(cues)
+             for wi in range(len(c["woerter"]))]
+    raus = [dict(c, woerter=[dict(w) for w in c["woerter"]]) for c in cues]
+    gezogen = 0
+    for n, (ci, wi) in enumerate(flach):
+        w = raus[ci]["woerter"][wi]
+        if not ueber(int(w["end"] / schritt)):
+            continue
+        if n + 1 < len(flach):
+            c2, w2 = flach[n + 1]
+            schranke = raus[c2]["woerter"][w2]["start"]
+        else:
+            schranke = w["end"] + hoechstens
+        grenze = min(schranke, w["end"] + hoechstens)
+        k = int(w["end"] / schritt)
+        while k * schritt < grenze and ueber(k):
+            k += 1
+        neu_ende = min(k * schritt, grenze)
+        if neu_ende > w["end"] + 0.02:
+            w["end"] = neu_ende
+            gezogen += 1
+    for c in raus:
+        c["start"], c["end"] = c["woerter"][0]["start"], c["woerter"][-1]["end"]
+    return raus, gezogen
 
 
 def an_stille_trennen(cues, db, schwelle, schritt, max_stille=0.35):
@@ -519,6 +614,42 @@ def an_stille_trennen(cues, db, schwelle, schritt, max_stille=0.35):
                          "start": teil[0]["start"], "end": teil[-1]["end"],
                          "text": " ".join(x["t"] for x in teil)})
     return raus
+
+
+# Woerter, die am Ende einer Einblendung nichts verloren haben: sie
+# eroeffnen, was erst in der naechsten Zeile steht. Seine Ansage vom
+# 09.12.: *„without no challenge - da ist kein no. no story without - das
+# no sollte erst hier stehen."* Ein Artikel gehoert zu seinem Substantiv,
+# ein Aufzaehlungs-„no" zu dem, was es verneint.
+ZEILENENDE_TABU = {
+    "no", "a", "an", "the", "my", "your", "his", "her", "its", "our",
+    "their", "these", "those", "every", "each",
+}
+
+
+def satzteil_umhaengen(cues, luecke=0.30):
+    """Ein eroeffnendes Wort an den Anfang der naechsten Einblendung holen.
+
+    „WITHOUT CHALLENGE NO" las er als einen Satz — das „no" gehoert zu
+    „no wins without an opponent", das erst danach kommt. Umgehaengt wird
+    nur, wenn das Wort zeitlich am naechsten klebt; liegt eine Pause
+    dazwischen, bleibt es, wo es ist.
+    """
+    raus = [dict(c, woerter=list(c["woerter"])) for c in cues]
+    umgehaengt = []
+    for i in range(len(raus) - 1):
+        c, n = raus[i], raus[i + 1]
+        while (len(c["woerter"]) > 1
+               and c["woerter"][-1]["t"].strip(" ,.?!—-").lower()
+                   in ZEILENENDE_TABU
+               and n["woerter"][0]["start"] - c["woerter"][-1]["end"] <= luecke):
+            w = c["woerter"].pop()
+            n["woerter"].insert(0, w)
+            umgehaengt.append(w["t"])
+        for x in (c, n):
+            x["text"] = " ".join(y["t"] for y in x["woerter"])
+            x["start"], x["end"] = x["woerter"][0]["start"], x["woerter"][-1]["end"]
+    return raus, umgehaengt
 
 
 def gruende_nachmessen(cues, db, schwelle, schritt, max_stille=0.25):
@@ -659,6 +790,8 @@ def kurze_zusammenfassen(cues, min_dauer, db=None, schwelle=None,
         # Nur zwei Zeichen Zugabe: bei 26 lief "and in that soul searching"
         # am 09.12. bis an den Kastenrand.
         grenze = max_zeichen + 2 if fuell else max_zeichen
+        if n["woerter"][-1]["t"].strip(" ,.?!—-").lower() in ZEILENENDE_TABU:
+            return False
         return len(c["text"]) + 1 + len(n["text"]) <= grenze
 
     raus = []
@@ -791,11 +924,18 @@ def main():
     # Die Vorlage laeuft auf Tempo 1,0, das Short auf `--tempo` - 0,55 s in
     # der Vorlage sind bei Tempo 1,2 nur 0,46 s im Bild. Genau darum stand
     # das letzte Wort "life" wieder zu kurz, obwohl die Grenze gesetzt war.
+    cues, gezogen = wortenden_nachziehen(cues, db, schwelle, schritt)
+    if gezogen:
+        print(f"  Wortenden nachgezogen: {gezogen} Woerter wurden noch "
+              f"gesprochen, als die Schrift endete")
     vor_trennen = len(cues)
     cues = an_stille_trennen(cues, db, schwelle, schritt)
     if len(cues) != vor_trennen:
         print(f"  An gemessenen Sprechpausen getrennt: "
               f"{vor_trennen} -> {len(cues)}")
+    cues, umgehaengt = satzteil_umhaengen(cues)
+    if umgehaengt:
+        print(f"  Vom Zeilenende an den Anfang geholt: {', '.join(umgehaengt)}")
     cues, geloest = gruende_nachmessen(cues, db, schwelle, schritt)
     if geloest:
         print(f"  Trenngruende am Ton nachgemessen: {geloest} Naehte "

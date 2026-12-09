@@ -104,7 +104,9 @@ def main():
     # wie im Renderer, mit derselben Schwelle.
     db, schwelle, schritt = K.sprechfenster(a.vorlage)
     cues, _, _ = K.worte_am_ton(cues, db, schwelle, schritt)
+    cues, _ = K.wortenden_nachziehen(cues, db, schwelle, schritt)
     cues = K.an_stille_trennen(cues, db, schwelle, schritt)
+    cues, _ = K.satzteil_umhaengen(cues)
     cues, _ = K.gruende_nachmessen(cues, db, schwelle, schritt)
     min_vorlage = a.min_standzeit * a.tempo
     cues = K.kurze_zusammenfassen(cues, min_vorlage, db, schwelle, schritt)
