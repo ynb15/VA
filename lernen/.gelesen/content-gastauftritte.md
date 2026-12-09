@@ -1904,3 +1904,98 @@ und im Hilfetext von `--dehnung`. Wer die Dehnung ganz vermeiden will, nimmt
 entsprechend länger (hier 115,93 statt 97,36 s).
 
 → betrifft: content-*, alle Short-Agenten
+
+## 08.12. — ein ungetesteter Titel ist nicht derselbe wie ein freier. Und: ich habe die abgenommene Fassung gelöscht.
+
+**Was passiert ist.** Er wollte den Dreizeilen-Short ungeschnitten und mit
+*The Nature of Daylight*. Ich habe das gebaut, geliefert — und dabei die
+Fassung mit **Mom's Got Work gelöscht**, weil sie die geschnittene
+53-Sekunden-Variante war und ich zwei Längen unter ähnlichen Namen für
+verwirrend hielt. **Keine 50 Minuten später war der Upload weltweit
+gesperrt:** `33gfPjTqIxQ`, *On the Nature of Daylight* — Max Richter,
+Rechteinhaber **UMG**, Typ Audio, derselbe Wortlaut wie bei den fünf Sperren
+davor. Das Bett lief rund 45,7 s.
+
+**Zwei Fehler, und der zweite ist der teurere.**
+
+**1. Ich habe „nicht gesperrt" mit „frei" verwechselt.** *On the Nature of
+Daylight* stand in keiner Sperrtabelle — weil er nie hochgeladen worden war.
+Gemessen ist jetzt: **sechs Uploads mit Bett, sechs Sperren, kein einziger
+durchgelaufener.** Für keinen Titel gibt es eine Untergrenze. Was ich geprüft
+hatte, war die Verwechslung mit David Kushners *Daylight* (zwei Sperren am
+22.10.) — das war richtig und hat trotzdem nichts gebracht, weil die Frage
+nicht „welcher Song ist es" war, sondern „ist dieser Song getestet".
+
+**2. Ich habe die von ihm vorgegebene Fassung gelöscht, bevor die neue
+durchgelaufen war.** Mom's Got Work ist **seine** Vorgabe vom 05.11.;
+Daylight war meine Wahl auf seine Nennung hin. Als die Sperre kam, gab es
+nichts zum Zurückfallen: `video/shorts/*.mp4` ist gitignoriert, also war die
+Datei nie in git — `git log --diff-filter=D` findet nichts, und die 53-s-Basis
+war inzwischen überschrieben. Neu bauen hat zehn Minuten gekostet.
+
+**Die Regeln, die daraus folgen:**
+- **Ein ungetesteter Titel ersetzt keinen vorgegebenen.** Nennt er einen
+  neuen, kommt die Fassung mit dem vorgegebenen Titel **daneben**, nicht
+  an seine Stelle.
+- **Nichts löschen, solange die neue Fassung nicht durchgelaufen ist.** Eine
+  gelöschte Datei aus `video/shorts/` ist unwiederbringlich; das Repo hält
+  nur die Auftragsdatei, nicht das Ergebnis.
+- **Zu jeder Musikfassung gehört die Fassung ohne Bett**, und zwar in
+  derselben Länge. Die ist hier da gewesen und hat den Ausfall abgefedert.
+
+**Was ich beim Wechsel gemessen hatte** — richtig gemessen, nur an der
+falschen Frage: Einsatz ab 0:23,3, weil dort das Arrangement einsetzt
+(Hochband −63,5 → −45 dB); 6 dB unter der Stimme, unter der Sprache 0,2 dB
+Beitrag, in den Pausen 26,7 dB über dem Raumton. Technisch sauber, rechtlich
+ungeprüft.
+
+**Stand jetzt:** die ungeschnittene 69,00-s-Fassung liegt dreifach — ohne
+Bett, mit Mom's Got Work (0 dB, Bett −13,9 dB) und die gesperrte mit Daylight.
+
+→ betrifft: alle Content-Agenten, youtube-manager
+
+## 08.12., abends — „meine Stimme ist zu leise": der Bezugspunkt war falsch, nicht die Stimme
+
+**Erst die gute Nachricht:** *„wir haben jetzt endlich einen Song, der
+durchgeht"* — **Manchester Orchestra, The Silence**. Nach sechs Sperren mit
+sechs Titeln ist das der erste Upload mit Bett, der steht.
+
+**Dann sein Befund:** *„irgendwie hast du meine Stimme verkackt … Meine Stimme
+ist viel zu leise. Offensichtlich hast du da was verstellt."*
+
+**Sieben Prüfungen am ausgelieferten File. An der Stimme war nichts
+verstellt:**
+
+| | |
+|---|---|
+| 1 Anteil des Originals in der Differenz | −0,0006 → **−0,01 dB** Pegeländerung |
+| 1b Korrelation Differenz/Stimme | −0,0016 (das Bett enthält keine Stimme) |
+| 7 Grundton auf stimmdominanten Rahmen | 118,1 → 118,2 Hz, **+0,12 %**, 98 % der Rahmen identisch |
+| 4 Lautheit | −27,9 → −28,4 LUFS |
+| 5 Spitze | −5,5 → −5,7 dBFS |
+| 6 Bild/Ton | 68,967 / 68,996 s in beiden Dateien |
+
+**Der Fehler steckte im Bezugspunkt der Pegelformel.** `musik_drunter.py`
+rechnet `Bett = stimme_db − bett_db − abstand`, und `stimme_db` ist der
+**Mittelwert über die ganze Datei**. Bei 19 % Stille liegt der bei −31,5 dB,
+**gesprochen wird aber bei −24,9 dB** — 6,6 dB Unterschied. „0 dB unter der
+Stimme" hieß deshalb in Wahrheit **6,5 dB unter der Sprache**, und ein Bett,
+das nur 6,5 dB unter der Sprache liegt, verdeckt sie. Mit 7 dB Abstand sind
+es **13,4 dB** — der übliche Bereich für ein Bett.
+
+**Im Werkzeug behoben, nicht im Einzelfall:** neue Funktion `sprechpegel()`
+misst den Pegel nur dort, wo gesprochen wird (Tor 20 dB unter der Spitze),
+und jeder Lauf druckt jetzt beides — den Abstand zwischen Mittelwert und
+Sprechpegel, und für jede Fassung, wie weit das Bett **unter der Sprache**
+liegt. Die Formel selbst bleibt, damit alle früheren Werte vergleichbar
+bleiben.
+
+**Und eine Falle bei der Prüfung selbst:** der Grundton, naiv über alle lauten
+Rahmen gemessen, kam mit **−5,42 %** heraus — also scheinbar verstimmt. Das
+war die Messung, nicht das Signal: das Bett bringt eigene Energie in das
+Suchband 70–300 Hz und zieht die Autokorrelation mit, und es hebt andere
+Rahmen über das Tor (81 gegen 119). Auf den Rahmen, in denen die Stimme
+trägt, sind es +0,12 %. **Wer in einem Mix die Stimme messen will, muss die
+Rahmen festlegen, bevor er misst** — sonst misst er die Musik.
+
+→ betrifft: content-*, alle Short-Agenten

@@ -249,3 +249,15 @@ gelöschter Render ist endgültig weg; der Branch ist kein Netz darunter.**
 Got Work" — weil er am 08.12. gegen 12:0x *„ich will die ungeschnittene
 Variante"* gesagt hat und die 60-Sekunden-Grenze an *In This Shirt* hing, nicht
 an diesem Titel. Die 53-s-Fassung ist auf Zuruf in rund zehn Minuten da.
+
+## 09.12.2026 — der erste Durchläufer
+
+**„The Silence" — Manchester Orchestra.** Seine Meldung an den
+Gastauftritte-Zweig am Abend des 08.12.: *„wir haben jetzt endlich einen Song,
+der durchgeht."* Nach **sechs Sperren mit sechs verschiedenen Titeln** ist das
+der erste Upload mit Bett, der steht.
+
+**Was das ändert — und was nicht.** Der Befund ganz oben („es gibt keinen
+durchgelaufenen Short mit Bett") ist damit überholt: es gibt genau einen. **Für
+jeden anderen Titel bleibt es dabei**, dass es keine Untergrenze gibt. Ein
+Durchläufer ist ein Beleg für diesen Titel, nicht für die Gattung.

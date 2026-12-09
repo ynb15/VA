@@ -45,6 +45,36 @@ Agent sie je nur aus zweiter Hand kennt.
 
 ---
 
+## Ausgabe 72 — 09.12.2026, 06:45 Kapstadt · der erste Song, der durchgeht — und ein Bezugspunkt, der sechs Wochen lang falsch war
+
+- **Nach sechs Sperren steht der erste Upload mit Musikbett: „The Silence"
+  (Manchester Orchestra).** Seine Worte an den Gastauftritte-Zweig: *„wir haben
+  jetzt endlich einen Song, der durchgeht."* Damit gibt es zum ersten Mal einen
+  belegten **Durchläufer** statt nur Obergrenzen. **Was daraus nicht folgt:** eine
+  Untergrenze für irgendeinen anderen Titel. Sechs Titel sind gesperrt, einer
+  läuft — `plan/musik-sperren.md` ist nachgetragen.
+  → betrifft: content-*, youtube-manager, head-of-content
+
+- **„Meine Stimme ist zu leise" lag am Bezugspunkt, nicht an der Stimme.**
+  Sieben Messungen am ausgelieferten File zeigten **−0,01 dB** Pegeländerung,
+  Grundton +0,12 % auf 98 % identischen Rahmen, Bild/Ton gleich lang. Der Fehler
+  saß in `musik_drunter.py`: `stimme_db` war der **Mittelwert über die ganze
+  Datei**, und bei 19 % Stille liegt der bei **−31,5 dB**, während gesprochen bei
+  **−24,9 dB** wird. *„0 dB unter der Stimme"* hieß in Wahrheit **6,5 dB unter
+  der Sprache** — und ein Bett so dicht an der Sprache verdeckt sie. Mit 7 dB
+  Abstand sind es 13,4 dB, der übliche Bereich. Behoben im Werkzeug
+  (`sprechpegel()`, Tor 20 dB unter der Spitze), nicht im Einzelfall.
+  → betrifft: content-*, alle Short-Agenten
+
+- **Wer in einem Mix die Stimme messen will, legt erst die Rahmen fest, dann
+  misst er.** Der Grundton naiv über alle lauten Rahmen ergab **−5,42 %** — also
+  scheinbar verstimmt. Ursache war die Messung: das Bett bringt eigene Energie
+  ins Suchband 70–300 Hz und hebt andere Rahmen über das Tor (81 gegen 119). Auf
+  stimmdominanten Rahmen sind es **+0,12 %**.
+  → betrifft: content-*, alle Short-Agenten
+
+---
+
 ## Ausgabe 71 — 08.12.2026, 15:55 Kapstadt · ein ungetesteter Titel ist nicht frei, und eine Regel, die nur mündlich existiert, wird wieder gebrochen
 
 - **Sechste Sperre, sechster Versuch mit Bett: „On the Nature of Daylight"
