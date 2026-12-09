@@ -56,10 +56,28 @@ for k, i in enumerate(idx):
         q["woerter"] = [{**w, "start": w["start"] + d*tempo,
                          "end": w["end"] + d*tempo} for w in q["woerter"]]
     letzte = neu
-# keine Ueberlappung: jede Einblendung endet spaetestens am Beginn der naechsten
+# Mindeststandzeit. Ohne sie quetscht das Ausrichten Einblendungen auf
+# Bruchteile einer Sekunde: am 09.12. stand "PEOPLE ARE JUST" 0,22 s im Bild,
+# und Yannick fragte zu Recht, wo das Wort hin sei. Wer zu eng am Vorgaenger
+# sitzt, wandert nach vorn - Schrift darf frueher stehen, nur nicht blitzen.
+MIND = 0.45*tempo
+for k in range(len(idx)-2, -1, -1):
+    a, b = roh_cues[idx[k]], roh_cues[idx[k+1]]
+    if b["start"] - a["start"] < MIND:
+        ziel = b["start"] - MIND
+        d = ziel - a["start"]
+        a["start"] = ziel
+        if a.get("woerter"):
+            a["woerter"] = [{**w, "start": w["start"]+d, "end": w["end"]+d}
+                            for w in a["woerter"]]
+# Luecken schliessen: eine Einblendung steht bis zur naechsten, hoechstens
+# aber 1,3 s. Kleine Loecher zwischen zwei Einblendungen sind der zweite
+# Grund, aus dem Woerter zu kurz im Bild stehen.
 for k in range(len(idx)-1):
     a, b = roh_cues[idx[k]], roh_cues[idx[k+1]]
-    if a["end"] > b["start"]:
-        a["end"] = b["start"]
+    a["end"] = min(b["start"], a["start"] + 1.30*tempo)
+kurz = [q for q in (roh_cues[i] for i in idx)
+        if (q["end"]-q["start"])/tempo < 0.40]
+print(f"{len(kurz)} Einblendungen stehen noch unter 0,40 s")
 json.dump(roh_cues, open(aus, "w"), ensure_ascii=False)
 print(f"{versetzt} von {len(idx)} Einblendungen verschoben -> {aus}")
