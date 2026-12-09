@@ -189,3 +189,36 @@ ganzen Short schlug die Pruefung genau einmal an — genau an dieser Stelle.
 **Regel: eine Luecke zwischen zwei Einblendungen von mehr als etwa 0,8 s
 gegen die Huellkurve pruefen.** Liegt dort Sprache, fehlt Schrift. Das ist
 billig zu messen und war der einzige Weg, das hier zu finden.
+
+## 09.12. — Die Stummschaltung hat die Endsilben des Wortes gefressen
+
+Yannick hat fuenf Runden lang gesagt, "productivity" werde verschluckt. Ich
+habe am Schnitt gesucht, an der Musik, an der Einblendedauer — und jedes Mal
+gemessen, dass das Wort "vollstaendig" sei. Es war nicht vollstaendig.
+
+`--stumm 11.74:12.26` sollte Matts... nein, Yannicks "and" nach dem Wort
+wegnehmen. Die Zeiten hatte ich aus **Whispers Wortzeiten** abgeleitet
+("and" ab 165.36). Gemessen an der Huellkurve liegen dort aber fuenf Bloecke:
+    164.36-164.76  harnessed
+    164.92-164.98  for
+    165.06-165.28  produc-
+    165.38-165.54  -tivi-
+    165.60-165.82  -ty / and
+Meine Stummschaltung begann bei 165.34 und hat damit die beiden letzten
+Bloecke erwischt. Im Short steht "produc" und dann Stille.
+
+Drei Lehren, und die erste ist die teuerste:
+* **Eine Zeit, die aus Whisper stammt, darf nie einen Filter steuern, der
+  Ton loescht.** Jede `--stumm`-Grenze gehoert vorher an der Huellkurve
+  geprueft, so wie jede Schnittkante.
+* Meine Gegenproben haben den Fehler nicht gefunden, weil sie das Wort als
+  "da" gezaehlt haben, sobald irgendein Pegel darauf lag. Der Vergleich,
+  der ihn fand: **Sprachbloecke der Quelle gegen Sprachbloecke der fertigen
+  Datei, Block fuer Block** (`vgl.py`-Muster). Dort fehlten zwei.
+* Auch das grosse Modell hat "productivity" noch verstanden, weil die
+  ersten beiden Silben reichen. Verstaendlichkeit ist kein Beleg fuer
+  Vollstaendigkeit.
+
+Dazu `video/gleichlauf.py`: Whispers Einblendezeiten laufen auf diesem
+Material bis zu 1,4 s hinter dem Ton her. Man hoert das Wort und liest es
+erst danach — auch das klingt wie "verschluckt".
