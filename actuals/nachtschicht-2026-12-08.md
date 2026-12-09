@@ -40,3 +40,24 @@ auf etwas, das nur er entscheiden kann.
   Maßnahme: **keine**
 
 Sonst kein Agent mit offenem Nachtlauf.
+
+## 06:40 Kapstadt (09.12.) — Morgenlauf
+
+- **06:40** · Shorts I (Matt Defina) · **BLOCKED, wartet auf ihn** · Kontext
+  410k/1000k · neue Commits: keine · Maßnahme: **keine**, im Morgenbericht genannt
+- **06:40** · content-cinematic · gearbeitet · **15 neue Commits** (Defina-Short,
+  Untertitel am Ton festgemacht) · Maßnahme: keine
+- **06:40** · content-gastauftritte · gearbeitet · 8 Commits, **Kanaleintrag
+  geschrieben** · Maßnahme: keine
+- **06:40** · content-schlicht · gearbeitet · 5 Commits, nichts im Kanal ·
+  Maßnahme: keine (erste Einsammlung ohne Eintrag, keine Erinnerung fällig)
+- **06:40** · youtube-manager · gearbeitet · 3 Commits, nichts im Kanal ·
+  Maßnahme: keine (hat gestern 15:54 geschrieben)
+
+**Contentplan:** keine Frist in den nächsten drei Tagen. Goodell und Defina
+weiter angehalten nach seiner Ansage. **Vorrat 0** — Zahl, keine Meldung.
+Gegengeprüft: es liegt nichts Fertiges herum, dessen Zustand nur nicht
+nachgezogen wäre; die Defina-Arbeit läuft, ist aber nicht abgenommen.
+
+**Lernkanal:** Ausgabe 72 mit drei Einträgen. Der Durchläufer „The Silence"
+ist zusätzlich in `plan/musik-sperren.md` nachgetragen.
