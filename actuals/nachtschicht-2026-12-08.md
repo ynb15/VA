@@ -32,3 +32,11 @@ auf etwas, das nur er entscheiden kann.
   410k/1000k · neue Commits: keine, Stand weiterhin 19:33 Kapstadt ·
   Maßnahme: **keine** — die Zoom-Frage ist um 21:40 gemeldet, nicht zweimal in
   derselben Nacht aus demselben Grund.
+
+## 03:40 Kapstadt (09.12.)
+
+- **03:40** · Shorts I (Matt Defina) · **BLOCKED, wartet auf ihn** · Kontext
+  410k/1000k · neue Commits: keine, Stand unverändert 19:33 Kapstadt ·
+  Maßnahme: **keine**
+
+Sonst kein Agent mit offenem Nachtlauf.
