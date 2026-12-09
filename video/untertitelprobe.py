@@ -112,6 +112,7 @@ def main():
     cues = K.kurze_zusammenfassen(cues, min_vorlage, db, schwelle, schritt)
     cues = K.cues_nachbessern(cues, db, schwelle, schritt,
                               min_dauer=min_vorlage)
+    cues, _ = K.loecher_schliessen(cues)
     print(f"Untertitelprobe {os.path.basename(a.vorlage)} — "
           f"{len(cues)} Einblendungen wie im Bild, Sprache {lang}, "
           f"Sprechschwelle {schwelle:.1f} dB")

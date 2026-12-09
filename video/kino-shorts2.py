@@ -652,6 +652,29 @@ def satzteil_umhaengen(cues, luecke=0.30):
     return raus, umgehaengt
 
 
+def loecher_schliessen(cues, max_loch=0.80):
+    """Kurze Luecken zwischen Einblendungen zuziehen.
+
+    Seine Ansage vom 09.12.: *„0:19 Schrift ueberhaupt nicht kongruent zur
+    Stimme."* An der Stelle stand „but", dann 0,6 s lang NICHTS, dann „an
+    inherent part of" — mitten im Satz. Gemessen ist das richtig, er holt
+    dort Luft; im Bild liest es sich als Aussetzer.
+
+    Eine Einblendung bleibt deshalb stehen, bis die naechste kommt, solange
+    die Luecke kurz ist. Endet sie auf einem Satzzeichen, bleibt das Loch:
+    dort ist die Zaesur gewollt.
+    """
+    raus = [dict(c) for c in cues]
+    zu = 0
+    for i in range(len(raus) - 1):
+        luecke = raus[i + 1]["start"] - raus[i]["end"]
+        if 0 < luecke <= max_loch and not raus[i]["text"].rstrip().endswith(
+                (".", "?", "!", "…")):
+            raus[i]["end"] = raus[i + 1]["start"]
+            zu += 1
+    return raus, zu
+
+
 def gruende_nachmessen(cues, db, schwelle, schritt, max_stille=0.25):
     """Die Trenngruende am Ton nachpruefen, nachdem die Woerter geklemmt sind.
 
@@ -945,6 +968,9 @@ def main():
     cues = kurze_zusammenfassen(cues, min_vorlage, db, schwelle, schritt)
     cues = cues_nachbessern(cues, db, schwelle, schritt,
                             min_dauer=min_vorlage)
+    cues, zugezogen = loecher_schliessen(cues)
+    if zugezogen:
+        print(f"  Kurze Luecken zugezogen: {zugezogen}")
     if len(cues) != vor_zusammen:
         print(f"  Zu kurze Einblendungen zusammengelegt: "
               f"{vor_zusammen} -> {len(cues)}")

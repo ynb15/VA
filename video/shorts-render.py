@@ -169,8 +169,15 @@ def _anzeige(wort, gross):
     in Shorts steht kein Satzzeichen. Fuer die TRENNUNG braucht das Werkzeug
     den Punkt aber weiterhin, deshalb faellt er erst hier weg und nicht
     schon im Transkript. Apostrophe bleiben: IT'S, THERE'S.
+
+    Das Fragezeichen bleibt, seit dem 09.12.: *„nach essential fehlt ein
+    Fragezeichen."* Ein Punkt sagt nichts, was die naechste Einblendung
+    nicht ohnehin zeigt — ein Fragezeichen schon: ohne es liest sich
+    „WHY ARE INITIATIONS SO ESSENTIAL" wie eine Behauptung.
     """
     w = wort.rstrip(SATZZEICHEN)
+    if wort.rstrip().endswith("?"):
+        w += "?"
     return w.upper() if gross else w
 
 

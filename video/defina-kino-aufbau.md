@@ -356,3 +356,57 @@ die ihm nicht passt. Der Block springt darueber hinweg: erst die verhuellte
 Statue, dann die Enthuellung, 1,17 s, als letztes Bild vor Matt.
 Interstellars Weltraum (36,5–43,7) schied aus: ausser der Raumstation
 (36,3–38,3) ist er fast schwarz.
+
+## 09.12., dritte Runde — Arrival raus, Into The Wild rein
+
+> * 0:11 unpassend und zu lang · 0:17 was hat ein UFO mit Initiationen zu tun?
+> * 0:19 Schrift überhaupt nicht kongruent zur Stimme
+> * 0:22 unpassende Szenen aus Arrival · 8 Sekunden leere Szene aus Pursuit
+>   of Happiness · 0:32 interstellar viel zu schnell geschnitten
+> * nach essential fehlt ein Fragezeichen · 0:40–0:45 arrival unpassend
+> * Die Szenen, die ich nicht kritisiert habe, die sind richtig gut. Lass die
+>   bitte drin und jetzt nicht nochmal verschieben.
+
+**Der Denkfehler war meiner.** Ich hatte Arrival und Interstellar geholt,
+weil mir das vorhandene Material nicht genug verschiedene *Bilder* gab —
+und dabei das Thema aus den Augen verloren. Seine Begründung:
+
+> inhaltlich geht es auch um Initiation, um Menschen, die sich
+> transformieren, nicht um Aliens
+
+Ein Science-Fiction-Bild kann noch so stark sein; wenn der Film von etwas
+anderem handelt, trägt es nicht. **Into The Wild ist das perfekte
+Beispiel** — und es gab dort sehr wohl genug, ich hatte nur zu grob
+gesucht: ein Kontaktbogen in 2-s-Schritten überspringt Einstellungen, die
+2–3 s stehen. Mit Szenenerkennung (`select='gt(scene,0.25)'`) und einem
+Bogen in 1-s-Schritten kamen fünf ruhige Läufe von 5–9 s heraus.
+
+Fünf Blöcke getauscht, die anderen **auf das Bild genau unangetastet**:
+
+| war | ist |
+|---|---|
+| Gardner an der Glastür | durch die Wüste rennen (itw.mov 73,0) |
+| das Schiff über dem Land | im Grün, dann der Bus (itw.mov 104,0) |
+| Bahnsteig, Weite | Schnee, Gesicht, Weite (itw.mov 54,0) |
+| Cooper blickt hoch | liest vor dem Sonnenuntergang (itw.mov 65,0) |
+| Nebel und Zeichen | in der Wüste am Boden (itw.mov 96,3) |
+
+Geblieben: Sean und Will, McCandless weint, Robin auf der Brücke, die
+verhüllte Statue, die Enthüllung — alles, was er nicht benannt hat.
+
+**0:19 war ein Loch, keine Verschiebung.** Dort stand „but", dann 0,6 s
+lang NICHTS, dann „an inherent part of" — mitten im Satz. Gemessen ist das
+richtig, er holt dort Luft; im Bild liest es sich als Aussetzer.
+`loecher_schliessen()` lässt eine Einblendung stehen, bis die nächste
+kommt, solange die Lücke unter 0,80 s liegt und sie nicht auf einem
+Satzzeichen endet. **33 Löcher zugezogen, 8 bleiben** — die an echten
+Satzgrenzen.
+
+**Das Fragezeichen** war ein Widerspruch zwischen zwei seiner Ansagen.
+Am 20.10.: *„du hast an zwei, drei Stellen noch einen Punkt gemacht und ein
+Fragezeichen, das wirkt total fehl am Platz."* Seither strich `_anzeige()`
+jedes schliessende Satzzeichen. Heute: *„nach essential fehlt ein
+Fragezeichen."* Aufgelöst, ohne eine der beiden zu brechen: **der Punkt
+fällt weiter, das Fragezeichen bleibt.** Ein Punkt sagt nichts, was die
+nächste Einblendung nicht ohnehin zeigt; ohne Fragezeichen liest sich
+„WHY ARE INITIATIONS SO ESSENTIAL" wie eine Behauptung.
