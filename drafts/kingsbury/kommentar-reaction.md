@@ -56,3 +56,11 @@ gilt.
 - Keine Aussage zur Dosis.
 - Keine Entschuldigung fuer Titel oder Schnitt.
 - Keine Einladung in den Podcast.
+
+## Fuenf Alternativen fuer die Schlusszeile von Absatz 1
+
+1. This space needs more conversation and fewer sides.
+2. A conversation would get you further than a verdict.
+3. I'd rather watch two people disagree in one room than two camps form around a clip.
+4. There is more in one conversation than in any amount of reaction.
+5. That's a conversation. This is a verdict.
