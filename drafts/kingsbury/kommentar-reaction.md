@@ -3,23 +3,39 @@
 Reaktion auf **seinen** Clip "This UFC Fighter Took 30 Grams Of Magic Mushrooms".
 Vollfolge: `JaOju2tb-CI`, 2:01:28. Nichts verteidigen, nichts entschuldigen.
 
-## Entwurf
+## Entwurf (seine Fassung, drei Korrekturen)
 
-Credit where it's due, the pharmacology holds up and I took something from it.
+Credit where it's due: the pharmacology holds up. Other than that, you're
+basically just judging a human being you've never met for 17min straight -
+based on a 4min clip.
 
-What I find endlessly fascinating is listening to self-declared psychonauts' egos
-pass judgment on other people's egos. Jung: "Projections change the world into
-the replica of one's own unknown face." (Aion, CW 9ii, §17.) Anyone who has done
-a serious round of shadow work knows the shape of it. The accusation of ego is
-the one that most reliably arrives wearing one.
+What I find endlessly fascinating is listening to self-declared psychonauts'
+egos pass judgment on other people's egos. Jung said it best: "Projections
+change the world into the replica of one's own unknown face." (Aion, CW 9ii,
+§17.) Anyone who has done some proper shadow work knows the shape of it. The
+accusation of ego is the one that most reliably arrives wearing one…
 
-Seventeen minutes diagnosing a man you have never met, out of four minutes I cut.
-He names the shadow of the entire psychedelic scene himself at 1:16:24 — "more,
-more, more" — and at 1:32:59 he is sitting with Jung's Red Book. You are reaching
-for a frame the man was already inside.
+And btw, I confronted him with the psychedelic shadow myself - 1:16:24. At
+1:32:59 he is sitting with Jung's Red Book. You are reaching for a frame the
+man was already inside. So if anyone is truly interested in the full context,
+here's the whole conversation: https://youtu.be/JaOju2tb-CI
 
-If anyone is interested in the full context, the whole conversation is here:
-https://youtu.be/JaOju2tb-CI
+### Was ich an seiner Fassung geaendert habe
+
+1. **"But I'm sure Kyle would be happy to sit down with you." raus.** Das ist
+   eine Zusage im Namen eines Gastes, die er nicht geben kann. Seine
+   Entscheidung - wenn er sie drin haben will, vorher Kyle fragen.
+2. **Jung-Quellenangabe wieder rein.** Gegen jemanden, der Zeile fuer Zeile
+   seziert, ist die Fundstelle die Panzerung. Kostet vier Woerter.
+3. **"frame"-Satz nach hinten**, direkt hinter die beiden Zeitmarken. Vorne
+   stand er in der Luft - niemand wusste, welcher Rahmen gemeint ist.
+
+### Meine Korrektur
+
+In meinem letzten Entwurf stand, Kyle nenne den Schatten der Szene
+"unprompted". Das war aus einer Kapitelueberschrift geraten, ich habe das
+Rohtranskript nicht. Er war im Raum, seine Version ("I confronted him")
+gilt.
 
 ## Belege
 
