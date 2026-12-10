@@ -7,7 +7,8 @@ Vollfolge: `JaOju2tb-CI`, 2:01:28. Nichts verteidigen, nichts entschuldigen.
 
 Credit where it's due: the pharmacology holds up. Other than that, you're
 basically just judging a human being you've never met for 17min straight -
-based on a 4min clip.
+based on a 4min clip. But I'm sure Kyle would be happy to sit down with you.
+This space needs more conversation and fewer sides.
 
 What I find endlessly fascinating is listening to self-declared psychonauts'
 egos pass judgment on other people's egos. Jung said it best: "Projections
@@ -22,9 +23,11 @@ here's the whole conversation: https://youtu.be/JaOju2tb-CI
 
 ### Was ich an seiner Fassung geaendert habe
 
-1. **"But I'm sure Kyle would be happy to sit down with you." raus.** Das ist
-   eine Zusage im Namen eines Gastes, die er nicht geben kann. Seine
-   Entscheidung - wenn er sie drin haben will, vorher Kyle fragen.
+1. **"But I'm sure Kyle would be happy to sit down with you." bleibt drin**,
+   auf seine Ansage. Plus "This space needs more conversation and fewer sides."
+   - "space" greift auf, wie der andere selbst durchgehend von der
+   psychedelischen Szene spricht. Offen bleibt, dass das eine Zusage im Namen
+   eines Gastes ist; er sollte Kyle vorher Bescheid geben.
 2. **Jung-Quellenangabe wieder rein.** Gegen jemanden, der Zeile fuer Zeile
    seziert, ist die Fundstelle die Panzerung. Kostet vier Woerter.
 3. **"frame"-Satz nach hinten**, direkt hinter die beiden Zeitmarken. Vorne
