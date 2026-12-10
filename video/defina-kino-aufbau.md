@@ -462,3 +462,35 @@ als Zeitlupe auf, und das Bild wollte er ausdrücklich.
 Unangetastet geblieben: der Wüstenlauf (nur auf die Schnittgrenze gelegt,
 73,66 statt 73,00 — zwei Blitzer weg, Inhalt gleich), Sean und Will,
 McCandless weint, Robin auf der Brücke, die verhüllte Statue.
+
+## 10.12. — fünf Musikfassungen, weil In This Shirt geblockt wurde
+
+Bild, Schnitt und Schrift unverändert aus `kinoAF.mp4`; getauscht ist nur
+das Bett. Alle fünf Lieder lagen im Musikordner
+`1M_FhnC0GzERt0zyKvFDae-gumpn--o4O`.
+
+**Der Einsatzpunkt ist gemessen, nicht geraten.** Für jedes Lied der
+RMS-Verlauf je Sekunde, dann das 67-s-Fenster mit der kleinsten Streuung,
+in dem keine Sekunde unter −42 dB fällt (sonst liegt eine Pause oder eine
+Ausblendung im Bett) — und nie ab Songsekunde 0, seine Regel vom 20.10.
+
+| Lied | ab | Bett | Pegel |
+|---|---|---|---|
+| Two Men In Love (The Irrepressibles) | 7 s | −22,2 dB | −16,2 dB |
+| The Silence (Manchester Orchestra) | 281 s | −20,2 dB | −18,2 dB |
+| Run Boy Run (Woodkid) | 14 s | −19,4 dB | −19,0 dB |
+| He's Alive (Adam Taylor) | 53 s | −24,6 dB | −13,8 dB |
+| Mom's Got Work (Adam Taylor) | 6 s | −24,3 dB | −14,1 dB |
+
+Der Pegel kommt wie immer aus `stimme − bett − 4` im Band 300–2000 Hz nach
+`dynaudnorm`; die Stimme liegt bei −34,4 dB. Mit Bett messen alle fünf
+−33,6 bis −33,7 dB, also **0,7 dB über der nackten Stimme** — das Bett
+trägt, ohne sich davorzuschieben.
+
+**Ein Hinweis zum Dateinamen:** die fünf heißen
+`YNB Podcast Matt Defina Initiation (<Lied>).mp4`. Die Klammer bricht das
+Schema absichtlich, damit die Fassungen unterscheidbar sind; die Datei, die
+rausgeht, heißt wieder `YNB Podcast Matt Defina Initiation.mp4`.
+
+`musik/` liegt im Scratchpad, nicht im Repo — der Container wird
+eingesammelt, die Lieder liegen im Drive.
