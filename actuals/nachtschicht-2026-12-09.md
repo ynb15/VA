@@ -40,3 +40,28 @@ irgendeinem Content-Zweig.
 
 - **03:40** · Shorts I (Matt Defina) · BLOCKED, Short liegt bei ihm ·
   Kontext 750k/1000k · neue Commits: keine · Maßnahme: **keine**
+
+## 06:40 Kapstadt (10.12.) — Morgenlauf
+
+- **06:40** · Shorts I (Matt Defina) · BLOCKED, Short liegt bei ihm ·
+  Kontext **750k/1000k** · neue Commits: 6 seit gestern früh · Maßnahme: keine
+- **06:40** · content-cinematic · gearbeitet, 5 Commits · Kanaleintrag seit der
+  Erinnerung vom 09.12. weiterhin nicht geschrieben · Maßnahme: **keine** —
+  eine Erinnerung pro Agent, nicht jedes Mal
+
+**Contentplan:** keine Frist in den nächsten drei Tagen, Goodell und Defina
+weiter angehalten, Vorrat 0. Gegengeprüft: der Defina-Short ist gebaut und liegt
+bei ihm, der Kalenderzustand ist nicht das Problem — die Abnahme fehlt.
+
+**Lernkanal:** Ausgabe 73 mit drei Einträgen.
+
+**Ein Fehler im eigenen Werkzeug gefunden und behoben:**
+`bin/lernen-sammeln.sh` las nur `lernen/<schluessel>.md`. Der Zweig
+`claude/content-assistant` schreibt unter dem Schlüssel `content-schlicht`, hat
+seinen Beitrag vom 09.12. aber nach `lernen/content-assistant.md` geschrieben —
+**29 Zeilen lagen einen Tag lang unsichtbar.** Der Sammler liest jetzt beide
+Dateinamen. Das war mein Fehler, nicht der des Agenten.
+
+**Für den Morgenbericht:** Shorts I steht bei 750k von 1.000k. Autokompaktierung
+greift bei 784k. Ein Nachfolger mit Übergabe ist vorzuschlagen, sobald er den
+Short abgenommen hat — vorher wäre die Übergabe unvollständig.
