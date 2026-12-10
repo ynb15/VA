@@ -7,86 +7,92 @@
   * { margin:0; padding:0; box-sizing:border-box; }
   html { width:210mm; }
   body { font-family:'Figtree','Inter',Arial,sans-serif; background:#000; color:#d9d9d9;
-         font-size:9.3pt; line-height:1.48; -webkit-font-smoothing:antialiased; }
+         font-size:10pt; line-height:1.56; -webkit-font-smoothing:antialiased; }
 
-  .page { width:210mm; height:297mm; padding:15mm 16mm 13mm 16mm;
+  .page { width:210mm; height:297mm; padding:18mm 18mm 15mm 18mm;
           display:flex; flex-direction:column; overflow:hidden; }
   .page + .page { break-before:page; }
 
   /* ---------- Kopf ---------- */
   .head { display:flex; justify-content:space-between; align-items:baseline;
-          margin-bottom:3mm; }
-  .eyebrow { font-size:7.8pt; font-weight:800; letter-spacing:.18em;
+          margin-bottom:7mm; }
+  .eyebrow { font-size:8pt; font-weight:800; letter-spacing:.18em;
              text-transform:uppercase; color:#00904D; }
-  .meta { font-size:7.8pt; font-weight:700; letter-spacing:.1em;
+  .meta { font-size:8pt; font-weight:700; letter-spacing:.1em;
           text-transform:uppercase; color:#6c6c6c; }
 
-  h1 { font-size:21.5pt; font-weight:900; letter-spacing:-.028em; line-height:1.08;
-       color:#fff; margin-bottom:4.5mm; }
+  h1 { font-size:26.5pt; font-weight:900; letter-spacing:-.028em; line-height:1.1;
+       color:#fff; margin-bottom:8mm; }
   h1 em { font-style:normal; color:#00904D; }
 
   /* ---------- Hero ---------- */
-  .hero { display:flex; gap:9mm; align-items:flex-start; }
+  .hero { display:flex; gap:11mm; align-items:flex-start; }
   .hero .txt { flex:1 1 0; }
-  .hero .pic { flex:0 0 66mm; }
-  .lede { font-size:10.1pt; font-weight:500; line-height:1.45; color:#b4b4b4;
+  .hero .pic { flex:0 0 78mm; }
+  .lede { font-size:11pt; font-weight:500; line-height:1.56; color:#b4b4b4;
           letter-spacing:-.005em; }
   .lede b { color:#fff; font-weight:800; }
   .lede i { font-style:italic; color:#fff; }
 
   /* ---------- Zahlen ---------- */
-  .stats { display:flex; margin:4.5mm 0 0 0;
+  .stats { display:flex; margin:11mm 0 0 0;
            border-top:2.5px solid #00904D; border-bottom:1px solid #242424; }
-  .stat { flex:1 1 0; padding:2.9mm 6mm 2.9mm 0; }
-  .stat + .stat { padding-left:6mm; border-left:1px solid #242424; }
-  .stat .n { font-size:17pt; font-weight:900; color:#00904D;
+  .stat { flex:1 1 0; padding:6.5mm 7mm 6.5mm 0; }
+  .stat + .stat { padding-left:7mm; border-left:1px solid #242424; }
+  .stat .n { font-size:18pt; font-weight:900; color:#00904D;
              letter-spacing:-.03em; line-height:1; }
-  .stat .l { font-size:7.6pt; font-weight:600; line-height:1.38; color:#8a8a8a;
-             margin-top:1.8mm; }
+  .stat .l { font-size:8pt; font-weight:600; line-height:1.45; color:#8a8a8a;
+             margin-top:3mm; }
 
   /* ---------- Abschnitte ---------- */
-  h2 { font-size:8pt; font-weight:800; letter-spacing:.16em; text-transform:uppercase;
-       color:#00904D; margin:5.6mm 0 2.8mm 0;
-       padding-bottom:1.8mm; border-bottom:1px solid #242424; }
+  h2 { font-size:8.4pt; font-weight:800; letter-spacing:.16em; text-transform:uppercase;
+       color:#00904D; margin:11mm 0 5mm 0;
+       padding-bottom:2.6mm; border-bottom:1px solid #242424; }
+  .head + h2 { margin-top:0; }
 
   ul { list-style:none; }
-  li { position:relative; padding-left:5.2mm; margin-bottom:2mm; }
+  li { position:relative; padding-left:6mm; margin-bottom:3.4mm; }
   li:last-child { margin-bottom:0; }
-  li:before { content:""; position:absolute; left:0; top:1.55mm;
-              width:1.7mm; height:1.7mm; background:#00904D; border-radius:50%; }
+  li:before { content:""; position:absolute; left:0; top:2mm;
+              width:1.8mm; height:1.8mm; background:#00904D; border-radius:50%; }
   li b, li strong { color:#fff; font-weight:800; }
   li i { font-style:italic; color:#fff; }
   a { color:#00904D; font-weight:800; text-decoration:none; }
 
-  .cols { display:flex; gap:8mm; align-items:flex-start; }
-  .cols .side { flex:0 0 45mm; }
+  .cols { display:flex; gap:10mm; align-items:flex-start; }
+  .cols .side { flex:0 0 56mm; }
   .cols .body { flex:1 1 0; }
 
   /* ---------- Bilder ---------- */
   figure { margin:0; }
-  .figrow { display:flex; gap:7mm; align-items:flex-start; margin-top:3.5mm; }
-  .figrow figcaption { flex:1 1 0; margin-top:0; }
-  figcaption b { color:#a8a8a8; font-weight:800; }
   figure img { display:block; width:100%; border-radius:2mm; }
-  figcaption { font-size:7.2pt; font-weight:600; line-height:1.35; color:#6c6c6c;
-               margin-top:1.8mm; }
+  figcaption { font-size:7.8pt; font-weight:600; line-height:1.45; color:#6c6c6c;
+               margin-top:3mm; }
+  figcaption b { color:#a8a8a8; font-weight:800; }
+  .figrow { display:flex; gap:9mm; align-items:flex-start; margin-top:7mm; }
+  .figrow figcaption { flex:1 1 0; margin-top:0; }
 
-  .band { margin-top:3.8mm; background:#0d1a13; border-left:2.5px solid #00904D;
-          padding:3mm 4.5mm; display:flex; align-items:baseline; gap:4mm; }
-  .band .k { font-size:8pt; font-weight:800; letter-spacing:.16em;
+  .band { margin-top:8mm; background:#0d1a13; border-left:2.5px solid #00904D;
+          padding:4.5mm 6mm; display:flex; align-items:baseline; gap:5mm; }
+  .band .k { font-size:8.4pt; font-weight:800; letter-spacing:.16em;
              text-transform:uppercase; color:#00904D; white-space:nowrap; }
-  .band .v { font-size:13pt; font-weight:900; letter-spacing:-.02em; color:#fff; }
+  .band .v { font-size:14pt; font-weight:900; letter-spacing:-.02em; color:#fff; }
 
-  .pair { display:flex; gap:5mm; margin-top:5mm; align-items:flex-start; }
-  .p2 h2 { margin-top:8.5mm; }
-  .p2 .head { margin-bottom:5mm; }
+  .pair { display:flex; gap:6mm; margin-top:7mm; align-items:flex-start; }
   .pair figure { flex:1 1 0; }
 
-  .quote { margin-top:2.2mm; padding-left:4mm; border-left:2px solid #00904D;
-           font-style:italic; color:#e8e8e8; font-size:9.2pt; line-height:1.45; }
+  .quote { margin-top:4mm; padding-left:5mm; border-left:2px solid #00904D;
+           font-style:italic; color:#e8e8e8; line-height:1.56; }
 
-  .foot { margin-top:auto; padding-top:5mm; border-top:1px solid #1d1d1d;
-          font-size:7.8pt; font-weight:700; letter-spacing:.1em; text-transform:uppercase;
+  /* ---------- Zitierter Kommentar ---------- */
+  .said { margin-top:9mm; border-left:2.5px solid #00904D; padding:1mm 0 1mm 7mm; }
+  .said p { font-size:10pt; font-weight:500; line-height:1.56; color:#e8e8e8; }
+  .said p + p { margin-top:4mm; }
+  .said .who { margin-top:5mm; font-size:7.8pt; font-weight:700; letter-spacing:.04em;
+               color:#6c6c6c; }
+
+  .foot { margin-top:auto; padding-top:7mm; border-top:1px solid #1d1d1d;
+          font-size:8pt; font-weight:700; letter-spacing:.1em; text-transform:uppercase;
           color:#4a4a4a; display:flex; justify-content:space-between; }
 </style></head><body>
 
@@ -152,6 +158,20 @@
     </div>
   </div>
 
+  <div class="foot">
+    <span>Yannick N. Bernard</span>
+    <span>The Man Cave &nbsp;&middot;&nbsp; Digital Content &amp; Communications Creator</span>
+  </div>
+</section>
+
+<!-- =========================== SEITE 2 =========================== -->
+<section class="page">
+
+  <div class="head">
+    <div class="eyebrow">The Video Alex Hormozi Doesn&rsquo;t Want You To See</div>
+    <div class="meta">Page 2 of 3</div>
+  </div>
+
   <h2>What it did</h2>
   <ul>
     <li><b>The most successful video essay on my channel</b>, and the fastest to get there.</li>
@@ -161,24 +181,11 @@
     same face &mdash; which is where I learned that thumbnail copy is not decoration, it is the
     conversion lever.</li>
   </ul>
+
   <div class="figrow">
-    <figure style="flex:0 0 56%"><img src="bilder/abtest.png"></figure>
+    <figure style="flex:0 0 62%"><img src="bilder/abtest.png"></figure>
     <figcaption>YouTube&rsquo;s own A/B test report.<br>One variable changed between the
     top two: the word <b>DELETED</b>. The winner is now live for all viewers.</figcaption>
-  </div>
-
-  <div class="foot">
-    <span>Yannick N. Bernard</span>
-    <span>The Man Cave &nbsp;&middot;&nbsp; Digital Content &amp; Communications Creator</span>
-  </div>
-</section>
-
-<!-- =========================== SEITE 2 =========================== -->
-<section class="page p2">
-
-  <div class="head">
-    <div class="eyebrow">The Video Alex Hormozi Doesn&rsquo;t Want You To See</div>
-    <div class="meta">Page 2 of 2</div>
   </div>
 
   <h2>Why it worked</h2>
@@ -189,25 +196,46 @@
     <li><b>It took a side.</b> I was not neutral about a man deleting his own vulnerability,
     and the video says so plainly.</li>
     <li><b>It split the comments.</b> Some of Hormozi&rsquo;s followers came in to defend him.
-    Others had seen exactly what I had seen &mdash; and the comment below is from one of his
-    own fans.</li>
+    Others landed where I landed &mdash; the two overleaf among them.</li>
   </ul>
 
   <div class="pair">
-    <figure>
-      <img src="bilder/spotify-1.png">
-    </figure>
-    <figure>
-      <img src="bilder/spotify-2.png">
-    </figure>
+    <figure><img src="bilder/spotify-1.png"></figure>
+    <figure><img src="bilder/spotify-2.png"></figure>
   </div>
-  <figcaption style="margin-top:1.8mm">Under the interview itself, on Spotify &mdash; people
-  were thanking him for exactly the honesty he pulled.</figcaption>
+  <figcaption style="margin-top:3mm">Under the interview itself, on Spotify &mdash; people were
+  thanking him for exactly the honesty he pulled.</figcaption>
 
-  <figure style="margin-top:6.5mm">
+  <div class="foot">
+    <span>Yannick N. Bernard</span>
+    <span>The Man Cave &nbsp;&middot;&nbsp; Digital Content &amp; Communications Creator</span>
+  </div>
+</section>
+
+<!-- =========================== SEITE 3 =========================== -->
+<section class="page">
+
+  <div class="head">
+    <div class="eyebrow">The Video Alex Hormozi Doesn&rsquo;t Want You To See</div>
+    <div class="meta">Page 3 of 3</div>
+  </div>
+
+  <h2>What the audience said</h2>
+
+  <figure style="margin-top:9mm">
     <img src="bilder/kommentar.png">
     <figcaption>Top comment on my video &mdash; from one of his own followers</figcaption>
   </figure>
+
+  <div class="said">
+    <p>&ldquo;[&hellip;] I believe Hormozi made a mistake taking it down but his house; his rules.
+    Instead of deleting it, he could have embraced it and shared it in the interest of helping
+    his followers grow wise and not just smart. But he apparently wants us to only see the
+    tough guy persona.</p>
+    <p>Frankly, I think less of Hormozi because he took it down. Feels disingenuous and not
+    so authentic.&rdquo;</p>
+    <div class="who">@mikekorner, in the comments &middot; shortened, not edited</div>
+  </div>
 
   <h2>What I&rsquo;d do differently</h2>
   <ul>

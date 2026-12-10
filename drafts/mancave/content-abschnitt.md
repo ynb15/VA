@@ -1,7 +1,7 @@
 # Content-Abschnitt der Man-Cave-Bewerbung — Textstand
 
 Gesetzt in `content.html`, gebaut mit `node render.js` → `YNB-Content-Piece.pdf`
-(2 Seiten A4) plus `vorschau-1.png` / `vorschau-2.png`.
+(3 Seiten A4, Stand 10.12.) plus `vorschau-1.png` / `vorschau-2.png`.
 
 **Farben nicht geraten:** uebernommen aus der Mappe des EA
 (`bewerbung/mancave/` auf `claude/ai-chief-of-staff-cz83jv`), der sie am 08.12.
@@ -56,7 +56,22 @@ was leading where his heart should be. Then the interview came down.
   Others had seen exactly what I had seen — and the comment below is from one of his
   own fans.
 
-*(zwei Spotify-Kommentare nebeneinander, darunter der Top-Kommentar von @xenquish)*
+*(Seite 2: zwei Spotify-Kommentare nebeneinander. Seite 3: der Top-Kommentar
+von @xenquish, darunter @mikekorner.)*
+
+**@mikekorner, 10.12., gekuerzt und als gekuerzt gekennzeichnet, nicht umgeschrieben:**
+
+> "[...] I believe Hormozi made a mistake taking it down but his house; his rules.
+> Instead of deleting it, he could have embraced it and shared it in the interest
+> of helping his followers grow wise and not just smart. But he apparently wants
+> us to only see the tough guy persona.
+>
+> Frankly, I think less of Hormozi because he took it down. Feels disingenuous
+> and not so authentic."
+
+Weggelassen ist nur der erste Absatz ("Well said! That conversation is gold.
+Robbins gave him a gift. Hopefully he thinks about it often."), weil er Lob ohne
+Substanz ist. Kein Wort veraendert.
 
 ### What I'd do differently
 - **The thumbnail.** My face out, Hormozi and Robbins alone — they carry the
