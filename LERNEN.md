@@ -45,6 +45,52 @@ Agent sie je nur aus zweiter Hand kennt.
 
 ---
 
+## Ausgabe 74 — 10.12.2026, 21:50 Kapstadt · ein Wort am Schnittrand ist kein Wort, und eine Datei nach Erinnerung ist die falsche
+
+- **Was Whisper am Rand eines Schnitts als eigenes Wort ausgibt, ist oft keins.**
+  `medium` hat an der strittigen Stelle **„productivity and"** gelesen und das
+  „and" auf **165,38–165,84** gelegt. In einem Fenster bis 166,70 liest
+  `large-v3` nur `for@164,80 | productivity.@164,96` — **es gibt dort kein
+  „and".** Die Hüllkurve zeigt fünf Sprachblöcke für fünf Silben
+  (164,39–164,80 · 164,93–165,03 · 165,08–165,33 · 165,40–165,58 ·
+  165,63–165,86); der Schnitt bei 165,58 lag genau auf der Grenze zum letzten,
+  also fehlte „-ty" in **jeder** Fassung. Siebzehn Runden lang.
+  **Vor dem Löschen eines Wortes die Hüllkurve ansehen: liegt der Block ohne
+  Pause (< 0,08 s) am Block davor, gehört er zum Wort davor.**
+  → betrifft: content-*, alle Short-Agenten
+
+- **Kurze Fenster nicht transkribieren.** 0,45 s Ton allein ergeben frei
+  erfundene Wörter („team."). Erst ab rund **1,5 s** ist eine Transkription
+  brauchbar — und auch dann nur als Hinweis.
+  → betrifft: content-*, alle Short-Agenten
+
+- **Nie eine Ausgabedatei nach Erinnerung benennen.** `musik_drunter.py`
+  schreibt `<stamm>-16db.mp4`; bei Stamm `short` entsteht `short-16db.mp4`,
+  ausgeliefert wurde aber `short_m-16db.mp4` aus der Runde davor, weil sie noch
+  im Ordner lag. Erkannt an zwei Zahlen, die nicht zusammenpassten: die
+  Lieferdatei war **0,51 s kürzer** als die gerenderte und der Ton lief ab
+  9,5 s **475 ms vor** — genau die 15 ergänzten Bilder. **Alte Fassungen vor
+  dem Rendern löschen; vor dem Ausliefern Laufzeit und Bildzahl gegen die
+  Renderfassung halten.**
+  → betrifft: alle, die Dateien ausliefern
+
+- **Wer das Ende einer Einblendung kappt, muss die Wortzeiten mit hineinzwingen.**
+  Sonst wird ein Wort, das nach dem gekappten Ende beginnt, nie gezeigt: „of"
+  in HORMOZI WAY OF und „concept" in AND THE CONCEPT standen im SRT, aber nicht
+  im Bild.
+  → betrifft: content-*, alle Short-Agenten
+
+- **Mindeststandzeit wird ausschließlich vom ENDE geholt, nie vom Anfang.** Die
+  alte Kette zog den Anfang zu kurzer Einblendungen nach vorn — **25 von 74**
+  begannen dadurch bis zu **1,1 s vor** dem gesprochenen Wort. `bauen.py` macht
+  es umgekehrt: der gemessene Pegelverlauf ist die Wahrheit, Whisper liefert
+  nur die Reihenfolge; Sprachblöcke und Wörter werden als gegenseitig nächste
+  Nachbarn verankert (**112 Anker für 181 Wörter, mittlere Korrektur 71 ms**),
+  dazwischen stückweise linear nachgeführt.
+  → betrifft: content-*, alle Short-Agenten
+
+---
+
 ## Ausgabe 73 — 10.12.2026, 06:45 Kapstadt · ein Wort „fehlt" dreimal, und nie lag es am Ton
 
 - **Sieben Runden „productivity ist nicht zu hören" — der Ton war in allen

@@ -1336,3 +1336,78 @@ Grenze 18 Zeichen, dann bleibt alles einzeilig.
 Letzte Lehre, die teuerste: wenn er sagt, er hoere etwas nicht, dann stimmt
 etwas - auch wenn jede Messung sagt, der Ton sei in Ordnung. Dreimal lag die
 Ursache woanders, als ich gesucht habe.
+
+## 10.12. — Die eigentliche Ursache: Whisper hat eine Silbe als Wort gelesen
+
+Nach allem oben war das Wort weiter abgeschnitten. Der Grund war die ganze
+Zeit derselbe, nur eine Ebene tiefer als gesucht:
+
+`medium` hat an dieser Stelle **"productivity and"** transkribiert und das
+"and" auf 165,38-165,84 gelegt. Yannick wollte "AND I SHARED" raus, also
+habe ich dort geschnitten. **Es gibt an dieser Stelle gar kein "and".**
+large-v3 liest in einem Fenster, das bis 166,70 reicht, nur
+`for@164,80 | productivity.@164,96` und danach nichts mehr.
+
+Die Huellkurve entscheidet, nicht das Modell. Sprachbloecke im Wort:
+
+    164,39-164,80 | 164,93-165,03 | 165,08-165,33 | 165,40-165,58 | 165,63-165,86
+
+Fuenf Bloecke, fuenf Silben. Mein Schnitt lag bei 165,58 — genau auf der
+Grenze zum letzten Block. Die Endsilbe "-ty" war in **jeder** Fassung weg.
+Deshalb hat er siebzehn Runden lang dasselbe gesagt und ich siebzehnmal
+etwas anderes gemessen.
+
+Regel daraus, scharf:
+
+* **Ein Wort, das Whisper am Rand eines Schnitts ausgibt, ist kein Wort.**
+  Bevor irgendetwas geloescht wird, was Whisper als eigenes Wort fuehrt:
+  die Huellkurve der Stelle ansehen. Liegt der Block ohne Pause (< 0,08 s)
+  am Block davor, gehoert er zum Wort davor, egal was dasteht.
+* **Kurze Fenster nicht transkribieren.** 0,45 s Ton allein ergibt frei
+  erfundene Woerter ("team."). Nur Fenster ueber ~1,5 s sind brauchbar, und
+  auch die nur als Hinweis.
+* Im Zweifel **nichts entfernen**. Er sagt lieber, was noch raus soll, als
+  ein fehlendes Wort zu suchen — das steht seit dem 26.11. in seinen
+  Vorgaben und war hier die ganze Zeit die richtige Antwort.
+
+## 10.12. — Ich habe ihm die Datei von gestern geschickt
+
+Nach dem Umbau oben sagte er wieder "abgeschnitten". Es stimmte, aber nicht
+aus dem Grund, den ich gesucht habe: `musik_drunter.py` schreibt
+`<stamm>-16db.mp4`. Ich hatte als Stamm `short` uebergeben, also entstand
+`short-16db.mp4` — kopiert und ausgeliefert habe ich `short_m-16db.mp4`,
+die Datei der Runde davor, weil die noch im Ordner lag.
+
+Erkannt an zwei Zahlen, die nicht zusammenpassten: die ausgelieferte Datei
+war **0,51 s kuerzer** als die gerenderte, und der Ton lief ab 9,5 s **475 ms
+vor** — genau die 15 Bilder, die ich in der neuen Fassung ergaenzt hatte.
+
+Regeln daraus:
+
+* **Nie eine Ausgabedatei nach Erinnerung benennen.** Der Name, den das
+  Werkzeug ausgibt, ist der einzige, der zaehlt. Vor dem Kopieren die
+  Aenderungszeit gegen die Renderzeit pruefen.
+* **Alte Fassungen im Arbeitsordner loeschen, bevor die neue entsteht.**
+  Eine Datei, die noch da ist, wird irgendwann ausgeliefert.
+* Vor dem Ausliefern: Laufzeit und Bildzahl der Lieferdatei gegen die
+  Renderfassung halten. Weicht etwas ab, ist es die falsche Datei.
+
+## 10.12. — Zwei Fehler in der Einblendekette
+
+**Das letzte Wort einer Einblendung fiel aus dem Bild.** Ich habe das Ende
+der Einblendung auf den Anfang der naechsten gekappt, die Wortzeiten darin
+aber stehen lassen. Ein Wort, das nach dem gekappten Ende beginnt, wird nie
+gezeigt — bei ihm "of" in HORMOZI WAY OF und "concept" in AND THE CONCEPT.
+Im SRT standen beide Woerter, nur im Bild nicht. **Nach jedem Kappen die
+Wortzeiten mit hineinzwingen.**
+
+**Die Schrift stand vor dem Ton.** Ursache war meine eigene Mindeststandzeit:
+sie hat den Anfang einer zu kurzen Einblendung nach VORNE gezogen. 25 von 74
+Einblendungen begannen so bis zu 1,1 s vor dem gesprochenen Wort.
+
+Die Kette heisst jetzt `bauen.py` und macht es anders herum: der gemessene
+Pegelverlauf ist die Wahrheit, Whisper liefert nur die Reihenfolge.
+Sprachbloecke und Woerter werden als **gegenseitig naechste Nachbarn**
+verankert (112 Anker fuer 181 Woerter, mittlere Korrektur 71 ms), dazwischen
+wird stueckweise linear nachgefuehrt. Standzeit wird ausschliesslich vom
+ENDE geholt, nie vom Anfang.
