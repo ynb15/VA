@@ -26,9 +26,13 @@ did he weigh that night? What is his metabolism? His tolerance? He is 6'4" and
 fought at 205. You ran the arithmetic on an average man and published it as a
 verdict on a specific one.
 
-The invitation stands - Kyle would sit down with you. Though I suspect a
-conversation appeals less than an edit, because in a conversation nobody gets
-the final cut.
+And to be clear: your work matters and it is genuinely useful. You could do all
+of it without judging, condemning and demonising the people you are talking
+about.
+
+The invitation to Kyle stands. And if you are ever open-minded enough, shoot me
+an email - we'll find the common denominators instead of fighting in a YouTube
+comment section.
 
 ## Belege
 
@@ -39,7 +43,11 @@ the final cut.
 
 - **Ketamin und Ayahuasca** raus, auf seine Ansage.
 - **"You don't know what he weighed, and neither do I"** und **"I am not
-  telling you he took 30 grams"** raus - das waren vorweggenommene Antworten.
-  Die Fragen stehen jetzt offen, er muss sie beantworten.
+  telling you he took 30 grams"** raus - vorweggenommene Antworten. Die Fragen
+  stehen jetzt offen.
+- **"because in a conversation nobody gets the final cut"** raus. Der Satz ist
+  gut, aber er ist ein Schlag unmittelbar vor der ausgestreckten Hand und
+  entwertet sie. Wenn er ihn drin haben will, gehoert er hinter "The invitation
+  to Kyle stands." und vor den Mail-Satz.
 - Er sagte "110, 120 Kilo bei 2 Metern". Das stimmt nicht: **193 cm**, Kampf
   bei **93 kg**. Deshalb nur die belegten Zahlen, der Rest als Frage.
