@@ -703,11 +703,20 @@ def _packen(woerter, worte, max_px):
         # zerlegt — „WHAT MAKES / LIFE MEANINGFUL / TO YOU LOGAN?" stand in
         # drei Einblendungen, obwohl die Zeile ganz gepasst haette. Hier
         # entscheidet die Breite, nicht die Wortzahl.
+        # ... aber nur, wenn sie auch wirklich auf eine Zeile passt. Ohne
+        # diese Pruefung nahm der Zweig die Frage in jeder Laenge ganz, und
+        # libass brach sie um: `WHAT MAKES LIFE MEANINGFUL?` ist 1306 px
+        # breit, erlaubt sind 907. Am 10.12. stand sie deshalb zweizeilig im
+        # Bild — gegen seine Ansage vom 26.11., dass Einblendungen einzeilig
+        # bleiben. Passt sie nicht, wird normal gepackt: `WHAT MAKES LIFE` +
+        # `MEANINGFUL?`, beide gross und einzeilig.
         laenge = _ganze_frage(woerter, i) if not akt else 0
         if laenge:
-            gruppen.append(woerter[i:i + laenge])
-            i += laenge
-            continue
+            frage = woerter[i:i + laenge]
+            if _breite_px(" ".join(_anzeige(x["t"], True) for x in frage)) <= FRAGE_BREITE:
+                gruppen.append(frage)
+                i += laenge
+                continue
         w = woerter[i]
         kand = akt + [w]
         text = " ".join(_anzeige(x["t"], True) for x in kand)
