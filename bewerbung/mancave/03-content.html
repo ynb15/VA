@@ -78,6 +78,8 @@
              text-transform:uppercase; color:#00904D; white-space:nowrap; }
   .band .v { font-size:14pt; font-weight:900; letter-spacing:-.02em; color:#fff; }
 
+  .split { display:flex; gap:9mm; align-items:flex-start; margin-top:5mm; }
+  .split .col { flex:1 1 0; min-width:0; }
   .pair { display:flex; gap:6mm; margin-top:7mm; align-items:flex-start; }
   .pair figure { flex:1 1 0; }
 
@@ -106,35 +108,35 @@
 
   <h1>Content</h1>
 
-  <div class="pair" style="margin-top:6mm;align-items:stretch">
-    <figure style="flex:1 1 0"><img src="bilder/interview.png"></figure>
-    <figure style="flex:1 1 0"><img src="bilder/video.png"></figure>
-  </div>
+  <h2 style="margin-top:7mm">What I made</h2>
 
-  <div class="hero" style="margin-top:6mm">
-    <div class="txt">
-      <p class="lede">An essay about an interview that no longer exists. <b>Alex Hormozi</b> &mdash;
-      a man whose whole brand is discipline and emotional detachment &mdash; sat down with
-      <b>Tony Robbins</b> and admitted he works every hour he is awake, finds no enjoyment
-      outside of work, and keeps going <i>because he doesn&rsquo;t know what else to do.</i>
-      Then they deleted it without a word.</p>
+  <div class="split">
+    <div class="col">
+      <figure><img src="bilder/video.png"></figure>
+      <p class="lede" style="margin-top:6mm">An essay about an interview that no longer exists.
+      <b>Alex Hormozi</b> &mdash; a man whose whole brand is discipline and emotional detachment
+      &mdash; sat down with <b>Tony Robbins</b> and admitted he works every hour he is awake,
+      finds no enjoyment outside of work, and keeps going <i>because he doesn&rsquo;t know what
+      else to do.</i> Then they deleted it without a word.</p>
       <p class="lede" style="margin-top:4mm">I pulled the transcript of the deleted conversation,
       built the essay from his own words and had it out inside a week, while the story was still
       live. <b>The long-form written version</b> is on my Substack:
       <a href="https://substack.com/@yannicknoahbernard/p-198834163">Hormozi&rsquo;s Betrayal</a>.</p>
       <div class="band" style="margin-top:6mm"><span class="k">What my part was</span><span class="v">All of it.</span></div>
     </div>
-  </div>
 
-  <div class="pair">
-    <figure><img src="bilder/spotify-1.png"></figure>
-    <figure><img src="bilder/spotify-2.png"></figure>
+    <div class="col">
+      <figure><img src="bilder/interview.png"></figure>
+      <div class="pair" style="margin-top:6mm">
+        <figure><img src="bilder/spotify-1.png"></figure>
+      </div>
+      <div class="pair" style="margin-top:4mm">
+        <figure><img src="bilder/spotify-2.png"></figure>
+      </div>
+      <figcaption style="margin-top:3mm">Under the interview itself, on Spotify &mdash; people
+      were thanking him for exactly the honesty he pulled.</figcaption>
+    </div>
   </div>
-  <figcaption style="margin-top:3mm;margin-bottom:7mm">Under the interview itself, on Spotify
-  &mdash; people were thanking him for exactly the honesty he pulled.</figcaption>
-
-  </div>
-
 
   <div class="foot">
     <span>Yannick N. Bernard</span>
@@ -146,7 +148,7 @@
 <section class="page">
 
   <div class="head">
-    <div class="eyebrow">The Video Alex Hormozi Doesn&rsquo;t Want You To See</div>
+    <div class="eyebrow">Content</div>
     <div class="meta">Page 2 of 3</div>
   </div>
 
@@ -157,32 +159,13 @@
     </div>
     <div class="stat">
       <div class="n">68%</div>
-      <div class="l">average retention &mdash; and it<br>holds across the channel</div>
-    </div>
-    <div class="stat">
-      <div class="n">7 days</div>
-      <div class="l">from the story breaking to<br>written, cut and live</div>
+      <div class="l">retention &mdash; and it holds<br>across the channel</div>
     </div>
   </div>
 
-  <h2>What it did</h2>
+  <h2>What it did, and why</h2>
   <ul>
     <li><b>The most successful video essay on my channel</b>, and the fastest to get there.</li>
-    <li><b>I ran YouTube&rsquo;s thumbnail test with three variants.</b> The winner took 40% of
-    watch time share, the weakest 22.2%.</li>
-    <li><b>The gap between the two strongest was one word: DELETED.</b> Same photo, same red X,
-    same face &mdash; which is where I learned that thumbnail copy is not decoration, it is the
-    conversion lever.</li>
-  </ul>
-
-  <div class="figrow">
-    <figure style="flex:0 0 62%"><img src="bilder/abtest.png"></figure>
-    <figcaption>YouTube&rsquo;s A/B test report.<br>One variable changed between the
-    top two: the word <b>DELETED</b>. The winner is now live for all viewers.</figcaption>
-  </div>
-
-  <h2>Why it worked</h2>
-  <ul>
     <li><b>It was news.</b> Something had just happened, people had noticed the interview
     vanish, and nobody had explained it. Reacting to a live story is the fastest way to be
     found at all.</li>
@@ -193,8 +176,13 @@
     <li><b>It split the comments.</b> Some of Hormozi&rsquo;s followers came in to defend their
     icon. What came out of it was an exchange, not a pile-on &mdash; and others landed where I
     landed, the two on the first page among them.</li>
+    <li><b>I ran YouTube&rsquo;s thumbnail test with three variants.</b> The winner took 40% of
+    watch time share, the weakest 22.2% &mdash; and the gap between the top two was one word:
+    DELETED. Same photo, same red X, same face. Thumbnail copy is not decoration, it is the
+    conversion lever.</li>
   </ul>
 
+  <figure style="margin-top:7mm;max-width:118mm"><img src="bilder/abtest.png"></figure>
 
   <div class="foot">
     <span>Yannick N. Bernard</span>
@@ -206,11 +194,10 @@
 <section class="page">
 
   <div class="head">
-    <div class="eyebrow">The Video Alex Hormozi Doesn&rsquo;t Want You To See</div>
+    <div class="eyebrow">Content</div>
     <div class="meta">Page 3 of 3</div>
   </div>
 
-  <h2>What the audience said</h2>
 
   <figure style="margin-top:9mm">
     <img src="bilder/kommentar.png">
@@ -233,8 +220,8 @@
     a mid-video call to action performed <b>37% above</b> the creator&rsquo;s own baseline.
     That placement is now standard on every upload.</li>
     <li><b>Shorts off the back of it.</b> Today I cut several shorts out of a piece like this
-    with my own Claude-based editing tool and release them over the days after launch, so the
-    video keeps getting pushed instead of peaking on day one.</li>
+    with my own Claude-based editing tool and release them over the weeks after launch, so the
+    video keeps getting pushed instead of only peaking on day two to five.</li>
     <li><b>Not just an end card &mdash; an extra scene.</b> A shot and a line written for this video
     only, bridging into one specific next piece that goes deeper, instead of a generic
     subscribe screen. Here I would have closed with:

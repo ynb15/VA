@@ -54,18 +54,6 @@ cat > 05-testimonials.html <<HTML
   </div>
 
   <div class="r">
-    <div class="meta"><b>Chris Abbott <span>&middot; KR &middot; 1 review</span></b><span>15 October 2025</span></div>
-    <div class="stars"><i></i><i></i><i></i><i></i><i></i></div>
-    <h3>A transformative and powerful experience</h3>
-    <p>&ldquo;I met Yannick during a men&rsquo;s retreat in Bali, where he led a &lsquo;Men&rsquo;s Circle&rsquo;
-       discussion around a fire pit. He guided the session with real mastery &mdash; creating a safe, open
-       and supportive space for everyone to share personal challenges without judgment. It was my first
-       time participating in something like this, and I found the experience deeply rewarding and
-       transformative. Yannick&rsquo;s ability to foster trust, connection and honest conversation among
-       men was truly inspiring.&rdquo;</p>
-  </div>
-
-  <div class="r">
     <div class="meta"><b>Kara <span>&middot; ZA &middot; 2 reviews</span></b><span>2 July 2025</span></div>
     <div class="stars"><i></i><i></i><i></i><i></i><i></i></div>
     <h3>An Empathetic Guide</h3>
@@ -82,6 +70,25 @@ cat > 05-testimonials.html <<HTML
        with a lighter heart, and gratitude for the meaningful work you have done together.&rdquo;</p>
   </div>
 
+  <div class="r">
+    <div class="meta"><b>Chris Abbott <span>&middot; KR &middot; 1 review</span></b><span>15 October 2025</span></div>
+    <div class="stars"><i></i><i></i><i></i><i></i><i></i></div>
+    <h3>A transformative and powerful experience</h3>
+    <p>&ldquo;I met Yannick during a men&rsquo;s retreat in Bali, where he led a &lsquo;Men&rsquo;s Circle&rsquo;
+       discussion around a fire pit. He guided the session with real mastery &mdash; creating a safe, open
+       and supportive space for everyone to share personal challenges without judgment. Yannick&rsquo;s
+       ability to foster trust, connection and honest conversation among men was truly inspiring.&rdquo;</p>
+  </div>
+
+  <div class="r">
+    <div class="meta"><b>Simon <span>&middot; ZA &middot; 4 reviews</span></b><span>4 March 2025</span></div>
+    <div class="stars"><i></i><i></i><i></i><i></i><i></i></div>
+    <h3>Yannick&rsquo;s work is excellent</h3>
+    <p>&ldquo;He created content for 3 different audiences in Dubai, the US and South Africa. I really
+       appreciated that he understood the strategy, and worked as a thought partner, pushing back on
+       things that I had said &mdash; it really helped us to get a better end-result.&rdquo;</p>
+  </div>
+
   <div class="two">
     <div class="r">
       <div class="meta"><b>Wouter van de Velde <span>&middot; PT</span></b><span>24 Feb 2025</span></div>
@@ -92,12 +99,12 @@ cat > 05-testimonials.html <<HTML
          engaging our content is.&rdquo;</p>
     </div>
     <div class="r">
-      <div class="meta"><b>Simon <span>&middot; ZA &middot; 4 reviews</span></b><span>4 Mar 2025</span></div>
+      <div class="meta"><b>Patrick Farsch <span>&middot; ES &middot; 2 reviews</span></b><span>3 Dec 2025</span></div>
       <div class="stars"><i></i><i></i><i></i><i></i><i></i></div>
-      <h3>Yannick&rsquo;s work is excellent</h3>
-      <p>&ldquo;He created content for 3 different audiences in Dubai, the US and South Africa&hellip; he
-         worked as a thought partner, pushing back on things that I had said &mdash; it really helped us
-         to get a better end-result.&rdquo;</p>
+      <h3>Just&hellip;wow</h3>
+      <p>&ldquo;He doesn&rsquo;t just write pretty words &mdash; he thinks in full marketing systems:
+         audience, positioning, psychology, customer journey&hellip; everything is connected and everything
+         has a purpose. That&rsquo;s how modern copy should be done.&rdquo;</p>
     </div>
   </div>
 
