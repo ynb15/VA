@@ -27,11 +27,18 @@ seine eigene Seite.
 
 Cheers Angela,
 
+Thanks for letting me still throw my hat into the ring!
+
 Attached, ahead of COB: resume, cover letter, the content piece and a page of
 testimonials.
 
 Timing couldn't be better - my episode with Matt Defina went live this week.
-[LINK] He's the one who put The Man Cave on my radar in Bali.
+[LINK] He's the one who put The Man Cave on my radar in Bali, and we spent a
+good part of the conversation on the work you do.
+
+There's content in there that could be used for TMC - this short on the power
+of initiations, for example: [SHORT] However this plays out, I'm happy to cut
+more of it and hand it over.
 
 I've been waiting for this opportunity for over a year now.
 
@@ -40,13 +47,18 @@ Yannick
 
 ---
 
-## Zwei Dinge vor dem Senden
+## Drei Dinge vor dem Senden
 
 **1. Die Defina-Folge ist noch nicht auf dem Kanal.** Geprüft am 10.12.: das
-neueste Video ist `uVbOv85ZQEw` (die Formel-Analyse). Solange sie nicht
-veröffentlicht ist, stimmt *„went live this week"* nicht — dann fällt der ganze
-Absatz weg oder die Mail wartet, bis sie draußen ist.
+neueste Video ist `uVbOv85ZQEw`. Ohne Veröffentlichung stimmt *„went live this
+week"* nicht.
 
-**2. Der Anhang ist ein PDF mit sieben Seiten**
-(`bewerbung/mancave/YNB-The-Man-Cave-Application.pdf`, 3,2 MB): Deckblatt,
-Anschreiben, Content-Stück über drei Seiten, Testimonials, CV.
+**2. `[SHORT]` gibt es noch nicht.** Auf dem Shorts-Kanal steht kein Stück über
+Initiationen — die zwölf neuesten sind geprüft. Entweder er lädt den
+Defina-Short vorher hoch, oder er verlinkt eine Zeitmarke in der Folge.
+
+**3. Der Anhang ist ein PDF mit sieben Seiten**
+(`bewerbung/mancave/YNB-The-Man-Cave-Application.pdf`, 3,2 MB).
+
+**Die Frist, umgerechnet:** COB Freitag heißt Melbourne 17:00 AEDT, das ist
+**Freitag 08:00 in Kapstadt**.
