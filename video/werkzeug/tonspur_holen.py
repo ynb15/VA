@@ -182,25 +182,36 @@ def main():
     fid, groesse, ziel = sys.argv[1], int(sys.argv[2]), sys.argv[3]
     d = DriveDatei(bestaetigte_url(fid), groesse, cache_mb=256)
 
-    # moov suchen: erst vorn (faststart), sonst hinten.
-    kopf = None
-    d.pos = 0
-    vorn = d.read(min(16 << 20, groesse))
-    for typ, a, e in kinder(vorn, 0, len(vorn)):
-        if typ == b"moov":
-            kopf, basis = vorn, 0
-            moov = (a, e)
+    # moov suchen, indem die obersten Atome der Reihe nach abgelaufen werden.
+    # Die alte Fassung las die ersten 16 und die letzten 32 MiB und parste sie
+    # ab Pufferanfang. Bei einer 31-GB-Datei liegt dieser Anfang mitten im
+    # `mdat`, also wurde Muell geparst und das moov nicht gefunden, obwohl es
+    # im gelesenen Bereich lag. Jetzt werden nur die 16-Byte-Koepfe geholt.
+    kopf = moov = None
+    off = 0
+    while off < groesse - 8:
+        d.pos = off
+        k = d.read(16)
+        if len(k) < 8:
             break
+        gr = struct.unpack(">I", k[0:4])[0]
+        typ = k[4:8]
+        hdr = 8
+        if gr == 1:
+            gr = struct.unpack(">Q", k[8:16])[0]
+            hdr = 16
+        elif gr == 0:
+            gr = groesse - off
+        if typ == b"moov":
+            d.pos = off
+            kopf = d.read(gr)
+            moov = (hdr, gr)
+            break
+        if gr < hdr:
+            break
+        off += gr
     if kopf is None:
-        d.pos = max(0, groesse - (32 << 20))
-        basis = d.pos
-        hinten = d.read(groesse - basis)
-        for typ, a, e in kinder(hinten, 0, len(hinten)):
-            if typ == b"moov":
-                kopf, moov = hinten, (a, e)
-                break
-    if kopf is None:
-        sys.exit("kein moov gefunden — weder in den ersten 16 noch in den letzten 32 MiB")
+        sys.exit("kein moov gefunden — die obersten Atome enthalten keins")
 
     stbl = tonspur(kopf, *moov)
     if not stbl:
