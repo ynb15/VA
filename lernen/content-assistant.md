@@ -251,3 +251,36 @@ Grenze 18 Zeichen, dann bleibt alles einzeilig.
 Letzte Lehre, die teuerste: wenn er sagt, er hoere etwas nicht, dann stimmt
 etwas - auch wenn jede Messung sagt, der Ton sei in Ordnung. Dreimal lag die
 Ursache woanders, als ich gesucht habe.
+
+## 10.12. — Die eigentliche Ursache: Whisper hat eine Silbe als Wort gelesen
+
+Nach allem oben war das Wort weiter abgeschnitten. Der Grund war die ganze
+Zeit derselbe, nur eine Ebene tiefer als gesucht:
+
+`medium` hat an dieser Stelle **"productivity and"** transkribiert und das
+"and" auf 165,38-165,84 gelegt. Yannick wollte "AND I SHARED" raus, also
+habe ich dort geschnitten. **Es gibt an dieser Stelle gar kein "and".**
+large-v3 liest in einem Fenster, das bis 166,70 reicht, nur
+`for@164,80 | productivity.@164,96` und danach nichts mehr.
+
+Die Huellkurve entscheidet, nicht das Modell. Sprachbloecke im Wort:
+
+    164,39-164,80 | 164,93-165,03 | 165,08-165,33 | 165,40-165,58 | 165,63-165,86
+
+Fuenf Bloecke, fuenf Silben. Mein Schnitt lag bei 165,58 — genau auf der
+Grenze zum letzten Block. Die Endsilbe "-ty" war in **jeder** Fassung weg.
+Deshalb hat er siebzehn Runden lang dasselbe gesagt und ich siebzehnmal
+etwas anderes gemessen.
+
+Regel daraus, scharf:
+
+* **Ein Wort, das Whisper am Rand eines Schnitts ausgibt, ist kein Wort.**
+  Bevor irgendetwas geloescht wird, was Whisper als eigenes Wort fuehrt:
+  die Huellkurve der Stelle ansehen. Liegt der Block ohne Pause (< 0,08 s)
+  am Block davor, gehoert er zum Wort davor, egal was dasteht.
+* **Kurze Fenster nicht transkribieren.** 0,45 s Ton allein ergibt frei
+  erfundene Woerter ("team."). Nur Fenster ueber ~1,5 s sind brauchbar, und
+  auch die nur als Hinweis.
+* Im Zweifel **nichts entfernen**. Er sagt lieber, was noch raus soll, als
+  ein fehlendes Wort zu suchen — das steht seit dem 26.11. in seinen
+  Vorgaben und war hier die ganze Zeit die richtige Antwort.
