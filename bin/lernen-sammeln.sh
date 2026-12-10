@@ -50,11 +50,20 @@ for K in "${!ZWEIG[@]}"; do
   fi
   COMMITS=$(git rev-list --count "$BASIS..origin/$Z" 2>/dev/null || echo 0)
 
-  if git cat-file -e "origin/$Z:lernen/$K.md" 2>/dev/null; then
-    git show "origin/$Z:lernen/$K.md" > "lernen/.frisch/$K.md"
-  else
-    : > "lernen/.frisch/$K.md"
-  fi
+  # Der Zweigname weicht bei manchen Agenten vom Kanalschluessel ab
+  # (claude/content-assistant <-> content-schlicht). Am 10.12. lagen
+  # 29 Zeilen einen Tag lang in lernen/content-assistant.md und wurden
+  # nicht eingesammelt. Deshalb: beide Dateien lesen, in dieser Reihenfolge.
+  ZWEIGNAME="${Z#claude/}"
+  : > "lernen/.frisch/$K.md"
+  for DATEI in "$K" "$ZWEIGNAME"; do
+    [ -n "$DATEI" ] || continue
+    if git cat-file -e "origin/$Z:lernen/$DATEI.md" 2>/dev/null; then
+      git show "origin/$Z:lernen/$DATEI.md" >> "lernen/.frisch/$K.md"
+    fi
+    [ "$DATEI" = "$ZWEIGNAME" ] && break
+    [ "$K" = "$ZWEIGNAME" ] && break
+  done
 
   ALT="lernen/.gelesen/$K.md"; [ -f "$ALT" ] || : > "$ALT"
   DIFF=$(diff --unchanged-line-format= --old-line-format= --new-line-format='%L' \

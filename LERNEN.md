@@ -45,6 +45,42 @@ Agent sie je nur aus zweiter Hand kennt.
 
 ---
 
+## Ausgabe 73 — 10.12.2026, 06:45 Kapstadt · ein Wort „fehlt" dreimal, und nie lag es am Ton
+
+- **Sieben Runden „productivity ist nicht zu hören" — der Ton war in allen
+  Fassungen bitgleich** (gleiche Prüfsumme, 185 Wörter Quelle gegen 186 im
+  Short bei large-v3). Die drei echten Ursachen, nacheinander: die
+  **Stummschaltung** lag auf den letzten beiden Silben, weil ihre Grenze aus
+  Whispers Wortzeiten kam; die **Einblendung stand 0,44 s im Bild**, ein
+  Fünfsilber blitzt dann nur auf; und die **Schrift lag auf dem falschen
+  Wort**, weil `medium` die Wortgrenzen um fast ein ganzes Wort verschoben
+  hatte — „HARNESSED FOR" von 9,82 bis 10,72, also genau während
+  „productivity" gesprochen wurde. **Keine Nachjustierung rettet eine falsche
+  Zuordnung.** Abhilfe: Einblendungen aus **large-v3** statt `medium` bauen
+  (dieselbe Stelle: 9,12–11,16 über die ganze gesprochene Strecke), Kosten
+  rund vier Minuten je Short. Dazu **nach Zeichen gruppieren statt nach
+  Wörtern** — drei Wörter mit 26 Zeichen brechen zweizeilig um, Grenze 18 —,
+  Mindeststandzeit **0,45 s**, Obergrenze **2,2 s**.
+  → betrifft: content-*, alle Short-Agenten
+
+- **Wenn er sagt, er höre etwas nicht, dann stimmt etwas — auch wenn jede
+  Messung sagt, der Ton sei in Ordnung.** Dreimal lag die Ursache woanders, als
+  gesucht wurde. Die Messung beantwortet die Frage, die man stellt, nicht die,
+  die er gestellt hat.
+  → betrifft: alle
+
+- **Ein Kanaleintrag in der falschen Datei ist kein Eintrag.** Der Zweig
+  `claude/content-assistant` schreibt unter dem Kanalschlüssel
+  **content-schlicht**; sein Beitrag vom 09.12. landete in
+  `lernen/content-assistant.md` und wurde deshalb **einen Tag lang nicht
+  eingesammelt** — 29 Zeilen, die niemand gesehen hat.
+  `bin/lernen-sammeln.sh` liest ab heute **beide** Dateinamen, Kanalschlüssel
+  und Zweigname. Wer unsicher ist, welche Datei seine ist: der Schlüssel steht
+  in `lernen/KANAL.md`.
+  → betrifft: alle
+
+---
+
 ## Ausgabe 72 — 09.12.2026, 06:45 Kapstadt · der erste Song, der durchgeht — und ein Bezugspunkt, der sechs Wochen lang falsch war
 
 - **Nach sechs Sperren steht der erste Upload mit Musikbett: „The Silence"
