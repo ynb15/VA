@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Yannick Bernard — Content Piece</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { width:210mm; }
+  body { font-family:'Figtree','Inter',Arial,sans-serif; background:#000; color:#d9d9d9;
+         font-size:10pt; line-height:1.56; -webkit-font-smoothing:antialiased; }
+
+  .page { width:210mm; height:297mm; padding:18mm 18mm 15mm 18mm;
+          display:flex; flex-direction:column; overflow:hidden; }
+  .page + .page { break-before:page; }
+
+  /* ---------- Kopf ---------- */
+  .head { display:flex; justify-content:space-between; align-items:baseline;
+          margin-bottom:7mm; }
+  .eyebrow { font-size:8pt; font-weight:800; letter-spacing:.18em;
+             text-transform:uppercase; color:#00904D; }
+  .meta { font-size:8pt; font-weight:700; letter-spacing:.1em;
+          text-transform:uppercase; color:#6c6c6c; }
+
+  h1 { font-size:26.5pt; font-weight:900; letter-spacing:-.028em; line-height:1.1;
+       color:#fff; margin-bottom:8mm; }
+  h1 em { font-style:normal; color:#00904D; }
+
+  /* ---------- Hero ---------- */
+  .hero { display:flex; gap:11mm; align-items:flex-start; }
+  .hero .txt { flex:1 1 0; }
+  .hero .pic { flex:0 0 78mm; }
+  .lede { font-size:11pt; font-weight:500; line-height:1.56; color:#b4b4b4;
+          letter-spacing:-.005em; }
+  .lede b { color:#fff; font-weight:800; }
+  .lede i { font-style:italic; color:#fff; }
+
+  /* ---------- Zahlen ---------- */
+  .stats { display:flex; margin:11mm 0 0 0;
+           border-top:2.5px solid #00904D; border-bottom:1px solid #242424; }
+  .stat { flex:1 1 0; padding:6.5mm 7mm 6.5mm 0; }
+  .stat + .stat { padding-left:7mm; border-left:1px solid #242424; }
+  .stat .n { font-size:18pt; font-weight:900; color:#00904D;
+             letter-spacing:-.03em; line-height:1; }
+  .stat .l { font-size:8pt; font-weight:600; line-height:1.45; color:#8a8a8a;
+             margin-top:3mm; }
+
+  /* ---------- Abschnitte ---------- */
+  h2 { font-size:8.4pt; font-weight:800; letter-spacing:.16em; text-transform:uppercase;
+       color:#00904D; margin:11mm 0 5mm 0;
+       padding-bottom:2.6mm; border-bottom:1px solid #242424; }
+  .head + h2 { margin-top:0; }
+
+  ul { list-style:none; }
+  li { position:relative; padding-left:6mm; margin-bottom:3.4mm; }
+  li:last-child { margin-bottom:0; }
+  li:before { content:""; position:absolute; left:0; top:2mm;
+              width:1.8mm; height:1.8mm; background:#00904D; border-radius:50%; }
+  li b, li strong { color:#fff; font-weight:800; }
+  li i { font-style:italic; color:#fff; }
+  a { color:#00904D; font-weight:800; text-decoration:none; }
+
+  .cols { display:flex; gap:10mm; align-items:flex-start; }
+  .cols .side { flex:0 0 56mm; }
+  .cols .body { flex:1 1 0; }
+
+  /* ---------- Bilder ---------- */
+  figure { margin:0; }
+  figure img { display:block; width:100%; border-radius:2mm; }
+  figcaption { font-size:7.8pt; font-weight:600; line-height:1.45; color:#6c6c6c;
+               margin-top:3mm; }
+  figcaption b { color:#a8a8a8; font-weight:800; }
+  .figrow { display:flex; gap:9mm; align-items:flex-start; margin-top:7mm; }
+  .figrow figcaption { flex:1 1 0; margin-top:0; }
+
+  .band { margin-top:8mm; background:#0d1a13; border-left:2.5px solid #00904D;
+          padding:4.5mm 6mm; display:flex; align-items:baseline; gap:5mm; }
+  .band .k { font-size:8.4pt; font-weight:800; letter-spacing:.16em;
+             text-transform:uppercase; color:#00904D; white-space:nowrap; }
+  .band .v { font-size:14pt; font-weight:900; letter-spacing:-.02em; color:#fff; }
+
+  .pair { display:flex; gap:6mm; margin-top:7mm; align-items:flex-start; }
+  .pair figure { flex:1 1 0; }
+
+  .quote { margin-top:4mm; padding-left:5mm; border-left:2px solid #00904D;
+           font-style:italic; color:#e8e8e8; line-height:1.56; }
+
+  /* ---------- Zitierter Kommentar ---------- */
+  .said { margin-top:9mm; border-left:2.5px solid #00904D; padding:1mm 0 1mm 7mm; }
+  .said p { font-size:10pt; font-weight:500; line-height:1.56; color:#e8e8e8; }
+  .said p + p { margin-top:4mm; }
+  .said .who { margin-top:5mm; font-size:7.8pt; font-weight:700; letter-spacing:.04em;
+               color:#6c6c6c; }
+
+  .foot { margin-top:auto; padding-top:7mm; border-top:1px solid #1d1d1d;
+          font-size:8pt; font-weight:700; letter-spacing:.1em; text-transform:uppercase;
+          color:#4a4a4a; display:flex; justify-content:space-between; }
+</style></head><body>
+
+<!-- =========================== SEITE 1 =========================== -->
+<section class="page">
+
+  <div class="head">
+    <div class="eyebrow">A piece of content I&rsquo;m proud of</div>
+    <div class="meta">Video essay &nbsp;&middot;&nbsp; 7:50 &nbsp;&middot;&nbsp; YouTube &amp; Substack</div>
+  </div>
+
+  <h1>The Video Alex Hormozi<br><em>Doesn&rsquo;t Want You To See</em></h1>
+
+  <div class="hero">
+    <div class="txt">
+      <p class="lede">An essay about an interview that no longer exists. <b>Alex Hormozi</b> &mdash;
+      a man whose whole brand is discipline and emotional detachment &mdash; sat down with
+      <b>Tony Robbins</b> and admitted he works every hour he is awake, finds no enjoyment
+      outside of work, and keeps going <i>because he doesn&rsquo;t know what else to do.</i>
+      Then the interview came down.</p>
+    </div>
+    <div class="pic">
+      <figure>
+        <img src="bilder/interview.png">
+        <figcaption>The 69 minutes Hormozi took down</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="pair">
+    <figure><img src="bilder/spotify-1.png"></figure>
+    <figure><img src="bilder/spotify-2.png"></figure>
+  </div>
+  <figcaption style="margin-top:3mm;margin-bottom:7mm">Under the interview itself, on Spotify
+  &mdash; people were thanking him for exactly the honesty he pulled.</figcaption>
+
+  <div class="stats">
+    <div class="stat">
+      <div class="n">2,500</div>
+      <div class="l">views &mdash; my most successful<br>video essay to date</div>
+    </div>
+    <div class="stat">
+      <div class="n">68%</div>
+      <div class="l">average retention &mdash; and it<br>holds across the channel</div>
+    </div>
+  </div>
+
+  <h2>What I made</h2>
+  <div class="cols">
+    <div class="side">
+      <figure>
+        <img src="bilder/video.png">
+        <figcaption>Published on my channel, 25 June 2026</figcaption>
+      </figure>
+    </div>
+    <div class="body">
+      <ul>
+        <li><b>The long-form written version</b> is on my Substack:
+        <a href="https://substack.com/@yannicknoahbernard/p-198834163">Hormozi&rsquo;s Betrayal</a>.</li>
+      </ul>
+      <div class="band"><span class="k">What my part was</span><span class="v">All of it.</span></div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>Yannick N. Bernard</span>
+    <span>The Man Cave &nbsp;&middot;&nbsp; Digital Content &amp; Communications Creator</span>
+  </div>
+</section>
+
+<!-- =========================== SEITE 2 =========================== -->
+<section class="page">
+
+  <div class="head">
+    <div class="eyebrow">The Video Alex Hormozi Doesn&rsquo;t Want You To See</div>
+    <div class="meta">Page 2 of 3</div>
+  </div>
+
+  <h2>What it did</h2>
+  <ul>
+    <li><b>The most successful video essay on my channel</b>, and the fastest to get there.</li>
+    <li><b>I ran YouTube&rsquo;s thumbnail test with three variants.</b> The winner took 40% of
+    watch time share, the weakest 22.2%.</li>
+    <li><b>The gap between the two strongest was one word: DELETED.</b> Same photo, same red X,
+    same face &mdash; which is where I learned that thumbnail copy is not decoration, it is the
+    conversion lever.</li>
+  </ul>
+
+  <div class="figrow">
+    <figure style="flex:0 0 62%"><img src="bilder/abtest.png"></figure>
+    <figcaption>YouTube&rsquo;s A/B test report.<br>One variable changed between the
+    top two: the word <b>DELETED</b>. The winner is now live for all viewers.</figcaption>
+  </div>
+
+  <h2>Why it worked</h2>
+  <ul>
+    <li><b>It was news.</b> Something had just happened, people had noticed the interview
+    vanish, and nobody had explained it. Reacting to a live story is the fastest way to be
+    found at all.</li>
+    <li><b>It took a side without taking a swing.</b> I was not neutral about a man deleting
+    his own vulnerability, and the video says so plainly &mdash; but it also says plainly that
+    his content is some of the most useful in the business. The piece argues with one decision,
+    not with the man.</li>
+    <li><b>It split the comments.</b> Some of Hormozi&rsquo;s followers came in to defend their
+    icon. What came out of it was an exchange, not a pile-on &mdash; and others landed where I
+    landed, the two on the first page among them.</li>
+  </ul>
+
+
+  <div class="foot">
+    <span>Yannick N. Bernard</span>
+    <span>The Man Cave &nbsp;&middot;&nbsp; Digital Content &amp; Communications Creator</span>
+  </div>
+</section>
+
+<!-- =========================== SEITE 3 =========================== -->
+<section class="page">
+
+  <div class="head">
+    <div class="eyebrow">The Video Alex Hormozi Doesn&rsquo;t Want You To See</div>
+    <div class="meta">Page 3 of 3</div>
+  </div>
+
+  <h2>What the audience said</h2>
+
+  <figure style="margin-top:9mm">
+    <img src="bilder/kommentar.png">
+    <figcaption>Top comment on my video &mdash; from one of his own followers</figcaption>
+  </figure>
+
+  <div class="said">
+    <p>&ldquo;[&hellip;] I believe Hormozi made a mistake taking it down but his house; his rules.
+    Instead of deleting it, he could have embraced it and shared it in the interest of helping
+    his followers grow wise and not just smart. But he apparently wants us to only see the
+    tough guy persona.</p>
+    <p>Frankly, I think less of Hormozi because he took it down. Feels disingenuous and not
+    so authentic.&rdquo;</p>
+    <div class="who">@mikekorner, in the comments &middot; shortened, not edited</div>
+  </div>
+
+  <h2>What I&rsquo;d do differently</h2>
+  <ul>
+    <li><b>The thumbnail.</b> My face out, Hormozi and Robbins alone &mdash; they carry the
+    recognition, I don&rsquo;t &mdash; and more copy on it: <i>The DARK Truth about Success</i>,
+    with the title reframed as <b>&ldquo;Alex Hormozi vs. Tony Robbins: The DARK Truth about
+    Success&rdquo;</b>.</li>
+    <li><b>More b-roll.</b> Reviewing the video now, half a year later, I would cut away far
+    more often. My AI editor is set up for a b-roll at a median of every 5 to 10 seconds.</li>
+    <li><b>A subscribe ask in the middle.</b> I recently found a study across 4,914 videos:
+    a mid-video call to action performed <b>37% above</b> the creator&rsquo;s own baseline.
+    That placement is now standard on every upload.</li>
+    <li><b>Not an end card &mdash; an extra scene.</b> A shot and a line written for this video
+    only, bridging into one specific next piece that goes deeper, instead of a generic
+    subscribe screen. Here I would have closed with:
+      <div class="quote">&ldquo;If this sparked something, you might as well sit with the
+      podcast I recorded with my mentor Rob Paddock &mdash; $100M founder, IRONMAN athlete,
+      and hands down one of the most inspiring men I have ever met.&rdquo;</div></li>
+  </ul>
+
+  <div class="foot">
+    <span>Yannick N. Bernard</span>
+    <span>The Man Cave &nbsp;&middot;&nbsp; Digital Content &amp; Communications Creator</span>
+  </div>
+</section>
+
+</body></html>
