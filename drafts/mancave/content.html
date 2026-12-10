@@ -13,7 +13,6 @@
           display:flex; flex-direction:column; overflow:hidden; }
   .page + .page { break-before:page; }
 
-  /* ---------- Kopf ---------- */
   .head { display:flex; justify-content:space-between; align-items:baseline;
           margin-bottom:7mm; }
   .eyebrow { font-size:8pt; font-weight:800; letter-spacing:.18em;
@@ -25,7 +24,6 @@
        color:#fff; margin-bottom:8mm; }
   h1 em { font-style:normal; color:#00904D; }
 
-  /* ---------- Hero ---------- */
   .hero { display:flex; gap:11mm; align-items:flex-start; }
   .hero .txt { flex:1 1 0; }
   .hero .pic { flex:0 0 78mm; }
@@ -33,18 +31,17 @@
           letter-spacing:-.005em; }
   .lede b { color:#fff; font-weight:800; }
   .lede i { font-style:italic; color:#fff; }
+  .lede .cue { display:block; margin-top:4mm; color:#fff; font-weight:800; }
 
-  /* ---------- Zahlen ---------- */
-  .stats { display:flex; margin:11mm 0 0 0;
+  .stats { display:flex; margin:14mm 0 0 0;
            border-top:2.5px solid #00904D; border-bottom:1px solid #242424; }
-  .stat { flex:1 1 0; padding:6.5mm 7mm 6.5mm 0; }
+  .stat { flex:1 1 0; padding:9mm 7mm 9mm 0; }
   .stat + .stat { padding-left:7mm; border-left:1px solid #242424; }
-  .stat .n { font-size:18pt; font-weight:900; color:#00904D;
+  .stat .n { font-size:20pt; font-weight:900; color:#00904D;
              letter-spacing:-.03em; line-height:1; }
   .stat .l { font-size:8pt; font-weight:600; line-height:1.45; color:#8a8a8a;
              margin-top:3mm; }
 
-  /* ---------- Abschnitte ---------- */
   h2 { font-size:8.4pt; font-weight:800; letter-spacing:.16em; text-transform:uppercase;
        color:#00904D; margin:11mm 0 5mm 0;
        padding-bottom:2.6mm; border-bottom:1px solid #242424; }
@@ -63,7 +60,6 @@
   .cols .side { flex:0 0 56mm; }
   .cols .body { flex:1 1 0; }
 
-  /* ---------- Bilder ---------- */
   figure { margin:0; }
   figure img { display:block; width:100%; border-radius:2mm; }
   figcaption { font-size:7.8pt; font-weight:600; line-height:1.45; color:#6c6c6c;
@@ -78,14 +74,13 @@
              text-transform:uppercase; color:#00904D; white-space:nowrap; }
   .band .v { font-size:14pt; font-weight:900; letter-spacing:-.02em; color:#fff; }
 
-  .pair { display:flex; gap:6mm; margin-top:7mm; align-items:flex-start; }
+  .pair { display:flex; gap:6mm; margin-top:9mm; align-items:flex-start; }
   .pair figure { flex:1 1 0; }
 
   .quote { margin-top:4mm; padding-left:5mm; border-left:2px solid #00904D;
            font-style:italic; color:#e8e8e8; line-height:1.56; }
 
-  /* ---------- Zitierter Kommentar ---------- */
-  .said { margin-top:9mm; border-left:2.5px solid #00904D; padding:1mm 0 1mm 7mm; }
+  .said { margin-top:6mm; border-left:2.5px solid #00904D; padding:1mm 0 1mm 7mm; }
   .said p { font-size:10pt; font-weight:500; line-height:1.56; color:#e8e8e8; }
   .said p + p { margin-top:4mm; }
   .said .who { margin-top:5mm; font-size:7.8pt; font-weight:700; letter-spacing:.04em;
@@ -112,8 +107,8 @@
       a man whose whole brand is discipline and emotional detachment &mdash; sat down with
       <b>Tony Robbins</b> and admitted he works every hour he is awake, finds no enjoyment
       outside of work, and keeps going <i>because he doesn&rsquo;t know what else to do.</i>
-      Robbins told him his mind was leading where his heart should be. Then the interview
-      came down.</p>
+      Then the interview came down.
+      <span class="cue">This is what he deleted along with it.</span></p>
     </div>
     <div class="pic">
       <figure>
@@ -123,38 +118,25 @@
     </div>
   </div>
 
+  <div class="pair">
+    <figure><img src="bilder/spotify-1.png"></figure>
+    <figure><img src="bilder/spotify-2.png"></figure>
+  </div>
+  <figcaption style="margin-top:3mm">Listeners under the interview itself, on Spotify &mdash;
+  thanking him for exactly the honesty he pulled.</figcaption>
+
   <div class="stats">
+    <div class="stat">
+      <div class="n">68.7%</div>
+      <div class="l">still watching at 0:30,<br>on a 7:50 video</div>
+    </div>
+    <div class="stat">
+      <div class="n">2:49</div>
+      <div class="l">average view duration &mdash; above<br>the typical range for my channel</div>
+    </div>
     <div class="stat">
       <div class="n">2,500</div>
       <div class="l">views &mdash; my most successful<br>video essay to date</div>
-    </div>
-    <div class="stat">
-      <div class="n">152 days</div>
-      <div class="l">to get there; the two<br>below it took 359 and 604</div>
-    </div>
-    <div class="stat">
-      <div class="n">40% vs 22.2%</div>
-      <div class="l">watch time share between<br>winning and losing thumbnail</div>
-    </div>
-  </div>
-
-  <h2>What I made</h2>
-  <div class="cols">
-    <div class="side">
-      <figure>
-        <img src="bilder/video.png">
-        <figcaption>Published on my channel, 25 June 2026</figcaption>
-      </figure>
-    </div>
-    <div class="body">
-      <ul>
-        <li><b>Built from the primary source.</b> I pulled the transcript of the deleted
-        conversation and worked from his own words.</li>
-        <li><b>Shipped inside one week</b>, while the story was still live.</li>
-        <li><b>The long-form written version</b> is on my Substack:
-        <a href="https://substack.com/@yannicknoahbernard/p-198834163">Hormozi&rsquo;s Betrayal</a>.</li>
-      </ul>
-      <div class="band"><span class="k">What my part was</span><span class="v">All of it.</span></div>
     </div>
   </div>
 
@@ -172,20 +154,25 @@
     <div class="meta">Page 2 of 3</div>
   </div>
 
-  <h2>What it did</h2>
-  <ul>
-    <li><b>The most successful video essay on my channel</b>, and the fastest to get there.</li>
-    <li><b>I ran YouTube&rsquo;s thumbnail test with three variants.</b> The winner took 40% of
-    watch time share, the weakest 22.2%.</li>
-    <li><b>The gap between the two strongest was one word: DELETED.</b> Same photo, same red X,
-    same face &mdash; which is where I learned that thumbnail copy is not decoration, it is the
-    conversion lever.</li>
-  </ul>
-
-  <div class="figrow">
-    <figure style="flex:0 0 62%"><img src="bilder/abtest.png"></figure>
-    <figcaption>YouTube&rsquo;s own A/B test report.<br>One variable changed between the
-    top two: the word <b>DELETED</b>. The winner is now live for all viewers.</figcaption>
+  <h2>What I made</h2>
+  <div class="cols">
+    <div class="side">
+      <figure>
+        <img src="bilder/video.png">
+        <figcaption>Published on my channel, 25 June 2026</figcaption>
+      </figure>
+    </div>
+    <div class="body">
+      <ul>
+        <li><b>69 minutes of deleted interview, cut to 7:50.</b> I worked from the transcript
+        of the conversation itself, so the essay runs on his own words.</li>
+        <li><b>Three thumbnails, one variable.</b> I let YouTube&rsquo;s A/B test decide instead
+        of publishing the one I liked.</li>
+        <li><b>The long-form written version</b> is on my Substack:
+        <a href="https://substack.com/@yannicknoahbernard/p-198834163">Hormozi&rsquo;s Betrayal</a>.</li>
+      </ul>
+      <div class="band"><span class="k">What my part was</span><span class="v">All of it.</span></div>
+    </div>
   </div>
 
   <h2>Why it worked</h2>
@@ -193,18 +180,28 @@
     <li><b>It was news.</b> Something had just happened, people had noticed the interview
     vanish, and nobody had explained it. Reacting to a live story is the fastest way to be
     found at all.</li>
-    <li><b>It took a side.</b> I was not neutral about a man deleting his own vulnerability,
-    and the video says so plainly.</li>
-    <li><b>It split the comments.</b> Some of Hormozi&rsquo;s followers came in to defend him.
-    Others landed where I landed &mdash; the two overleaf among them.</li>
+    <li><b>It took a side without taking him apart.</b> I said plainly that deleting your own
+    vulnerability is a betrayal &mdash; and just as plainly that his content is some of the most
+    useful out there. It is an argument with a man I still rate, not a takedown.</li>
+    <li><b>It turned into an exchange.</b> Some of Hormozi&rsquo;s followers came in to defend
+    their icon. Others landed where I landed. What happened underneath was a conversation,
+    not a shouting match.</li>
   </ul>
 
-  <div class="pair">
-    <figure><img src="bilder/spotify-1.png"></figure>
-    <figure><img src="bilder/spotify-2.png"></figure>
+  <figure style="margin-top:7mm">
+    <img src="bilder/kommentar.png">
+    <figcaption>Top comment on my video &mdash; from one of Hormozi&rsquo;s own followers</figcaption>
+  </figure>
+
+  <div class="said">
+    <p>&ldquo;[&hellip;] I believe Hormozi made a mistake taking it down but his house; his rules.
+    Instead of deleting it, he could have embraced it and shared it in the interest of helping
+    his followers grow wise and not just smart. But he apparently wants us to only see the
+    tough guy persona.</p>
+    <p>Frankly, I think less of Hormozi because he took it down. Feels disingenuous and not
+    so authentic.&rdquo;</p>
+    <div class="who">@mikekorner, in the comments &middot; shortened, not edited</div>
   </div>
-  <figcaption style="margin-top:3mm">Under the interview itself, on Spotify &mdash; people were
-  thanking him for exactly the honesty he pulled.</figcaption>
 
   <div class="foot">
     <span>Yannick N. Bernard</span>
@@ -220,21 +217,20 @@
     <div class="meta">Page 3 of 3</div>
   </div>
 
-  <h2>What the audience said</h2>
+  <h2>What it did</h2>
+  <ul>
+    <li><b>The most successful video essay on my channel</b>, and the fastest to get there.</li>
+    <li><b>I ran YouTube&rsquo;s thumbnail test with three variants.</b> The winner took 40% of
+    watch time share, the weakest 22.2%.</li>
+    <li><b>The gap between the two strongest was one word: DELETED.</b> Same photo, same red X,
+    same face &mdash; which is where I learned that thumbnail copy is not decoration, it is the
+    conversion lever.</li>
+  </ul>
 
-  <figure style="margin-top:9mm">
-    <img src="bilder/kommentar.png">
-    <figcaption>Top comment on my video &mdash; from one of his own followers</figcaption>
-  </figure>
-
-  <div class="said">
-    <p>&ldquo;[&hellip;] I believe Hormozi made a mistake taking it down but his house; his rules.
-    Instead of deleting it, he could have embraced it and shared it in the interest of helping
-    his followers grow wise and not just smart. But he apparently wants us to only see the
-    tough guy persona.</p>
-    <p>Frankly, I think less of Hormozi because he took it down. Feels disingenuous and not
-    so authentic.&rdquo;</p>
-    <div class="who">@mikekorner, in the comments &middot; shortened, not edited</div>
+  <div class="figrow">
+    <figure style="flex:0 0 50%"><img src="bilder/abtest.png"></figure>
+    <figcaption>YouTube&rsquo;s A/B test report.<br>One variable changed between the top two:
+    the word <b>DELETED</b>. The winner is now live for all viewers.</figcaption>
   </div>
 
   <h2>What I&rsquo;d do differently</h2>
@@ -243,6 +239,9 @@
     recognition, I don&rsquo;t &mdash; and more copy on it: <i>The DARK Truth about Success</i>,
     with the title reframed as <b>&ldquo;Alex Hormozi vs. Tony Robbins: The DARK Truth about
     Success&rdquo;</b>.</li>
+    <li><b>The middle, not the hook.</b> 68.7% are still there at 0:30, so the opening holds.
+    From there the curve leaks steadily, with no single drop-off point, down to 36% average
+    percentage viewed. That is a pacing problem, not an intro problem.</li>
     <li><b>More b-roll.</b> Reviewing the video now, half a year later, I would cut away far
     more often. My AI editor is set up for a b-roll at a median of every 5 to 10 seconds.</li>
     <li><b>A subscribe ask in the middle.</b> I recently found a study across 4,914 videos:
@@ -254,9 +253,6 @@
       <div class="quote">&ldquo;If this sparked something, you might as well sit with the
       podcast I recorded with my mentor Rob Paddock &mdash; $100M founder, IRONMAN athlete,
       and hands down one of the most inspiring men I have ever met.&rdquo;</div></li>
-    <li><b>And I&rsquo;d verify all of it the way I verified the thumbnail:</b> one variable at a
-    time, YouTube&rsquo;s own report, and a decision based on what the report says rather than
-    on what I hoped it would say.</li>
   </ul>
 
   <div class="foot">

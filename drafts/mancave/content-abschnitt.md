@@ -1,106 +1,79 @@
-# Content-Abschnitt der Man-Cave-Bewerbung — Textstand
+# Content-Abschnitt der Man-Cave-Bewerbung - Textstand 10.12.
 
-Gesetzt in `content.html`, gebaut mit `node render.js` → `YNB-Content-Piece.pdf`
-(3 Seiten A4, Stand 10.12.) plus `vorschau-1.png` / `vorschau-2.png`.
+Gesetzt in `content.html`, gebaut mit `node render.js` -> `YNB-Content-Piece.pdf`
+(3 Seiten A4) plus `vorschau-1/2/3.png`.
 
-**Farben nicht geraten:** uebernommen aus der Mappe des EA
-(`bewerbung/mancave/` auf `claude/ai-chief-of-staff-cz83jv`), der sie am 08.12.
-von `themancave.life` abgelesen hat — Gruen `#00904D`, Schwarz `#000000`,
-Weiss `#FFFFFF`, Schrift Figtree.
+Farben, Schrift und Satzbild aus der Mappe des EA (`bewerbung/mancave/` auf
+`claude/ai-chief-of-staff-cz83jv`), der sie am 08.12. von `themancave.life`
+abgelesen hat: Gruen `#00904D` auf Schwarz, Figtree.
 
----
+## Seite 1 - Aufmacher
 
-## Seite 1
+Eyebrow, Titel, Lede ohne den Robbins-Satz, Standbild des geloeschten
+Interviews, danach die beiden Spotify-Kommentare als Beleg ("This is what he
+deleted along with it."), darunter die Zahlenleiste.
 
-**A piece of content I'm proud of** · Video essay · 7:50 · YouTube & Substack
-
-# The Video Alex Hormozi *Doesn't Want You To See*
-
-An essay about an interview that no longer exists. **Alex Hormozi** — a man whose
-whole brand is discipline and emotional detachment — sat down with **Tony Robbins**
-and admitted he works every hour he is awake, finds no enjoyment outside of work,
-and keeps going *because he doesn't know what else to do.* Robbins told him his mind
-was leading where his heart should be. Then the interview came down.
-
-| 2,500 | 152 days | 40% vs 22.2% |
+| 68,7 % | 2:49 | 2.500 |
 |---|---|---|
-| views — my most successful video essay to date | to get there; the two below it took 359 and 604 | watch time share between winning and losing thumbnail |
+| still watching at 0:30, on a 7:50 video | average view duration - above the typical range for my channel | views - my most successful video essay to date |
 
-### What I made
-- **Built from the primary source.** I pulled the transcript of the deleted
-  conversation and worked from his own words.
-- **Shipped inside one week**, while the story was still live.
-- **The long-form written version** is on my Substack: [Hormozi's Betrayal](https://substack.com/@yannicknoahbernard/p-198834163).
+## Seite 2 - What I made / Why it worked
 
-> **What my part was** — All of it.
+Drei Bullets, jeder mit Zahl oder Beleg: 69 Minuten auf 7:50 geschnitten,
+drei Thumbnails mit einer Variablen, Substack-Verweis. Dann das Band
+"What my part was - All of it." Danach Why it worked, der Kommentar von
+@xenquish und der Zitatblock von @mikekorner.
 
-### What it did
-- **The most successful video essay on my channel**, and the fastest to get there.
-- **I ran YouTube's thumbnail test with three variants.** The winner took 40% of
-  watch time share, the weakest 22.2%.
-- **The gap between the two strongest was one word: DELETED.** Same photo, same red X,
-  same face — which is where I learned that thumbnail copy is not decoration, it is
-  the conversion lever.
+## Seite 3 - What it did / What I'd do differently
 
-*(A/B-Bericht, Bildunterschrift rechts daneben)*
+Drei Bullets plus AB-Bericht, dann fuenf Bullets: Thumbnail, "The middle, not
+the hook" (68,7 % bei 0:30, Abfall auf 36 %), mehr B-Roll, CTA in der Mitte,
+Extra-Szene statt End Card.
 
-## Seite 2
+## Woher die Zahlen kommen
 
-### Why it worked
-- **It was news.** Something had just happened, people had noticed the interview
-  vanish, and nobody had explained it. Reacting to a live story is the fastest way
-  to be found at all.
-- **It took a side.** I was not neutral about a man deleting his own vulnerability,
-  and the video says so plainly.
-- **It split the comments.** Some of Hormozi's followers came in to defend him.
-  Others had seen exactly what I had seen — and the comment below is from one of his
-  own fans.
+Alle aus YouTube Studio, Video `UL4MsWzsCi4`, abgelesen am 10.12.2026, 10:31,
+aus dem Bildschirmfoto das er mir gegeben hat - nicht aus einer Wiedergabe:
 
-*(Seite 2: zwei Spotify-Kommentare nebeneinander. Seite 3: der Top-Kommentar
-von @xenquish, darunter @mikekorner.)*
+- Veroeffentlicht 25.06.2026, 15:15
+- Watch time 99,3 Stunden
+- Average view duration 2:49, mit gruenem Haken = ueber dem fuer den Kanal
+  typischen Bereich
+- Average percentage viewed 36 %
+- Intro: 68,7 % still watching at 00:30
+- Shares 15, Likes 58, Likes vs dislikes 87,9 %, Kommentare 13
 
-**@mikekorner, 10.12., gekuerzt und als gekuerzt gekennzeichnet, nicht umgeschrieben:**
+Die 2.500 Abrufe sind seine Zahl vom 24.11.
 
-> "[...] I believe Hormozi made a mistake taking it down but his house; his rules.
-> Instead of deleting it, he could have embraced it and shared it in the interest
-> of helping his followers grow wise and not just smart. But he apparently wants
-> us to only see the tough guy persona.
+## Raus auf seine Ansage (10.12.)
+
+- "152 days to get there" und "40% vs 22.2%" als Leiste - ohne Value. Das AB
+  Ergebnis steht weiter im Text und in der Grafik auf Seite 3.
+- "YouTube's **own** A/B test report" -> "own" gestrichen.
+- "Robbins told him his mind was leading where his heart should be."
+- "And I'd verify all of it the way I verified the thumbnail."
+- Die beiden alten What-I-made-Bullets ("Built from the primary source",
+  "Shipped inside one week").
+
+## @mikekorner, 10.12., gekuerzt und als gekuerzt gekennzeichnet
+
+> "[...] I believe Hormozi made a mistake taking it down but his house; his
+> rules. Instead of deleting it, he could have embraced it and shared it in the
+> interest of helping his followers grow wise and not just smart. But he
+> apparently wants us to only see the tough guy persona.
 >
 > Frankly, I think less of Hormozi because he took it down. Feels disingenuous
 > and not so authentic."
 
 Weggelassen ist nur der erste Absatz ("Well said! That conversation is gold.
-Robbins gave him a gift. Hopefully he thinks about it often."), weil er Lob ohne
-Substanz ist. Kein Wort veraendert.
+Robbins gave him a gift. Hopefully he thinks about it often."), weil er Lob
+ohne Substanz ist. Kein Wort veraendert. Kein Bildschirmfoto, weil ich keines
+habe und keines erfinde.
 
-### What I'd do differently
-- **The thumbnail.** My face out, Hormozi and Robbins alone — they carry the
-  recognition, I don't — and more copy on it: *The DARK Truth about Success*, with the
-  title reframed as **"Alex Hormozi vs. Tony Robbins: The DARK Truth about Success"**.
-- **More b-roll.** Reviewing the video now, half a year later, I would cut away far
-  more often. My AI editor is set up for a b-roll at a median of every 5 to 10 seconds.
-- **A subscribe ask in the middle.** I recently found a study across 4,914 videos:
-  a mid-video call to action performed **37% above** the creator's own baseline.
-  That placement is now standard on every upload.
-- **Not an end card — an extra scene.** A shot and a line written for this video only,
-  bridging into one specific next piece that goes deeper, instead of a generic
-  subscribe screen. Here I would have closed with:
-  > "If this sparked something, you might as well sit with the podcast I recorded with
-  > my mentor Rob Paddock — $100M founder, IRONMAN athlete, and hands down one of the
-  > most inspiring men I have ever met."
-- **And I'd verify all of it the way I verified the thumbnail:** one variable at a
-  time, YouTube's own report, and a decision based on what the report says rather than
-  on what I hoped it would say.
+## Offen, meine Schlussfolgerung
 
----
-
-## Offen / meine Schlussfolgerung, nicht seine Vorgabe
-
-- **„Published on my channel, July 2026"** unter dem Video-Bild ist aus dem
-  Kommentardatum abgeleitet (@xenquish, „5 months ago"), nicht aus YouTube selbst —
-  per-Video-Abrufe sind dort gerade bot-gesperrt.
-- **Die 37%** sind die belegbare Zahl (Content Labs, 4.914 Kurzvideos, Mid-CTA 1,37x
-  gegen End-CTA 0,96x) — gemessen an Abrufen, nicht an Abos. Die einzige
-  peer-reviewte Studie dazu (JRIM 2025) findet fuer Abo-Aufforderungen **keinen**
-  signifikanten Effekt. Auf seine ausdrueckliche Ansage hin steht der Vorbehalt
-  nicht im Dokument.
+Die 37 % fuer den Mid-Video-CTA sind die belegbare Zahl (Content Labs, 4.914
+Kurzvideos, Mid-CTA 1,37x gegen End-CTA 0,96x) - gemessen an Abrufen, nicht an
+Abos. Die einzige peer-reviewte Studie dazu (JRIM 2025) findet fuer
+Abo-Aufforderungen keinen signifikanten Effekt. Auf seine ausdrueckliche
+Ansage hin steht der Vorbehalt nicht im Dokument.
