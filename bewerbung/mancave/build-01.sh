@@ -43,7 +43,7 @@ cat > 01-deckblatt.html <<HTML
     <div class="rule"></div>
     <div class="meta">
       <div><span>Role</span><b>Digital Content &amp;<br>Communications Creator</b></div>
-      <div><span>From</span><b>Yannick Noah Bernard<br>Cape Town, South Africa</b></div>
+      <div><span>From</span><b>Yannick N. Bernard<br>Marketer, Podcaster, Writer</b></div>
       <div><span>For</span><b>Angela Gaylard<br>Chief Operating Officer</b></div>
     </div>
   </div>

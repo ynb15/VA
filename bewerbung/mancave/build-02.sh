@@ -49,7 +49,7 @@ cat > 02-anschreiben.html <<HTML
 
   <div class="por"><img src="data:image/png;base64,$P" alt=""></div>
 
-  <div class="eyebrow">A Personal Letter From YNB</div>
+  <div class="eyebrow">A Personal Letter</div>
   <h1 class="g">&ldquo;Boys don&rsquo;t need perfect role models. They need present ones.&rdquo;</h1>
   <div class="subhead">The Man Cave&rsquo;s been calling me to Australia for over a year now. And I&rsquo;m ready to pick up.</div>
 
@@ -86,8 +86,9 @@ cat > 02-anschreiben.html <<HTML
         <a href="https://youtu.be/ud5kr_LoqU4">Rob Paddock</a></li>
     <li>Hollywood actor turned men&rsquo;s therapist
         <a href="https://youtu.be/frNOUgxE0IM">David Sutcliffe</a></li>
-    <li>Burning Man CEO Marian Goodell (to be published)</li>
     <li>ex-NFL star <a href="https://youtu.be/RG-K0fIA2-w">Eben Britton</a></li>
+    <li>queer actor and director
+        <a href="https://youtu.be/swZGLesMb8Y">Francis Chouler</a></li>
     <li>my 77 y/o therapist, apartheid activist and techno icon
         <a href="https://youtu.be/o9lM8i6XUWo">Rob Bennett</a></li>
   </ul>
