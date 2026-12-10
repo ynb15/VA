@@ -35,23 +35,25 @@ Dicht dahinter: zwei Monate strengstes Klosterleben in Indien, das ManKind Proje
 
 Ja, in beiden Welten.
 
-Beruflich seit sieben Jahren: als CMO bei Set & Setting und bei slean, als Marketing Manager bei RisingPro und mit meiner eigenen Agentur mit Kunden auf drei Kontinenten. Teams über Branchen und Länder hinweg, das meiste davon remote.
+Beruflich: In sieben Jahren als Marketer habe ich etliche Teams geführt, über Branchen und über Länder hinweg, das meiste davon remote. Das kann ich.
 
-Prägender war aber der Sport. Zehn Jahre Hochleistungsfußball, ein Stipendium in den USA, und über die Jahre immer wieder Kapitän. Da kannst du niemanden feuern und niemandem etwas anweisen. Du führst Leute, die auf derselben Stufe stehen wie du, und das Einzige, was zählt, ist, ob sie dir in der 85. Minute noch folgen.
+Prägender war der Sport. Zehn Jahre Hochleistungsfußball, ein Stipendium in den USA, und über die Jahre immer wieder Kapitän. Da kannst du niemanden feuern und niemandem etwas anweisen. Du führst Leute, die auf derselben Stufe stehen wie du, und das Einzige, was zählt, ist, ob sie dir in der 85. Minute noch folgen.
 
-Die Herausforderung war in beiden Fällen dieselbe: Die Gruppe schaut nicht darauf, was du sagst, sondern darauf, was du machst, wenn es unbequem wird. Wenn ich im Training nachlasse, lässt die Mannschaft nach. Wenn ich die Stimmung ignoriere, weil ich gerade mit mir selbst beschäftigt bin, merkt es das Team vor mir.
+Dazu kommt die Arbeit mit Gruppen: Ich halte Circles und Masterminds bei Art of Mondays und im Founders Sports Club. Vierzehn Leute in einem Raum, die sich vorher nicht kannten, sind für mich der Normalzustand.
+
+Die Herausforderung war überall dieselbe: Die Gruppe schaut nicht darauf, was du sagst, sondern darauf, was du machst, wenn es unbequem wird. Wenn ich im Training nachlasse, lässt die Mannschaft nach. Wenn ich die Stimmung ignoriere, weil ich gerade mit mir selbst beschäftigt bin, merkt es das Team vor mir.
 
 ---
 
 **19. Verfügst du über weitere relevante Erfahrungen und Fähigkeiten für diese Stelle?**
 
-Drei Dinge.
+3 Dinge, die über das hinausgehen, was in der Ausschreibung steht:
 
-Körper: Zehn Jahre Hochleistungssport, Fußballstipendium in den USA, danach Personal Trainer und Yogalehrer. Ich kann einschätzen, ob jemand wirklich vorbereitet ist oder es sich nur einredet. Genau das steht in eurer Ausschreibung als Aufgabe vor dem Abflug.
+5+ Jahre Vollzeit-Nomade: ich habe über 35 Länder bereist und u.a. in Kolumbien, Italien, Chile, Panama, Thailand und Indien gelebt. Nicht die Bali-Coworking-Variante. Ich habe bei Einheimischen gewohnt statt in Nomaden-Hostels und bin jeweils geblieben, bis ich verstanden hatte, wie der Ort funktioniert.
 
-Gruppen halten: Ich arbeite als Facilitator und Mentor mit ManKindProject, AnotherWay, Art of Mondays und dem Founder Sports Club — Retreats, Circles und Masterminds. Aus vierzehn Fremden in kurzer Zeit eine Gruppe zu machen, ist das, was ich ohnehin tue.
+Kamera: Ich produziere einen eigenen Podcast und arbeite seit Jahren im Content-Game - Thumbnails, Hooks, Skript, Schnitt, Storytelling. Eure zweite Säule sind Creator- und Film-Produktionen. Ich weiß, was eine Crew vor Ort braucht und wie man Material mitnimmt, ohne dass das Reiseerlebnis darunter leidet.
 
-Kamera: Ich produziere einen eigenen Podcast und einen YouTube-Kanal, von der Hook bis zum Schnitt. Eure zweite Säule sind Creator- und Filmproduktionen. Ich weiß, was eine Crew vor Ort braucht und wie man Material mitnimmt, ohne dass die Tour darunter leidet.
+Lokal andocken: In Kapstadt bin ich bei Brothers Rising, im Sunday Coffee Club und im Creative Collective. Ich komme nirgendwo an und warte, bis mich jemand anspricht.
 
 ---
 
