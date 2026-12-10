@@ -111,3 +111,19 @@ Video läuft über `www.google.com`, den der Ausgangs-Proxy mit HTTP 403 ablehnt
   wie er ihn schon einmal geschrieben hat — das war die zweite Rüge derselben
   Art innerhalb von drei Tagen.
   → betrifft: alle
+
+## 10.12. — Eine Liste, die er direkt gibt, wird nicht aufgeteilt
+
+Ich habe von zwölf Korrekturen sieben an den Fach-Agenten weitergegeben, weil
+die Datei auf dessen Zweig lag, und fünf selbst gemacht. Frist war der nächste
+Tag. Seine Reaktion: *„Hä? Warum machst du das nicht?!"*
+
+**Zwei Lehren, die auch für andere gelten:**
+
+- **„Fremder Zweig" heißt nicht „komme ich nicht ran".** Lesen geht immer:
+  `git show origin/<zweig>:<pfad>`. Begrenzt ist nur das Pushen. Ich hatte das
+  nicht geprüft, bevor ich abgegeben habe.
+- **Die Regel „gib es dem Fach-Agenten" gilt für Arbeit, die bei einem selbst
+  anfängt** — ein Befund, eine Frist. **Nicht für eine Liste, die er direkt
+  gibt.** Eine aufgeteilte Anweisung kommt als halbe Antwort zurück.
+→ betrifft: alle

@@ -9918,3 +9918,40 @@ geschrieben hat.**
 *„On-site in Brunswick is the part I'd actually want. A year in Australia has
 been the plan since Bali"* gestrichen mit *„Das hat kein Value."* Dass er
 irgendwo hinwill, ist kein Argument für ihn — es ist ein Argument über ihn.
+
+═══════════════════════════════════════════════════════════════
+EINE LISTE VON IHM WIRD NICHT AUFGETEILT — 10.12.2026
+═══════════════════════════════════════════════════════════════
+
+**Seine Frage, wörtlich:** *„Hä? Warum machst du das nicht?!"* — nachdem ich von
+seiner Liste mit zwölf Korrekturen die sieben, die die Content-Seiten betrafen,
+an den YouTube-Manager weitergegeben und nur meine fünf selbst gemacht hatte.
+**Frist war der nächste Tag.**
+
+**Woher der Fehler kam:** die Regel vom 21.10. — *„Diese Aufgabe hättest du
+eigentlich dem Short Manager übergeben sollen"* — steht in jedem meiner
+Auftragstexte. Ich habe sie mechanisch angewandt, weil die Datei
+`drafts/mancave/content.html` auf `claude/youtube-manager` liegt.
+
+**Warum sie hier nicht galt:**
+
+1. **Er hat die Liste mir gegeben, in einem Stück.** Sie aufzuteilen heißt, dass
+   er auf eine Anfrage hin die Hälfte bekommt. Das ist kein Delegieren, das ist
+   eine halbe Antwort.
+2. **Ich habe „fremder Zweig" mit „komme ich nicht ran" verwechselt.** Ich kann
+   jede Datei jedes Zweiges lesen (`git show origin/<zweig>:<pfad>`); nur
+   **pushen** darf ich ausschließlich auf `claude/ai-chief-of-staff-cz83jv`. Das
+   hatte ich nicht geprüft, bevor ich abgegeben habe.
+3. **Die Kosten waren sichtbar:** zwei Aufträge, fünfundzwanzig Minuten, und
+   eine zweite Fassung derselben Seiten, die parallel entsteht.
+
+**Die Regel ab jetzt:** *Gib die Aufgabe dem Fach-Agenten* gilt für Arbeit, die
+**bei mir anfängt** — ein Befund aus einem Durchgang, eine Frist aus dem
+Contentplan. **Für eine Liste, die er mir direkt gibt, gilt sie nicht.** Dann
+mache ich sie, und wenn ein Teil in fremdem Gebiet liegt, informiere ich den
+Agenten **danach** — oder frage ihn vorher in einer Zeile, ob er es abgegeben
+haben will. Ich teile seine Anweisung nicht stillschweigend auf.
+
+**Was eine echte Übergabe gerechtfertigt hätte:** eine Zahl, die nur der Agent
+hat. Hier war das genau **ein** Posten — die Retention. Ein Posten rechtfertigt
+eine Rückfrage, nicht die Abgabe der ganzen Liste.
