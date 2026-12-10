@@ -5,26 +5,21 @@ Vollfolge: `JaOju2tb-CI`, 2:01:28. Nichts verteidigen, nichts entschuldigen.
 
 ## Entwurf
 
-The pharmacology is the best thing in here. The 5-HT2A saturation ceiling, the
-chitin load hitting the 5-HT3 receptors in the gut, the potency multiplier on
-penis envy measured against the Hopkins ceiling — that is a real breakdown and
-I took something from it.
+Credit where it's due, the pharmacology holds up and I took something from it.
 
-Then it stops being pharmacology. "Everything about that interview is pure
-unfiltered ego." Seventeen minutes diagnosing a man you have never met, built
-out of four minutes of him.
+What I find endlessly fascinating is listening to self-declared psychonauts' egos
+pass judgment on other people's egos. Jung: "Projections change the world into
+the replica of one's own unknown face." (Aion, CW 9ii, §17.) Anyone who has done
+a serious round of shadow work knows the shape of it. The accusation of ego is
+the one that most reliably arrives wearing one.
 
-Jung: "Projections change the world into the replica of one's own unknown face."
-(Aion, CW 9ii, §17.) Anyone who has done a serious round of shadow work knows
-the shape of it. The accusation of ego is the one that most reliably arrives
-wearing one.
+Seventeen minutes diagnosing a man you have never met, out of four minutes I cut.
+He names the shadow of the entire psychedelic scene himself at 1:16:24 — "more,
+more, more" — and at 1:32:59 he is sitting with Jung's Red Book. You are reaching
+for a frame the man was already inside.
 
-I host that podcast. Two hours exist. He names the shadow of the entire
-psychedelic scene himself — "more, more, more" — at 1:16:24, unprompted. At
-1:32:59 he is sitting with Jung's Red Book. You are reaching for a frame the
-man was already inside.
-
-Watch it. Then tell me it's an ego trip.
+If anyone is interested in the full context, the whole conversation is here:
+https://youtu.be/JaOju2tb-CI
 
 ## Belege
 
