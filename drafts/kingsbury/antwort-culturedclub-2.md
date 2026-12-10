@@ -16,35 +16,30 @@ wrapping hype in shadow-work jargon"*
 attachment, and right now it is doing more of the arguing than the pharmacology
 is.
 
+Hivemind as evidence. From a psychonaut. Sit with that one.
+
 As so often: the more emotionally a case is made, the less likely it is to be
 true.
 
-Your receptor graphics are good. They are also built on a standard body. Do you
-have his weight that night? His tolerance after thirty ayahuasca sits and a
-stretch of six days a week on ketamine? His liver? He is 6'4" and fought at 205.
-You don't know what he weighed that evening, and neither do I - which is exactly
-why neither of us can run that arithmetic from a thumbnail.
-
-I am not telling you he took 30 grams. I am telling you a chart built on an
-average body cannot tell you he didn't, and calling that respecting the medicine
-is the same move you are accusing him of.
+Your receptor graphics are nice. They are also built on a standard body. What
+did he weigh that night? What is his metabolism? His tolerance? He is 6'4" and
+fought at 205. You ran the arithmetic on an average man and published it as a
+verdict on a specific one.
 
 The invitation stands - Kyle would sit down with you. Though I suspect a
-conversation appeals less than an edit does, because in a conversation nobody
-gets the final cut.
+conversation appeals less than an edit, because in a conversation nobody gets
+the final cut.
 
 ## Belege
 
 - **6'4" / 193 cm, Kampfgewicht 205 lb (93 kg), Light Heavyweight.**
   Wikipedia, Tapology, Sherdog, ESPN stimmen ueberein; eine Quelle sagt 6'3".
-- **Dreissig Ayahuasca-Zeremonien** und **sechs Tage die Woche Ketamin** stehen
-  in seiner eigenen veroeffentlichten Folgenbeschreibung (`JaOju2tb-CI`).
 
-## Was ich nicht uebernommen habe
+## Was draussen bleibt
 
-Er sagte "Kyle wiegt 110, 120 Kilo bei seinen 2 Metern". Das stimmt nicht:
-**193 cm**, und er hat bei **93 kg** gekaempft. Heute ist er sichtbar schwerer,
-aber dafuer habe ich keine Zahl. Deshalb steht im Kommentar eine Frage statt
-einer Behauptung - das ist hier ohnehin die staerkere Form, weil sie dem
-anderen seine fehlenden Daten vorhaelt, statt ihm neue zum Zerpfluecken zu
-geben.
+- **Ketamin und Ayahuasca** raus, auf seine Ansage.
+- **"You don't know what he weighed, and neither do I"** und **"I am not
+  telling you he took 30 grams"** raus - das waren vorweggenommene Antworten.
+  Die Fragen stehen jetzt offen, er muss sie beantworten.
+- Er sagte "110, 120 Kilo bei 2 Metern". Das stimmt nicht: **193 cm**, Kampf
+  bei **93 kg**. Deshalb nur die belegten Zahlen, der Rest als Frage.
