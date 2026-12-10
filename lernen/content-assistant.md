@@ -284,3 +284,45 @@ Regel daraus, scharf:
 * Im Zweifel **nichts entfernen**. Er sagt lieber, was noch raus soll, als
   ein fehlendes Wort zu suchen — das steht seit dem 26.11. in seinen
   Vorgaben und war hier die ganze Zeit die richtige Antwort.
+
+## 10.12. — Ich habe ihm die Datei von gestern geschickt
+
+Nach dem Umbau oben sagte er wieder "abgeschnitten". Es stimmte, aber nicht
+aus dem Grund, den ich gesucht habe: `musik_drunter.py` schreibt
+`<stamm>-16db.mp4`. Ich hatte als Stamm `short` uebergeben, also entstand
+`short-16db.mp4` — kopiert und ausgeliefert habe ich `short_m-16db.mp4`,
+die Datei der Runde davor, weil die noch im Ordner lag.
+
+Erkannt an zwei Zahlen, die nicht zusammenpassten: die ausgelieferte Datei
+war **0,51 s kuerzer** als die gerenderte, und der Ton lief ab 9,5 s **475 ms
+vor** — genau die 15 Bilder, die ich in der neuen Fassung ergaenzt hatte.
+
+Regeln daraus:
+
+* **Nie eine Ausgabedatei nach Erinnerung benennen.** Der Name, den das
+  Werkzeug ausgibt, ist der einzige, der zaehlt. Vor dem Kopieren die
+  Aenderungszeit gegen die Renderzeit pruefen.
+* **Alte Fassungen im Arbeitsordner loeschen, bevor die neue entsteht.**
+  Eine Datei, die noch da ist, wird irgendwann ausgeliefert.
+* Vor dem Ausliefern: Laufzeit und Bildzahl der Lieferdatei gegen die
+  Renderfassung halten. Weicht etwas ab, ist es die falsche Datei.
+
+## 10.12. — Zwei Fehler in der Einblendekette
+
+**Das letzte Wort einer Einblendung fiel aus dem Bild.** Ich habe das Ende
+der Einblendung auf den Anfang der naechsten gekappt, die Wortzeiten darin
+aber stehen lassen. Ein Wort, das nach dem gekappten Ende beginnt, wird nie
+gezeigt — bei ihm "of" in HORMOZI WAY OF und "concept" in AND THE CONCEPT.
+Im SRT standen beide Woerter, nur im Bild nicht. **Nach jedem Kappen die
+Wortzeiten mit hineinzwingen.**
+
+**Die Schrift stand vor dem Ton.** Ursache war meine eigene Mindeststandzeit:
+sie hat den Anfang einer zu kurzen Einblendung nach VORNE gezogen. 25 von 74
+Einblendungen begannen so bis zu 1,1 s vor dem gesprochenen Wort.
+
+Die Kette heisst jetzt `bauen.py` und macht es anders herum: der gemessene
+Pegelverlauf ist die Wahrheit, Whisper liefert nur die Reihenfolge.
+Sprachbloecke und Woerter werden als **gegenseitig naechste Nachbarn**
+verankert (112 Anker fuer 181 Woerter, mittlere Korrektur 71 ms), dazwischen
+wird stueckweise linear nachgefuehrt. Standzeit wird ausschliesslich vom
+ENDE geholt, nie vom Anfang.
