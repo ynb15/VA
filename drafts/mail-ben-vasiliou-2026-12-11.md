@@ -14,32 +14,31 @@ Kein Signaturblock.
 Cheers Ben,
 
 Thanks for passing this over to Angela - and for keeping the door open long
-after the ad had closed. Everything's with her now, ahead of COB: resume, cover
-letter, a content piece and testimonials. Happy to send it your way too if you
-want a look.
+after the ad had closed. Everything's with her now, and I've attached it here
+too: resume, cover letter, a content piece and testimonials.
 
 Speaking of content: my pod with Matt just went live. [LINK] We spent a good
-part of it on The Man Cave and the work you do.
+part of it on The Man Cave and the work you do - there's plenty in there you
+could use, like this short on the power of initiations: [SHORT]
 
-Either way - I'd love for the next one to be recorded on Australian soil.
-Ideally in a month.
+And fingers crossed for you to be my next guest - on Australian soil.
 
 Dreaming Big,
 Yannick
 
 ---
 
-## Warum so kurz
+## Was anders ist als im ersten Entwurf
 
-**Ben hat die Sache weitergereicht, er entscheidet sie nicht.** Seine Mail vom
-04.12.: *„I don't have capacity in my role to discuss this, but I've referred it
-over to our COO who is handling the recruitment campaign."* Eine zweite
-Bewerbung an ihn wäre an der Sache vorbei. Die Mail bedankt sich, meldet den
-Stand und hält den Faden warm — mehr hat sie nicht zu tun.
+**Die Mappe hängt dran, sie wird nicht angeboten.** Ben fragt nicht danach, er
+hat keine Zeit dafür. Liegt sie in der Mail, schaut er vielleicht rein.
 
-**Der Schluss ist eine Ankündigung, keine Bitte.** *„I'd love for the next one
-to be recorded on Australian soil. Ideally in a month."* Kein Gesprächswunsch,
-kein Nachfassen — ein Satz über seine eigene Seite.
+**COB ist raus.** Die Frist ist Angelas Sache, nicht seine.
 
-**`[LINK]` steht und fällt mit der Veröffentlichung der Defina-Folge.** Ist sie
-nicht draußen, fällt der mittlere Absatz weg und der Schlusssatz rückt auf.
+**Beide Links, und der Short wird genannt** — nicht nur die Folge.
+
+**Der Schluss zielt auf ihn als Gast.** *„Fingers crossed for you to be my next
+guest - on Australian soil."*
+
+**Nur an Ben.** Seine Mail vom 04.12. hatte Al Green und Angela im cc; im Faden
+zu antworten nimmt beide mit.
