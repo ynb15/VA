@@ -10,19 +10,23 @@ nicht beleidigt sein.
 
 ## Entwurf
 
-Welcome. The algorithm works both ways, apparently.
+The algorithm brought you here to tell me I'm an algorithm shill. Sit with that
+one for a second.
 
-That clip is four minutes of a two-hour conversation. In the same one he talks
-about six days a week on ketamine, a doctor coming to the house, the day it
-stopped working - and at 1:41:18 he says out loud that nobody should hold the
-keys to their own pharmacy. Nobody makes a clip out of that part. I didn't
-weigh anything either and I'm not going to pretend I did. Stay for the other
-117 minutes, then call me whatever you like.
+You're judging two men you've never met off four minutes you watched through
+somebody else's eyes. At 1:16:24 I confront him with the shadow of the whole
+psychedelic scene. At 1:41:18 he says himself that nobody should hold the keys
+to their own pharmacy. Nobody clips that part, and nobody who has already
+decided goes looking for it.
+
+If you're truly interested in the full context, the other 117 minutes are right
+there.
 
 ## Kurzfassung
 
-Welcome. The algorithm works both ways, apparently. Stay for the other 117
-minutes - the ketamine part at 1:41:18 is the one nobody clips.
+The algorithm brought you here to tell me I'm an algorithm shill. Sit with that
+one for a second. If you're truly interested in the full context, the other 117
+minutes are right there - 1:41:18 is the part nobody clips.
 
 ## Rechnung und Belege
 
@@ -36,5 +40,8 @@ minutes - the ketamine part at 1:41:18 is the one nobody clips.
 
 - Keine Aussage zur Dosis.
 - Keine Entschuldigung fuer Titel oder Schnitt.
-- Kein Gegenangriff auf das Reaction-Video. Hier ist sein Kanal, da wirkt
-  Gelassenheit, nicht Konter.
+- Kein "I didn't weigh anything either" - das war die verworfene Haltung aus
+  dem ersten Cultured-Club-Entwurf, nicht die, die wir gebaut haben.
+- Dieselben Bausteine wie unter dem Reaction-Video: "judging ... you've never
+  met", die beiden Zeitmarken, "if you're truly interested in the full
+  context".
