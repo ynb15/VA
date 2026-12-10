@@ -23,29 +23,35 @@ Und ich gehe davon aus, dass ich mir das erst verdienen muss — über die Ausbi
 
 **17. Was war deine abenteuerlichste Reise?**
 
-[OFFEN — siehe Notiz unten]
+1.500 Kilometer allein mit dem Rad durch Deutschland. Keine gebuchte Nacht, kein Zimmer im Voraus — ich habe ausschließlich bei Fremden geschlafen, über Couchsurfing, manchmal mit einer Zusage, die erst am Nachmittag kam.
+
+Das Radfahren war der einfache Teil. Der schwierige war, abends bei jemandem zu klingeln, den ich nicht kannte, und innerhalb von zehn Minuten so anzukommen, dass es für beide Seiten in Ordnung war. Und an den Tagen ohne Zusage eine Lösung zu finden, statt umzudrehen.
+
+Dicht dahinter: zwei Monate strengstes Klosterleben in Indien, das ManKind Project in Südafrika, eine 30-Tage-Eisbad-Challenge. Das Muster ist ziemlich eindeutig — ich suche mir Dinge, bei denen vorher nicht feststeht, ob ich sie durchhalte.
 
 ---
 
 **18. Hast du schon einmal eine Person oder ein ganzes Team geführt? Was waren die Herausforderungen dabei?**
 
-Ja. Als CMO bei SET & SETTING und bei slean, als Marketing Manager bei RisingPro, und seit 2023 mit meinem eigenen Team aus Editoren und Freelancern.
+Ja, in beiden Welten.
 
-Am meisten gelernt habe ich allerdings woanders. Bei Unlock Your Self habe ich Hunderte Klienten durch psychedelische Integration begleitet. Da sitzt du mit Menschen zusammen, die gerade durch etwas durchgehen, und niemand verhält sich so, wie er sich im normalen Leben verhalten würde.
+Beruflich seit sieben Jahren: als CMO bei Set & Setting und bei slean, als Marketing Manager bei RisingPro und mit meiner eigenen Agentur mit Kunden auf drei Kontinenten. Teams über Branchen und Länder hinweg, das meiste davon remote.
 
-Die Herausforderung war dabei immer dieselbe: Autorität und Nähe gleichzeitig zu halten. Eine Gruppe braucht jemanden, der entscheidet — und sie braucht jemanden, dem sie sagen kann, dass sie Angst hat. Ich musste lernen, dass das kein Widerspruch ist, sondern dass das eine das andere erst trägt. Und dass ich nicht beliebt sein muss, um Vertrauen zu haben.
+Prägender war aber der Sport. Zehn Jahre Hochleistungsfußball, ein Stipendium in den USA, und über die Jahre immer wieder Kapitän. Da kannst du niemanden feuern und niemandem etwas anweisen. Du führst Leute, die auf derselben Stufe stehen wie du, und das Einzige, was zählt, ist, ob sie dir in der 85. Minute noch folgen.
+
+Die Herausforderung war in beiden Fällen dieselbe: Die Gruppe schaut nicht darauf, was du sagst, sondern darauf, was du machst, wenn es unbequem wird. Wenn ich im Training nachlasse, lässt die Mannschaft nach. Wenn ich die Stimmung ignoriere, weil ich gerade mit mir selbst beschäftigt bin, merkt es das Team vor mir.
 
 ---
 
 **19. Verfügst du über weitere relevante Erfahrungen und Fähigkeiten für diese Stelle?**
 
-Drei Dinge, die über das hinausgehen, was in der Ausschreibung steht.
+Drei Dinge.
 
-Sprache: Deutsch ist meine Muttersprache, Englisch verhandlungssicher — ich habe in Atlanta und New York studiert, führe meinen Podcast auf Englisch und lebe in Kapstadt.
+Körper: Zehn Jahre Hochleistungssport, Fußballstipendium in den USA, danach Personal Trainer und Yogalehrer. Ich kann einschätzen, ob jemand wirklich vorbereitet ist oder es sich nur einredet. Genau das steht in eurer Ausschreibung als Aufgabe vor dem Abflug.
 
-Kamera: Ich produziere einen eigenen Podcast und einen YouTube-Kanal — Thumbnails, Hooks, Skript, Schnitt. Eure zweite Säule sind Creator- und Film-Produktionen. Ich weiß, was eine Crew vor Ort braucht und wie man Material mitnimmt, ohne dass die Tour darunter leidet.
+Gruppen halten: Ich arbeite als Facilitator und Mentor mit ManKindProject, AnotherWay, Art of Mondays und dem Founder Sports Club — Retreats, Circles und Masterminds. Aus vierzehn Fremden in kurzer Zeit eine Gruppe zu machen, ist das, was ich ohnehin tue.
 
-Menschen vorbereiten: Ich habe Hunderte Klienten auf Erfahrungen vorbereitet, vor denen sie Angst hatten, und sie danach wieder eingesammelt. Genau das ist der Teil eurer Rolle, der vor dem Abflug passiert.
+Kamera: Ich produziere einen eigenen Podcast und einen YouTube-Kanal, von der Hook bis zum Schnitt. Eure zweite Säule sind Creator- und Filmproduktionen. Ich weiß, was eine Crew vor Ort braucht und wie man Material mitnimmt, ohne dass die Tour darunter leidet.
 
 ---
 
@@ -57,10 +63,3 @@ Ich bewerbe mich, weil ich den Teil mag, den die meisten vermeiden: wenn es anst
 
 Ihr schreibt, ich werde mich erst in einem Abenteuer behaupten müssen. Gut. Dann messt mich daran.
 
----
-
-## Notiz zu Frage 17
-
-Mir fehlt das Material. Ich habe im gesamten Archiv keine Reise von dir, über die ich etwas Belastbares sagen könnte, und ich erfinde hier nichts.
-
-Was die Antwort tragen würde: eine Reise, auf der etwas schiefgegangen ist, und was du in dem Moment gemacht hast. Nicht das schönste Ziel — der Moment, in dem es gekippt ist. Das ist die Frage hinter der Frage, weil genau das ihr Job ist.
