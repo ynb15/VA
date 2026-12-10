@@ -27,7 +27,8 @@ seine eigene Seite.
 
 Cheers Angela,
 
-Attached, ahead of COB: resume, cover letter and the content piece.
+Attached, ahead of COB: resume, cover letter, the content piece and a page of
+testimonials.
 
 Timing couldn't be better - my episode with Matt Defina went live this week.
 [LINK] He's the one who put The Man Cave on my radar in Bali.
@@ -39,20 +40,13 @@ Yannick
 
 ---
 
-## Was am Freitag noch eingesetzt werden muss
+## Zwei Dinge vor dem Senden
 
-1. **`[LINK]`** — die YouTube-URL der Defina-Folge. Geht sie Freitag nicht raus,
-   fällt der Absatz weg; *„went live this week"* stimmt sonst nicht.
-2. **Ein PDF als Anhang:** `bewerbung/mancave/YNB-The-Man-Cave-Application.pdf`,
-   sechs Seiten.
+**1. Die Defina-Folge ist noch nicht auf dem Kanal.** Geprüft am 10.12.: das
+neueste Video ist `uVbOv85ZQEw` (die Formel-Analyse). Solange sie nicht
+veröffentlicht ist, stimmt *„went live this week"* nicht — dann fällt der ganze
+Absatz weg oder die Mail wartet, bis sie draußen ist.
 
-## Was raus ist
-
-**„I know The Man Cave from the inside"** — stimmt nicht, er war nie drin. Was
-stimmt: Matt hat ihm in Bali davon erzählt.
-
-**Ihre eigene Aufzählung** (*„what I made, what was mine, why it worked"*) — steht
-in der Mappe, hier wäre es Nachplappern.
-
-**Die Funktionskette** (*„booked, recorded, cut, titled, thumbnailed"*) und
-*„Everything in there is work I've already done"*.
+**2. Der Anhang ist ein PDF mit sieben Seiten**
+(`bewerbung/mancave/YNB-The-Man-Cave-Application.pdf`, 3,2 MB): Deckblatt,
+Anschreiben, Content-Stück über drei Seiten, Testimonials, CV.
