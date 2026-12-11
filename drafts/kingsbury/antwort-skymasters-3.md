@@ -11,7 +11,38 @@ behind this, no network of big names. Just a crazy obsession and an absurd
 amount of cold emails... I've paid for every single episode out of my own
 pocket." Der Kommentator hat eine Offenlegung in eine Enthuellung umgeschrieben.
 
-## Entwurf
+## Entwurf (seine Fassung, poliert)
+
+Thanks for investing so much time into "exposing" my story. Unfortunately your
+AI summary is a little sloppy. "Videos routinely stalling out at a few dozen
+views" - one of them sits at 14,000.
+
+Anyway, I appreciate you pushing the channel by commenting this intensely on
+all my videos. Please keep it up.
+
+God loves you, buddy.
+
+### Was ich an seiner Fassung geaendert habe
+
+1. **"contains quite a bit of misinformation" raus, ein Beispiel rein.** Eine
+   Falschheitsbehauptung ohne Beleg zieht als naechstes "name one" nach sich,
+   und dann steht er da. Ein einziges nachpruefbares Beispiel beendet das
+   sofort - und Untertreibung wirkt ueberlegener als die groessere Behauptung.
+2. **"appreciate you for keep pushing" -> "appreciate you pushing".**
+3. **"Anyways" -> "Anyway"**, "so intensely" -> "this intensely".
+4. **"God loves you, buddy." unveraendert.** Der Satz ist der beste im ganzen
+   Kommentar.
+
+### Was die kurze Fassung liegen laesst
+
+Den staerksten Punkt: Bei **34:13** in der Defina-Folge sagt er alles selbst -
+keine Sponsoren, kein Netzwerk, Kaltakquise, alles aus eigener Tasche. Der
+Kommentator hat eine Offenlegung als Enthuellung ausgegeben. Das steht in der
+langen Fassung weiter unten in dieser Datei und ist jederzeit nachtragbar.
+
+## Lange Fassung
+
+
 
 You've written my fundraiser page better than I did.
 
