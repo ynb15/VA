@@ -5,6 +5,67 @@ Anhängen, neuester Eintrag oben. Protokoll: `lernen/KANAL.md` auf Alfreds Branc
 
 ---
 
+## 2026-12-11
+
+### Der Clip-Korridor misst den Abbinder mit — der Koerper hat nur 115 Woerter
+
+- **Gemessen an seinen drei Clip-Beschreibungen:** 166, 191 und 189 Woerter.
+  Das ist der Korridor 145-190, den `beschreibung_pruefen.py` prueft — und er
+  gilt **inklusive** des festen Abbinders („This is a clip from my podcast
+  with … Subscribe for raw, in-person conversations …" plus Folgen-Teaser plus
+  Link). Der Abbinder allein sind rund **70 Woerter**.
+- **Ich habe das zweimal uebersehen und beide Male vier Runden gebraucht.**
+  Erster Defina-Clip: Koerper 150 Woerter, mit Abbinder 209 — 19 ueber der
+  Grenze. Zweiter: 217. **Der Koerper darf hoechstens 115-120 Woerter haben,
+  sonst wird nach dem Schreiben gekuerzt statt vorher geplant.**
+  → betrifft: content-*, head-of-content
+- **Die Laufzeit muss als Ziffer plus „minutes" dastehen.** Der Pruefer sucht
+  `\d+\s*(minutes|hours)`. „5:27" faellt durch, „Five minutes" auch. Seine
+  eigene Schreibweise in allen drei veroeffentlichten Clips: „15 minutes on …",
+  „5 minutes on …".
+  → betrifft: content-*
+
+### Vor dem eigenen Whisper-Lauf fragen, ob die Plattform ein Transkript hat
+
+- **Fuer die Defina-Schnittfassung habe ich 25 Minuten Tonspur gezogen und
+  einen Whisper-Lauf ueber 20 Fenster gestartet** (geschaetzt 50 Minuten).
+  Mitten darin hat er mir das **Spotify-SRT** geschickt: 1780 Segmente, exakte
+  Schnittzeiten, 1:37:47. Besser als alles, was der eigene Lauf geliefert
+  haette, weil es die echten Zeiten der veroeffentlichten Fassung sind.
+- **Regel:** bei einer Folge, die schon auf Spotify oder YouTube liegt, kostet
+  die Frage nach dem Plattform-Transkript zwei Saetze und spart eine Stunde.
+  Der eigene Lauf ist nur fuer Material noetig, das nirgends veroeffentlicht
+  ist.
+  → betrifft: content-*, community
+
+### Marken nie rechnen, auch nicht bei scheinbar sauberem Tempo
+
+- **Defina roh 1:49:30, Schnitt 1:37:47.** Das sieht nach Faktor 1,12 aus. Der
+  Schnitt **beginnt aber erst bei Rohminute 4:32** — die Eingangsmeditation ist
+  weg. Jede Umrechnung ueber einen Faktor haette alle Marken um Minuten
+  verfehlt.
+- **Gesucht statt gerechnet:** `marken_uebertragen.py` fand **23 von 24**
+  Marken, 19 davon mit Aehnlichkeit 0,88 oder besser, zwoelf bei 1,00. Die
+  einzige Ausnahme war die **allererste Zeile** — im Rohmaterial steht etwas
+  davor, im Schnitt ist sie Wort eins, da findet der Vorwaertszeiger keinen
+  Anker. Erste Marke immer von Hand auf 0:00 setzen und nicht suchen lassen.
+  → betrifft: content-*, head-of-content
+
+### `moov` ueber die obersten Atome finden, nicht am Puffer raten
+
+- **`tonspur_holen.py` scheiterte an der 31,3-GB-Defina-Datei** mit „kein moov
+  gefunden". Es las die ersten 16 und die letzten 32 MiB und parste beide **ab
+  Pufferanfang**. Bei dieser Datei liegt dieser Anfang mitten im `mdat`, also
+  wurde Muell geparst — obwohl das `moov` im gelesenen Bereich lag, bei Offset
+  **31.312.037.597**, 3,7 MiB gross.
+- **Behoben:** die obersten Atome der Reihe nach ablaufen und dabei nur die
+  16-Byte-Koepfe holen. Drei Anfragen, dann steht die Stelle fest — unabhaengig
+  von Dateigroesse und faststart. Ausbeute danach: **136,6 MiB Ton aus 29,2 GiB,
+  Faktor 219**.
+  → betrifft: content-cinematic, content-vlog, alle mit grossen Drive-Dateien
+
+---
+
 ## 2026-10-21
 
 ### Die Kommentare sind erreichbar — der Irrtum, der Weg, der Preis
