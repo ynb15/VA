@@ -33,11 +33,11 @@ Attached, ahead of COB: resume, cover letter, the content piece and a page of
 testimonials.
 
 Timing couldn't be better - my episode with Matt Defina went live this week.
-[LINK] He's the one who put The Man Cave on my radar in Bali, and we spent a
+https://youtu.be/9FVwFin4L58 He's the one who put The Man Cave on my radar in Bali, and we spent a
 good part of the conversation on the work you do.
 
 There's content in there that could be used for TMC - this short on the power
-of initiations, for example: [SHORT] However this plays out, I'm happy to cut
+of initiations, for example: https://youtube.com/shorts/yRHk3iHhGYE However this plays out, I'm happy to cut
 more of it and hand it over.
 
 I've been waiting for this opportunity for over a year now.
@@ -49,13 +49,14 @@ Yannick
 
 ## Drei Dinge vor dem Senden
 
-**1. Die Defina-Folge ist noch nicht auf dem Kanal.** Geprüft am 10.12.: das
-neueste Video ist `uVbOv85ZQEw`. Ohne Veröffentlichung stimmt *„went live this
-week"* nicht.
+**1. Beide Links stehen jetzt drin, geprüft am 11.12. um 06:45.** Die Folge ist
+auf dem Kanal: `9FVwFin4L58` — *„11 Life Lessons from Mt. Everest, Burning Out
+and 50,000 Teenage Boys (Matt Defina)"*. Der Short ist auch oben:
+`yRHk3iHhGYE` — *„The Power of Initations"*. Damit stimmen *„went live this
+week"* und *„this short on the power of initiations"*.
 
-**2. `[SHORT]` gibt es noch nicht.** Auf dem Shorts-Kanal steht kein Stück über
-Initiationen — die zwölf neuesten sind geprüft. Entweder er lädt den
-Defina-Short vorher hoch, oder er verlinkt eine Zeitmarke in der Folge.
+**2. Im Titel des Shorts steht „Initations" statt „Initiations".** Öffentlich
+sichtbar. Angela klickt in dieser Mail genau darauf.
 
 **3. Der Anhang ist ein PDF mit sieben Seiten**
 (`bewerbung/mancave/YNB-The-Man-Cave-Application.pdf`, 3,2 MB).

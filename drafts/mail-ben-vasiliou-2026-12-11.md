@@ -17,9 +17,9 @@ Thanks for passing this over to Angela - and for keeping the door open long
 after the ad had closed. Everything's with her now, and I've attached it here
 too: resume, cover letter, a content piece and testimonials.
 
-Speaking of content: my pod with Matt just went live. [LINK] We spent a good
+Speaking of content: my pod with Matt just went live. https://youtu.be/9FVwFin4L58 We spent a good
 part of it on The Man Cave and the work you do - there's plenty in there you
-could use, like this short on the power of initiations: [SHORT]
+could use, like this short on the power of initiations: https://youtube.com/shorts/yRHk3iHhGYE
 
 And fingers crossed for you to be my next guest - on Australian soil.
 
