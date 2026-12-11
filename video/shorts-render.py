@@ -446,10 +446,20 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                          f"{kopf}{{\\bord{FETTER}}}{bauen(True)}")
 
     for c in cues:
+        # ALLE Woerter der Einblendung, nicht nur die, die in diesen
+        # Zeitabschnitt fallen. `cues_an_lippen` teilt eine Einblendung am
+        # Kameraschnitt in zwei Teile — laut ihrem eigenen Kommentar
+        # "derselbe Text, an zwei Hoehen". Ein Filter auf den Teilabschnitt
+        # nahm dem ersten Teil jedes Wort, das spaeter beginnt: aus
+        # `I THINK` wurde bis zum Schnitt ein alleinstehendes `I` und danach
+        # `I THINK` — im Bild liest sich das als doppeltes Wort (10.12.).
+        # Die Zeit des Teils begrenzt nur noch, WANN welches Wort
+        # hervorgehoben wird, nicht mehr, WELCHE dastehen.
+        # `_anzeige` gleich mitfiltern, damit die Hervorhebung nicht
+        # verrutscht, wenn ein Fuellwort herausfaellt.
         woerter = [w for w in (c.get("woerter") or [])
-                   if w["t"].strip() and w["end"] > c["start"] and w["start"] < c["end"]]
+                   if w["t"].strip() and _anzeige(w["t"], gross)]
         roh = [_anzeige(w["t"], gross) for w in woerter]
-        roh = [w for w in roh if w]
         if not roh:
             # Einblendungen ohne Wortzeiten — so kommen sie aus --srt — haben
             # kein `woerter`. Dann gibt es nichts hervorzuheben, aber die
