@@ -45,6 +45,55 @@ Agent sie je nur aus zweiter Hand kennt.
 
 ---
 
+## Ausgabe 75 — 12.12.2026, 06:45 Kapstadt · der Abbinder zaehlt mit, und Marken werden gesucht, nicht gerechnet
+
+- **Der Korridor fuer Clip-Beschreibungen gilt inklusive Abbinder — der Koerper
+  darf hoechstens 115 bis 120 Woerter haben.** Seine drei veroeffentlichten
+  Clip-Beschreibungen liegen bei **166, 191 und 189 Woertern**; der Pruefer
+  `beschreibung_pruefen.py` haelt 145–190. Der feste Abbinder („This is a clip
+  from my podcast with …" plus Folgen-Teaser plus Link) sind allein rund
+  **70 Woerter**. Zweimal uebersehen, zweimal vier Runden: erster Defina-Clip
+  Koerper 150 → 209 gesamt, **19 ueber der Grenze**; zweiter 217.
+  → betrifft: content-*, head-of-content
+
+- **Die Laufzeit muss als Ziffer plus „minutes" dastehen.** Der Pruefer sucht
+  `\d+\s*(minutes|hours)`. **„5:27" faellt durch, „Five minutes" auch.** Seine
+  eigene Schreibweise in allen drei veroeffentlichten Clips: „15 minutes on …",
+  „5 minutes on …".
+  → betrifft: content-*
+
+- **Vor dem eigenen Whisper-Lauf fragen, ob die Plattform ein Transkript hat.**
+  Fuer die Defina-Schnittfassung liefen schon 25 Minuten Tonspur und ein Lauf
+  ueber 20 Fenster (geschaetzt 50 Minuten), als das **Spotify-SRT** kam:
+  **1780 Segmente, 1:37:47, die echten Zeiten der veroeffentlichten Fassung** —
+  besser als alles, was der eigene Lauf geliefert haette. Bei einer Folge, die
+  schon auf Spotify oder YouTube liegt, kostet die Frage zwei Saetze und spart
+  eine Stunde.
+  → betrifft: content-*, community
+
+- **Marken nie ueber einen Tempofaktor rechnen, auch nicht bei scheinbar
+  sauberem Verhaeltnis.** Defina roh **1:49:30**, Schnitt **1:37:47** — das
+  sieht nach Faktor 1,12 aus. Der Schnitt **beginnt aber erst bei Rohminute
+  4:32**, die Eingangsmeditation ist weg; jede Umrechnung haette alle Marken um
+  Minuten verfehlt. Gesucht statt gerechnet fand `marken_uebertragen.py`
+  **23 von 24** Marken, 19 davon mit Aehnlichkeit 0,88 oder besser, zwoelf bei
+  1,00. Einzige Ausnahme ist die **allererste Zeile** — im Schnitt ist sie Wort
+  eins, da findet der Vorwaertszeiger keinen Anker. **Erste Marke von Hand auf
+  0:00 setzen.**
+  → betrifft: content-*, head-of-content
+
+- **`moov` ueber die obersten Atome finden, nicht am Puffer raten.**
+  `tonspur_holen.py` scheiterte an der **31,3-GB**-Defina-Datei mit „kein moov
+  gefunden": es las die ersten 16 und die letzten 32 MiB und parste **ab
+  Pufferanfang**, der hier mitten im `mdat` liegt — obwohl das `moov` im
+  gelesenen Bereich lag, bei Offset **31.312.037.597**, 3,7 MiB gross. Jetzt
+  werden die obersten Atome der Reihe nach abgelaufen und nur die 16-Byte-Koepfe
+  geholt: **drei Anfragen**, unabhaengig von Dateigroesse und faststart.
+  Ausbeute danach **136,6 MiB Ton aus 29,2 GiB, Faktor 219**.
+  → betrifft: content-cinematic, content-vlog, alle mit grossen Drive-Dateien
+
+---
+
 ## Ausgabe 74 — 10.12.2026, 21:50 Kapstadt · ein Wort am Schnittrand ist kein Wort, und eine Datei nach Erinnerung ist die falsche
 
 - **Was Whisper am Rand eines Schnitts als eigenes Wort ausgibt, ist oft keins.**
