@@ -1083,3 +1083,111 @@ dicht aufeinanderfolgende Spruenge statt einem. Geeicht an der kaputten
 Fassung: dort zwei Spruenge an genau den beiden Grenzen, die er genannt hat,
 und einer an der dritten, die er nicht genannt hat. Erst damit ist der Test
 ein Beleg und nicht nur eine Zahl.
+
+## 11.12.2026 — Die Schnittkante gehört auf den Kameraschnitt, bildgenau
+
+Sein Befund zum Meaning-Short: *„die Übergänge mehrere Übergänge sind absolut
+dilettantisch. Das musst du alles noch mal bitte auf die Millisekunde genau
+checken."* Nachgemessen war es **ein** Übergang und er war um **15 Bilder**
+daneben: der Kameraschnitt lag auf Bild 204 (6,8000 s), meine Schnittkante auf
+Bild 219 (7,3000 s). Beide Teile zeigten denselben Sprecher in derselben
+Einstellung — ein Jump Cut.
+
+Das Maß dafür ist die mittlere Bilddifferenz zweier aufeinanderfolgender
+Bilder (auf 64x36 graustufig, Skala 0-255):
+
+| | Differenz |
+|---|---|
+| echter Kameraschnitt | **51-70** |
+| meine Kante mitten in der Einstellung | **3,8** |
+| Kante in der **Totale**, Pause herausgeschnitten | **unter 6** |
+
+Daraus drei Regeln:
+* Vor dem Schneiden die Kameraschnitte des Studiomaterials bildgenau messen,
+  dann die eigene Kante **darauf** legen. Dann wechseln Bild und Ton im selben
+  Moment und der Tonschnitt ist unsichtbar.
+* Eine Differenz unter etwa 8 heisst: gleiche Einstellung, also Jump Cut.
+  `select=gt(scene,...)` findet diese Stellen NICHT — bei Schwellwert 0,10
+  meldete es im ganzen Fenster nichts.
+* **In einer Totale ist ein Schnitt in der Einstellung unsichtbar** (Differenz
+  unter 6). Eine Sprechpause lässt sich dort herausschneiden, in einer
+  Nahaufnahme nicht.
+
+Kontrolle am fertigen Short: die Kante lag 0,28 s nach seinem letzten Wort und
+0,22 s vor dem ersten des Gastes, also mitten in der halben Sekunde Stille.
+→ betrifft: content-*, YNB Cinema
+
+## 11.12.2026 — Eine geteilte Einblendung verlor ihr letztes Wort
+
+Sein Befund: *„er sagt I think und davor steht das I alleine. Steht halt
+doppelt, das ist unnötig und amateurhaft."*
+
+`cues_an_lippen` teilt eine Einblendung, die über einen Kameraschnitt läuft, in
+zwei Teile — laut ihrem eigenen Kommentar *„derselbe Text, an zwei Höhen"*. Der
+ASS-Bau filterte die Wörter aber auf den **Zeitabschnitt des Teils**:
+
+    woerter = [w for w in c["woerter"]
+               if w["end"] > c["start"] and w["start"] < c["end"]]
+
+Die Einblendung `I think` lief von 1,10 bis 1,74 s und kreuzte den
+Kameraschnitt bei 1,3333 s. `think` beginnt bei 1,60 — also **nach** der
+Teilung — und fiel aus dem ersten Teil heraus. Im Bild: erst `I`, dann
+`I THINK`. Jede Einblendung, die auf einen Kameraschnitt fällt, verlor so ihr
+letztes Wort.
+
+Behoben in `6a630f2`: die Zeit des Teils begrenzt nur noch, **wann** ein Wort
+hervorgehoben wird, nicht mehr, **welche** dastehen.
+
+**Zweiter, schlafender Fehler an derselben Stelle:** Füllwörter wurden aus der
+Anzeigeliste entfernt, aber nicht aus der Wortliste. Die Hervorhebung
+indizierte die eine, die Schleife die andere — sobald ein „uh" im Satz stand,
+leuchtete das falsche Wort. Gleich mitbehoben.
+
+**Die allgemeine Lehre:** wer eine Einblendung in Teile schneidet, muss prüfen,
+dass **jedes** Wort in **jedem** Teil noch gezeichnet wird. Das sieht man nicht
+im SRT — dort stand `I THINK` vollständig — sondern nur im Bild oder in der
+erzeugten ASS.
+→ betrifft: content-*, alle, die shorts-render benutzen
+
+## 11.12.2026 — Eine zu breite Frage bricht auf zwei Zeilen um
+
+`_packen` hält eine Frage bewusst zusammen (seine Ansage vom 22.10.: *„in einer
+Zeile, in einer Einblendung, mit einem Fragezeichen"*). Der Zweig nahm sie aber
+in **jeder** Länge ganz, obwohl sein eigener Kommentar sagt, die Breite
+entscheide. `WHAT MAKES LIFE MEANINGFUL?` ist **1306 px** breit, erlaubt sind
+für Fragen **907 px** (`FRAGE_BREITE`, 84 % von 1080) — libass brach um, gegen
+seine Vorgabe einzeiliger Einblendungen.
+
+Behoben in `9969efe`: passt die Frage nicht, wird normal gepackt
+(`WHAT MAKES` + `LIFE MEANINGFUL?`). Eine Frage, die passt, bleibt ganz.
+
+**Prüfung dafür, billig:** im fertigen SRT die längste Zeile zählen. Die
+bewährte Kette liefert höchstens **3 Wörter / 18 Zeichen**; alles darüber ist
+ein Kandidat für einen Umbruch.
+→ betrifft: content-*
+
+## 11.12.2026 — Whispers Wortzeiten: `medium` taugt nicht für die Hervorhebung
+
+Drei seiner Beanstandungen an einem Short hatten dieselbe Ursache, und es war
+nicht der Schnitt, sondern `medium`s Wortzeiten:
+
+| Stelle | `medium` | was im Bild passierte |
+|---|---|---|
+| „I think" | `I@1,51` `think@1,51` — **identisch** | `I` hatte null Länge und wurde nie gezeichnet |
+| „life" | `life@12,25` `we@12,58` | `LIFE` stand 0,33 s allein, dann `LIFE WE GET` |
+| „a trip" | `a@16,29` `trip@16,72` | `A` stand 0,43 s allein, dann `A TRIP` |
+
+Die Schrift baut sich Wort für Wort auf. Steht das erste Wort einer
+Einblendung eine halbe Sekunde allein, liest er es als Wiederholung.
+
+Mit `--model large-v3` an denselben Stellen: `I@1,00 think@1,45`,
+`EXPERIENCE LIFE` als **eine** Einblendung, `IT'S A TRIP` als **eine**. Kostet
+auf 33 s Material etwa 1 Minute mehr Rechenzeit.
+
+**Und eine Warnung an mich selbst, die allgemein gilt:** ich hatte in einer
+eigenen Kette die Wortzeiten „repariert", indem ich sie gleichmässig über die
+Einblendung verteilt habe — **122 von 181 Wortzeiten** landeten so auf einem
+Raster. Die Hervorhebung lief dann im Takt durch, unabhängig vom Gesprochenen.
+Sein Urteil: *„absolut inkongruent"*. Wortzeiten dürfen nur dort angefasst
+werden, wo sie nachweislich falsch sind, nie flächendeckend.
+→ betrifft: content-*, alle, die Untertitel aus Whisper bauen
