@@ -1,61 +1,139 @@
 # Working Holiday 417 — Schritt für Schritt
 
-Stand **10.12.2026**. Angelegt auf seine Frage hin: *„gib mir bitte jetzt einen
-Step by Step Plan wie ich das Ganze umsetzen kann"*.
+Stand **12.12.2026**. Angelegt am 10.12. auf seine Frage: *„gib mir bitte jetzt
+einen Step by Step Plan wie ich das Ganze umsetzen kann"*. Am 12.12. gegen die
+offizielle Seite geprüft, nachdem `immi.homeaffairs.gov.au` freigeschaltet war.
+**Die drei offenen Punkte von Schritt 2 sind jetzt beantwortet — zwei davon
+anders, als der Plan vom 10.12. annahm.**
 
 **Warum dieser Weg und nicht 482:** Das 417 beantragt er **selbst**, ohne
 Arbeitgeber, ohne Sponsoring. Das 482 verlangt, dass The Man Cave approved
 sponsor ist, die Rolle auf der Core Skills Occupation List steht und das Gehalt
-mindestens 79.499 AUD beträgt. Das 417 macht ihn sofort verfügbar; das 482 ist
-das, worauf man später umsteigt.
+mindestens 79.499 AUD beträgt. Das 417 macht ihn verfügbar; das 482 ist das,
+worauf man später umsteigt.
 
 ---
 
-## 1. Anspruch prüfen — fünf Minuten
+## Die drei Zahlen, die den Zeitplan bestimmen
 
-Deutscher Pass, Alter **18 bis 35** (so seit 1. Juli 2026; vorher 30), und noch
-kein 417 gehabt. Gebühr für den Erstantrag: **840 AUD** seit 1. Juli 2026
-(vorher 670). **Eine abgelehnte Antragstellung kostet die Gebühr trotzdem.**
+| | |
+|---|---|
+| Bearbeitung | **im Schnitt rund drei Monate** |
+| Mittelnachweis | **AUD 5.000** plus Rückflug |
+| Gebühr | **AUD 840** (Erstantrag, seit 01.07.2026) |
 
-## 2. Drei Dinge nachschlagen, die ich nicht belegen konnte
+**Die Bearbeitungszeit ist die wichtigste Korrektur.** Der Plan vom 10.12. stand
+auf „50 % in 3 Tagen, 90 % in 20 Tagen". Die Seite zum Subclass 417, zuletzt
+geändert am **05.11.2026**, sagt wörtlich:
 
-Alles auf `immi.homeaffairs.gov.au`, Seite zum Subclass 417:
+> *„To manage high demand and support the long-term sustainability of the WHM
+> program, we are normalising processing timeframes for most WHM visa
+> applications. **The average processing time is expected to be around three
+> months.** Do not book flights or make travel, work or study commitments until
+> your visa has been granted."*
 
-- **Nachweis eigener Mittel** — welcher Betrag heute verlangt wird. Die oft
-  genannten 5.000 AUD habe ich in keiner belastbaren Quelle bestätigt gefunden.
-- **Gesundheitsuntersuchung** — ob sein Aufenthalt in Südafrika eine Röntgen-
-  aufnahme auslöst. **Das ist der einzige Posten, der aus Tagen Wochen macht.**
-- **Dokumentenliste** für die Einreichung.
+Die Gebühr von 840 AUD steht nicht auf der Seite selbst — sie wird dort
+dynamisch nachgeladen und war nicht auslesbar. Sie stammt aus Sekundärquellen
+(VisasNews, buch-dein-visum.de, finder.com.au), die übereinstimmen. **Vor dem
+Einreichen im Visa Pricing Estimator gegenprüfen.**
 
-## 3. ImmiAccount anlegen und einreichen
+---
 
-Online, von überall **außerhalb Australiens**. Kapstadt reicht; nach Deutschland
-muss er nicht, das Visum hängt am Pass, nicht am Wohnsitz.
+## 1. Anspruch — geprüft, passt
 
-## 4. Gesundheitsuntersuchung, falls Schritt 2 sie auslöst
+Offiziell auf der Eligibility-Seite:
 
-Termin früh buchen. Alles andere wartet darauf.
+- **Deutscher Pass:** steht auf der Liste der berechtigten Länder.
+- **Alter: Germany – 18 to 35 years.** Bestätigt. Der Antrag muss vor dem
+  36. Geburtstag liegen, Frist ist **Mitternacht AEST/AEDST am Tag davor**.
+  Die Seite rät ausdrücklich davon ab, am Geburtstag einzureichen.
+- **Noch kein 417 oder 462 betreten.**
+- **Antrag von außerhalb Australiens**, und er muss auch **bei der Entscheidung
+  außerhalb Australiens sein**. Kapstadt reicht; nach Deutschland muss er nicht.
+- Keine mitreisenden Kinder, kein Familienantrag.
 
-## 5. Entscheidung abwarten
+## 2. Gesundheitsuntersuchung — ja, mit hoher Wahrscheinlichkeit
 
-Amtsnahe Zahlen vom 04.09.2026: **50 % in 3 Tagen, 90 % in 20 Tagen**. Ein
-zweiter Auswerter kommt für Juli 2026 auf 75 % in 17 und 90 % in 38 Tagen. Im
-Juni 2026 lag der Median unter einem Tag. **Seit August 2026 meldet Home Affairs
-hohes Volumen und verlangsamte Bearbeitung.** Er muss sich bei der Erteilung
-außerhalb Australiens befinden.
+**Das war der offene Punkt, und die Antwort hängt daran, von wo er einreicht.**
 
-## 6. Nach der Erteilung: die Sechsmonatsregel einplanen
+Die Seite *Who needs health examinations* nennt als eines der Kriterien
+ausdrücklich **„the country you apply from"**. Die Tabelle für temporäre Visa:
+
+| TB-Risiko des Landes | Aufenthalt unter 6 Monaten | **Aufenthalt 6 Monate und mehr** |
+|---|---|---|
+| **Low risk** | keine | keine |
+| **High risk** | keine | **medical examination · chest x-ray (ab 11 J.) · serum creatinine/eGFR (ab 15 J.)** |
+
+Das 417 läuft **12 Monate**, fällt also in die rechte Spalte.
+
+**Südafrika steht nicht auf der Low-Risk-Liste** — und die Seite sagt: *„Any
+country not listed below as low risk of TB is considered to be high risk of
+TB."* **Deutschland steht drauf.**
+
+**Daraus folgt:** Reicht er aus Kapstadt ein, laufen voraussichtlich
+Untersuchung, Röntgenaufnahme und Nierenwert an. Reichte er aus Deutschland
+ein, voraussichtlich keine.
+
+*Das ist meine Lesart der veröffentlichten Tabellen, keine Zusage.* Entschieden
+wird es von Home Affairs: nach dem Einreichen steht in ImmiAccount unter
+**„View health assessment"** entweder ein Link „Organise health examinations"
+oder gar nichts. Er kann die Untersuchungen auch **vorher** machen lassen —
+genau das spart hier die Wochen.
+
+## 3. Unterlagen — die offizielle Liste
+
+**Identität:**
+- Passseiten mit Foto, Personalien, Ausstellungs- und Ablaufdatum.
+- **Geburtsurkunde, auf der beide Elternteile stehen.** (Ersatzweise Stammbuch,
+  staatlicher Ausweis oder gerichtliches Dokument.)
+- Bei Namensänderung: Nachweis.
+
+**Geld:**
+- Nachweis über **AUD 5.000**.
+- Dazu Nachweis, dass er den Rückflug bezahlen kann — oder das Ticket selbst.
+- Wörtlich: *„If you don't attach evidence to your application, processing may
+  be delayed if we need to contact you to request further information."*
+
+**Führungszeugnisse — nur auf Aufforderung, aber planbar:**
+- Ein **ausländisches Führungszeugnis aus jedem Land, in dem er seit dem
+  16. Lebensjahr in den letzten 10 Jahren insgesamt 12 Monate oder mehr**
+  verbracht hat. **Südafrika dürfte darunterfallen**, je nach Aufenthaltsdauer
+  womöglich weitere Länder aus seinen fünf Nomadenjahren.
+- Ein südafrikanisches Police Clearance Certificate dauert Wochen. *Meine
+  Einschätzung, nicht aus der Seite:* das ist nach der Röntgenaufnahme der
+  zweite Posten, der aus Tagen Wochen macht.
+
+**Form:** alles in Farbe scannen, mehrseitige Dokumente als **eine** Datei,
+Nicht-Englisches übersetzen (außerhalb Australiens muss der Übersetzer nicht
+akkreditiert sein, aber Name, Adresse, Telefon und Qualifikation auf Englisch
+dazuschreiben). **Beglaubigen muss er nichts.**
+
+## 4. Einreichen
+
+ImmiAccount anlegen, Unterlagen anhängen, Gebühr zahlen —
+**bearbeitet wird erst nach Zahlung.** Transaktionsnummer notieren.
+
+## 5. Nach dem Einreichen
+
+Biometrie und Gesundheitsuntersuchung können nachgefordert werden. **Keine Flüge
+buchen, bevor das Visum erteilt ist** — das steht so auf der Seite.
+
+## 6. Nach der Erteilung: die Sechsmonatsregel
 
 **Bedingung 8547** begrenzt die Arbeit auf **sechs Monate bei einem
 Arbeitgeber**. Für eine Jahresstelle bei The Man Cave gibt es den schriftlichen
-Antrag auf Verlängerung — eigene Seite bei Home Affairs. Ein zweites 417 ist
-nach drei Monaten „specified regional work" möglich.
+Antrag auf Verlängerung. Ein zweites 417 ist nach drei Monaten „specified
+regional work" möglich und kostet seit 01.07.2026 **AUD 1.000**.
+
+Außerdem: **Einreise innerhalb von 12 Monaten nach Erteilung**, sonst verfällt
+es — *„We will not extend or defer this timeframe."* Die 12 Monate Aufenthalt
+beginnen am Tag der Einreise.
 
 ## 7. The Man Cave informieren, sobald eingereicht ist
 
 Nicht vorher. Eingereicht ist eine Tatsache, geplant ist eine Absichtserklärung
-— und eine Absichtserklärung lädt zur Vertagung ein („melde dich, wenn du es
-hast"). Dasselbe Muster wie bei Modern Wisdom.
+— und eine Absichtserklärung lädt zur Vertagung ein. Dasselbe Muster wie bei
+Modern Wisdom.
 
 ---
 
@@ -66,11 +144,19 @@ List abbildet.** Das entscheidet, ob Schritt 7 später zu einem 482 führen kann
 Marketing- und Kommunikationsrollen hängen an ANZSCO-Codes; das gehört zu einem
 Migration Agent, nicht zu mir.
 
+**Die Gebühr live.** Nicht aus der offiziellen Seite auslesbar, nur aus
+Sekundärquellen.
+
 ## Quellen
 
-- WHM-Programm und Altersänderung: `immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news`
-- Arbeitsbedingungen und Bedingung 8547: `immi.homeaffairs.gov.au/programs-subsite/Pages/working-holiday-maker/work-conditions.aspx`
-- Verlängerung über sechs Monate: `immi.homeaffairs.gov.au/visa-conditions-subsite/Pages/permission-to-work-longer-than-6-months-with-one-employer.aspx`
-- Gebührenerhöhung zum 1. Juli 2026: VisasNews, buch-dein-visum.de
-- Bearbeitungszeiten: migratio.com.au (Home-Affairs-Daten, 04.09.2026), VisasNews
-- Subclass 482 und Einkommensschwellen: `immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-skill-shortage-482`, Baker McKenzie
+Alles am 12.12.2026 abgerufen.
+
+- Subclass 417, Erstantrag (Eligibility, Unterlagen, Ablauf, Bearbeitungszeit):
+  `immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417` — Seite zuletzt geändert 05.11.2026
+- Welche Untersuchungen, Tabelle und TB-Länderlisten:
+  `immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/what-health-examinations-you-need`
+- Wer Untersuchungen braucht („the country you apply from"):
+  `immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/who-needs-health-examinations` — zuletzt geändert 24.09.2026
+- Bedingung 8547 und Verlängerung über sechs Monate:
+  `immi.homeaffairs.gov.au/programs-subsite/Pages/working-holiday-maker/work-conditions.aspx`
+- Gebühr 840 AUD: VisasNews, buch-dein-visum.de, finder.com.au (01.07.2026)
