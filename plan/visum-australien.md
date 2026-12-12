@@ -146,6 +146,47 @@ Modern Wisdom.
 
 ---
 
+## Die anderen Wege — Stand 12.12.2026, gegen die offiziellen Seiten geprüft
+
+**Realistisch für ihn, in dieser Reihenfolge:**
+
+**1. Working Holiday 417** — dieser Plan. Beantragt er selbst, 12 Monate,
+sechs Monate pro Arbeitgeber.
+
+**2. Skills in Demand 482.** Heißt nicht mehr „Temporary Skill Shortage".
+Wörtlich: *„This temporary visa lets an employer sponsor a suitably skilled
+worker to fill a position they can't find a suitably skilled Australian to
+fill."* Verlangt: **approved sponsor** und **Nomination** durch The Man Cave,
+Beruf auf der Core Skills Occupation List, Einkommen über der Schwelle. Die
+Schwelle wird **jährlich zum 1. Juli indexiert**; meine Zahl vom 10.12. lautet
+**79.499 AUD** und stammt aus Sekundärquellen, nicht von der Seite. **Das ist
+der Weg nach dem 417, nicht davor** — er setzt voraus, dass The Man Cave schon
+Sponsor ist oder es wird.
+
+**3. National Innovation 858.** Das australische Gegenstück zum O-1, und
+**dauerhaft**, nicht befristet. Verlangt dreierlei: eine **Einladung** (erst
+Expression of Interest, dann 60 Tage Zeit zum Einreichen), ein *„internationally
+recognised record of exceptional and outstanding achievement"* in einem von vier
+Feldern — *a profession · a sport · the arts · academia and research* — und
+einen **Nominator mit nationalem Ruf im selben Feld**, der Australier,
+Permanent Resident oder eine australische Organisation ist. Erlaubt dauerhaften
+Aufenthalt, Arbeit, Medicare und später die Staatsbürgerschaft.
+*Meine Einschätzung, nicht aus der Seite:* die Nominator-Bedingung ist hier
+nicht das Hindernis, sondern der Hebel — The Man Cave ist eine australische
+Organisation.
+
+**Passen nicht:**
+
+**400 Temporary Work (Short Stay Specialist)** — höchstens sechs Monate, und die
+Arbeit muss *„highly specialised"* und *„non-ongoing"* sein. Für über drei Monate
+verlangen sie zusätzlich einen starken Business Case.
+
+**407 Training** — bis zu zwei Jahre, aber ausdrücklich: *„The Training visa is
+not intended to be used to fill workforce shortages."* Es ist für Training im
+eigenen Beruf, nicht für eine Stelle.
+
+---
+
 ## Was offen bleibt
 
 **Ob „Digital Content & Communications Creator" auf die Core Skills Occupation
