@@ -85,6 +85,38 @@ wird es von Home Affairs: nach dem Einreichen steht in ImmiAccount unter
 oder gar nichts. Er kann die Untersuchungen auch **vorher** machen lassen —
 genau das spart hier die Wochen.
 
+## 2a. EINGEREICHT — und die Untersuchungen sind angefordert
+
+**12.12.2026.** Der Antrag ist abgeschickt, TRN **EGPFL6IIO0**. In ImmiAccount
+steht unter *Health assessment*: **„Examinations required"**, mit dem Link
+*„Organise health examinations"*. Damit hat sich die Frage aus Schritt 2
+beantwortet — die Einreichung lief aus Kapstadt, und die Lesart der Tabelle
+(High-Risk-Land plus zwölf Monate Aufenthalt) hat gestimmt.
+
+Warnung auf derselben Seite: *„If this person does not complete the required
+health examinations the visa application can be refused."*
+
+**Der Ablauf von hier:**
+
+1. In ImmiAccount **„Organise health examinations"** anklicken, die
+   Krankengeschichte ausfüllen. Ergebnis ist ein **Referral Letter mit der
+   HAP ID** und der Liste der verlangten Untersuchungen. Herunterladen.
+2. **Panel-Klinik suchen:** `homeaffairs.gov.au/Busi/Pane/Pane-1`, Land
+   Südafrika. Die Hochkommission Pretoria sagt: *„All medicals and chest xrays
+   must be done at a panel physician appointed by the Department of Home
+   Affairs."* Nirgendwo sonst.
+3. **Mit der HAP ID buchen.** Ohne sie findet die Klinik den Fall in eMedical
+   nicht.
+4. Zum Termin: Pass und Referral Letter. Erwartbar sind Untersuchung,
+   Röntgenaufnahme und ein Blutwert; **maßgeblich ist der Referral Letter**.
+5. Die Klinik lädt die Ergebnisse selbst hoch. Die ImmiAccount-Seite ändert
+   sich, sobald die Behörde sie bewertet hat.
+6. Schafft er die Frist aus dem Brief nicht: *„you should notify the Department
+   by attaching details through your ImmiAccount"*.
+
+Quelle für den Ablauf: `immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/arrange-your-health-examinations`
+(zuletzt geändert 04.11.2026) und `southafrica.embassy.gov.au/pret/immi_health_requirement.html`.
+
 ## 3. Unterlagen — die offizielle Liste
 
 **Identität:**
