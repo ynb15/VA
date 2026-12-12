@@ -71,8 +71,13 @@ country not listed below as low risk of TB is considered to be high risk of
 TB."* **Deutschland steht drauf.**
 
 **Daraus folgt:** Reicht er aus Kapstadt ein, laufen voraussichtlich
-Untersuchung, Röntgenaufnahme und Nierenwert an. Reichte er aus Deutschland
-ein, voraussichtlich keine.
+Untersuchung, Röntgenaufnahme und Nierenwert an. Reicht er aus Deutschland ein,
+voraussichtlich keine.
+
+**Seine Ansage vom 12.12.: *„wir werden die Bewerbung dann aus Deutschland
+abschließen"*.** Damit fällt dieser Posten voraussichtlich weg — und mit ihm der
+Grund, früh einen Termin in einer Panel Clinic zu suchen. Die drei Monate
+Bearbeitung bleiben davon unberührt.
 
 *Das ist meine Lesart der veröffentlichten Tabellen, keine Zusage.* Entschieden
 wird es von Home Affairs: nach dem Einreichen steht in ImmiAccount unter
@@ -97,11 +102,15 @@ genau das spart hier die Wochen.
 **Führungszeugnisse — nur auf Aufforderung, aber planbar:**
 - Ein **ausländisches Führungszeugnis aus jedem Land, in dem er seit dem
   16. Lebensjahr in den letzten 10 Jahren insgesamt 12 Monate oder mehr**
-  verbracht hat. **Südafrika dürfte darunterfallen**, je nach Aufenthaltsdauer
-  womöglich weitere Länder aus seinen fünf Nomadenjahren.
+  verbracht hat.
+- **Wörtlich steht dort „a total of 12 months or more" — das ist die Summe, nicht
+  ein Stück am Stück.** Er sagte am 12.12.: *„ich war nie 12 Monate am Stück
+  irgendwo"*. Das entscheidet die Frage nicht; zu zählen ist die Summe je Land
+  über zehn Jahre. **Südafrika ist der Kandidat**, womöglich weitere Länder aus
+  seinen fünf Nomadenjahren.
 - Ein südafrikanisches Police Clearance Certificate dauert Wochen. *Meine
-  Einschätzung, nicht aus der Seite:* das ist nach der Röntgenaufnahme der
-  zweite Posten, der aus Tagen Wochen macht.
+  Einschätzung, nicht aus der Seite:* wenn es anfällt, ist es der Posten, der
+  aus Tagen Wochen macht.
 
 **Form:** alles in Farbe scannen, mehrseitige Dokumente als **eine** Datei,
 Nicht-Englisches übersetzen (außerhalb Australiens muss der Übersetzer nicht
