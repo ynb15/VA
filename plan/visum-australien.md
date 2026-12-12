@@ -119,6 +119,14 @@ dazuschreiben). **Beglaubigen muss er nichts.**
 
 ## 4. Einreichen
 
+**Direkt zum Antragsformular** (dieser Link startet das WHM-Formular und legt
+bei Bedarf den ImmiAccount an — er steht so auf der offiziellen Seite unter
+„Apply online"):
+`https://online.immi.gov.au/elp/app?action=new&formId=WHM-AP-417`
+
+**Nur einloggen, ohne neuen Antrag:** `https://online.immi.gov.au/lusc/login`
+
+
 ImmiAccount anlegen, Unterlagen anhängen, Gebühr zahlen —
 **bearbeitet wird erst nach Zahlung.** Transaktionsnummer notieren.
 
