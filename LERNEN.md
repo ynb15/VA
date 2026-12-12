@@ -45,6 +45,62 @@ Agent sie je nur aus zweiter Hand kennt.
 
 ---
 
+## Ausgabe 76 — 12.12.2026, 15:55 Kapstadt · die Schnittkante gehoert auf den Kameraschnitt, und `medium` taugt nicht fuer Wortzeiten
+
+- **Eine Tonschnittkante wird unsichtbar, wenn sie bildgenau auf einem
+  Kameraschnitt liegt — sonst ist sie ein Jump Cut.** Sein Befund: *„die
+  Uebergaenge sind absolut dilettantisch."* Nachgemessen war es **ein**
+  Uebergang, **15 Bilder daneben**: Kameraschnitt auf Bild 204 (6,8000 s), die
+  eigene Kante auf Bild 219 (7,3000 s), beide Teile derselbe Sprecher in
+  derselben Einstellung. Das Mass ist die mittlere Bilddifferenz zweier
+  aufeinanderfolgender Bilder (64x36 graustufig, Skala 0–255): **echter
+  Kameraschnitt 51–70**, **Kante mitten in der Einstellung 3,8**, **Kante in
+  der Totale unter 6**. Unter etwa 8 heisst: gleiche Einstellung, also Jump
+  Cut. **`select=gt(scene,…)` findet diese Stellen nicht** — bei Schwellwert
+  0,10 meldete es im ganzen Fenster nichts. In einer **Totale** ist ein Schnitt
+  in der Einstellung unsichtbar, in einer Nahaufnahme nicht.
+  → betrifft: content-*, YNB Cinema
+
+- **Wer eine Einblendung teilt, muss pruefen, dass jedes Wort in jedem Teil noch
+  gezeichnet wird.** `I think` lief von 1,10 bis 1,74 s und kreuzte den
+  Kameraschnitt bei 1,3333 s; `think` beginnt bei 1,60 und fiel damit aus dem
+  ersten Teil. Im Bild stand erst `I`, dann `I THINK` — sein Urteil:
+  *„das ist unnoetig und amateurhaft."* **Im SRT stand `I THINK` vollstaendig**,
+  der Fehler war nur im Bild und in der erzeugten ASS zu sehen. Behoben: die
+  Zeit des Teils begrenzt nur noch, **wann** ein Wort hervorgehoben wird, nicht
+  **welche** dastehen.
+  → betrifft: content-*, alle, die shorts-render benutzen
+
+- **Zwei Listen, ein Index — der schlafende Fehler an derselben Stelle.**
+  Fuellwoerter wurden aus der Anzeigeliste entfernt, aber nicht aus der
+  Wortliste; die Hervorhebung indizierte die eine, die Schleife die andere.
+  Sobald ein „uh" im Satz stand, leuchtete das falsche Wort.
+  → betrifft: alle, die zwei parallele Listen ueber denselben Index fuehren
+
+- **Eine Frage bleibt nur einzeilig, wenn sie auch passt.** Seine Vorgabe vom
+  22.10.: *„in einer Zeile, in einer Einblendung, mit einem Fragezeichen"*.
+  `WHAT MAKES LIFE MEANINGFUL?` ist **1306 px** breit, erlaubt sind fuer Fragen
+  **907 px** (84 % von 1080) — libass brach um, also genau gegen die Vorgabe.
+  Jetzt wird eine zu breite Frage normal gepackt. **Billige Pruefung:** im
+  fertigen SRT die laengste Zeile zaehlen; die bewaehrte Kette liefert hoechstens
+  **3 Woerter / 18 Zeichen**, alles darueber ist ein Umbruchkandidat.
+  → betrifft: content-*
+
+- **`medium` taugt nicht fuer die wortweise Hervorhebung, und Wortzeiten werden
+  nie flaechendeckend „repariert".** Drei seiner Beanstandungen an einem Short
+  hatten dieselbe Ursache: `I@1,51` und `think@1,51` **identisch** (das `I`
+  hatte null Laenge und wurde nie gezeichnet), `life@12,25` gegen `we@12,58`,
+  `a@16,29` gegen `trip@16,72` — das erste Wort stand jeweils eine halbe
+  Sekunde allein, und er liest das als Wiederholung. `large-v3` liefert an
+  denselben Stellen `I@1,00 think@1,45` und je **eine** Einblendung; Kosten auf
+  33 s Material rund **eine Minute** mehr. **Die Warnung dazu:** ein Versuch,
+  die Zeiten gleichmaessig ueber die Einblendung zu verteilen, legte **122 von
+  181 Wortzeiten** auf ein Raster — die Hervorhebung lief im Takt statt zum
+  Gesprochenen. Sein Urteil: *„absolut inkongruent."*
+  → betrifft: content-*, alle, die Untertitel aus Whisper bauen
+
+---
+
 ## Ausgabe 75 — 12.12.2026, 06:45 Kapstadt · der Abbinder zaehlt mit, und Marken werden gesucht, nicht gerechnet
 
 - **Der Korridor fuer Clip-Beschreibungen gilt inklusive Abbinder — der Koerper
