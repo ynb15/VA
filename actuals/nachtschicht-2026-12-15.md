@@ -1,0 +1,3 @@
+# Nachtschicht — Tue 15.12.2026 (Kapstadt)
+
+- **00:40** · Aufsicht gesamt · Status: kein offener Nachtlauf — keine einmalige geplante Aufgabe aktiv. Maßnahme: keine.
