@@ -10021,3 +10021,35 @@ könnte.
 
 **Eigene Arbeit wird mit „Btw" eingeführt**, nicht angekündigt: *„Btw I just
 published a breakdown of the biggest podcasts on the planet."*
+
+## REGEL, 14.12.2026: das Register wird VOR dem Schreiben gelesen
+
+Seine Ansage, wörtlich: *„ich möchte dich nicht nochmal darauf hinweisen müssen,
+dass du meinen Style abcheckst, sondern du machst das bitte vorher."*
+
+Vorausgegangen sind an diesem Tag **zwei verworfene Fassungen derselben
+WhatsApp-Nachricht**. Auf die erste: *„Bro, das ist überhaupt nicht mein Style
+und das weißt du auch."* Auf die zweite, in der ich nur Sätze gekürzt und die
+beanstandete Substanz stehen gelassen hatte: *„Digga willst du mich
+verarschen?!"*
+
+**Der Fehler war nicht Geschmack, sondern Reihenfolge.** `voice/whatsapp-register.md`
+liegt seit dem 26.11. im Repo, gemessen an fünf seiner eigenen Verläufe, und ich
+hatte es nicht aufgemacht. Darin stand alles, was beide Fassungen falsch machten:
+keine Anrede im laufenden Faden · der Grund vor der Bitte · ein Ausgang, einmal
+benannt · Bindestrich statt Halbgeviertstrich · höchstens ein Emoji am
+Zeilenende · kein Ausrufezeichen · der Name in der Verabschiedung, nicht im
+Einstieg · und vor allem: **er entschuldigt sich nicht.**
+
+**Ab jetzt, ohne Ausnahme:**
+
+| Was er will | Was vorher gelesen wird |
+|---|---|
+| WhatsApp- oder Signal-Nachricht | `voice/whatsapp-register.md` |
+| deutsche Mail | `voice/de-register.md` |
+| englischer Cold Pitch | `voice/en-podcast-outreach.md` |
+| Antwort in einem laufenden Mailfaden | der Faden selbst, vollständig |
+
+**Eine zweite Fassung, die dieselbe Substanz anders formatiert, ist keine zweite
+Fassung.** Wenn er einen Entwurf als „nicht mein Stil" zurückgibt, ist das
+Erste, was gestrichen wird, das, worauf er gezeigt hat — nicht die Satzlänge.

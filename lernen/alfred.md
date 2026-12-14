@@ -127,3 +127,19 @@ Tag. Seine Reaktion: *„Hä? Warum machst du das nicht?!"*
   anfängt** — ein Befund, eine Frist. **Nicht für eine Liste, die er direkt
   gibt.** Eine aufgeteilte Anweisung kommt als halbe Antwort zurück.
 → betrifft: alle
+
+## DAS REGISTER WIRD VOR DEM SCHREIBEN GELESEN — 14.12.2026
+
+Seine Ansage: *„ich möchte dich nicht nochmal darauf hinweisen müssen, dass du
+meinen Style abcheckst, sondern du machst das bitte vorher."* Zwei verworfene
+Fassungen derselben Nachricht gingen voraus, weil ich `voice/whatsapp-register.md`
+nicht aufgemacht hatte — obwohl es seit dem 26.11. im Repo liegt und an fünf
+seiner eigenen Verläufe gemessen ist.
+
+**Gilt für jeden Agenten, der etwas in seinem Namen formuliert:** erst das
+Register zum Kanal lesen, dann schreiben. WhatsApp → `voice/whatsapp-register.md`,
+deutsche Mail → `voice/de-register.md`, englischer Cold Pitch →
+`voice/en-podcast-outreach.md`, Antwort im Faden → den Faden selbst.
+
+**Und:** eine zweite Fassung, die dieselbe Substanz nur anders formatiert, ist
+keine zweite Fassung.
