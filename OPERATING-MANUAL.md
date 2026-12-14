@@ -9955,3 +9955,69 @@ haben will. Ich teile seine Anweisung nicht stillschweigend auf.
 **Was eine echte Übergabe gerechtfertigt hätte:** eine Zahl, die nur der Agent
 hat. Hier war das genau **ein** Posten — die Retention. Ein Posten rechtfertigt
 eine Rückfrage, nicht die Abgabe der ganzen Liste.
+
+## VOICE — DER ANGELA-DIFF, 14.12.2026: sechs Deltas an einem Entwurf
+
+Am 11.12. ist die Mail an Angela Gaylard rausgegangen. Ich hatte sie
+entworfen, er hat sie umgeschrieben. Der Vergleich ist das schärfste Exemplar
+seit dem Jon-Savage-Pitch, weil beide Fassungen denselben Zweck, denselben
+Empfänger und dieselbe Frist hatten.
+
+**1. Anhänge werden nicht aufgezählt.** Mein Entwurf: *„Attached, ahead of COB:
+resume, cover letter, the content piece and a page of testimonials."* Seine
+Fassung: **„I attached everything you asked for, ahead of COB."** Sie hat die
+Liste selbst geschrieben; sie zurückzulesen ist dasselbe Papageienmuster, das er
+am 09.12. gerügt hat (*„Warum wiederholst du das, was sie sagt?"*).
+
+**2. Der stärkste Satz steht oben, nicht unten.** Ich hatte *„I've been waiting
+for this opportunity for over a year now"* als Schlussakkord allein gestellt. Er
+faltet ihn in den ersten Absatz und setzt ihn ins Plusquamperfekt: **„I'd been
+waiting for this opportunity for over a year."** Dasselbe in der Ben-Mail
+desselben Abends. **Er endet nicht auf dem Gefühl, er beginnt damit.**
+
+**3. „Speaking of which:" als Scharnier.** Statt einen neuen Absatz zu
+beginnen, hängt er das Timing an das Warten: *„I'd been waiting for this
+opportunity for over a year. Speaking of which: timing couldn't be better."*
+
+**4. Links stehen als eigene Zeile mit dem echten Titel.** Nicht die nackte URL
+im Fließtext, sondern:
+`11 Life Lessons from Mt. Everest, Burning Out and 50,000 Teenage Boys <URL>`
+und darunter `The Power of Initations <URL>`. Mein Entwurf hatte beide Links
+mitten im Satz.
+
+**5. Was der Empfänger schon weiß, fällt weg.** Mein *„He's the one who put The
+Man Cave on my radar in Bali"* ist gestrichen — Matt und Ben stehen im Faden
+über ihr.
+
+**6. Das wichtigste Delta: aus einem Angebot wird eine Position.** Ich hatte
+geschrieben: *„However this plays out, I'm happy to cut more of it and hand it
+over."* — also Arbeit angeboten. Er schreibt:
+
+> **„However this plays out, happy to hand it over for your socials. But ideally
+> with me in the room, of course."**
+
+Dasselbe Geschenk, aber mit einem Anspruch daran. **Wo ich Arbeit verschenke,
+verschenkt er sie und stellt sich gleich daneben.** Dazu fällt das Subjekt weg:
+*„happy to hand it over"*, nicht *„I'm happy to"*.
+
+### Dazu aus der Gabby-Mail vom 09.12. — zwei Regeln
+
+**Er bettelt, wenn er bettelt.** *„You won't find anyone more obsessed and
+committed. I'm begging you to give me a shot. You will not regret it, I
+promise."* Ich hätte das als bedürftig gestrichen. Es ist seins. **Sein Register
+verträgt nacktes Wollen da, wo meines Professionalität einzieht.**
+
+**Eine einmal gegebene Zusage wird in derselben Kette nicht wiederholt.** Am
+08.12. stand *„Tell me what you need to see and I'll have it with you before
+Christmas."* Die Mail vom 09.12. greift das **nicht** wieder auf, sondern endet
+auf eine neue Frage: *„How can I prove that I can be of tremendous value?"*
+Genau das hatte ich am 09.12. falsch gemacht, und seine Rüge dazu war:
+*„das habe ich ihr schon geschrieben, du Volltrottel."*
+
+**Kursiv trägt die Pointe, nicht das Argument.** *„I can be in ATX next week."*,
+*„Special Forces GM"*, *„I'm not looking for a job, Gabby. I'm looking for a
+mission. This is it."* — kursiv steht immer auf dem Satz, der allein stehen
+könnte.
+
+**Eigene Arbeit wird mit „Btw" eingeführt**, nicht angekündigt: *„Btw I just
+published a breakdown of the biggest podcasts on the planet."*
