@@ -11,19 +11,16 @@ Seit einem Monat unbeantwortet. **Kein Signaturblock**, Antwort im Faden.
 
 Howzit Ken,
 
-Just wanted to check in with you before the year's out. Hope you're doing
-well.
-
-Your episode has been on my mind. I wish it had reached more people - I put
-a lot into it and played every angle I had, and it just never quite caught.
-Which bugs me, because that conversation deserved better.
+Before the year's out: your episode has been on my mind. I wish it had
+reached more people - I put a lot into it and played every angle I had, and
+it just never quite caught. Which bugs me, because that conversation
+deserved better.
 
 Maybe it's one of those that finds its people later - some do. And either
-way, it paid off for me twice over: personally, and professionally.
+way it paid off for me twice over, personally and professionally, which is
+all the more reason to get you back for a second one.
 
-Which is all the more reason to do a second one.
-
-Merry Christmas, Ken. Here's to round two in 2027.
+Merry Christmas, Ken - and here's to 2027.
 
 Dreaming Big,
 YNB
@@ -75,3 +72,26 @@ Zwei Aenderungen, sonst nichts:
 kann, steht nie im ersten Satz und nie als sein eigener Aerger. Erst die
 Begruessung, dann die Sache — und formuliert als das, was er dem anderen
 gewuenscht haette.
+
+## Fassung 3, 15.12.2026 — seine Ruege: „das ist nicht mein Patient"
+
+*„Ich wuerd niemals 'Hope you're doing well' schreiben. Und dann auch so
+'just wanted to check in with you'. Digga, das ist nicht mein Patient oder
+was auch immer. Und dieses 'which is all more reason to do a second one'
+gehoert auch an eine andere Stelle."*
+
+Drei Aenderungen:
+
+1. **Die Hoeflichkeitsfloskel ist raus.** In seinen **neun** Nachrichten an Ken
+   steht keine einzige. Er oeffnet mit dem Namen und geht direkt in die Sache:
+   „Howzit Ken, Today is the day!" · „Howdy Ken, That means a lot - thank
+   you." · „Mon 8:30 it is!" **Ich hatte seine Ansage („wollte mich nochmal
+   melden") als Formel uebersetzt statt als Grund.** Jetzt traegt „Before the
+   year's out:" denselben Zweck ohne Floskel.
+2. **Die zweite Folge haengt am Satz, zu dem sie gehoert.** Sie stand als
+   einzelner Stummelsatz allein — dasselbe Strukturproblem wie heute Mittag bei
+   Burning Man. Jetzt: „…paid off for me twice over, personally and
+   professionally, **which is all the more reason to get you back for a second
+   one.**"
+3. **Der Schluss doppelt nicht mehr.** „Here's to round two in 2027" neben „a
+   second one" war zweimal dasselbe. Jetzt nur noch „and here's to 2027".

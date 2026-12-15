@@ -10232,3 +10232,38 @@ Zwei Griffe, die aus Fassung 1 Fassung 2 gemacht haben:
 **Ihm fehlte das Wort dafür: Empathie und Feingefühl.** Bei einem Gast, der
 nichts für die Reichweite kann, ist die nackte Zahl ein Vorwurf, auch wenn sie
 keiner sein soll.
+
+## REGEL, 15.12.2026: er schreibt keine Hoeflichkeitsfloskeln. Nie.
+
+*„Ich würd niemals 'Hope you're doing well' schreiben. Und dann auch so 'just
+wanted to check in with you'. Digga, das ist nicht mein Patient oder was auch
+immer."*
+
+**Gemessen, nicht geschätzt:** in seinen **neun** Nachrichten an Ken Stern steht
+keine einzige Floskel. Er öffnet mit dem Namen und geht sofort in die Sache:
+
+- *„Howzit Ken, Today is the day!"*
+- *„Howdy Ken, That means a lot - thank you."*
+- *„Howdy Ken, Really glad it was mutual - and yes, that through-line is exactly
+  the conversation I want."*
+- *„Mon 8:30 it is! So stoked for this, Ken!"*
+- *„The earlier the better on my end."*
+- *„Howdy Burners, Quick update as we got into the edit:"*
+
+**Verboten, in jeder Sprache und jedem Kanal:** *Hope you're doing well* ·
+*Just wanted to check in* · *I hope this finds you well* · *Hope all is good on
+your end* · *Ich hoffe, es geht dir gut*.
+
+**Mein Fehler im Mechanismus, und das ist der eigentliche Punkt:** er hatte
+gesagt *„schreib einfach so: Hey, zum Ende des Jahres wollte ich mich einfach
+noch mal bei dir melden."* Das ist **der Grund für die Mail**, nicht ihr erster
+Satz. Ich habe es als Formel übersetzt. **Wenn er einen Zweck diktiert, wird der
+Zweck in Substanz übersetzt, nicht in eine Floskel, die denselben Zweck
+behauptet.** Hier wurde daraus *„Before the year's out:"* — und dann sofort die
+Sache.
+
+Dritter Griff aus derselben Rüge: *„Which is all the more reason to do a second
+one"* stand als einzelner Stummelsatz. **Ein Satz, der an einen anderen
+anschließt, wird an ihn gehängt, nicht als eigener Absatz hingestellt.** Das ist
+dasselbe Strukturproblem wie am selben Vormittag bei der Burning-Man-Mail —
+zweimal an einem Tag.

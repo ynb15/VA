@@ -199,3 +199,19 @@ macht auch wenig Sinn."*
 **Prüfung:** Lässt sich zu einem solchen Satz die Frage *„woran liegt das?"* mit
 einer Tatsache beantworten, die nicht im Satz selbst steht? Wenn nein, wird er
 gestrichen — ersatzlos, nicht umformuliert.
+
+## Keine Hoeflichkeitsfloskeln (15.12.2026)
+
+*„Ich würd niemals 'Hope you're doing well' schreiben. … Digga, das ist nicht
+mein Patient."*
+
+Gemessen an neun seiner Nachrichten an denselben Empfänger: **keine einzige
+Floskel.** Name, dann sofort die Sache.
+
+**Verboten in jeder Sprache:** *Hope you're doing well* · *Just wanted to check
+in* · *I hope this finds you well* · *Ich hoffe, es geht dir gut*.
+
+**Und der Mechanismus dahinter:** wenn er einen Zweck diktiert („ich wollte mich
+nochmal melden"), ist das der **Grund** für die Nachricht, nicht ihr erster
+Satz. Der Zweck wird in Substanz übersetzt, nie in eine Formel, die den Zweck
+nur behauptet.
