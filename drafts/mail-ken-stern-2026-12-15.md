@@ -11,13 +11,15 @@ Seit einem Monat unbeantwortet. **Kein Signaturblock**, Antwort im Faden.
 
 Howzit Ken,
 
-Before the year runs out, one thing that's been sitting with me: your
-episode didn't get the reach I think it deserved. I put a lot into it and
-played every angle I had, and it just didn't catch. That frustrated me.
+Just wanted to check in with you before the year's out. Hope you're doing
+well.
 
-Maybe it's one of those that finds its people later - some do. Either way,
-that conversation paid off for me twice over: personally, and
-professionally.
+Your episode has been on my mind. I wish it had reached more people - I put
+a lot into it and played every angle I had, and it just never quite caught.
+Which bugs me, because that conversation deserved better.
+
+Maybe it's one of those that finds its people later - some do. And either
+way, it paid off for me twice over: personally, and professionally.
 
 Which is all the more reason to do a second one.
 
@@ -52,3 +54,24 @@ YNB
    kam, weiss ich nicht. Falls ja, liest sich der Frustsatz anders.
 3. **Offen seit der Aufnahme:** Ken wollte *„try to send you some thoughts"*
    zur fertigen Folge schicken. Nie gekommen, nicht nachgefasst.
+
+## Fassung 2, 15.12.2026 — seine Ruege: so leitet er keine Mail ein
+
+*„Ich leite keine E-Mail ein, wo ich sage so: 'Mann, das hat mich angepisst',
+sondern da braucht's natuerlich viel mehr Empathie und Feingefuehl, sondern
+halt einfach so schreiben so: 'Hey, zum Ende des Jahres wollte ich mich
+einfach noch mal bei dir melden.'"*
+
+Zwei Aenderungen, sonst nichts:
+
+1. **Der erste Satz ist eine Begruessung, keine Meldung.** Fassung 1 stieg mit
+   dem Befund ein. Bei ihm kommt zuerst das Melden, dann die Sache.
+2. **Aus Aerger wird ein Wunsch fuer den anderen.** „didn't get the reach I
+   think it deserved … That frustrated me" → **„I wish it had reached more
+   people"**, und der Aerger steht danach und gilt dem Gespraech, nicht den
+   Zahlen.
+
+**Regel daraus:** eine unangenehme Wahrheit an jemanden, der nichts dafuer
+kann, steht nie im ersten Satz und nie als sein eigener Aerger. Erst die
+Begruessung, dann die Sache — und formuliert als das, was er dem anderen
+gewuenscht haette.

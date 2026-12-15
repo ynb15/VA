@@ -10198,3 +10198,37 @@ Ausrede. Die Tatsache war in meiner Fassung nicht drin, weil ich sie nicht hatte
 muss sich die Frage *„woran liegt das?"* mit einer Tatsache beantworten lassen,
 die nicht im Satz selbst steht. Wenn die Antwort nur der Satz selbst ist, wird
 er gestrichen — ersatzlos, nicht umformuliert.
+
+## REGEL, 15.12.2026: eine unangenehme Wahrheit steht nie im ersten Satz
+
+Die Mail an Ken Stern, Fassung 1, stieg so ein: *„Before the year runs out, one
+thing that's been sitting with me: your episode didn't get the reach I think it
+deserved … That frustrated me."* Seine Rüge: *„Ich leite keine E-Mail ein, wo
+ich sage so: 'Mann, das hat mich angepisst', sondern da braucht's natürlich viel
+mehr Empathie und Feingefühl, sondern halt einfach so schreiben so: 'Hey, zum
+Ende des Jahres wollte ich mich einfach noch mal bei dir melden.'"*
+
+**Das sieht aus wie ein Widerspruch zum Angela-Delta Nr. 2 vom 14.12.** („der
+stärkste Satz steht oben, nicht unten"). Ist es nicht. Dort war der starke Satz
+etwas, das **er** über sich sagt — *„I'd been waiting for this opportunity for
+over a year."* Hier ist der starke Satz etwas, das **dem anderen** gilt und
+unangenehm ist. **Die Regel unterscheidet nach Richtung, nicht nach Stärke:**
+
+| Was oben steht | Was später steht |
+|---|---|
+| sein eigener Einsatz, sein Wollen, sein Dank | eine schlechte Nachricht über den anderen |
+| was er gibt | was ihn geärgert hat |
+
+Zwei Griffe, die aus Fassung 1 Fassung 2 gemacht haben:
+
+1. **Der erste Satz ist das Melden selbst**, nicht die Sache. *„Just wanted to
+   check in with you before the year's out. Hope you're doing well."* Erst
+   danach: *„Your episode has been on my mind."*
+2. **Aus seinem Ärger wird ein Wunsch für den anderen.** *„didn't get the reach
+   I think it deserved … That frustrated me"* → *„I wish it had reached more
+   people."* Der Ärger bleibt drin, aber er gilt dem Gespräch, nicht den Zahlen
+   — *„which bugs me, because that conversation deserved better."*
+
+**Ihm fehlte das Wort dafür: Empathie und Feingefühl.** Bei einem Gast, der
+nichts für die Reichweite kann, ist die nackte Zahl ein Vorwurf, auch wenn sie
+keiner sein soll.
