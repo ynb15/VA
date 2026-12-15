@@ -518,7 +518,14 @@ def korrekturen_lesen(pfad):
                 # `endotates`, `endate`. Eine Liste jagt dem ewig hinterher.
                 paare[re.compile(falsch[1:], re.I)] = richtig.split()
             else:
-                paare[tuple(falsch.lower().split())] = richtig.split()
+                # Mit `_kern`, genau wie die Woerter beim Vergleich.
+                # Ohne das trug der Schluessel die Satzzeichen weiter
+                # (`.m` aus "10 p .m"), die Wortliste aber nicht — die
+                # Regel konnte nie greifen und blieb stumm. Am 15.12.
+                # stand `10 P .M` im Bild, obwohl die Regel dastand.
+                schluessel = tuple(k for k in (_kern(t) for t in falsch.split()) if k)
+                if schluessel:
+                    paare[schluessel] = richtig.split()
     return paare
 
 
