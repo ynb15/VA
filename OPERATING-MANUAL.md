@@ -10267,3 +10267,24 @@ one"* stand als einzelner Stummelsatz. **Ein Satz, der an einen anderen
 anschließt, wird an ihn gehängt, nicht als eigener Absatz hingestellt.** Das ist
 dasselbe Strukturproblem wie am selben Vormittag bei der Burning-Man-Mail —
 zweimal an einem Tag.
+
+## NACHTRAG, 15.12.2026: ein Anlass ist eine Handlung, kein Zeitpunkt
+
+Nach der Floskel-Rüge hatte ich *„Before the year's out:"* gesetzt. Seine
+Antwort: *„'Before the year's out' schreibe ich das schon mal. Das bringt nicht
+das rüber, was ich formulieren möchte, sondern ich möchte sagen, so zum
+Jahresende hin, wo ich gerade so über den Podcast reflektiere, wollte ich mich
+einfach nochmal bei ihm melden."*
+
+**Der Unterschied:** *„Before the year's out"* ist ein **Zeitpunkt** — er sagt
+nur, wann geschrieben wird. Was er will, ist ein **Anlass**: er geht die Folgen
+des Jahres durch, und bei einer bleibt er hängen. Daraus wurde:
+
+> *„Year's winding down and I've been going back through this year's episodes -
+> yours is one I keep landing on."*
+
+**Das ist der dritte Treffer auf dieselbe Stelle an einem Tag:** eine Floskel,
+ein Zeitpunkt und ein Stummelsatz sind alle drei Platzhalter für Substanz. Die
+Prüfung, die alle drei abfängt: **steht im ersten Satz etwas, das nur ich tun
+konnte?** „Es ist Dezember" kann jeder schreiben. „Ich gehe gerade die Folgen
+dieses Jahres durch und bleibe bei deiner hängen" nicht.

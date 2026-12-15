@@ -11,14 +11,17 @@ Seit einem Monat unbeantwortet. **Kein Signaturblock**, Antwort im Faden.
 
 Howzit Ken,
 
-Before the year's out: your episode has been on my mind. I wish it had
-reached more people - I put a lot into it and played every angle I had, and
-it just never quite caught. Which bugs me, because that conversation
-deserved better.
+Year's winding down and I've been going back through this year's episodes -
+yours is one I keep landing on. I wish it had reached more people. I put a
+lot into it and played every angle I had, and it just never quite caught.
+Which bugs me, because that conversation deserved better.
 
 Maybe it's one of those that finds its people later - some do. And either
 way it paid off for me twice over, personally and professionally, which is
 all the more reason to get you back for a second one.
+
+And I still mean what I said on the show: your year of living socially
+should close out at Burning Man. The timing is too perfect to let it slide.
 
 Merry Christmas, Ken - and here's to 2027.
 
@@ -95,3 +98,31 @@ Drei Aenderungen:
    one.**"
 3. **Der Schluss doppelt nicht mehr.** „Here's to round two in 2027" neben „a
    second one" war zweimal dasselbe. Jetzt nur noch „and here's to 2027".
+
+## Fassung 4, 15.12.2026 — Anlass praezisiert, Nudge ergaenzt
+
+*„'Before the year's out' bringt nicht das rueber, was ich formulieren
+moechte, sondern ich moechte sagen, so zum Jahresende hin, wo ich gerade so
+ueber den Podcast reflektiere, wollte ich mich einfach nochmal bei ihm
+melden. Und dann will ich auf jeden Fall nochmal so einen Nudge geben, weil
+ich hatte ihm ja in dem Podcast vorgeschlagen, dass er sein Experiment …
+idealerweise beim Burning Man abschliesst."*
+
+1. **Der Anlass ist jetzt konkret statt kalendarisch.** „Before the year's
+   out" war nur ein Zeitpunkt. „Year's winding down and I've been going back
+   through this year's episodes - yours is one I keep landing on" **ist eine
+   Handlung**, und sie fuehrt direkt in den Reichweitensatz. Der Einstieg
+   traegt damit den Rest des Absatzes, statt ihm vorauszugehen.
+2. **Der Nudge ist neu:** sein Vorschlag aus der Aufnahme, das Experiment beim
+   Burning Man abzuschliessen. Eigener Absatz, weil er nach vorne zeigt und
+   den Schluss traegt.
+
+**ZU PRUEFEN — Titel des Experiments.** Er hat ihn in einem Satz zweimal
+verschieden gesagt: *„Living Socially"* und *„1 Year of Living Social"*. In der
+Mail steht die Kleinschreibung als Beschreibung — „your year of living
+socially" —, damit kein falscher Projektname drinsteht. Gibt es einen festen
+Namen, muss er rein.
+
+**Hinweis:** Burning Man stand schon einmal im Faden, am 15.11.: *„Hope to see
+you at Burning Man next year ;-)"*. Das hier ist nicht die Wiederholung,
+sondern die konkrete Fassung davon — ein Anlass statt eines Wunsches.
