@@ -166,3 +166,21 @@ in kurz war am 20.11. schon einmal da und hat damals eine Rüge bekommen.
 2. **Nie der eigene Meldungstext als Quelle.** Was gestern im Bericht stand, ist
    die Fassung von gestern, nicht der Zustand von heute. Geprüft wird gegen den
    Faden, den Kalender, den Ordner — nicht gegen die letzte Zeile.
+
+## Ein Braindump ist Material, keine Gliederung (15.12.2026)
+
+Wenn er einen Text diktiert, diktiert er in der Reihenfolge seines Denkens — ein
+Punkt nach dem anderen, Nachträge eingeschoben. **Diese Reihenfolge eins zu eins
+in Absätze zu gießen, ergibt ein Protokoll, keinen Text.** Seine Rüge dazu:
+*„liest sich total strukturlos und irgendwie ohne mein Vibe, ohne meine Seele."*
+
+Vier Griffe:
+
+1. Punkte, die einander bedingen, kommen in **einen** Absatz — die schlechte
+   Nachricht trägt die gute, nicht daneben.
+2. Jeder Punkt braucht einen **Anker im Faden**: ein Rückgriff auf etwas
+   Konkretes, das der Empfänger gesagt hat. Das ist Anschluss, keine Doppelung.
+3. Was wie ein Eingeständnis klingt, wird zu einer **Position**.
+4. Die **Grußformel kommt aus dem Faden**, passend zum Zweck der Mail.
+
+**Prüfung:** ergibt Absatz 2 ohne Absatz 1 noch Sinn? Dann ist es eine Liste.

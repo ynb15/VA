@@ -10,21 +10,24 @@
 
 Howdy Burners,
 
-Quick update before the holidays: we didn't get the episode finished this
-year. It'll be the first one we put out in 2027 instead, and we're hyped
-about that.
+Quick one before the holidays: we didn't get the episode out this year.
+Rehab ate most of the last two months, and that second hour of audio cost my
+editor an insane amount of hours to rescue - but he got it. After Andie's
+"alas, no" on the transmitters, I wasn't sure we would.
 
-Rehab has been eating most of my time, and my editor has poured an insane
-amount of hours into rescuing that second hour of audio. I think we got it.
+So it becomes the first thing we publish in 2027 instead. Which honestly
+feels right: the conversation opens our year instead of closing out the last
+one. We're hyped.
 
-Also - I just sat down with Monique Schiess, one of AfrikaBurn's founders.
-She sends her love.
+And one you'll like, Marian - I just sat down with Monique Schiess, one of
+AfrikaBurn's founders, the world that essay you asked about came out of. She
+sends her love.
 
-Merry Christmas, all of you. And thank you again for two months ago - that
-day is one of the highlights of my 2026.
+Merry Christmas, all of you. Two months on, that day at HQ is still one of
+the highlights of my 2026 - thank you for making it happen.
 
-Dreaming Big,
-YNB
+With burning fire and gratitude,
+Yannick
 
 ---
 
@@ -47,3 +50,24 @@ YNB
    the audio saved" — diese Mail sagt, dass sie gerettet ist. Walker hat am
    19.10. geantwortet: *„We're really looking forward to reviewing the stills,
    captions, transcript, and full materials once everything is ready to share."*
+
+## Fassung 2, 15.12.2026 — seine Rüge: „liest sich total strukturlos"
+
+Seine Worte: *„Wenn ich dir Nachrichten gebe, dann sollst du die
+strukturieren. Ich gebe dir meistens Braindump und dann sollst du die
+vernuenftig zusammenfuehren."*
+
+Fassung 1 hatte seine vier Punkte als vier Absaetze in der Reihenfolge des
+Diktats. Das ist keine Mail, das ist ein Protokoll. Drei Aenderungen:
+
+1. **Verspaetung und Rettung in einem Absatz.** Die schlechte Nachricht traegt
+   die gute: „cost my editor an insane amount of hours - but he got it." Dazu
+   der Rueckgriff auf Andies „alas, no" vom 12.11. — die Mail dockt an den
+   Faden an, statt daneben zu stehen.
+2. **Aus dem Verschieben wird eine Position**, kein Eingestaendnis: die Folge
+   eroeffnet das Jahr, statt das alte abzuschliessen. Sein Delta Nr. 6 vom
+   14.12., angewandt auf eine Verspaetung.
+3. **Monique haengt an Marian.** Marian hatte am 13.10. nach dem
+   AfrikaBurn-Essay gefragt; aus genau der Welt kommt Monique. Die Grussformel
+   ist seine vom 13.10. („With burning fire and gratitude"), nicht die vom
+   19.10.

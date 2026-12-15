@@ -10099,3 +10099,42 @@ nichts abgemacht ist. Bei Brendan stand es im Kalender, bei Monique auch; ihre
 Nummer stand in ihrer Mail, also lief es über WhatsApp. **Wo ein Kanal fehlt,
 den ich nicht lesen kann, ist der Kalender die Quelle — nicht die Lücke im
 Postfach.**
+
+## REGEL, 15.12.2026: ein Braindump ist Material, keine Gliederung
+
+Seine Rüge zum ersten Entwurf des Burning-Man-Follow-ups: *„Ne, das liest sich
+total strukturlos und irgendwie ohne mein Vibe, ohne meine Seele. Wenn ich dir
+Nachrichten gebe, dann sollst du die strukturieren. Ich gebe dir meistens
+Braindump und dann sollst du die vernünftig zusammenführen."*
+
+**Was ich getan hatte:** seine fünf diktierten Punkte als fünf Absätze in der
+Reihenfolge des Diktats. Jeder Satz korrekt, jede Regel eingehalten, keine
+Doppelung aus dem Faden — und trotzdem kein Text, sondern ein Protokoll.
+
+**Der Fehler hat einen Namen: Reihenfolge des Sprechens ≠ Reihenfolge des
+Textes.** Er diktiert, wie er denkt — ein Punkt nach dem anderen, Nachträge
+eingeschoben. Er erwartet zurück, wie er schreibt: ein Bogen, in dem die Punkte
+*einander tragen.*
+
+**Wie zusammengeführt wird:**
+
+1. **Zwei Punkte, die zusammengehören, kommen in einen Absatz.** Verspätung und
+   Rettung gehören zusammen: die schlechte Nachricht trägt die gute. Getrennt
+   sind es zwei Meldungen, zusammen ist es ein Satz mit Richtung.
+2. **Jeder Punkt bekommt einen Anker im Faden.** Monique stand allein in der
+   Luft; an Marians Frage nach dem AfrikaBurn-Essay vom 13.10. gehängt, gehört
+   sie zum Gespräch. Ein Rückgriff auf etwas Konkretes aus dem Faden — Andies
+   *„alas, no"*, der Mesquite, die Bananenmuffins — ist das, was seine Mails
+   warm macht. **Das ist keine Doppelung, das ist Anschluss.**
+3. **Was wie ein Eingeständnis klingt, wird zu einer Position.** Nicht „wir
+   haben es nicht geschafft", sondern „die Folge eröffnet unser Jahr, statt das
+   alte abzuschließen". Dasselbe Delta wie am 14.12. bei Angela, hier auf eine
+   Verspätung angewandt.
+4. **Die Grußformel wird aus dem Faden gewählt, nicht aus dem Vorrat.** Für eine
+   Dankesmail *„With burning fire and gratitude"* (13.10.), für ein
+   Sachupdate *„Dreaming Big"* (19.10.). Ich hatte die Sachformel unter einen
+   Weihnachtsdank gesetzt.
+
+**Die Prüfung vor dem Abgeben:** lies den Entwurf und frag, ob Absatz 2 ohne
+Absatz 1 noch Sinn ergäbe. Wenn jeder Absatz für sich stehen kann, ist es eine
+Liste, keine Mail.
