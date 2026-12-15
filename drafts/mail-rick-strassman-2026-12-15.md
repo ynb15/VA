@@ -11,16 +11,18 @@ nest! Best for the holidays! Rick"* — seit elf Tagen unbeantwortet.
 
 Howdy Rick,
 
-Still chewing on our conversation - the part where you took apart the
-universal psychedelic experience most of all. I'd built a fair bit on that
-assumption, and you pulled it out from under me. If anything it made me more
-curious, not less, which is why I've been working through your Substack ever
-since.
+You swearing off bikes after a Sacramento ER beats my version of learning
+that lesson.
 
-Burning Man 2027 still stands on my end. And if you ever make it down this
-way instead, you've got a home in Cape Town.
+Still chewing on our conversation though - the part where you took apart the
+universal psychedelic experience most of all. If anything it made me more
+curious, not less. I've been reading your Substack for months, since long
+before we sat down, and I'm still on every piece.
 
-Happy holidays, Rick.
+And the invitation stands: whenever you want it, you've got a home in Cape
+Town.
+
+Merry Christmas, Rick.
 
 Dreaming Big,
 YNB
@@ -59,3 +61,35 @@ Strassman-Faden stand in der Liste, ich habe ihn uebersehen. Seine Ruege:
 Vorschauen beurteilt. Entweder `THREAD_VIEW_SUMMARY` ueber alle Treffer, oder
 gezielt `from:`/`to:` mit der Adresse. **„Nicht gefunden" darf nur stehen,
 wenn eine Adressensuche leer zurueckkommt.**
+
+## Fassung 2, 15.12.2026 — fuenf Ruegen auf einmal
+
+*„Burning Man kam nie drin vor … Die Kapstadt-Einladung musst du so
+formulieren, dass die steht bereits … du gehst im Intro gar nicht, da ist gar
+kein Intro … 'I'd built a fair bit on that assumption' — das ist eine
+Assumption von dir … 'which is why I've been working through your Substack'
+ist eine Falschaussage, deinen Substack lese ich schon seit Monaten, schon vor
+unserem Podcast … warum Happy Holidays, warum nicht Merry Christmas, so wie
+wir es in jeder anderen Mail machen?"*
+
+1. **Intro:** die Nachricht hat jetzt einen Einstieg, der Ricks letzte Mail
+   aufgreift (Honda 350, Notaufnahme Sacramento) — und zwar als **seine
+   Reaktion darauf**, nicht als Nacherzaehlung.
+2. **Keine untergeschobene Haltung:** „I'd built a fair bit on that
+   assumption" ist ersatzlos raus. Er hat nie gesagt, dass er darauf gebaut
+   hat; nur, dass es ihn neugieriger gemacht hat.
+3. **Substack-Tatsache korrigiert:** nicht „ever since" (= seit dem Podcast),
+   sondern **seit Monaten, vor dem Podcast**. Mein Satz war schlicht falsch.
+4. **Kapstadt steht, es wird nicht vorgeschlagen:** „the invitation stands".
+5. **„Merry Christmas", nicht „Happy holidays"** — so steht es in jeder
+   anderen Mail dieser Tage.
+6. **Burning Man ist raus.** Zur Sache selbst, geprueft: der Satz steht im
+   Faden, in **seiner eigenen** Mail vom 28.11. 16:09 — *„I'm planning to be
+   back stateside for Burning Man 2027 to celebrate my 'second birthday'
+   properly - and I hope to sit down with you for round no. 2 then."* Rick hat
+   ihn am 29.11. mitzitiert und mit *„Maybe see you next year!"* beantwortet.
+   Er ist raus, weil Round 2 damit geklaert ist, nicht weil er fehlte.
+
+**Zwei Gegenpruefungen am Faden:** „Substack" kommt in allen zwoelf
+Nachrichten **kein einziges Mal** vor — der Punkt ist also wirklich neu.
+„Cape Town" ebenfalls nicht; die Einladung steht hier zum ersten Mal.
