@@ -10288,3 +10288,37 @@ ein Zeitpunkt und ein Stummelsatz sind alle drei Platzhalter für Substanz. Die
 Prüfung, die alle drei abfängt: **steht im ersten Satz etwas, das nur ich tun
 konnte?** „Es ist Dezember" kann jeder schreiben. „Ich gehe gerade die Folgen
 dieses Jahres durch und bleibe bei deiner hängen" nicht.
+
+## REGEL, 15.12.2026: „nicht gefunden" braucht eine Adressensuche, keine Vorschau
+
+Ich hatte ihm gemeldet: *„Ich finde in diesem Postfach keinen Faden mit Rick
+Strassman."* Seine Antwort: *„Dein Ernst Digga? Schau genau hin!"* Der Faden
+liegt da, zwölf Nachrichten, zuletzt am 04.12. von Rick selbst:
+**„Re: From South Africa to New Mexico: Man's Search for Meaning"**.
+
+**Warum ich ihn übersehen habe:** drei Suchen abgesetzt, und jedes Mal nur die
+**Trefferliste** gelesen. Die Vorschau zeigt pro Faden höchstens fünf
+Nachrichten und bei vielen Treffern nicht alle Fäden ausgeklappt. Der
+Strassman-Faden war die Nummer 19 von 19 — er stand in der Liste, aber nicht in
+dem Stück, das ich gelesen habe. Dazu kam ein zweiter Fehler: ich habe nach
+„strassman" gesucht und nicht nach **seiner Adresse** `rjstrassman@gmail.com`,
+obwohl der Name im Betreff gar nicht vorkommt — die Folge heißt *New Mexico*,
+nicht *Strassman*.
+
+**Die Regel:**
+
+1. Eine Person wird über `from:` und `to:` mit der **Adresse** gesucht, nicht
+   über den Namen. Betreffzeilen tragen bei ihm Orte, keine Namen.
+2. **„Nicht gefunden" darf erst stehen, wenn eine Adressensuche leer
+   zurückkommt.** Eine Namenssuche mit vielen Treffern beweist gar nichts.
+3. Bei einer Trefferliste, in der die gesuchte Person nicht sofort auftaucht,
+   wird die Liste vollständig gelesen, nicht ihr Anfang.
+
+**Das ist derselbe Griff wie am 09.12. und am 20.11.:** Suchvorschau statt
+Faden, Meldungstext statt Messung, Postfach statt Kalender. Er hat das am 10.12.
+schon einmal zusammengefasst. **Viertes Mal in fünf Wochen.**
+
+Und die inhaltliche Folge war teuer: ohne den Faden hätte die Nachricht Round 2
+*„once the arm's back, when I'm next in the States"* angeboten — **hinter den
+Stand zurück**, denn am 28.11. stand dort schon *„Burning Man 2027 … round
+no. 2"*, von Rick beantwortet mit *„Maybe see you next year!"*

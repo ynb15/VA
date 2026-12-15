@@ -215,3 +215,14 @@ in* · *I hope this finds you well* · *Ich hoffe, es geht dir gut*.
 nochmal melden"), ist das der **Grund** für die Nachricht, nicht ihr erster
 Satz. Der Zweck wird in Substanz übersetzt, nie in eine Formel, die den Zweck
 nur behauptet.
+
+## „Nicht gefunden" braucht eine Adressensuche (15.12.2026)
+
+Eine Person im Postfach wird über `from:` und `to:` mit ihrer **Adresse**
+gesucht, nie nur über den Namen — seine Betreffzeilen tragen Orte, keine Namen
+(*„From South Africa to New Mexico"* für Rick Strassman).
+
+**„Ich finde dazu nichts" darf erst gemeldet werden, wenn eine Adressensuche
+leer zurückkommt.** Eine Namenssuche mit vielen Treffern, von der nur der
+Anfang gelesen wurde, beweist nichts. Seine Rüge dazu: *„Dein Ernst Digga?
+Schau genau hin!"*
