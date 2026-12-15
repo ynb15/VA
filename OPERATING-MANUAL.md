@@ -10174,3 +10174,27 @@ durch Erinnern.**
 Was von der Mittagsregel stehen bleibt: Punkte zusammenführen statt
 nebeneinanderstellen, aus einem Eingeständnis eine Position machen, die
 Grußformel nach Zweck wählen. Nur Punkt 2 ist gestrichen.
+
+## REGEL, 15.12.2026: eine Position braucht eine Tatsache, sonst ist sie ein Spruch
+
+In der Burning-Man-Mail hatte ich die Verschiebung so umgedeutet: *„Which
+honestly feels right: the conversation opens our year instead of closing out the
+last one."* Seine Antwort: *„bla bla bla. Das macht auch wenig Sinn, sondern
+schreib sowas wie, dass wir planen für Black Rock City 2027 am Start zu sein.
+Deshalb wollen wir das mal als gutes Omen sehen."*
+
+**Das ist die Fortsetzung des Angela-Deltas Nr. 6 vom 14.12., und zugleich seine
+Grenze.** Dort wurde aus einem Angebot eine Position. Hier habe ich dieselbe
+Bewegung versucht — und eine Position aus nichts gebaut. Ein Satz, der eine
+Verspätung in etwas Gutes umdeutet, ohne dass sich an der Lage etwas ändert, ist
+Rhetorik. **Genau das hört er als Blabla, und er hört es sofort.**
+
+Seine eigene Fassung steht auf einer Tatsache: *sie planen 2027 nach Black Rock
+City.* Erst dadurch wird die Verschiebung ins selbe Jahr ein Omen und nicht eine
+Ausrede. Die Tatsache war in meiner Fassung nicht drin, weil ich sie nicht hatte
+— also hätte ich die Umdeutung weglassen müssen, statt sie zu erfinden.
+
+**Prüfung vor dem Abgeben:** zu jedem Satz, der etwas Negatives positiv wendet,
+muss sich die Frage *„woran liegt das?"* mit einer Tatsache beantworten lassen,
+die nicht im Satz selbst steht. Wenn die Antwort nur der Satz selbst ist, wird
+er gestrichen — ersatzlos, nicht umformuliert.

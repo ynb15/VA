@@ -188,3 +188,14 @@ Vier Griffe:
 4. Die **Grußformel kommt aus dem Faden**, passend zum Zweck der Mail.
 
 **Prüfung:** ergibt Absatz 2 ohne Absatz 1 noch Sinn? Dann ist es eine Liste.
+
+## Eine Position braucht eine Tatsache (15.12.2026)
+
+Aus einem Eingeständnis eine Position zu machen, ist richtig — **aber nur mit
+Material.** Ein Satz, der eine schlechte Lage positiv wendet, ohne dass sich an
+der Lage etwas ändert, ist Rhetorik, und er hört sie sofort: *„bla bla bla. Das
+macht auch wenig Sinn."*
+
+**Prüfung:** Lässt sich zu einem solchen Satz die Frage *„woran liegt das?"* mit
+einer Tatsache beantworten, die nicht im Satz selbst steht? Wenn nein, wird er
+gestrichen — ersatzlos, nicht umformuliert.
