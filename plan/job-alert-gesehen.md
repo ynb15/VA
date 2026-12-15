@@ -28,3 +28,26 @@ Ablauf: `plan/job-alert.md`.
   abrufen** — dort steht nur das Podcast-Archiv.
 - **Viva con Agua braucht Playwright**, die Stellenliste wird nachgeladen.
 - **Singita listet zehn Rollen offen auf der Seite**, reiner HTML-Abruf reicht.
+
+## Lauf 2 — Di 15.12.2026, 08:45 Kapstadt
+
+| Firma | Stelle | Ort / Rahmen | Urteil |
+|---|---|---|---|
+| Viva con Agua | **Key Account Festivals & Volunteering (m/w/d)** | Hamburg, Vollzeit, ab sofort | **gemeldet** — Festivals und Ehrenamt ist Community-Arbeit, und Wasser steht auf seiner Missionsliste |
+| Viva con Agua | Global Compliance & Data Protection Officer (m/w/d) | Hamburg, 30 Std./Woche, ab Februar 2027 | fällt raus — Compliance und Datenschutz |
+| Mindbloom | **Psychedelic Guide (Integration Coach)** | United States – Remote, Part Time | **gemeldet** — Facilitation in seiner Missionsfläche, und er hat bei Unlock Your Self Hunderte Klienten durch Integration begleitet. **Vorbehalt:** US-Remote, also mit Arbeitserlaubnis; das O-1 ist ein Plan, keine Tatsache |
+| Mindbloom | Psychiatric Clinician – All States (PMHNP/PA) · Collaborating Psychiatrist – All States · Psychiatric Clinician (PMHNP) Missouri · Psychiatrist – TMS (Austin) · Psychiatric Clinician (PMHNP/PA) Virginia · Psychiatric Clinician (PMHNP/PA) North Carolina | United States – Remote, Part Time | fallen raus — approbierte Klinikrollen |
+| Mindbloom | Recruiter · „Don't See Your Role? Apply Here!" | United States – Remote, Full Time | fallen raus — Recruiting bzw. Initiativbewerbung |
+| Singita | Payroll Administrator · Payroll Team Leader · Financial Administrator · Senior Sous Chef · Pastry Head Chef (Grumeti) · Head Chef (Grumeti) · Head Chef (Sabi Sand) · Senior Sommelier · Pastry Head Chef (Okavango) · Wellness Therapist | südliches Afrika | fallen raus — Lohnbuchhaltung, Küche, Service, Wellness |
+| Singita | **Design Coordinator** | South Africa – Remote | fällt raus — die Seite beschreibt Gestaltung *„with sensitivity, beauty, and respect for the pristine natural environments in which our lodges exist"*, also Lodge-Design, kein Marketing. **Trotzdem notiert**, weil remote in Südafrika bei Singita selten ist |
+
+**Nicht mehr ausgeschrieben** gegenüber Lauf 1: Singita *Commercial Systems & Training Lead*.
+
+### Abrufe
+
+| Firma | Stand |
+|---|---|
+| **Mindbloom — gelöst** | Die Liste wird von **`api.gem.com`** nachgeladen; der Host war gesperrt, deshalb stand dort seit dem 08.12. nur „Loading open roles". Am 15.12. freigegeben, seitdem lesbar — **neun Stellen**, gerendert mit Playwright. Reiner HTML-Abruf reicht weiterhin nicht. |
+| **Diary of a CEO / Flight Story** | unverändert: `flightstory.com/careers` gibt **404**, keine Karriereseite auffindbar. |
+| **Modern Wisdom** | kein neuer 3MM im Postfach der letzten acht Tage. Die GM-Stelle vom 07.12. ist weiter die einzige. |
+| **Art of Mondays** | unverändert: `artofmondays.notion.site` **nicht freigegeben**, offen seit dem 01.12. |
