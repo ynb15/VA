@@ -10053,3 +10053,49 @@ Einstieg · und vor allem: **er entschuldigt sich nicht.**
 **Eine zweite Fassung, die dieselbe Substanz anders formatiert, ist keine zweite
 Fassung.** Wenn er einen Entwurf als „nicht mein Stil" zurückgibt, ist das
 Erste, was gestrichen wird, das, worauf er gezeigt hat — nicht die Satzlänge.
+
+## 15.12.2026: derselbe Griff wie bei Brendan, 25 Tage später — Monique
+
+Am 20.11. hat er mich wegen Brendan korrigiert: *„Digga mit Brendan ist schon
+lange alles abgemacht?!"* Ich hatte sechs Tage lang einen Termin als offen
+gemeldet, der seit dem 05.11. im privaten Kalender stand. Die Regel daraus steht
+seitdem im Handbuch: **ein Termin gilt erst als offen, wenn er in beiden
+Kalendern nicht steht.**
+
+Heute, beim Durchgang um 15:56, fiel auf, dass das Brett seit dem 20.11.
+behauptet: *„Monique Schiess hat zugesagt, und wartet seit Freitag auf ein
+Datum"* — mit dem Zusatz *„Ein bestätigter Gast ohne Datum ist das Dringendste
+der Woche."* Tatsächlich steht im Geschäftskalender ein Block `Monique`,
+**Fr 18.12. 11:00–12:30, angelegt am 24.11.** — vier Tage nach ihrer Zusage,
+zuletzt geändert am 14.12.
+
+**Warum es diesmal länger lief als bei Brendan:** dort waren es sechs Tage, hier
+**einundzwanzig**. Der Unterschied ist nicht die Regel, sondern wo sie greift.
+Nach Brendan habe ich die Regel auf *neue* Terminfragen angewandt und jeden
+neuen Fall gegen beide Kalender geprüft. **Eine Karte, die schon auf dem Brett
+steht, hat niemand noch einmal geprüft.** Sie wurde jeden Tag mitgeschleppt,
+weil sie schon da war — und ihr Status stand nur in meinem eigenen Text, nicht
+in einer Quelle.
+
+**Die Regel ab jetzt:** eine Karte, die eine *Abwesenheit* behauptet — kein
+Datum, keine Antwort, nichts im Kalender, nicht bezahlt — ist **keine Tatsache,
+sondern eine Messung mit Verfallsdatum.** Solange sie auf dem Brett steht, wird
+sie bei jedem Durchgang gegen ihre Quelle geprüft, nicht gegen meine letzte
+Fassung. Was dabei zählt:
+
+| Behauptung auf dem Brett | geprüft wird gegen |
+|---|---|
+| „hat kein Datum" / „Termin offen" | **beide** Kalender, nicht der Mailfaden |
+| „hat nicht geantwortet" | der Faden selbst, nicht die Suchvorschau |
+| „ist nicht bezahlt" | der Faden, inkl. seiner eigenen gesendeten Mail |
+
+Die dritte Zeile ist die Virgin-Active-Lektion vom 14.12., die zweite die vom
+09.12. **Alle drei sind derselbe Fehler: der eigene Meldungstext als Quelle.**
+Er hat das am 10.12. so genannt — *„Meldungstext statt Messung"* — und es ist
+jetzt viermal dasselbe in vier Wochen.
+
+**Was daraus für die Mailfäden folgt:** ein Faden ohne „Ja" heißt nicht, dass
+nichts abgemacht ist. Bei Brendan stand es im Kalender, bei Monique auch; ihre
+Nummer stand in ihrer Mail, also lief es über WhatsApp. **Wo ein Kanal fehlt,
+den ich nicht lesen kann, ist der Kalender die Quelle — nicht die Lücke im
+Postfach.**

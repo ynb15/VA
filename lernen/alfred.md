@@ -143,3 +143,26 @@ deutsche Mail → `voice/de-register.md`, englischer Cold Pitch →
 
 **Und:** eine zweite Fassung, die dieselbe Substanz nur anders formatiert, ist
 keine zweite Fassung.
+
+## Eine Karte, die eine Abwesenheit behauptet, hat ein Verfallsdatum (15.12.2026)
+
+Gilt für jeden, der einen Zustand auf ein Brett, in einen Bericht oder in eine
+Datei schreibt.
+
+Eine Zeile wie „wartet noch auf ein Datum", „hat nicht geantwortet", „ist nicht
+bezahlt", „liegt nicht im Ordner" ist **eine Messung, keine Tatsache.** Sie
+altert ab dem Tag, an dem sie geschrieben wurde. Steht sie morgen noch da, muss
+sie morgen noch einmal gemessen worden sein.
+
+**Konkret passiert:** eine Karte stand einundzwanzig Tage lang auf „bestätigter
+Gast ohne Datum" — der Termin lag die ganze Zeit im Kalender, angelegt vier Tage
+nach der Zusage. Geprüft wurde nie, weil die Karte schon stand. Derselbe Fehler
+in kurz war am 20.11. schon einmal da und hat damals eine Rüge bekommen.
+
+**Zwei Regeln:**
+
+1. **Ein Termin gilt erst als offen, wenn er in beiden Kalendern nicht steht.**
+   Ein Mailfaden ohne „Ja" ist kein Beleg — abgemacht wird auch per WhatsApp.
+2. **Nie der eigene Meldungstext als Quelle.** Was gestern im Bericht stand, ist
+   die Fassung von gestern, nicht der Zustand von heute. Geprüft wird gegen den
+   Faden, den Kalender, den Ordner — nicht gegen die letzte Zeile.
