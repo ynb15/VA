@@ -1252,3 +1252,48 @@ Toneinsatz und dem nächsten sicher sitzenden Wort gelegt.
 Ergebnis an der Lieferung: 148 von 150 Einblendungen beginnen mit dem Ton,
 Median 0,000 s, grösster Vorlauf 0,469 s (vorher 1,155 s).
 → betrifft: content-*, alle, die Untertitel aus Whisper bauen
+
+## 15.12.2026 — Beim `concat -c copy` muss der Tonkodierer derselbe sein
+
+Ein Fensterstück neu geschnitten und dabei `-c:a flac` geschrieben, während die
+beiden anderen Stücke `pcm_s16le` tragen. `ffmpeg -f concat -c copy` meldet
+**nichts** und schreibt eine Datei, die sich normal öffnen lässt — nur klingt
+alles ab dem zweiten Stück wie Rauschen: **−10 dB RMS, konstant über Sekunden**.
+Sprache schwankt, ein konstanter Pegel ist nie Sprache.
+
+Gefunden, weil die Sprechblöcke plötzlich absurd lang waren (2,87 s statt
+0,6 s). Die Prüfung dafür kostet eine Zeile und gehört vor jede Messung auf
+einer frisch zusammengesetzten Datei:
+
+    ffprobe -v error -show_entries stream=codec_name -of csv=p=0 teil.mkv
+
+Alle Teile müssen denselben Tonkodierer nennen. Und: RMS über 2 s an vier
+Stellen messen — liegt er über −20 dB oder schwankt er nicht, stimmt etwas
+nicht.
+→ betrifft: content-*, alle, die Fenster aus mehreren Stücken bauen
+
+## 15.12.2026 — Welcher Toneinsatz zu einem Wort gehört
+
+Seine Beanstandung: *„bei 0:20 sagt er and und das Wort kommt viel zu spät"*.
+Gemessen: „and" liegt als **eigener Sprechlauf von 0,62 s** im Ton, und auf
+diesem Lauf lag **kein einziges Wort** — die Schrift stand 1,7 s später.
+
+Ursache war meine eigene Regel vom Vormittag: *ein Wort, das in Stille
+beginnt, wandert auf den nächsten Toneinsatz*. „Nächster" heisst dort
+**hinter** der falschen Zeit — und die falsche Zeit lag schon hinter dem
+richtigen Lauf. Die Regel hat das Wort also von seinem Ton **weg**geschoben.
+
+Die Regel, die jetzt gilt, fasst zwei Dinge an und sonst nichts:
+1. ein Sprechlauf **ohne ein Wort darauf** ist ein gesprochenes Wort ohne
+   Schrift — die Wörter, die ihm näher sind als jedem anderen Lauf, kommen
+   darauf;
+2. ein Wort, das **vor** seinem Lauf beginnt, wird auf den Laufanfang gezogen
+   (bis 0,80 s, eine ganze Reihe als Ganzes mit ihren Abständen).
+
+Zahlen an dieser Lieferung: **20 von 347** Wortzeiten angefasst. Zum Vergleich
+die beiden verworfenen Entwürfe: „nächster Einsatz" fasste 29 an und schob das
+„and" falsch; „ganze Läufe neu verteilen" fasste **142 von 347** an, um 11
+Wörter zu verbessern — das ist wieder die Umrasterung vom 12.12. in neuem
+Gewand. Wenig anfassen ist hier kein Geiz, sondern die Bedingung dafür, dass
+die richtigen Zeiten richtig bleiben.
+→ betrifft: content-*, alle, die Untertitel aus Whisper bauen
