@@ -10138,3 +10138,39 @@ eingeschoben. Er erwartet zurück, wie er schreibt: ein Bogen, in dem die Punkte
 **Die Prüfung vor dem Abgeben:** lies den Entwurf und frag, ob Absatz 2 ohne
 Absatz 1 noch Sinn ergäbe. Wenn jeder Absatz für sich stehen kann, ist es eine
 Liste, keine Mail.
+
+## KORREKTUR, 15.12.2026, noch am selben Tag: der „Anker im Faden" war falsch
+
+Heute Mittag habe ich als Regel notiert: *„Jeder Punkt bekommt einen Anker im
+Faden."* Zwei Stunden später hat er genau die beiden Anker gestrichen, die ich
+daraufhin in die Burning-Man-Mail gesetzt hatte: *„Nimm dieses Essay da raus,
+das ist ja völlig fehl am Platz. Und after Andies Erlass, das ist genauso fehl
+am Platz."*
+
+Die beiden Stellen waren:
+
+- *„After Andie's 'alas, no' on the transmitters, I wasn't sure we would."*
+- *„the world that essay you asked about came out of"* (zu Monique)
+
+**Warum beide falsch sind, und zwar aus demselben Grund:** sie erzählen dem
+Empfänger etwas, das er besser weiß als ich. Andie **hat** die Transmitter
+selbst geprüft und das Ergebnis selbst geschrieben; Marian **hat** selbst nach
+dem Essay gefragt. Beides zurückzuspielen ist dasselbe Papageienmuster, das er
+am 09.12. gerügt hat (*„Warum wiederholst du das, was sie sagt?"*) und das im
+Angela-Diff die aufgezählten Anhänge erledigt hat. **Ich hatte es nur als
+„Wärme" neu verkleidet.**
+
+Dazu kommt bei Andies Zeile ein zweiter Fehler: sie holt eine abgeschlossene
+Panne zurück in eine Mail, in der die gute Nachricht steht. Der Satz zieht die
+Aufmerksamkeit auf das Problem, nicht auf die Lösung.
+
+**Die Regel in der richtigen Fassung:** ein Rückgriff gehört in den Text nur,
+wenn er dem Empfänger **etwas gibt, das er nicht hat** — ein Ergebnis, eine
+Nachricht, ein Geschenk. Der Mesquite und die Bananenmuffins vom 19.10. sind
+genau das: ein Angebot. *„Deine Frage war ja ..."* und *„damals ging es ja
+schief ..."* sind das Gegenteil. **Wärme entsteht bei ihm durch Geben, nicht
+durch Erinnern.**
+
+Was von der Mittagsregel stehen bleibt: Punkte zusammenführen statt
+nebeneinanderstellen, aus einem Eingeständnis eine Position machen, die
+Grußformel nach Zweck wählen. Nur Punkt 2 ist gestrichen.

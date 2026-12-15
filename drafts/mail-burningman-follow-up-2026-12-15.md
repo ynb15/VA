@@ -12,16 +12,14 @@ Howdy Burners,
 
 Quick one before the holidays: we didn't get the episode out this year.
 Rehab ate most of the last two months, and that second hour of audio cost my
-editor an insane amount of hours to rescue - but he got it. After Andie's
-"alas, no" on the transmitters, I wasn't sure we would.
+editor an insane amount of hours to rescue - but he got it.
 
 So it becomes the first thing we publish in 2027 instead. Which honestly
 feels right: the conversation opens our year instead of closing out the last
 one. We're hyped.
 
 And one you'll like, Marian - I just sat down with Monique Schiess, one of
-AfrikaBurn's founders, the world that essay you asked about came out of. She
-sends her love.
+AfrikaBurn's founders. She sends her love.
 
 Merry Christmas, all of you. Two months on, that day at HQ is still one of
 the highlights of my 2026 - thank you for making it happen.
@@ -71,3 +69,21 @@ Diktats. Das ist keine Mail, das ist ein Protokoll. Drei Aenderungen:
    AfrikaBurn-Essay gefragt; aus genau der Welt kommt Monique. Die Grussformel
    ist seine vom 13.10. („With burning fire and gratitude"), nicht die vom
    19.10.
+
+## Fassung 3, 15.12.2026 — seine Ruege: beide Rueckgriffe raus
+
+*„Nimm dieses Essay da raus, das ist ja voellig fehl am Platz. Und after
+Andies Erlass, das ist genauso fehl am Platz."*
+
+Raus sind beide Einschuebe aus Fassung 2:
+
+- *„After Andie's 'alas, no' on the transmitters, I wasn't sure we would."*
+- *„the world that essay you asked about came out of"*
+
+**Beide stammen aus meiner eigenen Regel von heute Mittag („jeder Punkt
+bekommt einen Anker im Faden") — und die Regel war in dieser Form falsch.**
+Siehe die Korrektur im Handbuch: ein Rueckgriff traegt nur, wenn er dem
+Empfaenger etwas gibt. Eine alte Panne noch einmal zu benennen und eine Frage
+zu bebildern, die der Empfaenger selbst gestellt hat, gibt nichts.
+
+Sonst wurde nichts geaendert.

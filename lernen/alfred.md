@@ -178,8 +178,12 @@ Vier Griffe:
 
 1. Punkte, die einander bedingen, kommen in **einen** Absatz — die schlechte
    Nachricht trägt die gute, nicht daneben.
-2. Jeder Punkt braucht einen **Anker im Faden**: ein Rückgriff auf etwas
-   Konkretes, das der Empfänger gesagt hat. Das ist Anschluss, keine Doppelung.
+2. **Kein Rückgriff auf das, was der Empfänger selbst gesagt oder getan hat.**
+   (Am 15.12. selbst korrigiert: zwei solche Rückgriffe wurden gestrichen,
+   *„völlig fehl am Platz"*.) Ein Rückgriff gehört nur hinein, wenn er dem
+   Empfänger etwas **gibt**, das er noch nicht hat — ein Ergebnis, eine
+   Nachricht, ein Angebot. Seine Frage zu bebildern oder eine alte Panne noch
+   einmal zu benennen, gibt nichts.
 3. Was wie ein Eingeständnis klingt, wird zu einer **Position**.
 4. Die **Grußformel kommt aus dem Faden**, passend zum Zweck der Mail.
 
