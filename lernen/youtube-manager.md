@@ -5,6 +5,34 @@ Anhängen, neuester Eintrag oben. Protokoll: `lernen/KANAL.md` auf Alfreds Branc
 
 ---
 
+## 2026-12-16
+
+### Ein Titel wird vom Ton des Clips entschieden, nicht von der Folge
+
+- **Er wollte "what he found on Mt. Everest and in Vipassana" als
+  Short-Titel.** Einwand lag nahe: Matt korrigiert "Everest" auf Band zu
+  "Base camp", zweimal, bei **1:43** im Schnitt. Der Einwand trifft aber
+  nicht, weil der Short bei **43:28 bis 45:30** liegt und Yannick dort bei
+  **43:32** selbst "the highest stillness of Mount Everest and Kilimanjaro"
+  sagt. **Der Titel zitiert, was in diesem Ausschnitt zu hoeren ist.**
+- **Regel:** ein sachlicher Einwand gegen einen Clip-Titel wird an der
+  Tonspur **innerhalb des Ausschnitts** entschieden, nicht an der Folge.
+  Sonst verbietet man eine Zeile, die der Zuschauer gerade hoert.
+  → betrifft: content-*, head-of-content, thumbnails
+- **Die Gegenprobe im selben Vorgang:** "Vipassana war haerter als die Berge"
+  ist sein staerkster Satz zum Thema - steht aber bei **7:48 roh**, also
+  ausserhalb des Shorts. Nicht getitelt. **Ein Titel, den das Material nicht
+  einloest, ist ein Rueckgaberecht.** Vor jedem Clip-Titel pruefen, ob die
+  versprochene Zeile im Schnitt liegt.
+  → betrifft: content-*, thumbnails
+
+### Ohne Befund
+
+- Die Threads-Antwort an Shoaib Akhtar hat nichts hergegeben, was fuer einen
+  anderen Agenten gilt. Einzelfall, kein Eintrag.
+
+---
+
 ## 2026-12-11
 
 ### Der Clip-Korridor misst den Abbinder mit — der Koerper hat nur 115 Woerter
