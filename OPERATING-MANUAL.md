@@ -10461,3 +10461,43 @@ Videos-Übersicht hatte sie als `0LDNrFI1XwU` geführt — **meine Paarung von I
 und Titel auf dieser Seite ist um eine Karte verschoben**, dieselbe
 Verschiebung wie bei den Aufrufzahlen. Die ID des Fach-Agenten ist die
 bessere Quelle.
+
+## REGEL, 16.12.2026: eine Grenze ist vollständig. Es fehlt nichts daran.
+
+Zur Nachricht an Hannes Michel hatte ich angemerkt, dessen Frage *„Hoffen, du
+brennst weiterhin für unseren Launch?"* bleibe unbeantwortet, und gefragt, ob
+ein Satz dazu soll. Seine Antwort: *„Allein, dass du die Frage stellst, zeigt,
+dass du es gar nicht checkst."*
+
+**Er hat recht, und der Fehler ist grundsätzlich.** Eine Nachricht, die eine
+Grenze setzt, **ist** die Antwort auf alles, was im Faden offen steht. Einen
+Satz zum Launch nachzuschieben hieße, die Verhandlung wieder zu eröffnen, die
+die Grenze gerade geschlossen hat. **Eine Lücke in einer Grenzsetzung ist kein
+Versäumnis, sondern die Grenze selbst.**
+
+Daraus: bei einer Absage, einer Grenze oder einem Rückzug wird **nicht** geprüft,
+welche Fragen des anderen noch offen sind. Bei einer Zusage, einem Angebot oder
+einer Bitte wird das geprüft.
+
+### Zwei weitere Fehler an derselben Nachricht
+
+**1. Ich habe seinen ersten Satz falsch verstanden und nicht nachgesehen.**
+*„Danke, Hannes. Noch wichtiger wäre mir allerdings dein Verständnis statt
+Druck aufzubauen."* Ich habe das auf den **Call** bezogen. Gemeint waren
+Hannes' Gebete — der Faden endet auf *„ich schließe dich seit dem ich dich
+kenne jeden Tag in meine Gebete ein"* und *„MAY YOU BE THE BUDDHA THAT YOU
+ARE"*. Seine Worte dazu: *„Es geht mir um sein Geschwurbel, dass er für mich
+betet und so."* **Wenn ein Dank sich auf etwas bezieht, steht das Bezugswort in
+der letzten Nachricht des anderen — nicht in der vorletzten Bitte.**
+
+**2. Einen Braindump abzuschreiben ist keine Formulierung.** Er hatte gesagt:
+*„diese Pause nicht direkt mit Termin begrenzen"*, und ich habe genau das
+hingeschrieben. Seine Rüge: *„bitte find eine andere Formulierung … Das war
+gebraindumpt. Das kannst du ja besser."* Daraus wurde:
+**„Ich nehme mir die Zeit, die das braucht - eine Pause mit Enddatum ist
+keine."**
+
+**Die Regel dahinter, und sie gilt für jeden Braindump:** was er diktiert, ist
+**Inhalt**, nicht Wortlaut. Wörtlich übernommen wird nur, was er als seinen
+Satz kennzeichnet oder was aus einem seiner eigenen Texte stammt. Alles andere
+schreibe ich besser, als er es gesprochen hat — dafür bin ich da.

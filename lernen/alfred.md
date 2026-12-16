@@ -273,3 +273,16 @@ Fehlt eine Tatsache aus fremdem Fach, wird **zuerst sein Zweig gelesen** —
 `git show origin/<zweig>:<pfad>`. Das kostet zwei Befehle, weckt niemanden und
 hat keine Wartezeit. Erst danach den Agenten per `create_trigger` fragen, und
 erst dann ihn.
+
+## Eine Grenze ist vollständig (16.12.2026)
+
+Bei einer Absage, einer Grenze oder einem Rückzug wird **nicht** geprüft, welche
+Fragen des Gegenübers noch offen sind. Die Grenze ist die Antwort darauf. Einen
+Satz nachzuschieben öffnet die Verhandlung wieder. Seine Rüge: *„Allein, dass du
+die Frage stellst, zeigt, dass du es gar nicht checkst."*
+
+Bei einer Zusage, einem Angebot oder einer Bitte wird das sehr wohl geprüft.
+
+**Dazu:** ein Braindump ist **Inhalt, kein Wortlaut.** Eine Formulierung, die er
+gesprochen hat, wird nicht abgeschrieben, sondern besser geschrieben — außer er
+kennzeichnet sie als seinen Satz oder sie stammt aus einem seiner Texte.
