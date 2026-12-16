@@ -1191,6 +1191,112 @@ Raster. Die Hervorhebung lief dann im Takt durch, unabhängig vom Gesprochenen.
 Sein Urteil: *„absolut inkongruent"*. Wortzeiten dürfen nur dort angefasst
 werden, wo sie nachweislich falsch sind, nie flächendeckend.
 → betrifft: content-*, alle, die Untertitel aus Whisper bauen
+
+## 15.12.2026 — Rückfragerunden dürfen keinen vollen Render kosten
+
+Sein Einwand, wörtlich: *„wenn es jetzt jedes Mal 20 Minuten braucht, bis das
+Video neu fertig ist, das funktioniert nicht."* Gemessen auf der Arbeitskiste
+(4 Kerne, Short von 1:49):
+
+| Lauf | Zeit |
+|---|---|
+| Endfassung komplett, 1080×1920, `preset medium`, crf 20 | **3:17** |
+| Vorschau komplett, 540×960, `--vorschau` (ultrafast, crf 30) | **1:04** |
+| Strecke von 14 s als Vorschau | **0:22** |
+| Transkript/Strike-Liste im Chat | **0 s** |
+
+Der grössere Posten war aber gar nicht der Render, sondern die Transkription:
+`large-v3` lief in dieser Lieferung **zweimal**, weil jede Textkorrektur einen
+neuen Lauf auslöste. Das ist vermeidbar — `--cues-out` einmal, danach nur noch
+`--cues-in`. Whisper läuft **einmal je Short**, nie je Runde.
+
+Die Reihenfolge der Runden daraus:
+1. Text (falsches Wort, Fragezeichen, Dopplung) → Korrekturliste ändern, Text
+   im Chat zeigen. Kein Render.
+2. Timing, Schrifthöhe, Framing an einer Stelle → `vorschau-ausschnitt.py`,
+   rund 20 s.
+3. „Läuft es rund?" → Vorschau komplett, gut eine Minute.
+4. Endfassung einmal, wenn er ok sagt.
+→ betrifft: content-*, alle, die lange Renders ausliefern
+
+## 15.12.2026 — „keine Wörter einzeln": die Breite entscheidet, nicht der Wille
+
+Seine Ansage: *„keine Wörter einzeln!!!"*. Umgesetzt als Nachpass auf der
+Einblendungsliste (`einblendungen-nachpass.py`), nicht in der Kette: um ein
+allein stehendes Wort wird ein Fenster aus den Nachbarn gebildet und neu
+gepackt, Gruppen von 2–3 Wörtern, jede höchstens 907 px (dieselbe Grenze, die
+für Fragen ohnehin gilt — gleiche Schrift, eine Zeile, nur der Rand wird
+knapper). 14 von 15 Einzelwörtern liessen sich so auflösen.
+
+Das fünfzehnte nicht, und das ist keine Nachlässigkeit, sondern Arithmetik:
+`CHALLENGING SITUATIONS` misst **1087 px**, eine Zeile fasst 907. Dasselbe bei
+`EVEREST AND KILIMANJARO` (1145 px) und `IN THE NON-ATTACHMENT` (1065 px).
+Lange Wörter nebeneinander passen nicht — die Alternativen wären zwei Zeilen
+(hat er am 26.11. ausgeschlossen) oder kleinere Schrift an der Stelle (am
+20.10. ausgeschlossen: *fällt auf*). Also bleibt das Wort allein, und ich sage
+ihm die Zahl dazu, statt es stillschweigend zu lassen.
+→ betrifft: content-*
+
+## 15.12.2026 — Wortzeiten nur dort anfassen, wo gemessene Stille liegt
+
+Gegenprobe zur Warnung vom 11.12.: statt flächendeckend zu rastern, wird nur
+ein Wort angefasst, dessen Anfang in **gemessener Stille** liegt (Pegel unter
+−42 dB, Pausen ab 0,03 s). Das waren **29 von 355** Wörtern statt 122 von 181.
+
+Woran man sieht, dass `large-v3` an solchen Stellen nichts gemessen hat: es
+verteilt die Wörter gleichmässig. „If I was to sum" stand bei 14,18 / 14,62 /
+15,06 / 15,50 — **exakt 0,44 s Abstand**, während der Ton erst bei 15,335
+einsetzt. Eine solche Reihe wird als Ganzes auf die Strecke zwischen
+Toneinsatz und dem nächsten sicher sitzenden Wort gelegt.
+
+Ergebnis an der Lieferung: 148 von 150 Einblendungen beginnen mit dem Ton,
+Median 0,000 s, grösster Vorlauf 0,469 s (vorher 1,155 s).
+→ betrifft: content-*, alle, die Untertitel aus Whisper bauen
+
+## 15.12.2026 — Beim `concat -c copy` muss der Tonkodierer derselbe sein
+
+Ein Fensterstück neu geschnitten und dabei `-c:a flac` geschrieben, während die
+beiden anderen Stücke `pcm_s16le` tragen. `ffmpeg -f concat -c copy` meldet
+**nichts** und schreibt eine Datei, die sich normal öffnen lässt — nur klingt
+alles ab dem zweiten Stück wie Rauschen: **−10 dB RMS, konstant über Sekunden**.
+Sprache schwankt, ein konstanter Pegel ist nie Sprache.
+
+Gefunden, weil die Sprechblöcke plötzlich absurd lang waren (2,87 s statt
+0,6 s). Die Prüfung dafür kostet eine Zeile und gehört vor jede Messung auf
+einer frisch zusammengesetzten Datei:
+
+    ffprobe -v error -show_entries stream=codec_name -of csv=p=0 teil.mkv
+
+Alle Teile müssen denselben Tonkodierer nennen. Und: RMS über 2 s an vier
+Stellen messen — liegt er über −20 dB oder schwankt er nicht, stimmt etwas
+nicht.
+→ betrifft: content-*, alle, die Fenster aus mehreren Stücken bauen
+
+## 15.12.2026 — Welcher Toneinsatz zu einem Wort gehört
+
+Seine Beanstandung: *„bei 0:20 sagt er and und das Wort kommt viel zu spät"*.
+Gemessen: „and" liegt als **eigener Sprechlauf von 0,62 s** im Ton, und auf
+diesem Lauf lag **kein einziges Wort** — die Schrift stand 1,7 s später.
+
+Ursache war meine eigene Regel vom Vormittag: *ein Wort, das in Stille
+beginnt, wandert auf den nächsten Toneinsatz*. „Nächster" heisst dort
+**hinter** der falschen Zeit — und die falsche Zeit lag schon hinter dem
+richtigen Lauf. Die Regel hat das Wort also von seinem Ton **weg**geschoben.
+
+Die Regel, die jetzt gilt, fasst zwei Dinge an und sonst nichts:
+1. ein Sprechlauf **ohne ein Wort darauf** ist ein gesprochenes Wort ohne
+   Schrift — die Wörter, die ihm näher sind als jedem anderen Lauf, kommen
+   darauf;
+2. ein Wort, das **vor** seinem Lauf beginnt, wird auf den Laufanfang gezogen
+   (bis 0,80 s, eine ganze Reihe als Ganzes mit ihren Abständen).
+
+Zahlen an dieser Lieferung: **20 von 347** Wortzeiten angefasst. Zum Vergleich
+die beiden verworfenen Entwürfe: „nächster Einsatz" fasste 29 an und schob das
+„and" falsch; „ganze Läufe neu verteilen" fasste **142 von 347** an, um 11
+Wörter zu verbessern — das ist wieder die Umrasterung vom 12.12. in neuem
+Gewand. Wenig anfassen ist hier kein Geiz, sondern die Bedingung dafür, dass
+die richtigen Zeiten richtig bleiben.
+→ betrifft: content-*, alle, die Untertitel aus Whisper bauen
 # Shorts I — Messungen und Lehren
 
 ## Renderschleife beschleunigt: gemessen, nicht geschaetzt (26.11.2026)

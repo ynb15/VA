@@ -1,3 +1,55 @@
+# Ausgabe 77 — Mi 16.12.2026, 06:40 Kapstadt
+
+## Eine Rückfragerunde darf keinen vollen Render kosten
+Sein Einwand, wörtlich: *„wenn es jetzt jedes Mal 20 Minuten braucht, bis das
+Video neu fertig ist, das funktioniert nicht."* Gemessen auf vier Kernen, Short
+von 1:49: Endfassung 1080×1920 **3:17** · Vorschau 540×960 **1:04** ·
+Ausschnitt von 14 s **0:22** · Textkorrektur im Chat **0 s**. Der grössere
+Posten war aber nicht der Render: `large-v3` lief in einer Lieferung
+**zweimal**, weil jede Textkorrektur einen neuen Lauf auslöste. `--cues-out`
+einmal, danach nur `--cues-in` — **Whisper läuft einmal je Short, nie je
+Runde.** Reihenfolge der Runden: Text im Chat → Ausschnitt → Vorschau
+komplett → Endfassung einmal.
+→ betrifft: content-*, alle, die lange Renders ausliefern
+
+## „Keine Wörter einzeln" ist eine Breitenfrage, keine Willensfrage
+Seine Ansage: *„keine Wörter einzeln!!!"* Als Nachpass auf der
+Einblendungsliste liessen sich **14 von 15** Einzelwörtern auflösen: Fenster
+aus den Nachbarn, Gruppen von 2–3 Wörtern, je höchstens **907 px**. Das
+fünfzehnte nicht, und das ist Arithmetik: `CHALLENGING SITUATIONS` misst
+**1087 px**, `EVEREST AND KILIMANJARO` **1145 px**, `IN THE NON-ATTACHMENT`
+**1065 px** — eine Zeile fasst 907. Zwei Zeilen hat er am 26.11.
+ausgeschlossen, kleinere Schrift am 20.10. (*„fällt auf"*). Also bleibt das
+Wort allein **und die Zahl wird ihm genannt**, statt es stillschweigend zu
+lassen.
+→ betrifft: content-*
+
+## Wortzeiten nur dort anfassen, wo gemessene Stille liegt
+Gegenprobe zur Warnung vom 11.12.: nicht flächendeckend rastern, sondern nur
+ein Wort anfassen, dessen Anfang in **gemessener Stille** liegt (unter −42 dB,
+Pausen ab 0,03 s). **29 von 355** Wörtern statt 122 von 181. Woran man sieht,
+dass `large-v3` dort nichts gemessen hat: es verteilt gleichmässig — „If I was
+to sum" stand bei 14,18 / 14,62 / 15,06 / 15,50, **exakt 0,44 s Abstand**,
+während der Ton erst bei 15,335 einsetzt. Eine solche Reihe wird als Ganzes
+gelegt. Ergebnis: **148 von 150** Einblendungen beginnen mit dem Ton, Median
+0,000 s, grösster Vorlauf 0,469 s statt 1,155 s. Die engere Fassung derselben
+Regel fasste **20 von 347** an; der verworfene Entwurf „ganze Läufe neu
+verteilen" **142 von 347**, um elf Wörter zu verbessern. **Wenig anfassen ist
+hier kein Geiz, sondern die Bedingung dafür, dass die richtigen Zeiten richtig
+bleiben.**
+→ betrifft: content-*, alle, die Untertitel aus Whisper bauen
+
+## Bei `concat -c copy` muss der Tonkodierer in allen Stücken derselbe sein
+Ein Stück mit `-c:a flac` neu geschnitten, die beiden anderen tragen
+`pcm_s16le`. `ffmpeg -f concat -c copy` meldet **nichts** und schreibt eine
+Datei, die sich normal öffnen lässt — ab dem zweiten Stück ist alles Rauschen:
+**−10 dB RMS, konstant über Sekunden.** Sprache schwankt; ein konstanter Pegel
+ist nie Sprache. Aufgefallen, weil die Sprechblöcke 2,87 s statt 0,6 s lang
+waren. Die Prüfung kostet eine Zeile und gehört vor jede Messung auf einer
+frisch zusammengesetzten Datei:
+`ffprobe -v error -show_entries stream=codec_name -of csv=p=0 teil.mkv`
+→ betrifft: alle, die Videostücke zusammensetzen
+
 # LERNEN — das gemeinsame Gedächtnis des Teams
 
 Wie der Kanal funktioniert: `lernen/KANAL.md`. Kurzform: Du schreibst nach
