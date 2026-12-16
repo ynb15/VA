@@ -10322,3 +10322,36 @@ Und die inhaltliche Folge war teuer: ohne den Faden hätte die Nachricht Round 2
 *„once the arm's back, when I'm next in the States"* angeboten — **hinter den
 Stand zurück**, denn am 28.11. stand dort schon *„Burning Man 2027 … round
 no. 2"*, von Rick beantwortet mit *„Maybe see you next year!"*
+
+## 16.12.2026: Kanal zuerst fragen, Fenster bis zum letzten behaupteten Tag
+
+Zwei Fehler an einer einzigen Nachricht an Rob Paddock, beide vermeidbar.
+
+**1. Ich habe den Kanal geraten.** Er sagte *„eine Nachricht an meinen Mentor
+Rob"*; ich habe daraus eine Mail gemacht, im Postfach nach einem Faden gesucht
+und gemeldet, es gebe keinen. Es gibt keinen, **weil die Kommunikation mit Rob
+über WhatsApp läuft.** Damit war auch das falsche Register im Spiel: gelesen
+gehörte `voice/whatsapp-register.md`, nicht der Mailfaden. Was daraus folgte
+und zu streichen war: Fettdruck auf den Ziffern, und *„I've attached the email
+thread"* — auf WhatsApp hängt nichts an, man schickt es hinterher.
+
+**Die Regel:** steht der Kanal nicht fest, entscheidet **nicht** die Form des
+Entwurfs, sondern der Verlauf mit dieser Person. Finde ich keinen Mailfaden mit
+jemandem, zu dem er laufenden Kontakt hat, ist die erste Schlussfolgerung
+**„anderer Kanal"**, nicht „kein Kontakt".
+
+**2. Ich habe über einen Tag geurteilt, den ich nicht angesehen hatte.** Ich
+schrieb, Robs Einladung für **Fr 15.01.2027** sei unbeantwortet. Sie ist
+angenommen und steht in seinem Kalender. Beim Durchgang um 15:56 hatte ich ein
+Fenster vom 15. bis 22.12. gelesen — und dann eine Behauptung über den
+15. Januar aufgestellt.
+
+**Die Regel steht seit Oktober im Auftrag und ich habe sie gebrochen:** *„Read
+both calendars with a window that reaches the last day the board makes a claim
+about."* Also umgekehrt gelesen: **über einen Tag außerhalb des geholten
+Fensters wird nichts behauptet.** Entweder das Fenster erweitern oder den Satz
+weglassen.
+
+**Und es ist derselbe Griff wie bei Monique am selben Tag** — ein Termin als
+offen gemeldet, der im Kalender stand. Zweimal an einem Tag, beide Male, weil
+ich meinen eigenen Merkstand für die Quelle gehalten habe.

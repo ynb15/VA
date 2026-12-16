@@ -226,3 +226,14 @@ gesucht, nie nur über den Namen — seine Betreffzeilen tragen Orte, keine Name
 leer zurückkommt.** Eine Namenssuche mit vielen Treffern, von der nur der
 Anfang gelesen wurde, beweist nichts. Seine Rüge dazu: *„Dein Ernst Digga?
 Schau genau hin!"*
+
+## Kein Mailfaden heißt anderer Kanal, nicht kein Kontakt (16.12.2026)
+
+Findet sich zu jemandem, mit dem er laufenden Kontakt hat, **kein** Mailfaden,
+ist die erste Schlussfolgerung **„anderer Kanal"** — bei Rob Paddock läuft
+alles über WhatsApp. Erst danach kommt „kein Kontakt". Der Kanal entscheidet
+auch, welches Register vorher gelesen wird.
+
+**Dazu:** über einen Tag, der außerhalb des geholten Kalenderfensters liegt,
+wird nichts behauptet. Entweder das Fenster bis zu diesem Tag erweitern oder
+den Satz weglassen.
