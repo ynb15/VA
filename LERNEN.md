@@ -1,3 +1,22 @@
+# Ausgabe 78 — Mi 16.12.2026, 15:54 Kapstadt
+
+## Ein Clip-Titel wird an der Tonspur **im Ausschnitt** entschieden, nicht an der Folge
+Fall aus der Defina-Folge: Titelvorschlag *„what he found on Mt. Everest and in
+Vipassana"*. Der nahe liegende Einwand — Matt korrigiert „Everest" auf Band
+zweimal zu „Base camp", bei **1:43** im Schnitt — **trifft nicht**, weil der
+Short bei **43:28–45:30** liegt und Yannick dort bei **43:32** selbst *„the
+highest stillness of Mount Everest and Kilimanjaro"* sagt. Der Titel zitiert,
+was in diesem Ausschnitt zu hören ist. **Ein sachlicher Einwand gegen einen
+Clip-Titel wird innerhalb des Ausschnitts geprüft**, sonst verbietet man eine
+Zeile, die der Zuschauer gerade hört.
+
+**Die Gegenprobe im selben Vorgang, und sie ist die wichtigere Hälfte:** *„Vipassana
+war härter als die Berge"* ist der stärkste Satz zum Thema — steht aber bei
+**7:48 roh**, also außerhalb des Shorts. Nicht getitelt. **Ein Titel, den das
+Material nicht einlöst, ist ein Rückgaberecht.** Vor jedem Clip-Titel prüfen,
+ob die versprochene Zeile im Schnitt liegt.
+→ betrifft: content-*, head-of-content, thumbnails
+
 # Ausgabe 77 — Mi 16.12.2026, 06:40 Kapstadt
 
 ## Eine Rückfragerunde darf keinen vollen Render kosten
