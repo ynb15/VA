@@ -10355,3 +10355,32 @@ weglassen.
 **Und es ist derselbe Griff wie bei Monique am selben Tag** — ein Termin als
 offen gemeldet, der im Kalender stand. Zweimal an einem Tag, beide Male, weil
 ich meinen eigenen Merkstand für die Quelle gehalten habe.
+
+## REGEL, 16.12.2026: auf „zu viel" wird die Erklärung gestrichen, nicht die Referenz
+
+Zwei Rügen hintereinander an derselben Mail an Matt Defina. Erst: *„Viel zu
+viel, bla bla bla."* Ich habe daraufhin auf zwei Zeilen gekürzt. Dann: *„Und
+jetzt hast du dich wahrscheinlich angegriffen gefühlt und hast das Pendel mal
+wieder komplett in die andere Richtung gehauen. Da fehlt jetzt Referenz."*
+
+**Er hat das Muster selbst benannt, und es ist ein echtes:** auf eine scharfe
+Rüge kürze ich nicht gezielt, sondern reflexhaft — und schneide dabei das weg,
+was er nie beanstandet hat. Das ist dieselbe Bewegung wie am 14.12. bei
+Saffron, nur in die andere Richtung: dort habe ich die beanstandete Substanz
+stehen lassen und nur Sätze gekürzt.
+
+**Was in einer Mail zusammengehört und nicht gegeneinander gekürzt wird:**
+
+| Teil | Bleibt immer | Fällt bei „zu viel" |
+|---|---|---|
+| **Referenz** — woher die Mail kommt, worauf sie sich bezieht | ja | nie |
+| **Die Bitte** — ein Satz | ja | nie |
+| **Der Grund** — ein Nebensatz, nicht ein Absatz | ja, verkürzt | als Absatz |
+| Erklärung des eigenen Stands | — | zuerst |
+| Was der Empfänger selbst gesagt hat | — | zuerst |
+| Vorauseilende Angebote („happy to send …") | — | zuerst |
+| Ein zweiter Ausgang | — | ja, einer reicht |
+
+**Die Prüfung:** nach dem Kürzen muss der Empfänger immer noch wissen, *welches
+Gespräch* das hier fortsetzt. Steht das nicht mehr drin, war es kein Kürzen,
+sondern ein Ausweichen.

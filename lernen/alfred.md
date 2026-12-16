@@ -237,3 +237,18 @@ auch, welches Register vorher gelesen wird.
 **Dazu:** über einen Tag, der außerhalb des geholten Kalenderfensters liegt,
 wird nichts behauptet. Entweder das Fenster bis zu diesem Tag erweitern oder
 den Satz weglassen.
+
+## „Zu viel" heißt: Erklärung weg, Referenz bleibt (16.12.2026)
+
+Auf eine scharfe Rüge nicht reflexhaft auf das Minimum kürzen — sonst fällt
+genau das weg, was nie beanstandet war. Sein Satz dazu: *„jetzt hast du das
+Pendel mal wieder komplett in die andere Richtung gehauen. Da fehlt jetzt
+Referenz."*
+
+**Bleibt immer:** woher die Nachricht kommt (die Referenz), die Bitte als ein
+Satz, der Grund als **Nebensatz**.
+**Fällt zuerst:** der eigene Stand als Absatz, was der Empfänger selbst gesagt
+hat, vorauseilende Angebote, ein zweiter Ausgang.
+
+**Prüfung nach dem Kürzen:** weiß der Empfänger noch, welches Gespräch das
+fortsetzt? Wenn nein, war es kein Kürzen, sondern ein Ausweichen.
