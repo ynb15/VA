@@ -10384,3 +10384,45 @@ stehen lassen und nur Sätze gekürzt.
 **Die Prüfung:** nach dem Kürzen muss der Empfänger immer noch wissen, *welches
 Gespräch* das hier fortsetzt. Steht das nicht mehr drin, war es kein Kürzen,
 sondern ein Ausweichen.
+
+## REGEL, 16.12.2026: eine fehlende Tatsache wird geholt, nicht erfragt
+
+Seine Frage, nachdem ich ihn zum zweiten Mal an einem Tag nach etwas gefragt
+hatte, das ich selbst hätte nachsehen können: *„Und da frage ich mich, warum
+bist du dann nicht einfach proaktiv? Kannst du das einstellen, dass du dann
+einfach proaktiv bist bei solchen Sachen?"*
+
+**Beide Fälle desselben Tages hatten dieselbe Ursache — Abbrechen an der ersten
+leeren Stelle:**
+
+- Rick Strassman: *„Ich finde keinen Faden"* — statt über die Adresse zu suchen.
+- Der virale Kingsbury-Clip: *„steht nicht in meinen Akten"* — statt den Kanal
+  aufzumachen.
+
+**Die Regel:** was messbar ist, hole ich an der Quelle, bevor ich ihn frage.
+Aufrufzahlen, Daten, Preise, Fristen, Seiteninhalte, Kalendereinträge,
+Mailfäden. **Ihn fragen ist der letzte Schritt, nicht der erste.** Eine
+Rückfrage ohne vorherigen Griff an die Quelle ist eine Rückfrage in
+Verkleidung — derselbe Ausdruck, den der Contentplan für Aufträge ohne Angaben
+benutzt.
+
+**Wo ich stehenbleibe, unverändert:** alles, was rausgeht. Und alles, was seine
+Entscheidung ist statt meiner Recherche. **Eine Zahl hole ich. Eine Richtung
+nicht.**
+
+### Wie man die Shorts des Kanals ausliest
+
+Für das nächste Mal, damit es keine Rückfrage mehr braucht:
+
+    curl -sL "https://www.youtube.com/@yannick-noah/shorts" \
+      -H "Accept-Language: en-US,en" -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+
+Titel **und** Aufrufe stehen gemeinsam in `accessibilityText`, in der Form
+`"<Titel>, 1.3 thousand views - play Short"`. Dort beide herauslesen, nicht
+`videoId` mit der nächstgelegenen Zahl paaren — **die Paarung über die Nähe im
+HTML ist um eine Karte verschoben** und liefert falsche Zahlen.
+
+**Stand 16.12.2026:** 48 Shorts sichtbar, stärkster Kingsbury-Short *„His Last
+Fight In The UFC"* mit **1.300**, stärkster Short des Kanals *„The Biggest
+Scandal in the German School System"* mit **2.700**. Was auf Instagram oder
+TikTok läuft, ist von hier aus nicht lesbar.
