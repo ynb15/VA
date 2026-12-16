@@ -10426,3 +10426,38 @@ HTML ist um eine Karte verschoben** und liefert falsche Zahlen.
 Fight In The UFC"* mit **1.300**, stärkster Short des Kanals *„The Biggest
 Scandal in the German School System"* mit **2.700**. Was auf Instagram oder
 TikTok läuft, ist von hier aus nicht lesbar.
+
+### Nachtrag zur Proaktivitäts-Regel, 16.12.2026: die Zweige der Agenten sind eine Quelle
+
+Sein zweiter Hinweis am selben Abend: *„du könntest halt auch einfach mal mit
+dem YouTube-Manager, mit dem anderen Agenten dich kurz schließen. Der wird dir
+sicherlich sagen können, welcher davon der virale Clip ist. Wir sind wieder bei
+der Proaktivität."*
+
+**Richtig, und es geht sogar ohne ihn zu wecken.** Ich kann jede Datei jedes
+Zweiges lesen — das steht seit dem 10.12. im Handbuch und ich habe es trotzdem
+nicht benutzt:
+
+    git fetch -q origin claude/youtube-manager
+    git ls-tree -r --name-only origin/claude/youtube-manager | grep -i kingsbury
+    git show origin/claude/youtube-manager:drafts/kingsbury/kommentar-reaction.md
+
+**Innerhalb von zwei Griffen beantwortet**, wofür ich ihn zweimal gefragt
+hatte: der virale Clip ist *„This UFC Fighter took 30g of Magic Mushrooms"*.
+Beleg sind vier Entwürfe für Kommentarantworten darunter und ein Kommentar
+unter dem **Reaction-Video** darauf, *„Disrespecting Psychedelics 101"* von
+The Cultured Club (`ZL4eKn3MD5Q`), 17 Minuten über vier Minuten Clip.
+
+**Die Reihenfolge, wenn mir eine Tatsache aus fremdem Fach fehlt:**
+
+1. **Zweig des zuständigen Agenten lesen** — kostet zwei Befehle, weckt
+   niemanden, keine Wartezeit.
+2. Reicht das nicht: Agenten per `create_trigger` fragen.
+3. **Erst dann** ihn fragen.
+
+**Beobachtung nebenbei, ungeprüft:** in `kommentar-reaction.md` steht die
+Vollfolge als `JaOju2tb-CI` (2:01:28). Meine eigene Auslesung der
+Videos-Übersicht hatte sie als `0LDNrFI1XwU` geführt — **meine Paarung von ID
+und Titel auf dieser Seite ist um eine Karte verschoben**, dieselbe
+Verschiebung wie bei den Aufrufzahlen. Die ID des Fach-Agenten ist die
+bessere Quelle.

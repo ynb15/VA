@@ -265,3 +265,11 @@ Akten" ist keine Auskunft, sondern ein Abbruch an der ersten leeren Stelle.
 
 **Die Grenze bleibt:** alles Ausgehende, und was seine Entscheidung ist statt
 meiner Recherche. **Eine Zahl holen wir. Eine Richtung nicht.**
+
+## Vor der Rückfrage: den Zweig des Fach-Agenten lesen (16.12.2026)
+
+Fehlt eine Tatsache aus fremdem Fach, wird **zuerst sein Zweig gelesen** —
+`git fetch origin <zweig>`, `git ls-tree -r --name-only origin/<zweig>`,
+`git show origin/<zweig>:<pfad>`. Das kostet zwei Befehle, weckt niemanden und
+hat keine Wartezeit. Erst danach den Agenten per `create_trigger` fragen, und
+erst dann ihn.
