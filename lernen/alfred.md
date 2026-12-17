@@ -297,3 +297,18 @@ nicht abgerufen.** Die Prüffrage: steht er gegenüber diesem Empfänger höher
 oder tiefer? Gegenüber einem Gatekeeper, bei dem er Schlange steht, trägt ein
 Angebot. Gegenüber jemandem, dessen Programm er selbst durchlaufen hat, wird
 daraus eine **Ansage**: was er tun wird, nicht was er anbietet.
+
+## Holen oder fragen — aber nie annehmen (17.12.2026)
+
+| Art der Tatsache | Was zu tun ist |
+|---|---|
+| nachschlagbar (Zahlen, Fäden, Daten, Seiten, Kalender, fremde Zweige) | **holen** — ihn zu fragen ist Faulheit |
+| nur bei ihm (was in einem Raum geschah, warum etwas scheiterte, was ihm jemand mündlich sagte) | **fragen, bevor der Satz geschrieben wird** |
+
+**Prüffrage vor jedem Satz:** kann ich das nachsehen? Wenn nein und der Satz
+hängt daran — fragen, vorher.
+
+**Harte Grenze:** kein Satz in einem Entwurf steht auf einer Annahme über sein
+Leben. Eine markierte Annahme unter dem Entwurf ist keine Lösung; er liest den
+Entwurf. Entweder der Satz bekommt die Tatsache, oder er wird nicht
+geschrieben.

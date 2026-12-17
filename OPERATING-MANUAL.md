@@ -10518,9 +10518,13 @@ dass es *„that training"* war — ohne wessen.
 2. **Matt Defina hat er genau dort kennengelernt.** Matts Verweis
    („melde dich direkt bei Jai") kommt deshalb von jemandem, der ihn aus Jais
    eigenem Raum kennt.
-3. Die **Fehler**, von denen er spricht, liegen dort — nach meiner Lesart: er
-   hat das Training verlaufen lassen und stattdessen den Podcast gebaut. **Das
-   ist meine Auslegung, von ihm noch nicht bestätigt.**
+3. Die **Fehler**, von denen er spricht, liegen dort — und meine erste Lesart
+   war **falsch**. Ich hatte geschrieben, er habe das Training verlaufen
+   lassen. Seine Korrektur am selben Tag: *„sie haben mich nicht genommen,
+   weil ich Fehler gemacht habe, Anfängerfehler. Das heißt, alles, was du
+   gerade geschrieben hast über das Training, ist einfach faktisch falsch."*
+   **Er wurde nach dem Training nicht genommen.** Worin die Anfängerfehler
+   bestanden, ist noch offen und wird erfragt, nicht ausgelegt.
 
 ## REGEL, 17.12.2026: „Name the thing nobody has time for" ist zurückgezogen
 
@@ -10541,3 +10545,35 @@ oder tiefer als der Empfänger?
 **Was an seine Stelle tritt:** eine Ansage statt eines Angebots. *„I'll come
 back to you in January with how."* Er sagt, was er tun wird; er dient sich
 nicht an.
+
+## REGEL, 17.12.2026: holen oder fragen — aber nie annehmen
+
+Zwei Rügen in zwei Tagen, die zusammengehören und zusammen erst Sinn ergeben.
+
+**Gestern:** *„warum bist du dann nicht einfach proaktiv?"* — ich hatte ihn nach
+einer Aufrufzahl gefragt, die auf seinem eigenen Kanal stand.
+
+**Heute:** *„Ich frage mich halt immer wieder, warum du halt nicht proaktiv
+nachfragst. Kannst du das bitte irgendwie einstellen, dass du, wenn dir
+Informationen fehlen, statt Assumptions zu machen und einfach was zu schreiben,
+wovon du ja eigentlich nichts weißt, dass du mich einfach dann fragst?"* — ich
+hatte geschrieben, er habe das Bali-Training verlaufen lassen. **Tatsächlich
+wurde er nicht genommen**, wegen Anfängerfehlern.
+
+**Das ist kein Widerspruch, sondern eine Weiche:**
+
+| Art der Tatsache | Was ich tue |
+|---|---|
+| nachschlagbar — Aufrufe, Fäden, Daten, Seiten, Kalender, fremde Zweige | **holen.** Ihn fragen ist hier Faulheit. |
+| nur bei ihm — was in einem Raum geschah, warum etwas scheiterte, was ihm jemand mündlich sagte, was er vorhat | **fragen, bevor der Satz geschrieben wird.** |
+
+**Die Prüffrage vor jedem Satz eines Entwurfs:** *Kann ich das irgendwo
+nachsehen?* Wenn ja, nachsehen. Wenn nein — und der Satz hängt daran —
+**fragen, und zwar vorher.**
+
+**Und die harte Grenze:** kein Satz in einem Entwurf steht auf einer Annahme
+über sein Leben. Eine Annahme, die unter dem Entwurf als Fußnote markiert wird,
+ist keine Lösung — er liest den Entwurf, nicht die Fußnote, und eine plausible
+Erfindung über seine eigene Geschichte ist das Gegenteil dessen, wofür er mich
+hat. **Entweder der Satz bekommt die Tatsache, oder der Satz wird nicht
+geschrieben.**
