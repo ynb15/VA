@@ -286,3 +286,14 @@ Bei einer Zusage, einem Angebot oder einer Bitte wird das sehr wohl geprüft.
 **Dazu:** ein Braindump ist **Inhalt, kein Wortlaut.** Eine Formulierung, die er
 gesprochen hat, wird nicht abgeschrieben, sondern besser geschrieben — außer er
 kennzeichnet sie als seinen Satz oder sie stammt aus einem seiner Texte.
+
+## Eine Formel altert (17.12.2026)
+
+*„Name the thing nobody has time for and I'll build it, free"* war seine eigene
+Zeile vom 17.11. Heute: *„viel zu ankriecherisch, viel zu low status."*
+
+**Eine Wendung, die dreimal funktioniert hat, wird beim vierten Mal geprüft,
+nicht abgerufen.** Die Prüffrage: steht er gegenüber diesem Empfänger höher
+oder tiefer? Gegenüber einem Gatekeeper, bei dem er Schlange steht, trägt ein
+Angebot. Gegenüber jemandem, dessen Programm er selbst durchlaufen hat, wird
+daraus eine **Ansage**: was er tun wird, nicht was er anbietet.

@@ -10501,3 +10501,43 @@ keine."**
 **Inhalt**, nicht Wortlaut. Wörtlich übernommen wird nur, was er als seinen
 Satz kennzeichnet oder was aus einem seiner eigenen Texte stammt. Alles andere
 schreibe ich besser, als er es gesprochen hat — dafür bin ich da.
+
+## TATSACHE, 17.12.2026: das Bali-Training war Art of Mondays' Facilitator-Training
+
+Er musste es mir sagen: *„damit meine ich ja meine Fehler auf Bali, wo ich bei
+Art of Mondays im Facilitator-Training drin war. Kannst du dich noch dran
+erinnern? Das sind wichtige Informationen, die solltest du eigentlich
+abgespeichert haben."* Hatte ich nicht. Im Repo stand nur, dass er **Matt
+Defina auf Bali getroffen** hat (*„About a year ago, I met Matt in Bali"*) und
+dass es *„that training"* war — ohne wessen.
+
+**Damit hängen drei Dinge zusammen, die vorher getrennt herumlagen:**
+
+1. Er war **im Facilitator-Training von Art of Mondays**, also innerhalb von
+   Jai Howitts eigenem Programm. Er ist kein Fremder, der hineinwill.
+2. **Matt Defina hat er genau dort kennengelernt.** Matts Verweis
+   („melde dich direkt bei Jai") kommt deshalb von jemandem, der ihn aus Jais
+   eigenem Raum kennt.
+3. Die **Fehler**, von denen er spricht, liegen dort — nach meiner Lesart: er
+   hat das Training verlaufen lassen und stattdessen den Podcast gebaut. **Das
+   ist meine Auslegung, von ihm noch nicht bestätigt.**
+
+## REGEL, 17.12.2026: „Name the thing nobody has time for" ist zurückgezogen
+
+Der Satz stammt aus seiner eigenen Mail an Gabby vom 17.11.: *„what's the piece
+on the book list nobody has time for? Name it and I'll build it, free. You
+judge it afterwards."* Ich habe ihn seitdem als seinen Standardabschluss
+benutzt. Seine Ansage heute: *„Kannst du bitte aufhören zu schreiben, name the
+thing nobody has time for and I'll build it free. Das ist viel zu
+ankriecherisch, viel zu low status."*
+
+**Die Lehre ist nicht, dass der Satz nie gut war, sondern dass ein Register
+altert.** Was im November gegenüber einem Gatekeeper funktioniert hat, bei dem
+er Schlange stand, ist gegenüber jemandem falsch, dessen Programm er selbst
+durchlaufen hat. **Eine Formel, die ich dreimal benutzt habe, wird beim vierten
+Mal geprüft, nicht abgerufen** — und zwar an der Frage: steht er hier höher
+oder tiefer als der Empfänger?
+
+**Was an seine Stelle tritt:** eine Ansage statt eines Angebots. *„I'll come
+back to you in January with how."* Er sagt, was er tun wird; er dient sich
+nicht an.
