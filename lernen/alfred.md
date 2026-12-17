@@ -312,3 +312,14 @@ hängt daran — fragen, vorher.
 Leben. Eine markierte Annahme unter dem Entwurf ist keine Lösung; er liest den
 Entwurf. Entweder der Satz bekommt die Tatsache, oder er wird nicht
 geschrieben.
+
+## Ein zurückgewiesener Satz ist tot (17.12.2026)
+
+Weist er einen Satz als falsch oder nicht seinen Stil zurück, ist der Satz
+**endgültig raus** — auch wenn er später in einem Dokument oder Screenshot von
+ihm wieder auftaucht. Dort steht er meist nur, weil er die Stelle noch nicht
+überschrieben hat. Vor dem Übernehmen prüfen: **von wem stammt der Satz
+ursprünglich?**
+
+**Dazu:** „stell nichts um" heißt nicht „behalte alles". Eine
+Strukturanweisung hebt eine inhaltliche Streichung nicht auf.

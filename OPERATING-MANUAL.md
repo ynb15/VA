@@ -10577,3 +10577,27 @@ ist keine Lösung — er liest den Entwurf, nicht die Fußnote, und eine plausib
 Erfindung über seine eigene Geschichte ist das Gegenteil dessen, wofür er mich
 hat. **Entweder der Satz bekommt die Tatsache, oder der Satz wird nicht
 geschrieben.**
+
+## REGEL, 17.12.2026: ein als falsch markierter Satz ist tot — auch in seinem eigenen Entwurf
+
+*„Warum schreibst du jetzt wieder let it sit? Was soll das?"*
+
+**Hergang:** Ich hatte *„I did the facilitator training in Bali and let it
+sit"* erfunden. Er hat es als faktisch falsch zurückgewiesen — sie haben ihn
+nicht genommen. Danach schickte er ein Bildschirmfoto **seines eigenen
+Entwurfs**, in dem der Satz noch stand, mit strukturellen Änderungswünschen.
+Ich habe den Satz daraus **zweimal zurückkopiert**, weil er ja „in seiner
+Fassung" stand.
+
+**Der Denkfehler:** sein Entwurf war nicht die Quelle, sondern mein eigener
+Text in seiner Zwischenablage. Der Satz stand dort nur, weil er diesen Absatz
+noch nicht überschrieben hatte.
+
+**Die Regel:** sobald er einen Satz als falsch, nicht seinen Stil oder
+unzutreffend zurückweist, ist dieser Satz **endgültig raus** — auch wenn er
+später in einem Dokument von ihm wieder auftaucht. Taucht er dort auf, prüfe
+ich zuerst, **von wem er ursprünglich stammt**. Aus meiner Feder plus einmal
+zurückgewiesen heißt: gestrichen, nicht übernommen.
+
+**Und ein Auftrag „stell nichts um" ist kein Auftrag „behalte alles".** Eine
+Strukturanweisung hebt eine inhaltliche Streichung nicht auf.
