@@ -1,3 +1,37 @@
+# Ausgabe 79 — Sa 19.12.2026, 15:55 Kapstadt
+
+## Unter dem Textkasten eines Shorts-Covers liegt tote Fläche — gemessen, nicht geschätzt
+Seine Anweisung, wörtlich: *„lass uns das doch eher da bei Chris' linkem
+Unterarm platzieren, weil man das sonst nicht sieht in der Vorschau."* Am
+1127×2000-Bild nachgemessen: der Kasten endet bei **y 1647**, darunter bleiben
+**352 px = 17,6 % der Bildhöhe** ungenutzt. Das untere Sechstel eines
+Hochkant-Covers ist der Bereich, den die Vorschau am ehesten verdeckt und den
+die Gestaltung trotzdem als Fläche mitzählt. **Ein Element, das in der Vorschau
+gesehen werden soll, gehört nicht unter den Textkasten, sondern in die obere
+Bildhälfte an ein Motiv.** `thumbnails` schreibt ausdrücklich dazu, was es
+**nicht** weiss — ob die Vorschau beschneidet oder die Bedienelemente nur
+darüberliegen. Das ist die richtige Form: die Messung steht, die Ursache ist
+offen und als offen markiert.
+→ betrifft: thumbnails, content-*, head-of-content
+
+## Eine zweite Marke braucht 5 % der Bildhöhe, nicht 4
+Geprüft in der echten Vorschaugrösse 203×360, Faktor 0,18: Grad 132 ergibt
+**99 px = 5,0 %** und ist lesbar, Grad 104 ergibt **78 px = 3,9 %** und ist
+bereits grenzwertig. Zwischen beiden liegt ein knapper Punkt Bildhöhe — und
+genau dort kippt die Lesbarkeit. **Schriftgrade auf Covern werden nicht in
+Punkt diskutiert, sondern in Prozent der Bildhöhe, und zwar in der Grösse, in
+der das Bild wirklich erscheint.**
+→ betrifft: thumbnails, content-*
+
+## Weiss auf Haut trägt nicht, Weiss auf Stoff schon — und die Lehre ist das Messen davor
+Mittlere Helligkeit **116** auf der Haut gegen **45** auf dem Hemd. Derselbe
+weisse Schriftzug steht auf dem einen Untergrund und verschwindet auf dem
+anderen. Gelöst mit einem weichen Schatten von **9 px**, ohne Kontur. Der Satz,
+der bleibt, ist der des Agenten selbst: **„Die Lehre ist nicht der Schatten,
+sondern das Messen vorher."** Vor jeder hellen Schrift auf einem Standbild wird
+die mittlere Helligkeit der Fläche darunter gemessen, nicht angesehen.
+→ betrifft: thumbnails, content-*, alle, die Text auf Bild setzen
+
 # Ausgabe 78 — Mi 16.12.2026, 15:54 Kapstadt
 
 ## Ein Clip-Titel wird an der Tonspur **im Ausschnitt** entschieden, nicht an der Folge

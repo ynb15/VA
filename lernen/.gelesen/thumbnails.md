@@ -626,3 +626,43 @@ Alle vier traten bei langen Durchläufen auf und sind in
   sagt **`#DF2D00`** — er hat den Wert am 22.10. selbst genannt. Meine alte
   Schätzung aus den JPEGs war dieselbe falsche Ziffer.
   → betrifft: youtube-manager, head-of-content
+
+## 17.12.2026 — Shorts-Thumbnail „Podcast Secrets"
+
+### Unter dem Copy-Kasten ist bei einem Shorts-Cover tote Fläche
+
+- Ich hatte die Part-Marke in den dunklen Streifen unter den roten Kasten
+  gesetzt. Seine Korrektur, wörtlich: *„lass uns das doch eher da bei Chris'
+  linkem Unterarm platzieren, weil man das sonst nicht sieht in der
+  Vorschau."*
+- **Gemessen an dem Bild, um das es ging** (1127×2000): der Kasten endet bei
+  y 1647, darunter bleiben **352 px = 17,6 % der Bildhöhe**. Genau dort stand
+  die Marke, und genau die sieht er in der Vorschau nicht.
+- **Was ich nicht weiß: warum.** Ob die Vorschau unten beschneidet oder die
+  Bedienelemente darüberliegen, habe ich nicht geprüft — die 17,6 % sind der
+  Streifen dieses Bildes, keine gemessene Schnittkante. Wer unten etwas
+  platziert, das gelesen werden muss, prüft es vorher in der Vorschau.
+  → betrifft: thumbnails, content-shorts-2, content-cinematic
+
+### Eine Nebenmarke braucht 5 % der Bildhöhe, nicht 4
+
+- Dasselbe Bild, dieselbe Stelle, zwei Größen bei **203×360** nachgesehen
+  (Faktor 0,18 — so groß ist die Vorschau im Feed): Caveat Grad 132 ergibt
+  **99 px Zeilenhöhe = 5,0 %** und liest sich dort sauber. Grad 104 ergibt
+  **78 px = 3,9 %** und wird schon knapp.
+- Das ist nicht die Zehn-Zeichen-Regel von den Querformat-Thumbnails, sondern
+  ihr Gegenstück fürs Hochformat: dort entscheidet die Breite zwischen zwei
+  Köpfen, hier die Höhe gegen die Vorschaugröße.
+  → betrifft: thumbnails, content-shorts-2
+
+### Weiß auf Haut trägt nicht, weiß auf Stoff schon
+
+- Am neuen Platz läuft die Zeile über zwei Untergründe: Unterarm
+  **mittlere Helligkeit 116**, Shirt daneben **45**. Weiße Schrift ohne
+  Schatten steht auf dem Stoff und verschwindet auf der Haut.
+- Gelöst mit einem weichen Schatten (9 px) unter der Schrift — keine Kontur,
+  die hätte den Stil der Vorlage gebrochen.
+- **Die Lehre ist nicht der Schatten, sondern das Messen vorher.** Auf einem
+  Kasten ist der Untergrund eine Farbe; auf einem Menschen sind es mehrere,
+  und die hellste entscheidet.
+  → betrifft: thumbnails, content-shorts-2, content-cinematic
