@@ -3,52 +3,40 @@
 **Faden:** Australian immigration medicals — HAP ID 50735809 (4 Nachrichten)
 **An:** accounts@airseamed.co.za · **Cc:** bookings@airseamed.co.za
 **Betreff:** keiner, Antwort im Faden. **Kein Signaturblock.**
-**Anrede:** „Howdy Colleen," — wie in seiner Mail vom 15.12.
-**Abbinder:** „Thanks, Yannick" — wie im Faden, nicht „Yannick N. Bernard"
-(das stand nur in der kalten Erstmail).
+
+**Lage, Stand 21.12.:** Er hat mit der Rezeption telefoniert. Der 11.01. ist
+der einzige Termin, den sie haben. Bei den anderen Kliniken hat er angerufen,
+es geht nicht. **Es gibt keine Alternative** — ein neuer Anlauf würde ihn
+noch einmal 10.000 Rand kosten.
 
 ---
 
 Howdy Colleen,
 
-Reception has offered me 11 January and I want to take it - but there's one
-thing I need confirmed before I do.
+I've just spoken to reception - I'm taking the 11 January slot.
 
-11 January is the last day of my 28-day window. So the examinations and the
-upload both have to happen on the day: Medical Examination, Chest X-ray and
-Serum Creatinine with eGFR, all submitted through eMedical on the 11th. A day
-later and I'm out of time.
-
-Can you guarantee everything goes up that day? If yes, I'll confirm the
-appointment straight away. If the creatinine goes to an outside lab, or the
-radiologist's report takes longer than a day, tell me now and I'll look
-elsewhere rather than risk it.
-
-I know bookings are telephonic - I'm not asking you to book by email, only to
-put that one answer in writing.
+One thing I'd like in writing: the 11th is the last day of my 28-day window,
+so all three results have to go up through eMedical that same day. Can you put
+me in the earliest appointment of the day and make sure whoever handles the
+upload knows?
 
 Thanks,
 Yannick
 
 ---
 
-## Was nicht drinsteht
+## Was raus ist, und warum
 
-- **HAP ID und die drei Untersuchungen als Aufzählung.** Die HAP ID steht im
-  Betreff, die drei Untersuchungen standen in seiner Mail vom 12.12. In
-  derselben Kette wird das nicht wiederholt — die drei Namen stehen nur da,
-  weil sie den Satz über den Upload tragen.
-- **Der Preis und die 10-%-Erhöhung.** Nicht mehr relevant: der 11. liegt
-  ohnehin im neuen Jahr.
-- **Eine Entschuldigung dafür, dass er trotz „telephonic bookings only"
-  schreibt.** Stattdessen der Grund in einem Satz, ganz am Ende.
-- **Dass er bereits bei Intercare Tyger Valley anfragt.** Das „I'll look
-  elsewhere" reicht; den Namen zu nennen schwächt es nur.
+- **„If the creatinine goes to an outside lab, or the radiologist's report
+  takes longer"** — seine Ansage: *„hör auf, so viel Blabla da
+  reinzuschreiben."* Dazu kommt: die Klausel war ein Hebel, den es nicht gibt.
+  Er kann nicht woanders hin.
+- **„I'll look elsewhere rather than risk it"** — dasselbe. Eine Drohung, die
+  man nicht einlösen kann, gehört nicht in eine Mail.
+- **Die drei Untersuchungen namentlich** — „all three results" reicht, die
+  Namen stehen seit dem 12.12. im Faden.
+- **Die 10.000 Rand** — sein Risiko, nicht ihres. Es zu nennen schwächt ihn.
 
-## Die eine Unsicherheit, die er kennen muss
-
-Der 11.01. als Fristende ist **meine Lesart**: 28 Tage ab dem 12.12. enden
-rechnerisch Sa 09.01.2027, der Montag kommt aus einer Wochenendregel, die ich
-nicht im Wortlaut belegt habe. Steht in ImmiAccount der 09.01., ist der Termin
-am 11. **zu spät** und die Mail hinfällig. **Vor dem Absenden in ImmiAccount
-nachsehen, was dort als Fälligkeitsdatum steht.**
+**Was stattdessen drin ist:** die Bitte um den frühesten Termin des Tages.
+Das ist der einzige Hebel, der bleibt — je früher am 11., desto mehr Stunden
+bleiben für Befund und Upload.
