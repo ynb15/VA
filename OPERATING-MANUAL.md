@@ -10601,3 +10601,37 @@ zurückgewiesen heißt: gestrichen, nicht übernommen.
 
 **Und ein Auftrag „stell nichts um" ist kein Auftrag „behalte alles".** Eine
 Strukturanweisung hebt eine inhaltliche Streichung nicht auf.
+
+## 20.12.: eine Lampe auf einem Foto ist keine Messung
+
+Er fotografiert die Espressomaschine und fragt, warum der Dampf nicht
+funktioniert. Ich behaupte zweimal hintereinander, welches Lämpchen leuchtet —
+beide Male falsch. Erst *„Nein der mittlere ist nicht an, siehst du doch"*,
+dann *„Die orange Lampe ist nicht an"*. Zwischendrin habe ich meine erste
+Fehllesung sogar als Korrektur verkauft und sofort die nächste danebengesetzt.
+
+**Was ein Foto trägt und was nicht:**
+
+| trägt | trägt nicht |
+|---|---|
+| Form, Beschriftung, Marke, Bauart | ob eine kleine LED an oder aus ist |
+| Stellung eines Hebels, wenn der Weg sichtbar ist | welche von drei gleichen Kontrollleuchten brennt |
+| was im Bild steht | was im Bild glänzt |
+
+Eine kleine farbige Kontrollleuchte sieht an und aus auf einem Handyfoto fast
+gleich aus — Reflexion, Weissabgleich und die orange Linse selbst machen jede
+Lampe bernsteinfarben. **Ich kann das nicht auflösen, und ich merke nicht, dass
+ich es nicht kann.** Das ist der eigentliche Punkt: die Fehllesung fühlt sich
+genauso sicher an wie eine richtige.
+
+**Die Regel:** Ein Rat darf nicht davon abhängen, was ich auf einem Foto an
+Lämpchen zu sehen glaube. Entweder ich frage ihn, was leuchtet — oder ich baue
+den Rat so, dass er ohne diese Angabe funktioniert („schalte X ein und warte,
+bis Y ausgeht" statt „bei Dir leuchtet Y, also …"). Das gilt genauso für
+Statusanzeigen auf Screenshots, Fortschrittsbalken und alles andere, was
+nur ein paar Pixel gross ist.
+
+**Und der Anschluss an die Regel vom 17.12.** („holen oder fragen — aber nie
+annehmen"): eine Tatsache, die ich nicht holen *kann*, ist zu erfragen. Ich
+hatte sie stattdessen geraten, weil ein Bild dalag und Raten sich wie Lesen
+anfühlte.

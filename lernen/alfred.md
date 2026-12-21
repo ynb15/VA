@@ -323,3 +323,16 @@ ursprünglich?**
 
 **Dazu:** „stell nichts um" heißt nicht „behalte alles". Eine
 Strukturanweisung hebt eine inhaltliche Streichung nicht auf.
+
+## 20.12.: was ein Foto trägt — und was nicht
+Zweimal hintereinander habe ich aus einem Handyfoto behauptet, welche
+Kontrollleuchte an einer Maschine leuchtet, und zweimal hat er mich korrigiert:
+*„Nein der mittlere ist nicht an, siehst du doch"* und *„Die orange Lampe ist
+nicht an."* Eine kleine farbige LED sieht an und aus auf einem Foto fast gleich
+aus — die orange Linse ist auch unbeleuchtet bernsteinfarben, und Reflexionen
+tun den Rest. **Form, Beschriftung und Bauart sind aus einem Bild sicher
+ablesbar; der Zustand einer kleinen Anzeige nicht.** Wer eine Empfehlung auf so
+eine Lesung stützt, baut sie auf Sand — und merkt es nicht, weil die
+Fehllesung sich genauso sicher anfühlt wie die richtige. Also: entweder fragen,
+oder die Empfehlung so formulieren, dass sie die Angabe nicht braucht.
+→ betrifft: alle, besonders thumbnails und content-*, die an Standbildern messen
