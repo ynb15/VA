@@ -1,42 +1,41 @@
-# Antwort an Drs Rosendorff & Partners · 21.12.2026
+# Antwort an Drs Rosendorff & Partners · 21.12.2026 (Fassung 3)
 
-**Faden:** Australian immigration medicals — HAP ID 50735809 (4 Nachrichten)
+**Faden:** Australian immigration medicals — HAP ID 50735809
 **An:** accounts@airseamed.co.za · **Cc:** bookings@airseamed.co.za
-**Betreff:** keiner, Antwort im Faden. **Kein Signaturblock.**
+**Antwort im Faden, kein Betreff, kein Signaturblock.**
 
-**Lage, Stand 21.12.:** Er hat mit der Rezeption telefoniert. Der 11.01. ist
-der einzige Termin, den sie haben. Bei den anderen Kliniken hat er angerufen,
-es geht nicht. **Es gibt keine Alternative** — ein neuer Anlauf würde ihn
-noch einmal 10.000 Rand kosten.
+**Lage:** Er hat mit der Rezeption telefoniert, der 11.01. ist der einzige
+Termin. Die anderen Kliniken hat er abtelefoniert. Online ist alles erledigt:
+eMedical-Zustimmung und Krankengeschichte seit 12.12. 20:24, Referral Letter
+erzeugt. Die Frist ist jetzt aus dem Brief belegt — **Mo 11.01.2027**, über
+die Wochenendregel aus dem 09.01. (Samstag).
 
 ---
 
 Howdy Colleen,
 
-I've just spoken to reception - I'm taking the 11 January slot.
+I've completed the online part - eMedical consent and medical history are in,
+and I have my referral letter.
 
-One thing I'd like in writing: the 11th is the last day of my 28-day window,
-so all three results have to go up through eMedical that same day. Can you put
-me in the earliest appointment of the day and make sure whoever handles the
-upload knows?
+Can you book me for 11 January? Reception told me on the phone that's the
+earliest you have. It's also the last day of my 28-day window, so I can't go
+later.
 
-Thanks,
+Thanks & Merry Christmas,
 Yannick
 
 ---
 
-## Was raus ist, und warum
+## Was drin ist und was nicht
 
-- **„If the creatinine goes to an outside lab, or the radiologist's report
-  takes longer"** — seine Ansage: *„hör auf, so viel Blabla da
-  reinzuschreiben."* Dazu kommt: die Klausel war ein Hebel, den es nicht gibt.
-  Er kann nicht woanders hin.
-- **„I'll look elsewhere rather than risk it"** — dasselbe. Eine Drohung, die
-  man nicht einlösen kann, gehört nicht in eine Mail.
-- **Die drei Untersuchungen namentlich** — „all three results" reicht, die
-  Namen stehen seit dem 12.12. im Faden.
-- **Die 10.000 Rand** — sein Risiko, nicht ihres. Es zu nennen schwächt ihn.
-
-**Was stattdessen drin ist:** die Bitte um den frühesten Termin des Tages.
-Das ist der einzige Hebel, der bleibt — je früher am 11., desto mehr Stunden
-bleiben für Befund und Upload.
+- **„Thanks & Merry Christmas"** statt nur „Thanks" — nach der heute
+  festgehaltenen Regel und nach seiner eigenen Stelmakh-Mail von 09:48.
+- **Nicht drin: die Bitte um den frühesten Termin des Tages.** Stand in
+  Fassung 2, er hat sie diesmal nicht verlangt. Sinnvoll wäre sie trotzdem —
+  je früher am 11., desto mehr Stunden bleiben für Befund und Upload. Ein
+  Satz, den er selbst anhängen kann: *„And if you have a morning slot that
+  day, I'll take it."*
+- **Nicht drin: die ImmiAccount-Meldung.** Die ist zwischen ihm und der
+  Behörde; die Klinik hat damit nichts zu tun.
+- **Nicht drin: Dank für die Auskunft am Telefon, Erklärungen zum Visum, der
+  Preis.** Zweimal heute die Ansage, die Erklärungen zu streichen.
