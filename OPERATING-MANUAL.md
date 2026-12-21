@@ -10692,3 +10692,66 @@ gemeldet, nicht beantwortet.
 Karriereseite, dass gerade nichts ausgeschrieben ist, sie aber *„always
 looking for talented facilitators"* sind und ein **Video-Intro auf Verdacht**
 annehmen. Das ist der einzige Weg dort, der nicht von einer Anzeige abhängt.
+
+## 21.12.: „da fehlt die Emotion" — Gefühl steckt in Bildern, nicht in Adjektiven
+
+Seine Rüge zum ersten Mushroom-Cowboy-Entwurf: *„Das liest sich für mich
+irgendwie, da fehlt die Emotion und alles."*
+
+**Und er hatte recht, obwohl die Fassung formal stimmte.** Reihenfolge korrekt
+(Stolz vor Verlust vor Bitte), Länge korrekt, kein Blabla. Trotzdem ein
+Bericht. Der Fehler war nicht Struktur und nicht Länge, sondern **Abstraktion**.
+
+| Bericht | Szene |
+|---|---|
+| „the hospital cut it off me" | „came off me with a pair of **trauma shears** in the ER" |
+| „a motorcycle accident in Colorado" | „**60 mph, missed curve**" |
+| „it became my favourite shirt" | „**the one you grab when you want to feel like yourself**" |
+| „and it went out in style" | „One of the best conversations I've ever had, **and I had it in your shirt**" |
+
+**Der Test vor dem Abgeben:** Steht in dem Absatz ein Ding, das man
+fotografieren könnte? Eine Schere, eine Geschwindigkeit, ein Kleidungsstück an
+einem bestimmten Tag? Wenn nicht, ist es eine Meldung, und Meldungen rühren
+niemanden.
+
+**Zwei kurze Sätze schlagen einen Nebensatz.** *„I'm mostly alright. The shirt
+didn't make it."* trägt mehr als jede Schilderung der Verletzung — und ist
+gleichzeitig die Pointe, die ihn davor bewahrt, um Mitleid zu bitten.
+
+**Wichtig: das ist kein Freibrief für Adjektive.** Keine einzige Gefühlsvokabel
+ist dazugekommen. Was dazugekommen ist, sind drei konkrete Substantive.
+
+## 21.12.: sein Lebenslauf, gelesen — er liest sich als Marketer
+
+Aus der Datei `CV.pdf`, die er heute 09:48 an Stelmakh Lawyers geschickt hat.
+**Das ist die erste belastbare Fassung, die ich kenne** — nicht die beiden
+Stände vom 28.05. aus Drive.
+
+- **Man's Search for Meaning** — Writer, Podcaster, Mentor, 01/2026–heute
+- **YNB Copywriting** — Founder & Marketing Strategist, eigene 6-stellige
+  Agentur, 01/2023–12/2025
+- **SET & SETTING** — CMO, Deutschlands führendes Psychedelika-Therapie-
+  Unternehmen, 01/2021–12/2022
+- **UNLOCK YOUR SELF** — Project Manager, Hunderte Klienten durch
+  psychedelische Integration begleitet, 01/2021–12/2022
+- **slean** — CMO, Skincare-Supplement-E-Commerce, 01/2021–06/2022
+- **RisingPro** — vom Praktikanten zum Marketing Manager, Deutschlands erste
+  Online-Fußballtrainingsplattform, 07/2018–12/2020
+- Ausbildung: Alliance University (New York) und Emmanuel University (Atlanta),
+  International Business Administration
+- Skills: Business Operations, Community Building, Copywriting, Content
+  Strategy, **Event Design & Facilitation**, Funnel Building, Project
+  Management, Podcast Production, Sales
+- Ort auf dem CV: **Hamburg / Cape Town**
+
+**Die Folge daraus, und sie ist meine Lesart:** zweimal CMO, eigene Agentur,
+Copywriting, Funnels — das Dokument liest sich als **Marketer**, nicht als
+Facilitator. „Event Design & Facilitation" steht als eine Zeile in der
+Skill-Liste, ohne Jobtitel dahinter. Das deckt sich mit Gabby Ianniellos
+unabhängigem Befund vom 17.09.: *„your experience is more aligned as a
+generalist versus a specialist."*
+
+**Für jede Stellensuche heißt das:** die Überschneidung liegt bei Marketing,
+Kommunikation, Digital und Fundraising — nicht bei den Facilitator-Rollen.
+**Ihn darauf hinzuweisen ist Beobachtung, keine Ansage** — welche Rolle er
+will, entscheidet er.
