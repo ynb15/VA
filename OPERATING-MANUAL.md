@@ -10635,3 +10635,60 @@ nur ein paar Pixel gross ist.
 annehmen"): eine Tatsache, die ich nicht holen *kann*, ist zu erfragen. Ich
 hatte sie stattdessen geraten, weil ein Bild dalag und Raten sich wie Lesen
 anfühlte.
+
+## 21.12.: stehender Auftrag — EthicalJobs bei jedem Durchgang prüfen
+
+Seine Ansage: *„kannst du bei Ethical Jobs ab sofort auch … in deinen
+regelmäßigen Job Dings reinschauen und gucken, ob du da was für mich findest
+oder also vor allem in Bezug auf Man Cave und Tomorrow Man."*
+
+**Beobachtet werden zwei Arbeitgeber**, beide australisch, beide im selben
+Fach wie seine Man-Cave-Bewerbung:
+
+- **The Man Cave** — Melbourne, Schulprogramme in Victoria und NSW
+- **Tomorrow Man & Tomorrow Woman** — Schulprogramme Jahrgang 7–12
+
+### Der Weg, der funktioniert — und die drei, die nicht funktionieren
+
+Am 21.12. durchprobiert:
+
+| Weg | Ergebnis |
+|---|---|
+| `ethicaljobs.com.au/members/themancave` | **404** — die Mitgliedswurzel gibt es nicht |
+| `ethicaljobs.com.au/members/tomorrow` | **404** — dasselbe |
+| `ethicaljobs.com.au/search?keywords=…` | **200, aber ungefiltert** — liefert alle 1315 Anzeigen, der Parameter greift serverseitig nicht |
+| **Websuche mit `allowed_domains: ["ethicaljobs.com.au"]`** | **funktioniert** |
+
+Die einzelnen Anzeigenseiten existieren sehr wohl
+(`/members/themancave/facilitator-victoria`), nur die Wurzel darüber nicht.
+**Also: Websuche auf die Domain beschränken, nicht die Seitensuche benutzen.**
+
+### Was dabei zu melden ist
+
+Eine Anzeige zählt nur, wenn sie **offen** ist. EthicalJobs lässt abgelaufene
+Anzeigen online stehen, mit dem Vermerk *„applications are no longer being
+accepted"* — und die Suchtreffer sehen aus wie frische. **Vor jeder Meldung
+das Einstelldatum und den Status aus der Anzeige selbst holen.** Steht kein
+Schlussdatum da, wird das so gesagt und nicht als „offen" ausgegeben.
+
+**Keine Bewerbung, kein Anschreiben ohne seinen Auftrag.** Gefunden wird
+gemeldet, nicht beantwortet.
+
+### Stand am 21.12.2026 — nichts Passendes offen
+
+- **The Man Cave**: die jüngste Anzeige von 2026 ist **Evaluations
+  Coordinator**, Melbourne, eingestellt **16.06.2026** — keine
+  Facilitator-Rolle. Die Facilitator-Anzeigen für Victoria (Mai 2024) und NSW
+  sind abgelaufen; bei NSW steht ausdrücklich, dass nicht mehr angenommen
+  wird. Dazu liegt eine undatierte Anzeige **Head Of Programs**.
+- **Tomorrow Man**: Facilitator Sydney, eingestellt **24.07.2025**, ohne
+  sichtbares Schlussdatum — Status also unbestimmt. Eine Victoria-Anzeige
+  ohne 2026er Datum verlangt ein **eigenes Fahrzeug**. Dazu **State Program
+  Delivery Manager**, undatiert.
+- Dasselbe Bild hatte der Durchgang vom **03.12.** schon: die Man-Cave-Anzeige
+  war damals bereits geschlossen.
+
+**Die offene Tür liegt woanders:** Tomorrow Man schreibt auf der eigenen
+Karriereseite, dass gerade nichts ausgeschrieben ist, sie aber *„always
+looking for talented facilitators"* sind und ein **Video-Intro auf Verdacht**
+annehmen. Das ist der einzige Weg dort, der nicht von einer Anzeige abhängt.
