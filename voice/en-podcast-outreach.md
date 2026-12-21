@@ -505,3 +505,70 @@ such as…"* und danach *„I committed to depth over quantity. In-person only."
 
 **Regel: vor jeder Gästeliste den letzten versendeten Pitch öffnen und
 abschreiben.** Nie aus der Databank bauen, nie aus dem Gedächtnis.
+
+---
+
+# Nachtrag 21.12.2026 — der Signaturblock, die Anrede und der Abbinder
+
+**Belege:** sieben von ihm gesendete Mails zwischen dem 16. und 21.12., darunter
+eine, bei der mein Entwurf und seine Fassung direkt nebeneinanderliegen
+(Stelmakh Lawyers, 21.12. 09:48).
+
+## 1. Der Signaturblock hängt an der Rolle, nicht an der Fadenposition
+
+Meine bisherige Regel — „kein Signaturblock in einer Antwort innerhalb eines
+laufenden Fadens" — ist **falsch** und war in beide Richtungen falsch. Gemessen:
+
+| Mail | Block? | Beziehung |
+|---|---|---|
+| Stelmakh Lawyers, 21.12. | **ja** | Kanzlei, Erstkontakt, Visum |
+| Matt Defina „US Visa", 16.12. | **ja** (`YNB Ventures LLC`) | Freund, aber geschäftliche Bitte |
+| Kaltakquise an Cal, 19.08. | **ja** | Erstkontakt |
+| Cal, 21.12. | nein | Freund |
+| Felix Cousins, 16.12. | nein | Bewerber |
+| Rosendorff, 15.12. | nein | Dienstleister |
+
+**Die Regel:** Der Block steht da, wo er als **Firma** auftritt — Kaltakquise,
+Recht, Visum, alles mit `YNB Ventures LLC`. Er fällt weg, wo er als **Person**
+auftritt: Freunde, Bewerber, Kliniken, Support-Tickets.
+
+## 2. Zwei Empfänger bekommen zwei Anreden
+
+Mein Entwurf: `Hi Katya, hi Fidel,` — seine Fassung: **`Cheers Katya, Cheers
+Fidel`**. Drei Eingriffe in einer Zeile: „Hi" ist nicht sein Wort (er schreibt
+Cheers · Howdy · Howzit · Lekker), der zweite Name bekommt **sein eigenes
+volles Grußwort** statt eines kleingeschriebenen Anhängsels, und **am Ende steht
+kein Komma**.
+
+## 3. Wer nicht im Empfängerfeld steht, wird nicht gedankt
+
+Ich hatte geschrieben: *„and Matt, thanks for the introduction."* Er hat den
+Halbsatz gestrichen — **Matt stand nicht im An- oder Cc-Feld**, nur im zitierten
+Verlauf. Ein Dank an jemanden, der die Mail nie bekommt, ist Theater.
+**Vor jedem namentlichen Dank die Empfängerliste prüfen.**
+
+## 4. Die Abbinder-Leiter, vollständig aus dieser Woche
+
+| Beziehung | Abbinder |
+|---|---|
+| Freund | `Stay lekker my friend.` / `YNB` — dazu oft ein `P.S.` |
+| Bewerber, freundliche Vertröstung | `Merry Christmas,` / `YNB` |
+| Geschäftlich, im Dezember | `Thanks & Merry Christmas,` / `Yannick` |
+| Dienstleister, neutral | `Thanks,` / `Yannick` |
+| Kaltakquise | `Dreaming Big,` / `YNB` |
+
+## 5. Im Dezember gehört die Jahreszeit in den Abbinder — zum zweiten Mal
+
+Am 15.12. hat er mich dafür gerügt: *„warum nicht Merry Christmas, so wie wir es
+in jeder anderen Mail machen?"* Am 21.12. habe ich im Stelmakh-Entwurf wieder
+nur `Thanks,` geschrieben und er hat wieder `& Merry Christmas` eingesetzt.
+**Das ist kein Geschmacksfall mehr, das ist eine Regel, die ich zweimal
+übersehen habe.** Dezember: die Jahreszeit steht drin, in jedem Register.
+
+## 6. Freundes-Register, aus der Cal-Mail vom 21.12.
+
+Er flucht (*„whole left side fucked"*), kürzt (*„ofc"*), lacht im Text
+(*„haha"*), lässt Sätze in `…` auslaufen — und **verlinkt die Folge mit dem
+vollen Titel als Ankertext**, nicht mit „here" oder der nackten URL. Die
+schlechte Nachricht über sich selbst steht im dritten Absatz, nach dem Gruß und
+vor der Bitte.
