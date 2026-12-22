@@ -18,6 +18,8 @@ die auf mich passen."*
 | **Mindbloom** | `mindbloom.com` | **Beworben Jul/Aug 2026** — Dylan Beynon am 10.08.: *„This won't be a fit for any open roles we have right now"*. Also: nur **neue** Ausschreibungen melden. |
 | **Modern Wisdom** | `chriswillx.com` | **Beworben 20.02.2026** (Social Media Manager). Gabby Ianniello am 10.11.: *„currently on pause with anything that's NOT our usual podcast operation"*, will ihn *„keep in mind in the new year"*. |
 | **Diary of a CEO** | `flightstory.com` | **Zwei Bewerbungen** (03.03. Senior Guest Strategist, 22.05. Head of Community) plus vier Follow-ups am 25.11. Offen. |
+| **The Man Cave** | `ethicaljobs.com.au` (Mitgliedsseite) | **Neu seit 21.12.** Beworben 10.12. bei Angela Gaylard, seitdem keine Antwort. Melbourne, Schulprogramme. |
+| **Tomorrow Man** | `tomorrowman.com.au/careers` + `ethicaljobs.com.au` | **Neu seit 21.12.** Nimmt laut eigener Seite ein **Video-Intro auf Verdacht** an, auch ohne offene Stelle. |
 | **Art of Mondays** | **Domain unbekannt** | **Achtung:** laut eigener Korrektur im Repo kein Arbeitgeber, sondern *Evans Newsletter*, den er sich selbst weiterleitet. **Ich brauche von ihm die Domain oder die Bestätigung, dass dort überhaupt Stellen ausgeschrieben werden.** |
 
 **Netzfreigabe:** am 01.12. aufgenommen — `singita.com`, `www.singita.com`,

@@ -51,3 +51,25 @@ Ablauf: `plan/job-alert.md`.
 | **Diary of a CEO / Flight Story** | unverändert: `flightstory.com/careers` gibt **404**, keine Karriereseite auffindbar. |
 | **Modern Wisdom** | kein neuer 3MM im Postfach der letzten acht Tage. Die GM-Stelle vom 07.12. ist weiter die einzige. |
 | **Art of Mondays** | unverändert: `artofmondays.notion.site` **nicht freigegeben**, offen seit dem 01.12. |
+
+## Lauf 3 — Di 22.12.2026, 06:45 Kapstadt
+
+| Firma | Stelle | Ort / Rahmen | Urteil |
+|---|---|---|---|
+| Viva con Agua | **Project Manager*in Data Fundraising & CRM (m/w/d)** | Hamburg (Hybrid), ab 20 Std./Woche, ab sofort | **gemeldet** — Data Fundraising und CRM ist seine eigene Handschrift unter anderem Namen: Funnel, E-Mail, Retention, CRO. Wasser steht auf seiner Missionsliste, Hamburg steht auf seinem CV |
+| Singita | fünfzehn Rollen, **alle schon aus Lauf 1 oder 2 bekannt** | südliches Afrika | nichts Neues |
+| Mindbloom | neun Rollen, **identisch mit Lauf 2** | United States – Remote | nichts Neues |
+| Modern Wisdom | kein neuer 3MM im Postfach der letzten neun Tage | — | nichts Neues |
+
+**Nicht mehr ausgeschrieben** gegenüber Lauf 2: Singita *Financial Administrator*,
+*Farm Manager*, *Commercial Systems & Training Lead*, *Technical Services Manager*.
+
+### Abrufe
+
+| Firma | Stand |
+|---|---|
+| **Diary of a CEO / Flight Story — geklärt, kein Abruffehler mehr** | `flightstory.com/careers` leitet auf `www.flightstory.com/careers` um, und **dort steht „Page Not Found"**. Die Startseite lädt sauber (140 KB) und enthält **keinen einzigen** internen Link auf Karriere, Jobs, Rollen oder Beitritt — nur `/contact-us`. Dritter Lauf mit demselben Ergebnis. **Das ist kein gescheiterter Abruf, sondern der Befund: Flight Story schreibt öffentlich nicht aus.** Künftig nur noch einmal im Monat nachsehen. |
+| **Viva con Agua** | gerendert mit Playwright, drei Positionen lesbar. Reiner HTML-Abruf reicht weiterhin nicht. |
+| **Mindbloom** | gerendert mit Playwright, neun Rollen über `api.gem.com`. Unverändert. |
+| **Art of Mondays** | unverändert: `artofmondays.notion.site` **nicht freigegeben**, offen seit dem 01.12. |
+| **EthicalJobs — neu im Auftrag seit dem 21.12.** | The Man Cave und Tomorrow Man, auf seine Ansage: *„kannst du bei Ethical Jobs ab sofort auch … in deinen regelmäßigen Job Dings reinschauen."* Am 21.12. geprüft: **nichts Passendes offen.** Bei Man Cave ist die jüngste 2026er Anzeige *Evaluations Coordinator* vom 16.06., die Facilitator-Anzeigen sind abgelaufen; bei Tomorrow Man eine Sydney-Anzeige vom 24.07.2025 ohne Schlussdatum. Methode im Handbuch unter dem 21.12.: Websuche auf die Domain beschränken, die Mitgliedswurzeln geben 404 und die Seitensuche filtert nicht. |
