@@ -10755,3 +10755,42 @@ generalist versus a specialist."*
 Kommunikation, Digital und Fundraising — nicht bei den Facilitator-Rollen.
 **Ihn darauf hinzuweisen ist Beobachtung, keine Ansage** — welche Rolle er
 will, entscheidet er.
+
+## 22.12.: nie sein Wort aus ihrem Mund zitieren
+
+Seine Korrektur an meinem Entwurf an Zoe (Housesitting, Muizenberg):
+*„‚when we said social', das hat sie ja gesagt, das habe ich nie gesagt."*
+
+Zoe hatte abgesagt mit der Begründung, sie hätten den Eindruck, er suche einen
+Sitz, *„where you can entertain friends and be quite social"*. Ich hatte die
+Richtigstellung eröffnet mit **„when we said social, we meant …"**.
+
+**Das ist kein Stilfehler, sondern ein sachlicher.** Der Halbsatz schreibt ihm
+ein Wort zu, das die Gegenseite benutzt hat — und bestätigt damit ihre
+Rahmung, bevor er sie korrigiert. Wer eine Unterstellung aufgreift, um sie zu
+entkräften, hat sie schon zur Hälfte übernommen.
+
+**Seine Fassung macht es richtig:** *„we meant one or two friends over for
+dinner in a week."* Keine Rückbindung an ihr Wort, nur die Tatsache. Ihr Satz
+bleibt stehen und fällt von allein.
+
+**Die Regel:** Vor jeder Richtigstellung prüfen, **wer** die strittige Vokabel
+in die Welt gesetzt hat. Stammt sie von der Gegenseite, wird sie **nicht**
+zitiert — weder als Vorwurf noch als Einleitung. Es wird nur gesagt, was war.
+
+### Zwei weitere Eingriffe aus derselben Nachricht
+
+- **Der Einstieg geht über sie, nicht über mich.** Ich hatte geschrieben
+  *„going with family for a long sit makes complete sense, and I'd probably do
+  the same"* — eine Aussage über mich. Er schrieb *„sounded like that family
+  would be happy to stay at your place with the cats and doggos"*. Dasselbe
+  Muster wie am 15.12.: **Wärme entsteht durchs Geben, nicht durchs Spiegeln.**
+- **Namen, die ich nur halb hatte:** die Referenz kommt von **Mathieu und
+  Rachelle**, die Tiere heißen **Baloo und Tula**. Ich hatte je einen von
+  zweien. Das ist die Regel vom 17.12. in klein: holen oder fragen, nie die
+  Hälfte als Ganzes ausgeben.
+
+### Sein Chat-Register, nebenbei gemessen
+
+Kein Grußwort am Anfang, kein Name am Ende, **keine Punkte am Absatzende**,
+`...` statt Punkt vor dem Themenwechsel, `Anyways` als Scharnier zum Schluss.
