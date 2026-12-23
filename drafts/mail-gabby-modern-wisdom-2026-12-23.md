@@ -129,3 +129,19 @@ YNB
 3. *Taking stock of the year:*
 4. *Three answers this year:*
 5. *Honestly, here's how it's gone:*
+
+### Überleitungssatz, zweiter Versuch
+
+Die erste Reihe war durchweg passiv-aggressiv (*„Here's how it's looked from
+where I sit", „Three answers this year", „Honestly, here's how it's gone"*) —
+alle drei stellen sich vor ihre Antworten und bewerten sie. Diese hier zeigen
+auf ihn:
+
+1. *The reason I keep coming back:*
+2. *Where I'm at:*
+3. *Short version:*
+4. *A bit of context for why I'm still at this:*
+5. *You've had a lot of emails from me this year, so here's the short of it:*
+
+Nr. 1 knüpft an den Einstieg an — dort steht seine Hartnäckigkeit, hier bekommt
+sie ihren Grund.
