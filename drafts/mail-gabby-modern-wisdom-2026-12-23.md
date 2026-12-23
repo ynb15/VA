@@ -72,3 +72,28 @@ Hope the year is winding down gently over there. Before it turns, there's one th
 
 **Anmerkung:** Nr. 2 nimmt die Pointe vom Schluss („thanks for keeping up with my
 relentlessness") vorweg — beides zusammen wäre derselbe Witz zweimal.
+
+---
+
+## Endfassung (23.12.) — Einstieg aus 2 und 5 gemischt, Schluss um die Auszeit ergänzt
+
+Howdy Gabby,
+
+Me again - hope the year's winding down gently over there. I'd apologise for the persistence, but we both know I'd be lying.
+
+Where I've landed after this year: in September it was that you weren't hiring. In November it was that you'd keep me in mind in the new year. Now it's the visa - and on that one I came back to say the O-1 runs through my own US LLC, so there's nothing for you to sponsor and nothing to wait on.
+
+I'm not asking you to hire me. I'm asking to be in the process: let me throw my hat in the ring and be judged against whoever else is in it. If you pick someone else at the end of that, fair enough - I just want the shot at proving it.
+
+Either way, Merry Christmas, Gabby. I hope you get a proper break out of it - no inbox, no calendar, just the people you want around you.
+
+And thanks for writing back every time this year, even when you're hardcore busy. Thanks for keeping up with my relentlessness.
+
+Dreaming Big,
+YNB
+
+**Geändert gegenüber der vorigen Fassung:** nur der erste Absatz und der Schluss.
+*„let me lay this out plainly - and not as a complaint"* ist raus; die Entlastung
+steckt jetzt in *„Where I've landed after this year"*, ohne das Wort *complaint*
+zu setzen. Der Witz steht zweimal, aber mit zwei verschiedenen Wörtern und aus
+zwei Richtungen: *persistence* über ihn selbst, *relentlessness* als Dank an sie.
