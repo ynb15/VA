@@ -10827,3 +10827,34 @@ Einstieg nie angefochten hatte — seine Kritik galt dem Teil **dahinter**.
 *„du hast Small Disclaimer geändert, aber das habe ich doch gar nicht
 angefochten. Es geht um das, was danach gekommen ist."* Die alte Regel, hier
 in der Nachbarschaft der neuen: **nur ändern, was er kritisiert hat.**
+
+---
+
+## 23.12.: das Board wird am Original geändert, nicht aus einer Kopie neu gebaut
+
+In der Nacht auf den 23.12. wurde der Container neu aufgesetzt. Weg war alles
+außerhalb des Repos — darunter die Arbeitsfassung des Boards im Scratchpad, aus
+der ich bis dahin jeden Durchgang neu veröffentlicht habe.
+
+**Die Kopie im Repo ist keine Sicherung.** `dashboard/command-center.html` steht
+auf `var SWEPT = new Date("2026-11-24T16:05:00+02:00")` — einen Monat alt und
+rund hundert Fassungen hinter dem Original. Hätte ich daraus veröffentlicht,
+wären vier Wochen Karten verschwunden.
+
+**Der Weg, der ohne Kopie auskommt:**
+
+| Schritt | Aufruf |
+|---|---|
+| Fassung holen | `get_artifact` auf `7mHxnbsL44VByfwCDoS9TJ` → `version` |
+| Ankertext lesen | `read_artifact` mit `offset`/`limit`, nur das Stück, das ich ändere |
+| Ändern | `edit_version` mit `base_version` und zwei Ersetzungen |
+
+Die beiden Anker, die jeder Durchgang braucht: `<div class="greet">` plus der
+Anfang des obersten `<p class="lede">` (neue Karte davor einsetzen), und
+`new Date("JJJJ-MM-TTT15:55:00+02:00")` für den Zeitstempel. Die ganze Seite
+muß dafür nie durch meinen Kopf.
+
+**Nebenbei gelernt:** ein `edit_version`-Aufruf mit einem sehr langen Text in
+einem Feld kam einmal abgeschnitten an und wurde als ungültiges JSON abgewiesen.
+HTML-Entities aufzulösen (`ä` statt `&auml;`) halbiert die Länge; die Seite
+trägt `charset=utf8`, es ändert nichts an der Darstellung.
