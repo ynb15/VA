@@ -10794,3 +10794,36 @@ zitiert — weder als Vorwurf noch als Einleitung. Es wird nur gesagt, was war.
 
 Kein Grußwort am Anfang, kein Name am Ende, **keine Punkte am Absatzende**,
 `...` statt Punkt vor dem Themenwechsel, `Anyways` als Scharnier zum Schluss.
+
+---
+
+## 23.12.: nichts dazudichten — gemessen an einer einzigen Nachricht
+
+Drei Fassungen für Gideon, und in zweien stand ein Stück Text, das er nie
+gesagt hatte:
+
+| Meine Erfindung | Was er dazu sagte | Woher es hätte kommen müssen |
+|---|---|---|
+| `Either way I owe you a dinner` | *„Wo hast du das jetzt her?"* | nirgendwoher — ich hatte einen Schlußsatz gebraucht |
+| `for ages` (in *„wanting to take you … for ages"*) | *„For Ages hast du dir wieder dazu gedichtet."* | er hatte nur gesagt, er wollte ihn einladen |
+
+**Seine Ansage, wörtlich:** *„Ich möchte wirklich, dass du die abspeicherst,
+dass du nicht einfach irgendwas dazu dichtest, weil das fuckt mich richtig ab."*
+
+**Die Regel:** In einem Entwurf steht kein Wort, für das es keine Quelle gibt —
+seine Ansage, ein früherer Faden, ein Register-Beleg oder ein Dokument. Ein
+Satz, der nur gut klingt, hat keine Quelle. Das gilt besonders für die beiden
+Stellen, an denen es mich hinzieht: **die Schlußzeile** und **das
+Verstärkungswort** (`for ages`, `really`, `always`, `so much`). Beide sind
+Füllung, beide erfinden ein Gefühl, das er so nicht angemeldet hat.
+
+**Die Probe vor dem Abschicken:** Jeden Satz einzeln nehmen und fragen, *wer
+hat das gesagt*. Bleibt die Antwort offen, fällt der Satz raus — nicht
+umformuliert, raus.
+
+**Nebenbei am selben Tag, dieselbe Familie von Fehlern:** Ich hatte den
+Einstieg `Disclaimer upfront` zu `Small disclaimer` geändert, obwohl er den
+Einstieg nie angefochten hatte — seine Kritik galt dem Teil **dahinter**.
+*„du hast Small Disclaimer geändert, aber das habe ich doch gar nicht
+angefochten. Es geht um das, was danach gekommen ist."* Die alte Regel, hier
+in der Nachbarschaft der neuen: **nur ändern, was er kritisiert hat.**
