@@ -42,3 +42,33 @@ YNB
   wiederholen gäbe ihr eine zweite Gelegenheit, nichts zu entscheiden.
 - **Kein Vorwurf.** Die drei Stationen stehen als Aufzählung dessen, was sie
   geschrieben hat, ohne Deutung dahinter.
+
+---
+
+## Fünf Alternativen für den ersten Absatz (23.12.)
+
+Seine Kritik: *„der erste Absatz, der ist ein bisschen der steigt zu aggro ein."*
+Der Rest der Mail bleibt unangetastet.
+
+**1 — Dank zuerst**
+
+First off - you've written back every single time this year, and I know that's not nothing. So here's where I've landed, as honestly as I can put it.
+
+**2 — Selbstironie**
+
+Me again. I'd apologise for the persistence, but we both know I'd be lying.
+
+**3 — leicht und kurz**
+
+Quick one before Christmas, and there's nothing in it you need to action today.
+
+**4 — offen**
+
+I've been chewing on this for a couple of weeks and I'd rather say it than carry it into next year.
+
+**5 — saisonal**
+
+Hope the year is winding down gently over there. Before it turns, there's one thing I'd like to put to you.
+
+**Anmerkung:** Nr. 2 nimmt die Pointe vom Schluss („thanks for keeping up with my
+relentlessness") vorweg — beides zusammen wäre derselbe Witz zweimal.
