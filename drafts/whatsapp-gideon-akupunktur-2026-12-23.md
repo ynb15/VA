@@ -67,3 +67,21 @@ Drei Abhebungen um 15:00, 15:01 und 15:04: 4.050 R, 2.100 R, 1.050 R — belaste
 7.200 R, bar also 4.000 + 2.000 + 1.000 = 7.000 R. Das passt zu 6.000 für Gideon
 plus 1.000 extra, nicht zu den 6.100, die in der Nachricht stehen. Welche Zahl
 stimmt, weiß nur er.
+
+---
+
+## Fassung 3
+
+Geändert: „Either way I owe you a dinner" raus — das war meine Erfindung, nicht
+seine Ansage · Einstieg wieder „Disclaimer upfront", den hatte er nie angefochten;
+überarbeitet wurde der Teil dahinter · „It all came back in one envelope" durch
+seine eigene Formulierung ersetzt · der zweite Beweggrund ergänzt: nicht avoidant
+sein, nicht schweigen, nur weil das Ansprechen unangenehm ist.
+
+Howdy Gideon
+
+Disclaimer upfront: this is going to be a weird one, but I wanted to say it anyway
+
+A month ago I asked Isabelle to draw your 6100 and some extra cash for me on top of it. She gave it to me in one envelope and I didn't think about it twice, just handed it straight to you. I only realised when I went to use that extra cash and it wasn't there - so I'm guessing the thousand went out the door in the same envelope
+
+I sat with it for a few days and nearly let it go, I really didn't want to come at this from scarcity. But I also didn't want to leave it unsaid just because bringing it up is awkward. And I've been wanting to take you to my favourite Ethiopian place for ages anyway - any chance we just put that thousand towards it?
