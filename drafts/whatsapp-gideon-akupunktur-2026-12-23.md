@@ -85,3 +85,23 @@ Disclaimer upfront: this is going to be a weird one, but I wanted to say it anyw
 A month ago I asked Isabelle to draw your 6100 and some extra cash for me on top of it. She gave it to me in one envelope and I didn't think about it twice, just handed it straight to you. I only realised when I went to use that extra cash and it wasn't there - so I'm guessing the thousand went out the door in the same envelope
 
 I sat with it for a few days and nearly let it go, I really didn't want to come at this from scarcity. But I also didn't want to leave it unsaid just because bringing it up is awkward. And I've been wanting to take you to my favourite Ethiopian place for ages anyway - any chance we just put that thousand towards it?
+
+---
+
+## Fassung 4
+
+Geändert: `for ages` raus — meine Erfindung · der Schluß ist jetzt seine Ansage
+vom 23.12.: er schuldete **5.900**, hat also über 1.000 Rand zuviel gegeben, und
+fragt, ob sie das für die nächsten beiden Dinner nehmen · die 6.100 stehen
+nicht mehr drin, weil sie seiner eigenen Zahl widersprechen; was er Isabelle
+genannt hat, weiß ich nicht und erfinde ich nicht.
+
+Howdy Gideon
+
+Disclaimer upfront: this is going to be a weird one, but I wanted to say it anyway
+
+A month ago I asked Isabelle to draw your cash and some extra for me on top of it. She gave it to me in one envelope and I didn't think about it twice, just handed it straight to you. I only realised when I went to use that extra cash and it wasn't there - so I'm guessing it went out the door in the same envelope
+
+I only owed you 5900, so you ended up with just over a thousand extra
+
+I sat with it for a few days and nearly let it go, I really didn't want to come at this from scarcity. But I also didn't want to leave it unsaid just because bringing it up is awkward. I've been wanting to take you to my favourite Ethiopian place anyway - any chance we just use it for the next two dinners there?
