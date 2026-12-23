@@ -40,3 +40,30 @@ No stress at all if it doesn't add up on your side, then we'll forget I said any
   („oder was auch immer das war").
 - Ob er es in eine Blase schickt oder in drei bricht; Regel 2 des Registers
   erlaubt beides, ein Absatz je Gedanke.
+
+---
+
+## Fassung 2 — nach seiner Kritik vom 23.12.
+
+Geändert, nur was er benannt hat: der Disclaimer liest sich jetzt wie gesprochen ·
+„wires got crossed" raus (kannte er nicht) · „the guy counting rands" raus,
+stattdessen seine eigene Formulierung „kein Scarcity-Mindset" · der Moment des
+Merkens ergänzt, „als ich das extra Cash dann für was nutzen wollte" · letzter
+Absatz ersetzt.
+
+Howdy Gideon
+
+Small disclaimer: this is a weird message to write, but I wanted to write it anyway
+
+A month ago I asked Isabelle to draw your 6100 and some extra cash for me on top of it. It all came back in one envelope and I handed it straight to you without counting it. I only realised when I went to use that extra cash and it wasn't there - so I'm guessing the thousand went out the door in the same envelope
+
+I sat with it for a few days and nearly let it go, I really didn't want to come at this from scarcity. Then it hit me that I've been wanting to take you to my favourite Ethiopian place for ages anyway - any chance we just put that thousand towards it?
+
+Either way I owe you a dinner
+
+### Was der Screenshot vom 23.12. zeigt
+
+Drei Abhebungen um 15:00, 15:01 und 15:04: 4.050 R, 2.100 R, 1.050 R — belastet
+7.200 R, bar also 4.000 + 2.000 + 1.000 = 7.000 R. Das passt zu 6.000 für Gideon
+plus 1.000 extra, nicht zu den 6.100, die in der Nachricht stehen. Welche Zahl
+stimmt, weiß nur er.
