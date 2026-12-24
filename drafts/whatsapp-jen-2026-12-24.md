@@ -38,3 +38,30 @@ sein Faktum, die Geste meine.
 
 **Offen:** was aus dem Buch geworden ist. Davon hängt ab, ob der Absatz eine
 gute Nachricht ist oder eine offene Schleife — erfunden wird er nicht.
+
+---
+
+## Fassung 3 — mit Steven, Arthur, Cyrus, dem Buch und dem Burning-Man-Podcast
+
+**Neu von ihm:** die Söhne heißen Arthur und Cyrus; *„Merry Christmas to the 5
+of you"* schließt Delilah ein. Der Burning-Man-Podcast hat stattgefunden. Er
+paßt auf das Buch auf und bringt es zurück, sobald die Reha durch ist und er
+wieder in die USA kann. Gruß aus Südafrika. Und: *„da muß immer noch mehr rein."*
+
+Howdy Jen, howdy Steven
+
+Hey, it's been a minute.
+
+A couple of days after my last message to you I came off the back of a motorcycle in Colorado. 60 mph, missed curve. I'm fairly alright - the body's healing, slowly but steadily. But pretty much everything since has gone into rehab and the insurance back and forth, and a lot of what I meant to pick back up just sat there.
+
+This time of year is the one I actually use to get back to the people I want to stay connected to, so here I am.
+
+The Burning Man podcast did happen, by the way. And your book is in good hands - I'll bring it back the moment I'm through rehab and can travel to the States again.
+
+Merry Christmas to the five of you, from South Africa.
+
+**Von mir und streichbar:** *„so here I am"* und *„by the way"*.
+
+**Bewußt nicht geschrieben:** daß das Buch in der Aufnahme vorkam. Er hat
+gesagt, der Podcast habe stattgefunden — nicht, daß das Buch darin benutzt
+wurde. *„give Delilah a scratch from me"* ist raus, die Fünf deckt sie ab.
