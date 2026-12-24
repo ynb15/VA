@@ -1,36 +1,40 @@
-# Nachricht an Jen und ihren Mann — 24.12.2026
+# Nachricht an Jen und Steven — 24.12.2026
 
-**Hintergrund, von ihm:** Er hat im August bei ihnen housegesittet und auf ihre
-Hündin Delilah aufgepaßt. Jen hat ihm ein Buch aus den 2000ern für den Podcast
-im Burning-Man-Hauptquartier mitgegeben. Er wollte den Namen ihres Mannes noch
-nachsehen.
+**Hintergrund, von ihm:** August bei ihnen housegesittet, auf ihre Hündin
+Delilah aufgepaßt. Jen hat ihm ein Buch aus den 2000ern für den Podcast im
+Burning-Man-Hauptquartier mitgegeben. Der Unfall kam ein paar Tage nach seiner
+letzten Nachricht an sie.
 
-**Register geprüft:** `voice/whatsapp-register.md`. Anrede, weil er ein neues
-Thema aufmacht und länger schreibt (wie *„Howdy Chief,"* an Jamie). Der Grund
-steht vor allem anderen, nicht danach.
+**Seine Kritik an Fassung 1:** *„Long overdue from my side and here's why it
+went quiet. Das paßt gar nicht rein."* · *„didn't want the year to close out
+without saying hello. Das will ich niemals schreiben."* · *„da fehlt voll die
+Menschlichkeit, der persönliche Touch."* · zu kurz.
 
-**Nicht auffindbar:** weder Gmail noch das Archiv kennen Jen, Delilah oder den
-Mann. Der Name bleibt eine Lücke, und zum Buch habe ich keinen Titel.
-
----
-
-Howdy Jen, howdy [Name]
-
-Long overdue from my side, and here's why it went quiet.
-
-I came off the back of a motorcycle in Colorado a few months back - 60 mph, missed curve. I'm fairly alright. The body's healing, but pretty much everything since has gone into rehab and insurance paperwork.
-
-Didn't want the year to close out without saying hello. Merry Christmas to you both.
+**Register:** `voice/whatsapp-register.md`. Vorbild für den Unfall in seinen
+eigenen Worten: seine Mail an die Mushroom Cowboys vom 21.12. — *„The next day
+ended with me on the back of a motorcycle in Colorado - 60 mph, missed curve …
+I'm mostly alright."*
 
 ---
 
-**Von ihm:** *„I'm fairly alright"* wörtlich, der Unfallsatz *„60 mph, missed
-curve"* aus seiner eigenen Mail an die Mushroom Cowboys vom 21.12.
+Howdy Jen, howdy Steven
 
-**Von mir und zu prüfen:** *„a few months back"* — ich kenne das Unfalldatum
-nicht und wollte keinen Monat erfinden.
+Hey, it's been a minute.
 
-**Bewußt weggelassen:** das Buch und Delilah. Er hat beides als Hintergrund
-gegeben, nicht als Inhalt. Falls er einen Haken will, liegt der im Buch — sie
-hat es ihm für den Podcast mitgegeben, und ob daraus etwas geworden ist, weiß
-sie nicht.
+A couple of days after my last message to you I came off the back of a motorcycle in Colorado. 60 mph, missed curve. I'm fairly alright - the body's healing, slowly but steadily. But pretty much everything since has gone into rehab and the insurance back and forth, and a lot of what I meant to pick back up just sat there. This being one of them.
+
+[Absatz zum Buch — fehlt mir ein Faktum, siehe unten]
+
+Merry Christmas to you both, and give Delilah a scratch from me.
+
+---
+
+**Von ihm:** *„it's been a minute"*, *„a couple of days after my last message"*,
+*„I'm fairly alright"*, *„slowly but steadily"*, der Unfallsatz wörtlich aus
+seiner Mushroom-Cowboy-Mail.
+
+**Von mir und streichbar:** *„give Delilah a scratch from me"*. Delilah ist
+sein Faktum, die Geste meine.
+
+**Offen:** was aus dem Buch geworden ist. Davon hängt ab, ob der Absatz eine
+gute Nachricht ist oder eine offene Schleife — erfunden wird er nicht.
