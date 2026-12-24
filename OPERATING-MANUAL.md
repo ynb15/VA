@@ -10858,3 +10858,72 @@ muß dafür nie durch meinen Kopf.
 einem Feld kam einmal abgeschnitten an und wurde als ungültiges JSON abgewiesen.
 HTML-Entities aufzulösen (`ä` statt `&auml;`) halbiert die Länge; die Seite
 trägt `charset=utf8`, es ändert nichts an der Darstellung.
+
+## 24.12.: erst den Postausgang, dann die Meldung
+
+Im Morgenbericht standen zwei Sachen als „fertig, aber noch nicht raus", die
+längst raus waren: die Mail an Gabby (23.12. 20:29) und der Entwurf an die
+Mushroom Cowboys (21.12.). Seine Frage: *„Die Mail an Gabby hab ich doch
+abgeschickt?"*
+
+**Die Regel:** Bevor etwas als „liegt bei Dir" gemeldet wird, wird der
+Postausgang geprüft — `in:sent` auf den Empfänger, nicht nur der Entwurfsordner
+im Repo. Ein Entwurf im Repo beweist nur, daß ich ihn geschrieben habe, nicht,
+daß er liegengeblieben ist.
+
+## 24.12.: drei Gründe hintereinander sind ein Vorwurf
+
+Für die Gabby-Mail hatte ich die Chronologie gebaut — September: stellt nicht
+ein. November: Anfang des Jahres wieder. Jetzt: Visum. Dann suchte ich fünf
+Überleitungssätze dafür. Alle fünf waren passiv-aggressiv (*„Here's how it's
+looked from where I sit"*, *„Taking stock of the year"*, *„Three answers this
+year"*, *„Honestly, here's how it's gone"*). Seine Frage: *„Merkst du, wie
+passiv und aktiv-aggressiv die sind?"*
+
+**Die Diagnose, die ich zuerst falsch gestellt habe:** nicht der Einstieg ist
+das Problem, sondern die Dreierkette selbst — drei Gründe nacheinander
+aufzuzählen liest sich als Beweisführung, egal was davor steht. Ein Einstieg,
+der auf **ihn** zeigt (*„The reason I keep coming back:"*), macht aus der
+Aufzählung seine eigene Hartnäckigkeit statt ihrer Ausreden.
+
+**Und der Fehler danach:** ich habe daraufhin drei Fassungen gebaut, die die
+Chronologie umstellten. Seine Antwort: *„das, was du da schreibst, macht gar
+keinen Sinn. Lass uns das doch bitte behalten, was du jetzt hast, anstatt das
+wieder jetzt alles umzustellen. Wir brauchen einfach nur den richtigen
+Überleitungssatz."* **Wenn er einen Satz beanstandet, wird ein Satz geändert.**
+Das ist dieselbe Regel wie am 23.12. bei „Small Disclaimer" — zweimal
+derselbe Fehler in zwei Tagen.
+
+## 24.12.: die Dreierfigur und das Hallosagen
+
+Zwei Formulierungen, die er ausdrücklich abgelehnt hat:
+
+| Mein Satz | Seine Reaktion |
+|---|---|
+| `no inbox, no calendar, just the people you want around you` | *„keine generische AI-Scheiß … Das ist so ein klassischer AI-Satz."* |
+| `didn't want the year to close out without saying hello` | *„Das will ich niemals schreiben. Hallo sagen. Ja, das ist überhaupt nicht mein Style."* |
+
+**Die Dreierfigur** (drei Glieder, asyndetisch, als Schlußklang) ist das
+erkennbarste KI-Muster in meinen Texten. Sie kommt fast immer am Absatzende und
+fast immer dort, wo ich Wärme erzeugen will, ohne ein Faktum zu haben.
+
+**Und:** als ich sie ersetzte, habe ich den Vortagsschluß mitgerissen, den er
+schon abgenommen hatte — *„die vorige Version, die war schon richtig gut, die
+hast du jetzt wieder verloren."* Beim Austausch eines Satzes bleibt der Rest
+wörtlich stehen, auch über Fassungen hinweg.
+
+## 24.12.: Menschlichkeit heißt Faktum, nicht Wärmeformel
+
+Fassung 1 an Jen und Steven war strukturell richtig und trotzdem wertlos:
+*„da fehlt voll die Menschlichkeit, der persönliche Touch da. Ich habe keine
+Ahnung, auf welche Informationen du da zurückgegriffen hast."*
+
+Was gefehlt hatte, waren **seine eigenen Tatsachen**: die Söhne Arthur und
+Cyrus, die Hündin Delilah, das Buch für den Burning-Man-Podcast, der Gruß aus
+Südafrika, *„Merry Christmas to the 5 of you"*. Ich hatte sie als
+„Hintergrund" abgelegt, weil er das Wort benutzt hatte, und eine Nachricht
+ohne sie gebaut.
+
+**Die Regel:** Wenn er Hintergrund gibt, ist das Material, nicht Beiwerk. Fehlt
+mir ein Faktum, das einen Absatz trägt, frage ich nach dem Faktum — ich ersetze
+es nicht durch eine Formel.
