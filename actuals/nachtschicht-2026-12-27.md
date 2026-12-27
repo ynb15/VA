@@ -5,3 +5,4 @@
 - **06:40** · kein Agent mit offenem Nachtlauf (`list_triggers` leer) · keine Maßnahme
 - **06:40** · Contentplan: keine Frist in den nächsten drei Tagen; Defina noch 4 Tage angehalten.
 - **06:40** · Lernkanal: nichts Neues, keine neue Ausgabe.
+- **21:40** · YNBs left hand (head-of-content) · review_ready, Nachtlauf geplant 22:21 · Kontext 236k/1000k · neue Commits: a5a1d9f, Transkripte Januar, Februar, November · Maßnahme: keine
