@@ -73,3 +73,28 @@ Ablauf: `plan/job-alert.md`.
 | **Mindbloom** | gerendert mit Playwright, neun Rollen über `api.gem.com`. Unverändert. |
 | **Art of Mondays** | unverändert: `artofmondays.notion.site` **nicht freigegeben**, offen seit dem 01.12. |
 | **EthicalJobs — neu im Auftrag seit dem 21.12.** | The Man Cave und Tomorrow Man, auf seine Ansage: *„kannst du bei Ethical Jobs ab sofort auch … in deinen regelmäßigen Job Dings reinschauen."* Am 21.12. geprüft: **nichts Passendes offen.** Bei Man Cave ist die jüngste 2026er Anzeige *Evaluations Coordinator* vom 16.06., die Facilitator-Anzeigen sind abgelaufen; bei Tomorrow Man eine Sydney-Anzeige vom 24.07.2025 ohne Schlussdatum. Methode im Handbuch unter dem 21.12.: Websuche auf die Domain beschränken, die Mitgliedswurzeln geben 404 und die Seitensuche filtert nicht. |
+
+## Lauf 4 — Di 29.12.2026, 08:45 Kapstadt
+
+| Firma | Stelle | Ort / Rahmen | Urteil |
+|---|---|---|---|
+| Singita | **Tailored Advisor** | Cape Town, Südafrika | fällt raus — Betreuung von Travel Advisors weltweit plus Umsatzverantwortung, also Reiseverkauf und Account-Betreuung. **Trotzdem notiert**, weil Kapstadt |
+| Singita | **Reservations Consultant** | Cape Town, Südafrika | fällt raus — Buchungsabwicklung. **Notiert**, weil Kapstadt |
+| Singita | siebzehn weitere Rollen, alle aus Lauf 1 bis 3 bekannt | südliches Afrika | nichts Neues |
+| Viva con Agua | drei Positionen, identisch mit Lauf 3 | Hamburg | nichts Neues |
+| Mindbloom | neun Rollen, identisch mit Lauf 2 und 3 | United States – Remote | nichts Neues |
+| EthicalJobs | Man Cave und Tomorrow Man, jüngste Anzeige weiter vom 21.07.2025 | Melbourne / Sydney | nichts Neues |
+
+**Nichts gemeldet.** Die beiden neuen Singita-Rollen sind Verkauf und
+Reservierung, nicht Marketing oder Community.
+
+### Abrufe
+
+| Firma | Stand |
+|---|---|
+| **Singita** | reiner HTML-Abruf, HTTP 200, neunzehn Rollen lesbar. |
+| **Viva con Agua** | mit Playwright gerendert, drei Positionen. Reiner Abruf reicht weiterhin nicht. |
+| **Mindbloom** | mit Playwright gerendert. **Neu:** der Cookie-Banner muß erst weggeklickt werden (`Reject all`), sonst bleibt der Rollenabschnitt leer; danach neun Rollen. `api.mindbloom.com` ist gesperrt, für die Liste aber nicht nötig. |
+| **Modern Wisdom** | kein neuer 3MM im Postfach der letzten acht Tage. |
+| **Flight Story** | diese Woche nicht abgerufen — seit dem 22.12. auf monatlich gestellt, nächster Blick um den 22.01. |
+| **Art of Mondays** | unverändert: `artofmondays.notion.site` **nicht freigegeben**, offen seit dem 01.12., das sind achtundzwanzig Tage. |
