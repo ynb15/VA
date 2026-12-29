@@ -10927,3 +10927,82 @@ ohne sie gebaut.
 **Die Regel:** Wenn er Hintergrund gibt, ist das Material, nicht Beiwerk. Fehlt
 mir ein Faktum, das einen Absatz trägt, frage ich nach dem Faktum — ich ersetze
 es nicht durch eine Formel.
+
+## TATSACHE, 28.12.2026: das US-Arbeitsvisum läuft parallel
+
+Matt Defina hat ihn am 18.12. bei **Stelmakh & Associates** (Seattle, Katya
+Stelmakh, Client Success Manager Fidel Castillo) eingeführt — derselben Kanzlei,
+die Definas eigenen Antrag gemacht hat. Katya bietet eine kostenlose
+Evaluation an, „to advise on all your work and green card options".
+
+Stand: Lebenslauf ging am 21.12. raus, der Buchungslink kam am selben Tag
+zurück, **gebucht ist nichts**. Seine eigene Ansage: *„I'm heading into my
+annual time off from tomorrow - send me a booking link and I'll put a call in
+for early to mid January."* Und: *„I've had a US LLC in Wyoming since 2021."*
+
+Das liegt zeitlich auf derselben Woche wie die australischen Untersuchungen
+(11.–15. Januar). Dass beides parallel läuft, ist seine Sache; ich trage es
+nur zusammen und frage nichts dazu.
+
+## TATSACHE, 28.12.2026: Year Compass in Kapstadt, diese Woche
+
+Aus seiner Mail an Jai Howitt vom 21.12., wörtlich: *„Since then I've kept
+pulling the FSC gang together in Cape Town. Next week: Year Compass workshop,
+ice bath & sauna after."* Geschrieben am 21.12. heißt „next week" die Woche ab
+dem 28.12. — also jetzt. Steht in keinem Kalender, den ich lese.
+
+Dazu: er will **im Januar auf Jai und Evan zurückkommen** mit einem konkreten
+Wie für seinen Beitrag zur Art-of-Mondays-Mission, *„and want to finally make
+that happen in 2027"*.
+
+## VOICE, 28.12.2026: was die Jahresend-Mails vom 21.12. zeigen
+
+Drei Mails am selben Morgen um 06:00 — Ken Stern, Cal Callahan, Jai Howitt —
+plus die an die Kanzlei. Vier Register nebeneinander, in seiner Hand.
+
+**Der Gruß ist nach Person gestaffelt, nie generisch.**
+
+| Empfänger | Gruß | Schluß |
+|---|---|---|
+| Cal Callahan (Austin) | `Howdy Cal,` | `Stay lekker my friend.` |
+| Jai Howitt (AOM) | `Howzit Jai,` | `Merry Christmas,` |
+| Ken Stern | `Howzit Ken,` | — |
+| Kanzlei, zwei Personen | `Cheers Katya, Cheers Fidel` | `Thanks & Merry Christmas,` |
+| Kaltakquise | `Cheers <Name>, my name is Yannick` | `Dreaming Big,` |
+
+Der doppelte Gruß für zwei Empfänger ist bei ihm fest — dieselbe Figur wie
+`Howdy Jen, Howdy Steven` in der WhatsApp-Nachricht.
+
+**Das P.S. `the best is yet to come.`** steht unter beiden Jahresend-Mails,
+kursiv, teils klein geschrieben. Es ist seine Formel, nicht meine — und es
+gehört nur unter eine Mail an jemanden, den er mag.
+
+**Er flucht in eigener Sache.** Über den Unfall, wörtlich: *„September ended
+with me on the back of my tantra teacher's bike in the mountains of Colorado -
+60 mph, missed curve, whole left side fucked. I'm fairly alright though: back
+home in Cape Town since October, deep in rehab, and still alive - which is all
+that matters."* Das ist die kanonische Fassung für künftige Entwürfe. Wer das
+glättet, schreibt an ihm vorbei — seine Ansage vom 22.12.: *„Wir machen hier
+keine Zensur."*
+
+**Kleinschreibung und Chat-Kürzel gehören zum warmen Register:** `haha`, `ofc`,
+`btw`, `tho`, `smh`, `atm`. In der Kanzlei-Mail kommt davon nichts vor.
+
+**Er nennt Zahlen zur Folge beiläufig und in Klammern,** nie als Behauptung:
+*„that one clip about his 30g mushroom journey (smh) went properly viral (and
+it even got its own reaction video haha)"*.
+
+**Der Schluß ist auch hier keine Gesprächsbitte,** sondern eine Ansage, was er
+tun wird: *„Once rehab's done and I'm back in ATX next year, I'd count it an
+honour to finally get you on the show."*
+
+## BEFUND, 28.12.2026: Modern Wisdom fehlt im Outreach-Doc
+
+Im Outreach-Doc stehen über sechzig Namen, Cal Callahan und Lance Armstrong
+inzwischen auch. Was komplett fehlt: **Chris Williamson, Modern Wisdom und
+Gabby Ianniello** — obwohl „Mission Modern Wisdom" seit August läuft, er Chris
+das Buch persönlich übergeben hat und am 23.12. die vierte Mail an Gabby
+rausging. Die längste Outreach-Linie des Jahres steht in keinem Dokument.
+
+Ich habe das Doc nicht angefaßt — Drive-Schreibrechte habe ich nur für das
+Wochenprotokoll.
