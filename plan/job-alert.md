@@ -20,7 +20,18 @@ die auf mich passen."*
 | **Diary of a CEO** | `flightstory.com` | **Zwei Bewerbungen** (03.03. Senior Guest Strategist, 22.05. Head of Community) plus vier Follow-ups am 25.11. Offen. |
 | **The Man Cave** | `ethicaljobs.com.au` (Mitgliedsseite) | **Neu seit 21.12.** Beworben 10.12. bei Angela Gaylard, seitdem keine Antwort. Melbourne, Schulprogramme. |
 | **Tomorrow Man** | `tomorrowman.com.au/careers` + `ethicaljobs.com.au` | **Neu seit 21.12.** Nimmt laut eigener Seite ein **Video-Intro auf Verdacht** an, auch ohne offene Stelle. |
+| **The School of Life** | `theschooloflife.com/jobs/` | **Neu seit 29.12.** Von ihm genannt: *„Bitte School of Life in die weekly Job Suche mit reinnehmen"*. London, Philosophie und Lebenskunst, Kurse und Buecher. Keine Vorgeschichte im Postfach. |
 | **Art of Mondays** | **Domain unbekannt** | **Achtung:** laut eigener Korrektur im Repo kein Arbeitgeber, sondern *Evans Newsletter*, den er sich selbst weiterleitet. **Ich brauche von ihm die Domain oder die Bestätigung, dass dort überhaupt Stellen ausgeschrieben werden.** |
+
+**Netzfreigabe The School of Life:** am 29.12. aufgenommen — `theschooloflife.com`,
+`www.theschooloflife.com`, `challenges.cloudflare.com`. **Reicht trotzdem nicht:**
+die Seite steht hinter einem Cloudflare-Bot-Check, der ueber eine wechselnde
+Unterdomaene laeuft (`brunhild.challenges.cloudflare.com` am 29.12.). Ein
+reiner Abruf gibt 403, und auch mit Playwright bleibt die Pruefseite stehen.
+**Verfahren bis auf weiteres:** Websuche auf die Domain beschraenkt, wie bei
+EthicalJobs. Wer das direkt abrufen will, braucht eine Platzhalterfreigabe
+fuer `*.challenges.cloudflare.com` — die stellt er selbst in den Einstellungen
+ein, dieses Werkzeug nimmt keine Platzhalter.
 
 **Netzfreigabe:** am 01.12. aufgenommen — `singita.com`, `www.singita.com`,
 `vivaconagua.org`, `www.vivaconagua.org`, `mindbloom.com`, `www.mindbloom.com`,

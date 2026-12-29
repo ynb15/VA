@@ -98,3 +98,18 @@ Reservierung, nicht Marketing oder Community.
 | **Modern Wisdom** | kein neuer 3MM im Postfach der letzten acht Tage. |
 | **Flight Story** | diese Woche nicht abgerufen — seit dem 22.12. auf monatlich gestellt, nächster Blick um den 22.01. |
 | **Art of Mondays** | unverändert: `artofmondays.notion.site` **nicht freigegeben**, offen seit dem 01.12., das sind achtundzwanzig Tage. |
+
+### Nachtrag zu Lauf 4 — The School of Life, neu im Auftrag am 29.12.
+
+Auf seine Ansage: *„Bitte School of Life in die weekly Job Suche mit
+reinnehmen: https://www.theschooloflife.com/jobs/"*.
+
+Erster Abruf am 29.12.: **nicht lesbar.** Hosts sind freigegeben, die Seite
+steht aber hinter einem Cloudflare-Bot-Check mit wechselnder Unterdomaene.
+Ueber die Websuche: die Stellenseite sagt laut Schnappschuss **keine offenen
+Rollen** — der Schnappschuss ist rund 56 Tage alt, also kein belastbarer Stand.
+Gefunden wurden nur alte Anzeigen: *Client Coordinator* (London, hybrid,
+28.000–30.000 GBP, Frist lange durch) und ein *Digital Director* als
+Mutterschaftsvertretung auf einem fremden Jobboard.
+
+**Nichts gemeldet** — nichts Aktuelles belegbar.
